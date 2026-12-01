@@ -1,0 +1,2988 @@
+ref	pos	text	before	after	para	lemma	morph	segs	qere	wid
+Eccl.1.1	1	דִּבְרֵי֙		 	1	1697	HNcmpc			21xeN
+Eccl.1.1	2	קֹהֶ֣לֶת		 		6953	HNcmsa			21Nvk
+Eccl.1.1	3	בֶּן		־		1121 a	HNcmsc			21TyA
+Eccl.1.1	4	דָּוִ֔ד		 		1732	HNp			21vuQ
+Eccl.1.1	5	מֶ֖לֶךְ		 		4428	HNcmsa			21TSc
+Eccl.1.1	6	בִּירוּשָׁלִָֽם		׃ 		b/3389	HR/Np	בִּ/ירוּשָׁלִָֽם		21k5P
+Eccl.1.2	1	הֲבֵ֤ל		 		1892	HNcmsc			21nPh
+Eccl.1.2	2	הֲבָלִים֙		 		1892	HNcmpa			21LN3
+Eccl.1.2	3	אָמַ֣ר		 		559	HVqp3ms			21Qzf
+Eccl.1.2	4	קֹהֶ֔לֶת		 		6953	HNcmsa			21aPd
+Eccl.1.2	5	הֲבֵ֥ל		 		1892	HNcmsc			21eYX
+Eccl.1.2	6	הֲבָלִ֖ים		 		1892	HNcmpa			21C5U
+Eccl.1.2	7	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21qNN
+Eccl.1.2	8	הָֽבֶל		׃ 		1892	HNcmsa			21EVS
+Eccl.1.3	1	מַה		־		4100	HTi			21PB6
+Eccl.1.3	2	יִּתְר֖וֹן		 		3504	HNcmsa			2137c
+Eccl.1.3	3	לָֽאָדָ֑ם		 		l/120	HRd/Ncmsa	לָֽ/אָדָ֑ם		21x9c
+Eccl.1.3	4	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		21yNB
+Eccl.1.3	5	עֲמָל֔וֹ		 		5999	HNcbsc/Sp3ms	עֲמָל֔/וֹ		2129t
+Eccl.1.3	6	שֶֽׁיַּעֲמֹ֖ל		 		s/5998	HTr/Vqi3ms	שֶֽׁ/יַּעֲמֹ֖ל		21KZG
+Eccl.1.3	7	תַּ֥חַת		 		8478	HR			21TZE
+Eccl.1.3	8	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21thY
+Eccl.1.4	1	דּ֤וֹר		 		1755	HNcmsa			21JM7
+Eccl.1.4	2	הֹלֵךְ֙		 		1980	HVqrmsa			21fpo
+Eccl.1.4	3	וְד֣וֹר		 		c/1755	HC/Ncmsa	וְ/ד֣וֹר		21W26
+Eccl.1.4	4	בָּ֔א		 		935	HVqrmsa			21yw4
+Eccl.1.4	5	וְהָאָ֖רֶץ		 		c/d/776	HC/Td/Ncbsa	וְ/הָ/אָ֖רֶץ		21jbg
+Eccl.1.4	6	לְעוֹלָ֥ם		 		l/5769	HR/Ncmsa	לְ/עוֹלָ֥ם		21USR
+Eccl.1.4	7	עֹמָֽדֶת		׃ 		5975	HVqrfsa			21v6U
+Eccl.1.5	1	וְזָרַ֥ח		 		c/2224	HC/Vqq3ms	וְ/זָרַ֥ח		215SS
+Eccl.1.5	2	הַשֶּׁ֖מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֖מֶשׁ		21GzE
+Eccl.1.5	3	וּבָ֣א		 		c/935	HC/Vqq3ms	וּ/בָ֣א		21qCU
+Eccl.1.5	4	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21g2y
+Eccl.1.5	5	וְאֶ֨ל		־		c/413	HC/R	וְ/אֶ֨ל		21jQb
+Eccl.1.5	6	מְקוֹמ֔וֹ		 		4725	HNcmsc/Sp3ms	מְקוֹמ֔/וֹ		21794
+Eccl.1.5	7	שׁוֹאֵ֛ף		 		7602 a	HVqrmsa			21CsU
+Eccl.1.5	8	זוֹרֵ֥חַֽ		 		2224	HVqrmsa			21XR4
+Eccl.1.5	9	ה֖וּא		 		1931	HPp3ms			21KvS
+Eccl.1.5	10	שָֽׁם		׃ 		8033	HD			21dBc
+Eccl.1.6	1	הוֹלֵךְ֙		 		1980	HVqrmsa			21nAB
+Eccl.1.6	2	אֶל		־		413	HR			21kfX
+Eccl.1.6	3	דָּר֔וֹם		 		1864	HNcmsa			21Wkf
+Eccl.1.6	4	וְסוֹבֵ֖ב		 		c/5437	HC/Vqrmsa	וְ/סוֹבֵ֖ב		21wrL
+Eccl.1.6	5	אֶל		־		413	HR			213TL
+Eccl.1.6	6	צָפ֑וֹן		 		6828	HNcfsa			21LeN
+Eccl.1.6	7	סוֹבֵ֤ב		 ׀ 		5437	HVqrmsa			21sMn
+Eccl.1.6	8	סֹבֵב֙		 		5437	HVqrmsa			21Y3z
+Eccl.1.6	9	הוֹלֵ֣ךְ		 		1980	HVqrmsa			21NQN
+Eccl.1.6	10	הָר֔וּחַ		 		d/7307	HTd/Ncbsa	הָ/ר֔וּחַ		21uLf
+Eccl.1.6	11	וְעַל		־		c/5921 a	HC/R	וְ/עַל		21kA7
+Eccl.1.6	12	סְבִיבֹתָ֖יו		 		5439	HNcbpc/Sp3ms	סְבִיבֹתָ֖י/ו		213TS
+Eccl.1.6	13	שָׁ֥ב		 		7725	HVqrmsa			21NFp
+Eccl.1.6	14	הָרֽוּחַ		׃ 		d/7307	HTd/Ncbsa	הָ/רֽוּחַ		217am
+Eccl.1.7	1	כָּל		־		3605	HNcmsc			21hh7
+Eccl.1.7	2	הַנְּחָלִים֙		 		d/5158 a	HTd/Ncmpa	הַ/נְּחָלִים֙		21BsK
+Eccl.1.7	3	הֹלְכִ֣ים		 		1980	HVqrmpa			21fsu
+Eccl.1.7	4	אֶל		־		413	HR			218M6
+Eccl.1.7	5	הַיָּ֔ם		 		d/3220	HTd/Ncmsa	הַ/יָּ֔ם		21wM5
+Eccl.1.7	6	וְהַיָּ֖ם		 		c/d/3220	HC/Td/Ncmsa	וְ/הַ/יָּ֖ם		21qty
+Eccl.1.7	7	אֵינֶ֣נּוּ		 		369	HTn/Sp3ms	אֵינֶ֣/נּוּ		215gQ
+Eccl.1.7	8	מָלֵ֑א		 		4392	HAamsa			21Xw6
+Eccl.1.7	9	אֶל		־		413	HR			21eHJ
+Eccl.1.7	10	מְק֗וֹם		 		4725	HNcmsc			21H6L
+Eccl.1.7	11	שֶׁ֤הַנְּחָלִים֙		 		s/d/5158 a	HTr/Td/Ncmpa	שֶׁ֤/הַ/נְּחָלִים֙		21bmv
+Eccl.1.7	12	הֹֽלְכִ֔ים		 		1980	HVqrmpa			21FV9
+Eccl.1.7	13	שָׁ֛ם		 		8033	HD			21Xm1
+Eccl.1.7	14	הֵ֥ם		 		1992	HPp3mp			21UE6
+Eccl.1.7	15	שָׁבִ֖ים		 		7725	HVqrmpa			21goK
+Eccl.1.7	16	לָלָֽכֶת		׃ 		l/3212	HR/Vqc	לָ/לָֽכֶת		21CyH
+Eccl.1.8	1	כָּל		־		3605	HNcmsc			21A4a
+Eccl.1.8	2	הַדְּבָרִ֣ים		 		d/1697	HTd/Ncmpa	הַ/דְּבָרִ֣ים		215Pr
+Eccl.1.8	3	יְגֵעִ֔ים		 		3023	HAampa			21L4k
+Eccl.1.8	4	לֹא		־		3808	HTn			21Mnv
+Eccl.1.8	5	יוּכַ֥ל		 		3201	HVqi3ms			21mwU
+Eccl.1.8	6	אִ֖ישׁ		 		376	HNcmsa			21tKT
+Eccl.1.8	7	לְדַבֵּ֑ר		 		l/1696	HR/Vpc	לְ/דַבֵּ֑ר		21NRT
+Eccl.1.8	8	לֹא		־		3808	HTn			21sRU
+Eccl.1.8	9	תִשְׂבַּ֥ע		 		7646	HVqi3fs			21Wxq
+Eccl.1.8	10	עַ֨יִן֙		 		5869 a	HNcbsa			219qY
+Eccl.1.8	11	לִרְא֔וֹת		 		l/7200	HR/Vqc	לִ/רְא֔וֹת		21n5f
+Eccl.1.8	12	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		21YUq
+Eccl.1.8	13	תִמָּלֵ֥א		 		4390	HVNi3fs			21fQr
+Eccl.1.8	14	אֹ֖זֶן		 		241	HNcfsa			21L7t
+Eccl.1.8	15	מִשְּׁמֹֽעַ		׃ 		m/8085	HR/Vqc	מִ/שְּׁמֹֽעַ		21A74
+Eccl.1.9	1	מַה		־		4100	HTi			21dNE
+Eccl.1.9	2	שֶּֽׁהָיָה֙		 		s/1961	HTr/Vqp3ms	שֶּֽׁ/הָיָה֙		21xdF
+Eccl.1.9	3	ה֣וּא		 		1931	HPp3ms			21AYg
+Eccl.1.9	4	שֶׁיִּהְיֶ֔ה		 		s/1961	HTr/Vqi3ms	שֶׁ/יִּהְיֶ֔ה		21Ls9
+Eccl.1.9	5	וּמַה		־		c/4100	HC/Ti	וּ/מַה		21Snp
+Eccl.1.9	6	שֶׁנַּֽעֲשָׂ֔ה		 		s/6213 a	HTr/VNp3ms	שֶׁ/נַּֽעֲשָׂ֔ה		2187B
+Eccl.1.9	7	ה֖וּא		 		1931	HPp3ms			21nLp
+Eccl.1.9	8	שֶׁיֵּעָשֶׂ֑ה		 		s/6213 a	HTr/VNi3ms	שֶׁ/יֵּעָשֶׂ֑ה		21PzC
+Eccl.1.9	9	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		21NPq
+Eccl.1.9	10	כָּל		־		3605	HNcmsc			21d5m
+Eccl.1.9	11	חָדָ֖שׁ		 		2319	HAamsa			21BYa
+Eccl.1.9	12	תַּ֥חַת		 		8478	HR			21LJh
+Eccl.1.9	13	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21tRR
+Eccl.1.10	1	יֵ֥שׁ		 		3426	HTm			21Q7E
+Eccl.1.10	2	דָּבָ֛ר		 		1697	HNcmsa			21dv1
+Eccl.1.10	3	שֶׁיֹּאמַ֥ר		 		s/559	HTr/Vqi3ms	שֶׁ/יֹּאמַ֥ר		21QwM
+Eccl.1.10	4	רְאֵה		־		7200	HVqv2ms			21a62
+Eccl.1.10	5	זֶ֖ה		 		2088	HPdxms			21KvD
+Eccl.1.10	6	חָדָ֣שׁ		 		2319	HAamsa			21GLz
+Eccl.1.10	7	ה֑וּא		 		1931	HPp3ms			21BU7
+Eccl.1.10	8	כְּבָר֙		 		3528	HD			21iy2
+Eccl.1.10	9	הָיָ֣ה		 		1961	HVqp3ms			21zQ2
+Eccl.1.10	10	לְעֹֽלָמִ֔ים		 		l/5769	HR/Ncmpa	לְ/עֹֽלָמִ֔ים		21Wxx
+Eccl.1.10	11	אֲשֶׁ֥ר		 		834 a	HTr			21jQ8
+Eccl.1.10	12	הָיָ֖ה		 		1961	HVqp3ms			21Haa
+Eccl.1.10	13	מִלְּפָנֵֽנוּ		׃ 		m/l/6440	HR/R/Ncbpc/Sp1cp	מִ/לְּ/פָנֵֽ/נוּ		21fJN
+Eccl.1.11	1	אֵ֥ין		 		369	HTn			219KV
+Eccl.1.11	2	זִכְר֖וֹן		 		2146	HNcmsc			21F1s
+Eccl.1.11	3	לָרִאשֹׁנִ֑ים		 		l/7223	HRd/Aompa	לָ/רִאשֹׁנִ֑ים		21dns
+Eccl.1.11	4	וְגַ֨ם		 		c/1571	HC/Ta	וְ/גַ֨ם		21GK3
+Eccl.1.11	5	לָאַחֲרֹנִ֜ים		 		l/314	HRd/Aampa	לָ/אַחֲרֹנִ֜ים		21nRZ
+Eccl.1.11	6	שֶׁיִּהְי֗וּ		 		s/1961	HTr/Vqi3mp	שֶׁ/יִּהְי֗וּ		21cpb
+Eccl.1.11	7	לֹֽא		־		3808	HTn			21zio
+Eccl.1.11	8	יִהְיֶ֤ה		 		1961	HVqi3ms			21Qsh
+Eccl.1.11	9	לָהֶם֙		 		l	HR/Sp3mp	לָ/הֶם֙		21zTj
+Eccl.1.11	10	זִכָּר֔וֹן		 		2146	HNcmsa			21fPi
+Eccl.1.11	11	עִ֥ם		 		5973 a	HR			21GYe
+Eccl.1.11	12	שֶׁיִּהְי֖וּ		 		s/1961	HTr/Vqi3mp	שֶׁ/יִּהְי֖וּ		21Bbz
+Eccl.1.11	13	לָאַחֲרֹנָֽה		׃ פ 		l/314	HRd/Aafsa	לָ/אַחֲרֹנָֽה		21VA9
+Eccl.1.12	1	אֲנִ֣י		 	1	589	HPp1cs			21fV3
+Eccl.1.12	2	קֹהֶ֗לֶת		 		6953	HNcmsa			21Sov
+Eccl.1.12	3	הָיִ֥יתִי		 		1961	HVqp1cs			21V27
+Eccl.1.12	4	מֶ֛לֶךְ		 		4428	HNcmsa			21ifp
+Eccl.1.12	5	עַל		־		5921 a	HR			217ZG
+Eccl.1.12	6	יִשְׂרָאֵ֖ל		 		3478	HNp			21B2d
+Eccl.1.12	7	בִּירוּשָׁלִָֽם		׃ 		b/3389	HR/Np	בִּ/ירוּשָׁלִָֽם		21ewe
+Eccl.1.13	1	וְנָתַ֣תִּי		 		c/5414	HC/Vqp1cs	וְ/נָתַ֣תִּי		21SV6
+Eccl.1.13	2	אֶת		־		853	HTo			21G83
+Eccl.1.13	3	לִבִּ֗י		 		3820 a	HNcmsc/Sp1cs	לִבִּ֗/י		21vzS
+Eccl.1.13	4	לִדְר֤וֹשׁ		 		l/1875	HR/Vqc	לִ/דְר֤וֹשׁ		21Gq9
+Eccl.1.13	5	וְלָתוּר֙		 		c/l/8446	HC/R/Vqc	וְ/לָ/תוּר֙		213y8
+Eccl.1.13	6	בַּֽחָכְמָ֔ה		 		b/2451	HRd/Ncfsa	בַּֽ/חָכְמָ֔ה		21TXw
+Eccl.1.13	7	עַ֛ל		 		5921 a	HR			21Y4K
+Eccl.1.13	8	כָּל		־		3605	HNcmsa			21C32
+Eccl.1.13	9	אֲשֶׁ֥ר		 		834 a	HTr			21aMT
+Eccl.1.13	10	נַעֲשָׂ֖ה		 		6213 a	HVNp3ms			21Cof
+Eccl.1.13	11	תַּ֣חַת		 		8478	HR			21YWU
+Eccl.1.13	12	הַשָּׁמָ֑יִם		 		d/8064	HTd/Ncmpa	הַ/שָּׁמָ֑יִם		21rAQ
+Eccl.1.13	13	ה֣וּא		 ׀ 		1931	HPp3ms			21fLi
+Eccl.1.13	14	עִנְיַ֣ן		 		6045	HNcmsa			21Ptj
+Eccl.1.13	15	רָ֗ע		 		7451 a	HAamsa			21AJj
+Eccl.1.13	16	נָתַ֧ן		 		5414	HVqp3ms			219Hv
+Eccl.1.13	17	אֱלֹהִ֛ים		 		430	HNcmpa			21j1i
+Eccl.1.13	18	לִבְנֵ֥י		 		l/1121 a	HR/Ncmpc	לִ/בְנֵ֥י		21J9J
+Eccl.1.13	19	הָאָדָ֖ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֖ם		21U4n
+Eccl.1.13	20	לַעֲנ֥וֹת		 		l/6031 a	HR/Vqc	לַ/עֲנ֥וֹת		212Kt
+Eccl.1.13	21	בּֽוֹ		׃ 		b	HR/Sp3ms	בּֽ/וֹ		21RmH
+Eccl.1.14	1	רָאִ֨יתִי֙		 		7200	HVqp1cs			21SWL
+Eccl.1.14	2	אֶת		־		853	HTo			2175P
+Eccl.1.14	3	כָּל		־		3605	HNcmsc			213Lj
+Eccl.1.14	4	הַֽמַּעֲשִׂ֔ים		 		d/4639	HTd/Ncmpa	הַֽ/מַּעֲשִׂ֔ים		21Qa3
+Eccl.1.14	5	שֶֽׁנַּעֲשׂ֖וּ		 		s/6213 a	HTr/VNp3cp	שֶֽׁ/נַּעֲשׂ֖וּ		21WTe
+Eccl.1.14	6	תַּ֣חַת		 		8478	HR			216VM
+Eccl.1.14	7	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21sKn
+Eccl.1.14	8	וְהִנֵּ֥ה		 		c/2009	HC/Tm	וְ/הִנֵּ֥ה		21oAj
+Eccl.1.14	9	הַכֹּ֛ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֛ל		21AxB
+Eccl.1.14	10	הֶ֖בֶל		 		1892	HNcmsa			21Ap3
+Eccl.1.14	11	וּרְע֥וּת		 		c/7469	HC/Ncfsc	וּ/רְע֥וּת		21CEu
+Eccl.1.14	12	רֽוּחַ		׃ 		7307	HNcbsa			21zpy
+Eccl.1.15	1	מְעֻוָּ֖ת		 		5791	HVPsmsa			21FiN
+Eccl.1.15	2	לֹא		־		3808	HTn			21cLk
+Eccl.1.15	3	יוּכַ֣ל		 		3201	HVqi3ms			2192v
+Eccl.1.15	4	לִתְקֹ֑ן		 		l/8626	HR/Vqc	לִ/תְקֹ֑ן		21j63
+Eccl.1.15	5	וְחֶסְר֖וֹן		 		c/2642	HC/Ncmsa	וְ/חֶסְר֖וֹן		21LFW
+Eccl.1.15	6	לֹא		־		3808	HTn			21FbT
+Eccl.1.15	7	יוּכַ֥ל		 		3201	HVqi3ms			21Bx7
+Eccl.1.15	8	לְהִמָּנֽוֹת		׃ 		l/4487	HR/VNc	לְ/הִמָּנֽוֹת		21btu
+Eccl.1.16	1	דִּבַּ֨רְתִּי		 		1696	HVpp1cs			21rTK
+Eccl.1.16	2	אֲנִ֤י		 		589	HPp1cs			21SHw
+Eccl.1.16	3	עִם		־		5973 a	HR			21VuH
+Eccl.1.16	4	לִבִּי֙		 		3820 a	HNcmsc/Sp1cs	לִבִּ/י֙		21Axb
+Eccl.1.16	5	לֵאמֹ֔ר		 		l/559	HR/Vqc	לֵ/אמֹ֔ר		21xva
+Eccl.1.16	6	אֲנִ֗י		 		589	HPp1cs			21NrT
+Eccl.1.16	7	הִנֵּ֨ה		 		2009	HTm			21iAD
+Eccl.1.16	8	הִגְדַּ֤לְתִּי		 		1431	HVhp1cs			21372
+Eccl.1.16	9	וְהוֹסַ֨פְתִּי֙		 		c/3254	HC/Vhp1cs	וְ/הוֹסַ֨פְתִּי֙		21FMU
+Eccl.1.16	10	חָכְמָ֔ה		 		2451	HNcfsa			21SaV
+Eccl.1.16	11	עַ֛ל		 		5921 a	HR			214W9
+Eccl.1.16	12	כָּל		־		3605	HNcmsa			21MmM
+Eccl.1.16	13	אֲשֶׁר		־		834 a	HTr			21wJn
+Eccl.1.16	14	הָיָ֥ה		 		1961	HVqp3ms			21CQo
+Eccl.1.16	15	לְפָנַ֖י		 		l/6440	HR/Ncbpc/Sp1cs	לְ/פָנַ֖/י		21XyU
+Eccl.1.16	16	עַל		־		5921 a	HR			21BG4
+Eccl.1.16	17	יְרוּשָׁלִָ֑ם		 		3389	HNp			21YHH
+Eccl.1.16	18	וְלִבִּ֛י		 		c/3820 a	HC/Ncmsc/Sp1cs	וְ/לִבִּ֛/י		21sHf
+Eccl.1.16	19	רָאָ֥ה		 		7200	HVqp3ms			21iee
+Eccl.1.16	20	הַרְבֵּ֖ה		 		7235 a	HVha			213eS
+Eccl.1.16	21	חָכְמָ֥ה		 		2451	HNcfsa			21ddd
+Eccl.1.16	22	וָדָֽעַת		׃ 		c/1847	HC/Ncfsa	וָ/דָֽעַת		21hxo
+Eccl.1.17	1	וָאֶתְּנָ֤ה		 		c/5414	HC/Vqw1cs/Sh	וָ/אֶתְּנָ֤/ה		21TW6
+Eccl.1.17	2	לִבִּי֙		 		3820 a	HNcmsc/Sp1cs	לִבִּ/י֙		21PVx
+Eccl.1.17	3	לָדַ֣עַת		 		l/3045	HR/Vqc	לָ/דַ֣עַת		21PGK
+Eccl.1.17	4	חָכְמָ֔ה		 		2451	HNcfsa			21U4a
+Eccl.1.17	5	וְדַ֥עַת		 		c/3045	HC/Vqc	וְ/דַ֥עַת		21dSQ
+Eccl.1.17	6	הוֹלֵל֖וֹת		 		1947	HNcfpa			21Qbs
+Eccl.1.17	7	וְשִׂכְל֑וּת		 		c/5531 a	HC/Ncfsa	וְ/שִׂכְל֑וּת		21ndZ
+Eccl.1.17	8	יָדַ֕עְתִּי		 		3045	HVqp1cs			21Xa1
+Eccl.1.17	9	שֶׁגַּם		־		s/1571	HTr/D	שֶׁ/גַּם		213yJ
+Eccl.1.17	10	זֶ֥ה		 		2088	HPdxms			21B6c
+Eccl.1.17	11	ה֖וּא		 		1931	HPp3ms			21bju
+Eccl.1.17	12	רַעְי֥וֹן		 		7475	HNcmsc			21cn3
+Eccl.1.17	13	רֽוּחַ		׃ 		7307	HNcbsa			217mS
+Eccl.1.18	1	כִּ֛י		 		3588 a	HC			21dJe
+Eccl.1.18	2	בְּרֹ֥ב		 		b/7230	HR/Ncbsc	בְּ/רֹ֥ב		21WvG
+Eccl.1.18	3	חָכְמָ֖ה		 		2451	HNcfsa			21RXg
+Eccl.1.18	4	רָב		־		7227 a	HNcmsc			21pqY
+Eccl.1.18	5	כָּ֑עַס		 		3708 a	HNcmsa			21n9v
+Eccl.1.18	6	וְיוֹסִ֥יף		 		c/3254	HC/Vhi3ms	וְ/יוֹסִ֥יף		21gYe
+Eccl.1.18	7	דַּ֖עַת		 		1847	HNcfsa			21eXj
+Eccl.1.18	8	יוֹסִ֥יף		 		3254	HVhi3ms			218ro
+Eccl.1.18	9	מַכְאֽוֹב		׃ 		4341	HNcmsa			21v5z
+Eccl.2.1	1	אָמַ֤רְתִּֽי		 		559	HVqp1cs			21bCC
+Eccl.2.1	2	אֲנִי֙		 		589	HPp1cs			216By
+Eccl.2.1	3	בְּלִבִּ֔י		 		b/3820 a	HR/Ncmsc/Sp1cs	בְּ/לִבִּ֔/י		21CZB
+Eccl.2.1	4	לְכָה		־		3212	HVqv2ms/Sh	לְכָ/ה		21VTb
+Eccl.2.1	5	נָּ֛א		 		4994	HTj			216qf
+Eccl.2.1	6	אֲנַסְּכָ֛ה		 		5254	HVph1cs/Sp2ms	אֲנַסְּ/כָ֛ה		21efz
+Eccl.2.1	7	בְשִׂמְחָ֖ה		 		b/8057	HR/Ncfsa	בְ/שִׂמְחָ֖ה		21QG5
+Eccl.2.1	8	וּרְאֵ֣ה		 		c/7200	HC/Vqv2ms	וּ/רְאֵ֣ה		213k3
+Eccl.2.1	9	בְט֑וֹב		 		b/2896 b	HR/Aamsa	בְ/ט֑וֹב		211rL
+Eccl.2.1	10	וְהִנֵּ֥ה		 		c/2009	HC/Tm	וְ/הִנֵּ֥ה		21W2c
+Eccl.2.1	11	גַם		־		1571	HD			21mL3
+Eccl.2.1	12	ה֖וּא		 		1931	HPp3ms			21zfc
+Eccl.2.1	13	הָֽבֶל		׃ 		1892	HNcmsa			21sYp
+Eccl.2.2	1	לִשְׂח֖וֹק		 		l/7814	HR/Ncmsa	לִ/שְׂח֖וֹק		21GvF
+Eccl.2.2	2	אָמַ֣רְתִּי		 		559	HVqp1cs			21dAC
+Eccl.2.2	3	מְהוֹלָ֑ל		 		1984 b	HVMsmsa			21i4W
+Eccl.2.2	4	וּלְשִׂמְחָ֖ה		 		c/l/8057	HC/R/Ncfsa	וּ/לְ/שִׂמְחָ֖ה		21chR
+Eccl.2.2	5	מַה		־		4100	HTi			21Ddq
+Eccl.2.2	6	זֹּ֥ה		 		2090	HPdxfs			21dSp
+Eccl.2.2	7	עֹשָֽׂה		׃ 		6213 a	HVqrfsa			21ecS
+Eccl.2.3	1	תַּ֣רְתִּי		 		8446	HVqp1cs			212tG
+Eccl.2.3	2	בְלִבִּ֔י		 		b/3820 a	HR/Ncmsc/Sp1cs	בְ/לִבִּ֔/י		21Xzm
+Eccl.2.3	3	לִמְשׁ֥וֹךְ		 		l/4900	HR/Vqc	לִ/מְשׁ֥וֹךְ		21CCj
+Eccl.2.3	4	בַּיַּ֖יִן		 		b/3196	HRd/Ncmsa	בַּ/יַּ֖יִן		21gV8
+Eccl.2.3	5	אֶת		־		853	HTo			21Czz
+Eccl.2.3	6	בְּשָׂרִ֑י		 		1320	HNcmsc/Sp1cs	בְּשָׂרִ֑/י		21uXX
+Eccl.2.3	7	וְלִבִּ֞י		 		c/3820 a	HC/Ncmsc/Sp1cs	וְ/לִבִּ֞/י		21xCL
+Eccl.2.3	8	נֹהֵ֤ג		 		5090 a	HVqrmsa			21Qnr
+Eccl.2.3	9	בַּֽחָכְמָה֙		 		b/2451	HRd/Ncfsa	בַּֽ/חָכְמָה֙		216kU
+Eccl.2.3	10	וְלֶאֱחֹ֣ז		 		c/l/270	HC/R/Vqc	וְ/לֶ/אֱחֹ֣ז		21qry
+Eccl.2.3	11	בְּסִכְל֔וּת		 		b/5531 b	HR/Ncfsa	בְּ/סִכְל֔וּת		21bvP
+Eccl.2.3	12	עַ֣ד		 		5704	HR			21wjj
+Eccl.2.3	13	אֲשֶׁר		־		834 a	HTr			21Tn7
+Eccl.2.3	14	אֶרְאֶ֗ה		 		7200	HVqi1cs			21hEs
+Eccl.2.3	15	אֵי		־		335	HTi			21xAF
+Eccl.2.3	16	זֶ֨ה		 		2088	HPdxms			21qg1
+Eccl.2.3	17	ט֜וֹב		 		2896 a	HAamsa			216w9
+Eccl.2.3	18	לִבְנֵ֤י		 		l/1121 a	HR/Ncmpc	לִ/בְנֵ֤י		21wA4
+Eccl.2.3	19	הָאָדָם֙		 		d/120	HTd/Ncmsa	הָ/אָדָם֙		21ibe
+Eccl.2.3	20	אֲשֶׁ֤ר		 		834 a	HTr			21v8V
+Eccl.2.3	21	יַעֲשׂוּ֙		 		6213 a	HVqi3mp			21T2S
+Eccl.2.3	22	תַּ֣חַת		 		8478	HR			21tkJ
+Eccl.2.3	23	הַשָּׁמַ֔יִם		 		d/8064	HTd/Ncmpa	הַ/שָּׁמַ֔יִם		21EXL
+Eccl.2.3	24	מִסְפַּ֖ר		 		4557	HNcmsc			21ZPN
+Eccl.2.3	25	יְמֵ֥י		 		3117	HNcmpc			21q1G
+Eccl.2.3	26	חַיֵּיהֶֽם		׃ 		2416 e	HNcmpc/Sp3mp	חַיֵּי/הֶֽם		21bYD
+Eccl.2.4	1	הִגְדַּ֖לְתִּי		 		1431	HVhp1cs			21v2F
+Eccl.2.4	2	מַעֲשָׂ֑י		 		4639	HNcmpc/Sp1cs	מַעֲשָׂ֑/י		217vt
+Eccl.2.4	3	בָּנִ֤יתִי		 		1129	HVqp1cs			21kDm
+Eccl.2.4	4	לִי֙		 		l	HR/Sp1cs	לִ/י֙		21doW
+Eccl.2.4	5	בָּתִּ֔ים		 		1004 b	HNcmpa			21eRa
+Eccl.2.4	6	נָטַ֥עְתִּי		 		5193	HVqp1cs			21kDf
+Eccl.2.4	7	לִ֖י		 		l	HR/Sp1cs	לִ֖/י		2163G
+Eccl.2.4	8	כְּרָמִֽים		׃ 		3754	HNcbpa			21WPn
+Eccl.2.5	1	עָשִׂ֣יתִי		 		6213 a	HVqp1cs			211jv
+Eccl.2.5	2	לִ֔י		 		l	HR/Sp1cs	לִ֔/י		21cK8
+Eccl.2.5	3	גַּנּ֖וֹת		 		1593	HNcfpa			21DDb
+Eccl.2.5	4	וּפַרְדֵּסִ֑ים		 		c/6508	HC/Ncmpa	וּ/פַרְדֵּסִ֑ים		21RCg
+Eccl.2.5	5	וְנָטַ֥עְתִּי		 		c/5193	HC/Vqp1cs	וְ/נָטַ֥עְתִּי		215KE
+Eccl.2.5	6	בָהֶ֖ם		 		b	HR/Sp3mp	בָ/הֶ֖ם		21qVd
+Eccl.2.5	7	עֵ֥ץ		 		6086	HNcmsc			21koG
+Eccl.2.5	8	כָּל		־		3605	HNcmsc			21e6B
+Eccl.2.5	9	פֶּֽרִי		׃ 		6529	HNcmsa			218GY
+Eccl.2.6	1	עָשִׂ֥יתִי		 		6213 a	HVqp1cs			21GpK
+Eccl.2.6	2	לִ֖י		 		l	HR/Sp1cs	לִ֖/י		2168C
+Eccl.2.6	3	בְּרֵכ֣וֹת		 		1295	HNcfpc			21CMz
+Eccl.2.6	4	מָ֑יִם		 		4325	HNcmpa			21D4c
+Eccl.2.6	5	לְהַשְׁק֣וֹת		 		l/8248	HR/Vhc	לְ/הַשְׁק֣וֹת		21ta1
+Eccl.2.6	6	מֵהֶ֔ם		 		m	HR/Sp3mp	מֵ/הֶ֔ם		21JnD
+Eccl.2.6	7	יַ֖עַר		 		3293 a	HNcmsc			21jfz
+Eccl.2.6	8	צוֹמֵ֥חַ		 		6779	HVqrmsc			21ErQ
+Eccl.2.6	9	עֵצִֽים		׃ 		6086	HNcmpa			214fv
+Eccl.2.7	1	קָנִ֨יתִי֙		 		7069	HVqp1cs			21yDv
+Eccl.2.7	2	עֲבָדִ֣ים		 		5650	HNcmpa			21jyT
+Eccl.2.7	3	וּשְׁפָח֔וֹת		 		c/8198	HC/Ncfpa	וּ/שְׁפָח֔וֹת		21Unh
+Eccl.2.7	4	וּבְנֵי		־		c/1121 a	HC/Ncmpc	וּ/בְנֵי		21QH2
+Eccl.2.7	5	בַ֖יִת		 		1004 b	HNcmsa			21xxn
+Eccl.2.7	6	הָ֣יָה		 		1961	HVqp3ms			21ou4
+Eccl.2.7	7	לִ֑י		 		l	HR/Sp1cs	לִ֑/י		213KZ
+Eccl.2.7	8	גַּ֣ם		 		1571	HTa			21jNE
+Eccl.2.7	9	מִקְנֶה֩		 		4735	HNcmsa			21hj3
+Eccl.2.7	10	בָקָ֨ר		 		1241	HNcbsa			21iDs
+Eccl.2.7	11	וָצֹ֤אן		 		c/6629	HC/Ncbsa	וָ/צֹ֤אן		216Lo
+Eccl.2.7	12	הַרְבֵּה֙		 		7235 a	HVha			21JZq
+Eccl.2.7	13	הָ֣יָה		 		1961	HVqp3ms			21ZpQ
+Eccl.2.7	14	לִ֔י		 		l	HR/Sp1cs	לִ֔/י		219gS
+Eccl.2.7	15	מִכֹּ֛ל		 		m/3605	HR/Ncmsc	מִ/כֹּ֛ל		21LAe
+Eccl.2.7	16	שֶֽׁהָי֥וּ		 		s/1961	HTr/Vqp3cp	שֶֽׁ/הָי֥וּ		21qK3
+Eccl.2.7	17	לְפָנַ֖י		 		l/6440	HR/Ncbpc/Sp1cs	לְ/פָנַ֖/י		211Cv
+Eccl.2.7	18	בִּירוּשָׁלִָֽם		׃ 		b/3389	HR/Np	בִּ/ירוּשָׁלִָֽם		21PBQ
+Eccl.2.8	1	כָּנַ֤סְתִּי		 		3664	HVqp1cs			21mr5
+Eccl.2.8	2	לִי֙		 		l	HR/Sp1cs	לִ/י֙		21QDu
+Eccl.2.8	3	גַּם		־		1571	HTa			21PbY
+Eccl.2.8	4	כֶּ֣סֶף		 		3701	HNcmsa			21Ew6
+Eccl.2.8	5	וְזָהָ֔ב		 		c/2091	HC/Ncmsa	וְ/זָהָ֔ב		2174R
+Eccl.2.8	6	וּסְגֻלַּ֥ת		 		c/5459	HC/Ncfsc	וּ/סְגֻלַּ֥ת		216zt
+Eccl.2.8	7	מְלָכִ֖ים		 		4428	HNcmpa			21zEm
+Eccl.2.8	8	וְהַמְּדִינ֑וֹת		 		c/d/4082	HC/Td/Ncfpa	וְ/הַ/מְּדִינ֑וֹת		212dm
+Eccl.2.8	9	עָשִׂ֨יתִי		 		6213 a	HVqp1cs			21uYh
+Eccl.2.8	10	לִ֜י		 		l	HR/Sp1cs	לִ֜/י		21YxK
+Eccl.2.8	11	שָׁרִ֣ים		 		7891	HVqrmpa			21aSJ
+Eccl.2.8	12	וְשָׁר֗וֹת		 		c/7891	HC/Vqrfpa	וְ/שָׁר֗וֹת		21Kz2
+Eccl.2.8	13	וְתַעֲנוּגֹ֛ת		 		c/8588	HC/Ncmpc	וְ/תַעֲנוּגֹ֛ת		21YhQ
+Eccl.2.8	14	בְּנֵ֥י		 		1121 a	HNcmpc			21azZ
+Eccl.2.8	15	הָאָדָ֖ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֖ם		21oiy
+Eccl.2.8	16	שִׁדָּ֥ה		 		7705	HNcfsa			21gPX
+Eccl.2.8	17	וְשִׁדּֽוֹת		׃ 		c/7705	HC/Ncfpa	וְ/שִׁדּֽוֹת		21gtq
+Eccl.2.9	1	וְגָדַ֣לְתִּי		 		c/1431	HC/Vqp1cs	וְ/גָדַ֣לְתִּי		21HSQ
+Eccl.2.9	2	וְהוֹסַ֔פְתִּי		 		c/3254	HC/Vhp1cs	וְ/הוֹסַ֔פְתִּי		21fbB
+Eccl.2.9	3	מִכֹּ֛ל		 		m/3605	HR/Ncmsa	מִ/כֹּ֛ל		21k1L
+Eccl.2.9	4	שֶׁהָיָ֥ה		 		s/1961	HTr/Vqp3ms	שֶׁ/הָיָ֥ה		212tS
+Eccl.2.9	5	לְפָנַ֖י		 		l/6440	HR/Ncbpc/Sp1cs	לְ/פָנַ֖/י		21EVu
+Eccl.2.9	6	בִּירוּשָׁלִָ֑ם		 		b/3389	HR/Np	בִּ/ירוּשָׁלִָ֑ם		21ygU
+Eccl.2.9	7	אַ֥ף		 		637	HTa			21swV
+Eccl.2.9	8	חָכְמָתִ֖י		 		2451	HNcfsc/Sp1cs	חָכְמָתִ֖/י		21HjU
+Eccl.2.9	9	עָ֥מְדָה		 		5975	HVqp3fs			21d3U
+Eccl.2.9	10	לִּֽי		׃ 		l	HR/Sp1cs	לִּֽ/י		21NtK
+Eccl.2.10	1	וְכֹל֙		 		c/3605	HC/Ncmsa	וְ/כֹל֙		21U94
+Eccl.2.10	2	אֲשֶׁ֣ר		 		834 a	HTr			21zqr
+Eccl.2.10	3	שָֽׁאֲל֣וּ		 		7592	HVqp3cp			216JA
+Eccl.2.10	4	עֵינַ֔י		 		5869 a	HNcbdc/Sp1cs	עֵינַ֔/י		21JyD
+Eccl.2.10	5	לֹ֥א		 		3808	HTn			21jjy
+Eccl.2.10	6	אָצַ֖לְתִּי		 		680	HVqp1cs			2179E
+Eccl.2.10	7	מֵהֶ֑ם		 		m	HR/Sp3mp	מֵ/הֶ֑ם		21Zuo
+Eccl.2.10	8	לֹֽא		־		3808	HTn			21LXS
+Eccl.2.10	9	מָנַ֨עְתִּי		 		4513	HVqp1cs			21mR4
+Eccl.2.10	10	אֶת		־		853	HTo			21MC8
+Eccl.2.10	11	לִבִּ֜י		 		3820 a	HNcmsc/Sp1cs	לִבִּ֜/י		21BnR
+Eccl.2.10	12	מִכָּל		־		m/3605	HR/Ncmsc	מִ/כָּל		21PUg
+Eccl.2.10	13	שִׂמְחָ֗ה		 		8057	HNcfsa			21pUN
+Eccl.2.10	14	כִּֽי		־		3588 a	HC			21gc8
+Eccl.2.10	15	לִבִּ֤י		 		3820 a	HNcmsc/Sp1cs	לִבִּ֤/י		21Lsp
+Eccl.2.10	16	שָׂמֵ֨חַ֙		 		8056	HAamsa			21SAE
+Eccl.2.10	17	מִכָּל		־		m/3605	HR/Ncmsc	מִ/כָּל		213gY
+Eccl.2.10	18	עֲמָלִ֔י		 		5999	HNcbsc/Sp1cs	עֲמָלִ֔/י		21RuM
+Eccl.2.10	19	וְזֶֽה		־		c/2088	HC/Pdxms	וְ/זֶֽה		21WFU
+Eccl.2.10	20	הָיָ֥ה		 		1961	HVqp3ms			21BJv
+Eccl.2.10	21	חֶלְקִ֖י		 		2506 a	HNcmsc/Sp1cs	חֶלְקִ֖/י		21ExP
+Eccl.2.10	22	מִכָּל		־		m/3605	HR/Ncmsc	מִ/כָּל		21ypu
+Eccl.2.10	23	עֲמָלִֽי		׃ 		5999	HNcbsc/Sp1cs	עֲמָלִֽ/י		21mP3
+Eccl.2.11	1	וּפָנִ֣יתִֽי		 		c/6437	HC/Vqp1cs	וּ/פָנִ֣יתִֽי		21V8b
+Eccl.2.11	2	אֲנִ֗י		 		589	HPp1cs			21suQ
+Eccl.2.11	3	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		211Su
+Eccl.2.11	4	מַעֲשַׂי֙		 		4639	HNcmpc/Sp1cs	מַעֲשַׂ/י֙		21MEz
+Eccl.2.11	5	שֶֽׁעָשׂ֣וּ		 		s/6213 a	HTr/Vqp3cp	שֶֽׁ/עָשׂ֣וּ		21Q2u
+Eccl.2.11	6	יָדַ֔י		 		3027	HNcbdc/Sp1cs	יָדַ֔/י		21yT5
+Eccl.2.11	7	וּבֶֽעָמָ֖ל		 		c/b/5999	HC/Rd/Ncbsa	וּ/בֶֽ/עָמָ֖ל		21b5Q
+Eccl.2.11	8	שֶׁעָמַ֣לְתִּי		 		s/5998	HTr/Vqp1cs	שֶׁ/עָמַ֣לְתִּי		21F88
+Eccl.2.11	9	לַעֲשׂ֑וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֑וֹת		21AXb
+Eccl.2.11	10	וְהִנֵּ֨ה		 		c/2009	HC/Tm	וְ/הִנֵּ֨ה		21Wjz
+Eccl.2.11	11	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21bPJ
+Eccl.2.11	12	הֶ֨בֶל֙		 		1892	HNcmsa			21hS1
+Eccl.2.11	13	וּרְע֣וּת		 		c/7469	HC/Ncfsc	וּ/רְע֣וּת		21h53
+Eccl.2.11	14	ר֔וּחַ		 		7307	HNcbsa			21vpK
+Eccl.2.11	15	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		21G6E
+Eccl.2.11	16	יִתְר֖וֹן		 		3504	HNcmsa			214vX
+Eccl.2.11	17	תַּ֥חַת		 		8478	HR			21X1R
+Eccl.2.11	18	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21bsu
+Eccl.2.12	1	וּפָנִ֤יתִֽי		 		c/6437	HC/Vqp1cs	וּ/פָנִ֤יתִֽי		21Ygn
+Eccl.2.12	2	אֲנִי֙		 		589	HPp1cs			212gM
+Eccl.2.12	3	לִרְא֣וֹת		 		l/7200	HR/Vqc	לִ/רְא֣וֹת		21pAw
+Eccl.2.12	4	חָכְמָ֔ה		 		2451	HNcfsa			21mVV
+Eccl.2.12	5	וְהוֹלֵל֖וֹת		 		c/1947	HC/Ncfpa	וְ/הוֹלֵל֖וֹת		21FMa
+Eccl.2.12	6	וְסִכְל֑וּת		 		c/5531 b	HC/Ncfsa	וְ/סִכְל֑וּת		21KPU
+Eccl.2.12	7	כִּ֣י		 ׀ 		3588 a	HC			21ki2
+Eccl.2.12	8	מֶ֣ה		 		4100	HTi			215pZ
+Eccl.2.12	9	הָאָדָ֗ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֗ם		21HWo
+Eccl.2.12	10	שֶׁיָּבוֹא֙		 		s/935	HTr/Vqi3ms	שֶׁ/יָּבוֹא֙		21zkA
+Eccl.2.12	11	אַחֲרֵ֣י		 		310 a	HR			21JMT
+Eccl.2.12	12	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		21jEX
+Eccl.2.12	13	אֵ֥ת		 		853	HTo			21uUA
+Eccl.2.12	14	אֲשֶׁר		־		834 a	HTr			21tKf
+Eccl.2.12	15	כְּבָ֖ר		 		3528	HD			21awE
+Eccl.2.12	16	עָשֽׂוּהוּ		׃ 		6213 a	HVqp3cp/Sp3ms	עָשֽׂוּ/הוּ		21yNT
+Eccl.2.13	1	וְרָאִ֣יתִי		 		c/7200	HC/Vqp1cs	וְ/רָאִ֣יתִי		21Azu
+Eccl.2.13	2	אָ֔נִי		 		589	HPp1cs			21884
+Eccl.2.13	3	שֶׁיֵּ֥שׁ		 		s/3426	HTr/Tm	שֶׁ/יֵּ֥שׁ		21XMu
+Eccl.2.13	4	יִתְר֛וֹן		 		3504	HNcmsa			21mrn
+Eccl.2.13	5	לַֽחָכְמָ֖ה		 		l/2451	HRd/Ncfsa	לַֽ/חָכְמָ֖ה		21Xh9
+Eccl.2.13	6	מִן		־		4480 a	HR			21D3a
+Eccl.2.13	7	הַסִּכְל֑וּת		 		d/5531 b	HTd/Ncfsa	הַ/סִּכְל֑וּת		21wEr
+Eccl.2.13	8	כִּֽיתְר֥וֹן		 		k/3504	HR/Ncmsc	כִּֽ/יתְר֥וֹן		21Rvc
+Eccl.2.13	9	הָא֖וֹר		 		d/216	HTd/Ncbsa	הָ/א֖וֹר		21c6V
+Eccl.2.13	10	מִן		־		4480 a	HR			218eM
+Eccl.2.13	11	הַחֹֽשֶׁךְ		׃ 		d/2822	HTd/Ncmsa	הַ/חֹֽשֶׁךְ		21xkK
+Eccl.2.14	1	הֶֽחָכָם֙		 		d/2450	HTd/Aamsa	הֶֽ/חָכָם֙		21rGa
+Eccl.2.14	2	עֵינָ֣יו		 		5869 a	HNcbdc/Sp3ms	עֵינָ֣י/ו		21fp1
+Eccl.2.14	3	בְּרֹאשׁ֔וֹ		 		b/7218 a	HR/Ncmsc/Sp3ms	בְּ/רֹאשׁ֔/וֹ		21Y9g
+Eccl.2.14	4	וְהַכְּסִ֖יל		 		c/d/3684	HC/Td/Aamsa	וְ/הַ/כְּסִ֖יל		21mGU
+Eccl.2.14	5	בַּחֹ֣שֶׁךְ		 		b/2822	HRd/Ncmsa	בַּ/חֹ֣שֶׁךְ		21gBW
+Eccl.2.14	6	הוֹלֵ֑ךְ		 		1980	HVqrmsa			21eLD
+Eccl.2.14	7	וְיָדַ֣עְתִּי		 		c/3045	HC/Vqp1cs	וְ/יָדַ֣עְתִּי		2193F
+Eccl.2.14	8	גַם		־		1571	HD			21eyL
+Eccl.2.14	9	אָ֔נִי		 		589	HPp1cs			21pm7
+Eccl.2.14	10	שֶׁמִּקְרֶ֥ה		 		s/4745	HTr/Ncmsa	שֶׁ/מִּקְרֶ֥ה		21teU
+Eccl.2.14	11	אֶחָ֖ד		 		259	HAcmsa			21c58
+Eccl.2.14	12	יִקְרֶ֥ה		 		7136 a	HVqi3ms			21MRA
+Eccl.2.14	13	אֶת		־		853	HTo			21xp4
+Eccl.2.14	14	כֻּלָּֽם		׃ 		3605	HNcmsc/Sp3mp	כֻּלָּֽ/ם		21Hki
+Eccl.2.15	1	וְאָמַ֨רְתִּֽי		 		c/559	HC/Vqp1cs	וְ/אָמַ֨רְתִּֽי		21QvZ
+Eccl.2.15	2	אֲנִ֜י		 		589	HPp1cs			21S38
+Eccl.2.15	3	בְּלִבִּ֗י		 		b/3820 a	HR/Ncmsc/Sp1cs	בְּ/לִבִּ֗/י		21eN1
+Eccl.2.15	4	כְּמִקְרֵ֤ה		 		k/4745	HR/Ncmsc	כְּ/מִקְרֵ֤ה		21HoD
+Eccl.2.15	5	הַכְּסִיל֙		 		d/3684	HTd/Aamsa	הַ/כְּסִיל֙		21P5s
+Eccl.2.15	6	גַּם		־		1571	HTa			215QX
+Eccl.2.15	7	אֲנִ֣י		 		589	HPp1cs			21Mxy
+Eccl.2.15	8	יִקְרֵ֔נִי		 		7136 a	HVqi3ms/Sp1cs	יִקְרֵ֔/נִי		21w6u
+Eccl.2.15	9	וְלָ֧מָּה		 		c/l/4100	HC/R/Ti	וְ/לָ֧/מָּה		21e3z
+Eccl.2.15	10	חָכַ֛מְתִּי		 		2449	HVqp1cs			212c6
+Eccl.2.15	11	אֲנִ֖י		 		589	HPp1cs			213RL
+Eccl.2.15	12	אָ֣ז		 		227 a	HD			21JUf
+Eccl.2.15	13	יוֹתֵ֑ר		 		3148	HNcmsa			21ce9
+Eccl.2.15	14	וְדִבַּ֣רְתִּי		 		c/1696	HC/Vpp1cs	וְ/דִבַּ֣רְתִּי		21dPK
+Eccl.2.15	15	בְלִבִּ֔י		 		b/3820 a	HR/Ncmsc/Sp1cs	בְ/לִבִּ֔/י		21vLv
+Eccl.2.15	16	שֶׁגַּם		־		s/1571	HTr/D	שֶׁ/גַּם		21UrG
+Eccl.2.15	17	זֶ֖ה		 		2088	HPdxms			21Sxc
+Eccl.2.15	18	הָֽבֶל		׃ 		1892	HNcmsa			21xwN
+Eccl.2.16	1	כִּי֩		 		3588 a	HC			21GjY
+Eccl.2.16	2	אֵ֨ין		 		369	HTn			21KNo
+Eccl.2.16	3	זִכְר֧וֹן		 		2146	HNcmsc			21NLD
+Eccl.2.16	4	לֶחָכָ֛ם		 		l/2450	HRd/Aamsa	לֶ/חָכָ֛ם		21GUh
+Eccl.2.16	5	עִֽם		־		5973 a	HR			215aF
+Eccl.2.16	6	הַכְּסִ֖יל		 		d/3684	HTd/Aamsa	הַ/כְּסִ֖יל		21taY
+Eccl.2.16	7	לְעוֹלָ֑ם		 		l/5769	HR/Ncmsa	לְ/עוֹלָ֑ם		21EZz
+Eccl.2.16	8	בְּשֶׁכְּבָ֞ר		 		b/s/3528	HR/Tr/D	בְּ/שֶׁ/כְּבָ֞ר		21Hnw
+Eccl.2.16	9	הַיָּמִ֤ים		 		d/3117	HTd/Ncmpa	הַ/יָּמִ֤ים		21pXi
+Eccl.2.16	10	הַבָּאִים֙		 		d/935	HTd/Vqrmpa	הַ/בָּאִים֙		21Nq4
+Eccl.2.16	11	הַכֹּ֣ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֣ל		21rZH
+Eccl.2.16	12	נִשְׁכָּ֔ח		 		7911	HVNp3ms			21GtT
+Eccl.2.16	13	וְאֵ֛יךְ		 		c/349 a	HC/Ti	וְ/אֵ֛יךְ		21kwz
+Eccl.2.16	14	יָמ֥וּת		 		4191	HVqi3ms			21tc4
+Eccl.2.16	15	הֶחָכָ֖ם		 		d/2450	HTd/Aamsa	הֶ/חָכָ֖ם		21CMD
+Eccl.2.16	16	עִֽם		־		5973 a	HR			215eq
+Eccl.2.16	17	הַכְּסִֽיל		׃ 		d/3684	HTd/Aamsa	הַ/כְּסִֽיל		21Cj2
+Eccl.2.17	1	וְשָׂנֵ֨אתִי֙		 		c/8130	HC/Vqp1cs	וְ/שָׂנֵ֨אתִי֙		21Ttm
+Eccl.2.17	2	אֶת		־		853	HTo			216Vi
+Eccl.2.17	3	הַ֣חַיִּ֔ים		 		d/2416 e	HTd/Ncmpa	הַ֣/חַיִּ֔ים		21V8W
+Eccl.2.17	4	כִּ֣י		 		3588 a	HC			21zg2
+Eccl.2.17	5	רַ֤ע		 		7451 a	HAamsa			21gXh
+Eccl.2.17	6	עָלַי֙		 		5921 a	HR/Sp1cs	עָלַ/י֙		213iR
+Eccl.2.17	7	הַֽמַּעֲשֶׂ֔ה		 		d/4639	HTd/Ncmsa	הַֽ/מַּעֲשֶׂ֔ה		21RoG
+Eccl.2.17	8	שֶׁנַּעֲשָׂ֖ה		 		s/6213 a	HTr/VNp3ms	שֶׁ/נַּעֲשָׂ֖ה		21jP7
+Eccl.2.17	9	תַּ֣חַת		 		8478	HR			21vCn
+Eccl.2.17	10	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21jv3
+Eccl.2.17	11	כִּֽי		־		3588 a	HC			21ggL
+Eccl.2.17	12	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21MVq
+Eccl.2.17	13	הֶ֖בֶל		 		1892	HNcmsa			21g1y
+Eccl.2.17	14	וּרְע֥וּת		 		c/7469	HC/Ncfsc	וּ/רְע֥וּת		21CBH
+Eccl.2.17	15	רֽוּחַ		׃ 		7307	HNcbsa			213t6
+Eccl.2.18	1	וְשָׂנֵ֤אתִֽי		 		c/8130	HC/Vqp1cs	וְ/שָׂנֵ֤אתִֽי		21g33
+Eccl.2.18	2	אֲנִי֙		 		589	HPp1cs			21LDn
+Eccl.2.18	3	אֶת		־		853	HTo			213jG
+Eccl.2.18	4	כָּל		־		3605	HNcmsc			21WDP
+Eccl.2.18	5	עֲמָלִ֔י		 		5999	HNcbsc/Sp1cs	עֲמָלִ֔/י		21eeF
+Eccl.2.18	6	שֶׁאֲנִ֥י		 		s/589	HTr/Pp1cs	שֶׁ/אֲנִ֥י		21idA
+Eccl.2.18	7	עָמֵ֖ל		 		6001 b	HAamsa			21Z4D
+Eccl.2.18	8	תַּ֣חַת		 		8478	HR			21VMC
+Eccl.2.18	9	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21K8W
+Eccl.2.18	10	שֶׁ֣אַנִּיחֶ֔נּוּ		 		s/3240	HTr/Vhi1cs/Sp3ms	שֶׁ֣/אַנִּיחֶ֔/נּוּ		216RX
+Eccl.2.18	11	לָאָדָ֖ם		 		l/120	HRd/Ncmsa	לָ/אָדָ֖ם		21bYm
+Eccl.2.18	12	שֶׁיִּהְיֶ֥ה		 		s/1961	HTr/Vqi3ms	שֶׁ/יִּהְיֶ֥ה		21M7H
+Eccl.2.18	13	אַחֲרָֽי		׃ 		310 a	HR/Sp1cs	אַחֲרָֽ/י		21gcK
+Eccl.2.19	1	וּמִ֣י		 		c/4310	HC/Ti	וּ/מִ֣י		21p7s
+Eccl.2.19	2	יוֹדֵ֗עַ		 		3045	HVqrmsa			21ZBR
+Eccl.2.19	3	הֶֽחָכָ֤ם		 		i/2450	HTi/Aamsa	הֶֽ/חָכָ֤ם		21ACh
+Eccl.2.19	4	יִהְיֶה֙		 		1961	HVqi3ms			21mnL
+Eccl.2.19	5	א֣וֹ		 		176 a	HC			2189r
+Eccl.2.19	6	סָכָ֔ל		 		5530	HNcmsa			21GmF
+Eccl.2.19	7	וְיִשְׁלַט֙		 		c/7980	HC/Vqi3ms	וְ/יִשְׁלַט֙		21fcv
+Eccl.2.19	8	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		21knb
+Eccl.2.19	9	עֲמָלִ֔י		 		5999	HNcbsc/Sp1cs	עֲמָלִ֔/י		21Qpj
+Eccl.2.19	10	שֶֽׁעָמַ֥לְתִּי		 		s/5998	HTr/Vqp1cs	שֶֽׁ/עָמַ֥לְתִּי		21MDS
+Eccl.2.19	11	וְשֶׁחָכַ֖מְתִּי		 		c/s/2449	HC/Tr/Vqp1cs	וְ/שֶׁ/חָכַ֖מְתִּי		21YBx
+Eccl.2.19	12	תַּ֣חַת		 		8478	HR			21kMZ
+Eccl.2.19	13	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21uqC
+Eccl.2.19	14	גַּם		־		1571	HTa			21VY5
+Eccl.2.19	15	זֶ֖ה		 		2088	HPdxms			21WJY
+Eccl.2.19	16	הָֽבֶל		׃ 		1892	HNcmsa			21brh
+Eccl.2.20	1	וְסַבּ֥וֹתִֽי		 		c/5437	HC/Vqp1cs	וְ/סַבּ֥וֹתִֽי		21w1U
+Eccl.2.20	2	אֲנִ֖י		 		589	HPp1cs			21aqT
+Eccl.2.20	3	לְיַאֵ֣שׁ		 		l/2976	HR/Vpc	לְ/יַאֵ֣שׁ		21zXi
+Eccl.2.20	4	אֶת		־		853	HTo			21H8a
+Eccl.2.20	5	לִבִּ֑י		 		3820 a	HNcmsc/Sp1cs	לִבִּ֑/י		21Sjh
+Eccl.2.20	6	עַ֚ל		 		5921 a	HR			21oYp
+Eccl.2.20	7	כָּל		־		3605	HNcmsc			21Pht
+Eccl.2.20	8	הֶ֣עָמָ֔ל		 		d/5999	HTd/Ncbsa	הֶ֣/עָמָ֔ל		21idy
+Eccl.2.20	9	שֶׁעָמַ֖לְתִּי		 		s/5998	HTr/Vqp1cs	שֶׁ/עָמַ֖לְתִּי		21PU6
+Eccl.2.20	10	תַּ֥חַת		 		8478	HR			21FCP
+Eccl.2.20	11	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21YuY
+Eccl.2.21	1	כִּי		־		3588 a	HC			218Js
+Eccl.2.21	2	יֵ֣שׁ		 		3426	HTm			21FyK
+Eccl.2.21	3	אָדָ֗ם		 		120	HNcmsa			21XjR
+Eccl.2.21	4	שֶׁעֲמָל֛וֹ		 		s/5999	HTr/Ncbsc/Sp3ms	שֶׁ/עֲמָל֛/וֹ		21jaD
+Eccl.2.21	5	בְּחָכְמָ֥ה		 		b/2451	HR/Ncfsa	בְּ/חָכְמָ֥ה		21W7V
+Eccl.2.21	6	וּבְדַ֖עַת		 		c/b/1847	HC/R/Ncfsa	וּ/בְ/דַ֖עַת		21U2Y
+Eccl.2.21	7	וּבְכִשְׁר֑וֹן		 		c/b/3788	HC/R/Ncmsa	וּ/בְ/כִשְׁר֑וֹן		218na
+Eccl.2.21	8	וּלְאָדָ֞ם		 		c/l/120	HC/R/Ncmsa	וּ/לְ/אָדָ֞ם		21sgw
+Eccl.2.21	9	שֶׁלֹּ֤א		 		s/3808	HTr/Tn	שֶׁ/לֹּ֤א		21MDX
+Eccl.2.21	10	עָֽמַל		־		5998	HVqp3ms			21pPp
+Eccl.2.21	11	בּוֹ֙		 		b	HR/Sp3ms	בּ/וֹ֙		21ieN
+Eccl.2.21	12	יִתְּנֶ֣נּוּ		 		5414	HVqi3ms/Sp3ms	יִתְּנֶ֣/נּוּ		21Csj
+Eccl.2.21	13	חֶלְק֔וֹ		 		2506 a	HNcmsc/Sp3ms	חֶלְק֔/וֹ		21rHn
+Eccl.2.21	14	גַּם		־		1571	HTa			21ViB
+Eccl.2.21	15	זֶ֥ה		 		2088	HPdxms			21CFo
+Eccl.2.21	16	הֶ֖בֶל		 		1892	HNcmsa			215Ja
+Eccl.2.21	17	וְרָעָ֥ה		 		c/7451 c	HC/Ncfsa	וְ/רָעָ֥ה		21UXS
+Eccl.2.21	18	רַבָּֽה		׃ 		7227 a	HAafsa			21YQ8
+Eccl.2.22	1	כִּ֠י		 		3588 a	HC			21Abd
+Eccl.2.22	2	מֶֽה		־		4100	HTi			212UV
+Eccl.2.22	3	הֹוֶ֤ה		 		1933 b	HVqrmsa			21ZtS
+Eccl.2.22	4	לָֽאָדָם֙		 		l/120	HRd/Ncmsa	לָֽ/אָדָם֙		21gMU
+Eccl.2.22	5	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		21nWb
+Eccl.2.22	6	עֲמָל֔וֹ		 		5999	HNcbsc/Sp3ms	עֲמָל֔/וֹ		21GXk
+Eccl.2.22	7	וּבְרַעְי֖וֹן		 		c/b/7475	HC/R/Ncmsc	וּ/בְ/רַעְי֖וֹן		21TZa
+Eccl.2.22	8	לִבּ֑ו		 		3820 a	HNcmsc/Sp3ms	לִבּ֑/ו		215qp
+Eccl.2.22	9	שֶׁה֥וּא		 		s/1931	HTr/Pp3ms	שֶׁ/ה֥וּא		21uHZ
+Eccl.2.22	10	עָמֵ֖ל		 		6001 b	HAamsa			21pAL
+Eccl.2.22	11	תַּ֥חַת		 		8478	HR			21hSr
+Eccl.2.22	12	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21ZMk
+Eccl.2.23	1	כִּ֧י		 		3588 a	HC			21irW
+Eccl.2.23	2	כָל		־		3605	HNcmsc			21x72
+Eccl.2.23	3	יָמָ֣יו		 		3117	HNcmpc/Sp3ms	יָמָ֣י/ו		21FYV
+Eccl.2.23	4	מַכְאֹבִ֗ים		 		4341	HNcmpa			21Uoo
+Eccl.2.23	5	וָכַ֨עַס֙		 		c/3708 a	HC/Ncmsa	וָ/כַ֨עַס֙		21sC3
+Eccl.2.23	6	עִנְיָנ֔וֹ		 		6045	HNcmsc/Sp3ms	עִנְיָנ֔/וֹ		214CS
+Eccl.2.23	7	גַּם		־		1571	HTa			216n2
+Eccl.2.23	8	בַּלַּ֖יְלָה		 		b/3915	HRd/Ncmsa	בַּ/לַּ֖יְלָה		21HqY
+Eccl.2.23	9	לֹא		־		3808	HTn			21BFZ
+Eccl.2.23	10	שָׁכַ֣ב		 		7901	HVqp3ms			21shy
+Eccl.2.23	11	לִבּ֑וֹ		 		3820 a	HNcmsc/Sp3ms	לִבּ֑/וֹ		21nzj
+Eccl.2.23	12	גַּם		־		1571	HTa			21vpT
+Eccl.2.23	13	זֶ֖ה		 		2088	HPdxms			213Sx
+Eccl.2.23	14	הֶ֥בֶל		 		1892	HNcmsa			21qVv
+Eccl.2.23	15	הֽוּא		׃ 		1931	HPp3ms			21Kov
+Eccl.2.24	1	אֵֽין		־		369	HTn			21HNy
+Eccl.2.24	2	ט֤וֹב		 		2896 a	HAamsa			21Ta6
+Eccl.2.24	3	בָּאָדָם֙		 		b/120	HRd/Ncmsa	בָּ/אָדָם֙		21ER2
+Eccl.2.24	4	שֶׁיֹּאכַ֣ל		 		s/398	HTr/Vqi3ms	שֶׁ/יֹּאכַ֣ל		21yP1
+Eccl.2.24	5	וְשָׁתָ֔ה		 		c/8354	HC/Vqq3ms	וְ/שָׁתָ֔ה		21w4T
+Eccl.2.24	6	וְהֶרְאָ֧ה		 		c/7200	HC/Vhq3ms	וְ/הֶרְאָ֧ה		21Cyx
+Eccl.2.24	7	אֶת		־		853	HTo			21qTT
+Eccl.2.24	8	נַפְשׁ֛וֹ		 		5315	HNcbsc/Sp3ms	נַפְשׁ֛/וֹ		21m55
+Eccl.2.24	9	ט֖וֹב		 		2896 b	HAamsa			21AF1
+Eccl.2.24	10	בַּעֲמָל֑וֹ		 		b/5999	HR/Ncbsc/Sp3ms	בַּ/עֲמָל֑/וֹ		215ED
+Eccl.2.24	11	גַּם		־		1571	HTa			21zCS
+Eccl.2.24	12	זֹה֙		 		2090	HPdxms			21LsC
+Eccl.2.24	13	רָאִ֣יתִי		 		7200	HVqp1cs			21B4x
+Eccl.2.24	14	אָ֔נִי		 		589	HPp1cs			21JB6
+Eccl.2.24	15	כִּ֛י		 		3588 a	HC			21LzS
+Eccl.2.24	16	מִיַּ֥ד		 		m/3027	HR/Ncbsc	מִ/יַּ֥ד		2183E
+Eccl.2.24	17	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21hQD
+Eccl.2.24	18	הִֽיא		׃ 		1931	HPp3fs			21LZD
+Eccl.2.25	1	כִּ֣י		 		3588 a	HC			216bH
+Eccl.2.25	2	מִ֥י		 		4310	HTi			21Ekx
+Eccl.2.25	3	יֹאכַ֛ל		 		398	HVqi3ms			21PG7
+Eccl.2.25	4	וּמִ֥י		 		c/4310	HC/Ti	וּ/מִ֥י		21EL8
+Eccl.2.25	5	יָח֖וּשׁ		 		2363 b	HVqi3ms			21ufm
+Eccl.2.25	6	ח֥וּץ		 		2351	HNcmsa			21XSi
+Eccl.2.25	7	מִמֶּֽנִּי		׃ 		4480 a	HR/Sp1cs	מִמֶּֽ/נִּי		21ELV
+Eccl.2.26	1	כִּ֤י		 		3588 a	HC			21Y6w
+Eccl.2.26	2	לְאָדָם֙		 		l/120	HR/Ncmsa	לְ/אָדָם֙		21qLR
+Eccl.2.26	3	שֶׁטּ֣וֹב		 		s/2896 a	HTr/Aamsa	שֶׁ/טּ֣וֹב		21vfq
+Eccl.2.26	4	לְפָנָ֔יו		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָ֔י/ו		21Qsx
+Eccl.2.26	5	נָתַ֛ן		 		5414	HVqp3ms			218KZ
+Eccl.2.26	6	חָכְמָ֥ה		 		2451	HNcfsa			21GXq
+Eccl.2.26	7	וְדַ֖עַת		 		c/1847	HC/Ncfsa	וְ/דַ֖עַת		21iCi
+Eccl.2.26	8	וְשִׂמְחָ֑ה		 		c/8057	HC/Ncfsa	וְ/שִׂמְחָ֑ה		21vwH
+Eccl.2.26	9	וְלַחוֹטֶא֩		 		c/l/2398	HC/Rd/Vqrmsa	וְ/לַ/חוֹטֶא֩		21dbM
+Eccl.2.26	10	נָתַ֨ן		 		5414	HVqp3ms			21Dqb
+Eccl.2.26	11	עִנְיָ֜ן		 		6045	HNcmsa			21kCD
+Eccl.2.26	12	לֶאֱס֣וֹף		 		l/622	HR/Vqc	לֶ/אֱס֣וֹף		21XgW
+Eccl.2.26	13	וְלִכְנ֗וֹס		 		c/l/3664	HC/R/Vqc	וְ/לִ/כְנ֗וֹס		216PV
+Eccl.2.26	14	לָתֵת֙		 		l/5414	HR/Vqc	לָ/תֵת֙		21qGs
+Eccl.2.26	15	לְטוֹב֙		 		l/2896 a	HR/Aamsa	לְ/טוֹב֙		21w7p
+Eccl.2.26	16	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		21k7H
+Eccl.2.26	17	הָֽאֱלֹהִ֔ים		 		d/430	HTd/Ncmpa	הָֽ/אֱלֹהִ֔ים		21r6F
+Eccl.2.26	18	גַּם		־		1571	HTa			21Ugz
+Eccl.2.26	19	זֶ֥ה		 		2088	HPdxms			21Mjg
+Eccl.2.26	20	הֶ֖בֶל		 		1892	HNcmsa			21mdR
+Eccl.2.26	21	וּרְע֥וּת		 		c/7469	HC/Ncfsc	וּ/רְע֥וּת		21eWA
+Eccl.2.26	22	רֽוּחַ		׃ 		7307	HNcbsa			21CqN
+Eccl.3.1	1	לַכֹּ֖ל		 		l/3605	HRd/Ncmsa	לַ/כֹּ֖ל		21Cpt
+Eccl.3.1	2	זְמָ֑ן		 		2165	HNcmsa			21aSi
+Eccl.3.1	3	וְעֵ֥ת		 		c/6256	HC/Ncbsa	וְ/עֵ֥ת		217VU
+Eccl.3.1	4	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		21eK3
+Eccl.3.1	5	חֵ֖פֶץ		 		2656	HNcmsa			21c63
+Eccl.3.1	6	תַּ֥חַת		 		8478	HR			21TuL
+Eccl.3.1	7	הַשָּׁמָֽיִם		׃ ס 		d/8064	HTd/Ncmpa	הַ/שָּׁמָֽיִם		21emQ
+Eccl.3.2	1	עֵ֥ת		 	1	6256	HNcbsa			21uf4
+Eccl.3.2	2	לָלֶ֖דֶת		 		l/3205	HR/Vqc	לָ/לֶ֖דֶת		21jQv
+Eccl.3.2	3	וְעֵ֣ת		 		c/6256	HC/Ncbsa	וְ/עֵ֣ת		21ME1
+Eccl.3.2	4	לָמ֑וּת		 		l/4191	HR/Vqc	לָ/מ֑וּת		21ht4
+Eccl.3.2	5	עֵ֣ת		 		6256	HNcbsa			213Yo
+Eccl.3.2	6	לָטַ֔עַת		 		l/5193	HR/Vqc	לָ/טַ֔עַת		21pYb
+Eccl.3.2	7	וְעֵ֖ת		 		c/6256	HC/Ncbsa	וְ/עֵ֖ת		21g5u
+Eccl.3.2	8	לַעֲק֥וֹר		 		l/6131 a	HR/Vqc	לַ/עֲק֥וֹר		21w6U
+Eccl.3.2	9	נָטֽוּעַ		׃ 		5193	HVqsmsa			21ifL
+Eccl.3.3	1	עֵ֤ת		 		6256	HNcbsa			21LZU
+Eccl.3.3	2	לַהֲרוֹג֙		 		l/2026	HR/Vqc	לַ/הֲרוֹג֙		21yHT
+Eccl.3.3	3	וְעֵ֣ת		 		c/6256	HC/Ncbsa	וְ/עֵ֣ת		219Dq
+Eccl.3.3	4	לִרְפּ֔וֹא		 		l/7495	HR/Vqc	לִ/רְפּ֔וֹא		217Vg
+Eccl.3.3	5	עֵ֥ת		 		6256	HNcbsa			213LR
+Eccl.3.3	6	לִפְר֖וֹץ		 		l/6555	HR/Vqc	לִ/פְר֖וֹץ		21vdQ
+Eccl.3.3	7	וְעֵ֥ת		 		c/6256	HC/Ncbsa	וְ/עֵ֥ת		21zAa
+Eccl.3.3	8	לִבְנֽוֹת		׃ 		l/1129	HR/Vqc	לִ/בְנֽוֹת		21HK3
+Eccl.3.4	1	עֵ֤ת		 		6256	HNcbsa			21sCi
+Eccl.3.4	2	לִבְכּוֹת֙		 		l/1058	HR/Vqc	לִ/בְכּוֹת֙		21S3d
+Eccl.3.4	3	וְעֵ֣ת		 		c/6256	HC/Ncbsa	וְ/עֵ֣ת		21RFe
+Eccl.3.4	4	לִשְׂח֔וֹק		 		l/7832	HR/Vqc	לִ/שְׂח֔וֹק		21PfQ
+Eccl.3.4	5	עֵ֥ת		 		6256	HNcbsc			21AwN
+Eccl.3.4	6	סְפ֖וֹד		 		5594	HVqc			21khc
+Eccl.3.4	7	וְעֵ֥ת		 		c/6256	HC/Ncbsc	וְ/עֵ֥ת		21kYA
+Eccl.3.4	8	רְקֽוֹד		׃ 		7540	HVqc			21u6F
+Eccl.3.5	1	עֵ֚ת		 		6256	HNcbsa			21PYJ
+Eccl.3.5	2	לְהַשְׁלִ֣יךְ		 		l/7993	HR/Vhc	לְ/הַשְׁלִ֣יךְ		211Za
+Eccl.3.5	3	אֲבָנִ֔ים		 		68	HNcfpa			21gam
+Eccl.3.5	4	וְעֵ֖ת		 		c/6256	HC/Ncbsc	וְ/עֵ֖ת		21un5
+Eccl.3.5	5	כְּנ֣וֹס		 		3664	HVqc			21WSe
+Eccl.3.5	6	אֲבָנִ֑ים		 		68	HNcfpa			21AFs
+Eccl.3.5	7	עֵ֣ת		 		6256	HNcbsa			21aJe
+Eccl.3.5	8	לַחֲב֔וֹק		 		l/2263	HR/Vqc	לַ/חֲב֔וֹק		21g2t
+Eccl.3.5	9	וְעֵ֖ת		 		c/6256	HC/Ncbsa	וְ/עֵ֖ת		218HV
+Eccl.3.5	10	לִרְחֹ֥ק		 		l/7368	HR/Vqc	לִ/רְחֹ֥ק		21j8W
+Eccl.3.5	11	מֵחַבֵּֽק		׃ 		m/2263	HR/Vpc	מֵ/חַבֵּֽק		21h73
+Eccl.3.6	1	עֵ֤ת		 		6256	HNcbsa			219Yh
+Eccl.3.6	2	לְבַקֵּשׁ֙		 		l/1245	HR/Vpc	לְ/בַקֵּשׁ֙		21SkM
+Eccl.3.6	3	וְעֵ֣ת		 		c/6256	HC/Ncbsa	וְ/עֵ֣ת		21yXK
+Eccl.3.6	4	לְאַבֵּ֔ד		 		l/6	HR/Vpc	לְ/אַבֵּ֔ד		21hDf
+Eccl.3.6	5	עֵ֥ת		 		6256	HNcbsa			21PuA
+Eccl.3.6	6	לִשְׁמ֖וֹר		 		l/8104	HR/Vqc	לִ/שְׁמ֖וֹר		21myi
+Eccl.3.6	7	וְעֵ֥ת		 		c/6256	HC/Ncbsa	וְ/עֵ֥ת		21YLn
+Eccl.3.6	8	לְהַשְׁלִֽיךְ		׃ 		l/7993	HR/Vhc	לְ/הַשְׁלִֽיךְ		21AXU
+Eccl.3.7	1	עֵ֤ת		 		6256	HNcbsa			21reD
+Eccl.3.7	2	לִקְר֨וֹעַ֙		 		l/7167	HR/Vqc	לִ/קְר֨וֹעַ֙		21VFM
+Eccl.3.7	3	וְעֵ֣ת		 		c/6256	HC/Ncbsa	וְ/עֵ֣ת		21SGf
+Eccl.3.7	4	לִתְפּ֔וֹר		 		l/8609	HR/Vqc	לִ/תְפּ֔וֹר		219jX
+Eccl.3.7	5	עֵ֥ת		 		6256	HNcbsa			216t4
+Eccl.3.7	6	לַחֲשׁ֖וֹת		 		l/2814	HR/Vqc	לַ/חֲשׁ֖וֹת		21Yu7
+Eccl.3.7	7	וְעֵ֥ת		 		c/6256	HC/Ncbsa	וְ/עֵ֥ת		21vL9
+Eccl.3.7	8	לְדַבֵּֽר		׃ 		l/1696	HR/Vpc	לְ/דַבֵּֽר		21G2d
+Eccl.3.8	1	עֵ֤ת		 		6256	HNcbsa			21xY3
+Eccl.3.8	2	לֶֽאֱהֹב֙		 		l/157	HR/Vqc	לֶֽ/אֱהֹב֙		21Zmd
+Eccl.3.8	3	וְעֵ֣ת		 		c/6256	HC/Ncbsa	וְ/עֵ֣ת		21Wyn
+Eccl.3.8	4	לִשְׂנֹ֔א		 		l/8130	HR/Vqc	לִ/שְׂנֹ֔א		21njg
+Eccl.3.8	5	עֵ֥ת		 		6256	HNcbsc			21L6G
+Eccl.3.8	6	מִלְחָמָ֖ה		 		4421	HNcfsa			21EDP
+Eccl.3.8	7	וְעֵ֥ת		 		c/6256	HC/Ncbsc	וְ/עֵ֥ת		21QUP
+Eccl.3.8	8	שָׁלֽוֹם		׃ ס 		7965	HNcmsa			21fv8
+Eccl.3.9	1	מַה		־	1	4100	HTi			212SX
+Eccl.3.9	2	יִּתְרוֹן֙		 		3504	HNcmsc			21pwZ
+Eccl.3.9	3	הָֽעוֹשֶׂ֔ה		 		d/6213 a	HTd/Vqrmsa	הָֽ/עוֹשֶׂ֔ה		21KKJ
+Eccl.3.9	4	בַּאֲשֶׁ֖ר		 		b/834 b	HR/Tr	בַּ/אֲשֶׁ֖ר		21U9v
+Eccl.3.9	5	ה֥וּא		 		1931	HPp3ms			213V4
+Eccl.3.9	6	עָמֵֽל		׃ 		6001 b	HAamsa			21gJ1
+Eccl.3.10	1	רָאִ֣יתִי		 		7200	HVqp1cs			21rWk
+Eccl.3.10	2	אֶת		־		853	HTo			216gQ
+Eccl.3.10	3	הָֽעִנְיָ֗ן		 		d/6045	HTd/Ncmsa	הָֽ/עִנְיָ֗ן		21mSF
+Eccl.3.10	4	אֲשֶׁ֨ר		 		834 a	HTr			21awX
+Eccl.3.10	5	נָתַ֧ן		 		5414	HVqp3ms			21wik
+Eccl.3.10	6	אֱלֹהִ֛ים		 		430	HNcmpa			21CVM
+Eccl.3.10	7	לִבְנֵ֥י		 		l/1121 a	HR/Ncmpc	לִ/בְנֵ֥י		21gbT
+Eccl.3.10	8	הָאָדָ֖ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֖ם		21wMq
+Eccl.3.10	9	לַעֲנ֥וֹת		 		l/6031 a	HR/Vqc	לַ/עֲנ֥וֹת		212GY
+Eccl.3.10	10	בּֽוֹ		׃ 		b	HR/Sp3ms	בּֽ/וֹ		21Doj
+Eccl.3.11	1	אֶת		־		853	HTo			21m3h
+Eccl.3.11	2	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21Djb
+Eccl.3.11	3	עָשָׂ֖ה		 		6213 a	HVqp3ms			21F5r
+Eccl.3.11	4	יָפֶ֣ה		 		3303	HAamsa			21V4p
+Eccl.3.11	5	בְעִתּ֑וֹ		 		b/6256	HR/Ncbsc/Sp3ms	בְ/עִתּ֑/וֹ		21HsZ
+Eccl.3.11	6	גַּ֤ם		 		1571	HTa			21DgA
+Eccl.3.11	7	אֶת		־		853	HTo			21QCa
+Eccl.3.11	8	הָעֹלָם֙		 		d/5769	HTd/Ncmsa	הָ/עֹלָם֙		21nps
+Eccl.3.11	9	נָתַ֣ן		 		5414	HVqp3ms			21oA2
+Eccl.3.11	10	בְּלִבָּ֔ם		 		b/3820 a	HR/Ncmsc/Sp3mp	בְּ/לִבָּ֔/ם		21CYW
+Eccl.3.11	11	מִבְּלִ֞י		 		m/1097	HR/Ncmsc	מִ/בְּלִ֞י		21TDs
+Eccl.3.11	12	אֲשֶׁ֧ר		 		834 a	HTr			21fhx
+Eccl.3.11	13	לֹא		־		3808	HTn			21JPp
+Eccl.3.11	14	יִמְצָ֣א		 		4672	HVqi3ms			21dWm
+Eccl.3.11	15	הָאָדָ֗ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֗ם		21BYg
+Eccl.3.11	16	אֶת		־		853	HTo			219by
+Eccl.3.11	17	הַֽמַּעֲשֶׂ֛ה		 		d/4639	HTd/Ncmsa	הַֽ/מַּעֲשֶׂ֛ה		21VRt
+Eccl.3.11	18	אֲשֶׁר		־		834 a	HTr			21CPS
+Eccl.3.11	19	עָשָׂ֥ה		 		6213 a	HVqp3ms			21fiV
+Eccl.3.11	20	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21vAa
+Eccl.3.11	21	מֵרֹ֥אשׁ		 		m/7218 a	HR/Ncmsa	מֵ/רֹ֥אשׁ		218Na
+Eccl.3.11	22	וְעַד		־		c/5704	HC/R	וְ/עַד		21RZN
+Eccl.3.11	23	סֽוֹף		׃ 		5490	HNcmsa			21krV
+Eccl.3.12	1	יָדַ֕עְתִּי		 		3045	HVqp1cs			21sQy
+Eccl.3.12	2	כִּ֛י		 		3588 a	HC			21asy
+Eccl.3.12	3	אֵ֥ין		 		369	HTn			21rxG
+Eccl.3.12	4	ט֖וֹב		 		2896 a	HAamsa			216fj
+Eccl.3.12	5	בָּ֑ם		 		b	HR/Sp3mp	בָּ֑/ם		21oGi
+Eccl.3.12	6	כִּ֣י		 		3588 b	HC			21PrG
+Eccl.3.12	7	אִם		־		518 b	HC			21Ao4
+Eccl.3.12	8	לִשְׂמ֔וֹחַ		 		l/8055	HR/Vqc	לִ/שְׂמ֔וֹחַ		21fjK
+Eccl.3.12	9	וְלַעֲשׂ֥וֹת		 		c/l/6213 a	HC/R/Vqc	וְ/לַ/עֲשׂ֥וֹת		21Dwm
+Eccl.3.12	10	ט֖וֹב		 		2896 a	HAamsa			2131Z
+Eccl.3.12	11	בְּחַיָּֽיו		׃ 		b/2416 e	HR/Ncmpc/Sp3ms	בְּ/חַיָּֽי/ו		21nRw
+Eccl.3.13	1	וְגַ֤ם		 		c/1571	HC/Ta	וְ/גַ֤ם		21qjY
+Eccl.3.13	2	כָּל		־		3605	HNcmsc			212oH
+Eccl.3.13	3	הָאָדָם֙		 		d/120	HTd/Ncmsa	הָ/אָדָם֙		21H3W
+Eccl.3.13	4	שֶׁיֹּאכַ֣ל		 		s/398	HTr/Vqi3ms	שֶׁ/יֹּאכַ֣ל		21wQL
+Eccl.3.13	5	וְשָׁתָ֔ה		 		c/8354	HC/Vqq3ms	וְ/שָׁתָ֔ה		214LW
+Eccl.3.13	6	וְרָאָ֥ה		 		c/7200	HC/Vqq3ms	וְ/רָאָ֥ה		21q4j
+Eccl.3.13	7	ט֖וֹב		 		2896 b	HAamsa			21Jdu
+Eccl.3.13	8	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		21cgg
+Eccl.3.13	9	עֲמָל֑וֹ		 		5999	HNcbsc/Sp3ms	עֲמָל֑/וֹ		21x5W
+Eccl.3.13	10	מַתַּ֥ת		 		4991	HNcfsc			21s3h
+Eccl.3.13	11	אֱלֹהִ֖ים		 		430	HNcmpa			21ymv
+Eccl.3.13	12	הִֽיא		׃ 		1931	HPp3fs			2162T
+Eccl.3.14	1	יָדַ֗עְתִּי		 		3045	HVqp1cs			21NmZ
+Eccl.3.14	2	כִּ֠י		 		3588 a	HC			21RD4
+Eccl.3.14	3	כָּל		־		3605	HNcmsa			21Xjv
+Eccl.3.14	4	אֲשֶׁ֨ר		 		834 a	HTr			21WVH
+Eccl.3.14	5	יַעֲשֶׂ֤ה		 		6213 a	HVqi3ms			21WMK
+Eccl.3.14	6	הָאֱלֹהִים֙		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִים֙		21ctU
+Eccl.3.14	7	ה֚וּא		 		1931	HPp3ms			21CmP
+Eccl.3.14	8	יִהְיֶ֣ה		 		1961	HVqi3ms			21LY2
+Eccl.3.14	9	לְעוֹלָ֔ם		 		l/5769	HR/Ncmsa	לְ/עוֹלָ֔ם		21k7w
+Eccl.3.14	10	עָלָיו֙		 		5921 a	HR/Sp3ms	עָלָי/ו֙		21JFy
+Eccl.3.14	11	אֵ֣ין		 		369	HTn			21Amf
+Eccl.3.14	12	לְהוֹסִ֔יף		 		l/3254	HR/Vhc	לְ/הוֹסִ֔יף		21i9m
+Eccl.3.14	13	וּמִמֶּ֖נּוּ		 		c/4480 a	HC/R/Sp3ms	וּ/מִמֶּ֖/נּוּ		21FCo
+Eccl.3.14	14	אֵ֣ין		 		369	HTn			21wNS
+Eccl.3.14	15	לִגְרֹ֑עַ		 		l/1639	HR/Vqc	לִ/גְרֹ֑עַ		21XPV
+Eccl.3.14	16	וְהָאֱלֹהִ֣ים		 		c/d/430	HC/Td/Ncmpa	וְ/הָ/אֱלֹהִ֣ים		21K9E
+Eccl.3.14	17	עָשָׂ֔ה		 		6213 a	HVqp3ms			21sNR
+Eccl.3.14	18	שֶׁיִּֽרְא֖וּ		 		s/3372	HTr/Vqi3mp	שֶׁ/יִּֽרְא֖וּ		21pww
+Eccl.3.14	19	מִלְּפָנָֽיו		׃ 		m/l/6440	HR/R/Ncbpc/Sp3ms	מִ/לְּ/פָנָֽי/ו		21d1k
+Eccl.3.15	1	מַה		־		4100	HTi			21Gpp
+Eccl.3.15	2	שֶּֽׁהָיָה֙		 		s/1961	HTr/Vqp3ms	שֶּֽׁ/הָיָה֙		21T85
+Eccl.3.15	3	כְּבָ֣ר		 		3528	HD			21E2x
+Eccl.3.15	4	ה֔וּא		 		1931	HPp3ms			21vUM
+Eccl.3.15	5	וַאֲשֶׁ֥ר		 		c/834 a	HC/Tr	וַ/אֲשֶׁ֥ר		21pMW
+Eccl.3.15	6	לִהְי֖וֹת		 		l/1961	HR/Vqc	לִ/הְי֖וֹת		21fiZ
+Eccl.3.15	7	כְּבָ֣ר		 		3528	HD			21FQf
+Eccl.3.15	8	הָיָ֑ה		 		1961	HVqp3ms			21Gbx
+Eccl.3.15	9	וְהָאֱלֹהִ֖ים		 		c/d/430	HC/Td/Ncmpa	וְ/הָ/אֱלֹהִ֖ים		21H82
+Eccl.3.15	10	יְבַקֵּ֥שׁ		 		1245	HVpi3ms			21XaZ
+Eccl.3.15	11	אֶת		־		853	HTo			21RGz
+Eccl.3.15	12	נִרְדָּֽף		׃ 		7291	HVNsmsa			21tQ1
+Eccl.3.16	1	וְע֥וֹד		 		c/5750	HC/D	וְ/ע֥וֹד		21oSR
+Eccl.3.16	2	רָאִ֖יתִי		 		7200	HVqp1cs			21rUR
+Eccl.3.16	3	תַּ֣חַת		 		8478	HR			21NME
+Eccl.3.16	4	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21eQs
+Eccl.3.16	5	מְק֤וֹם		 		4725	HNcmsc			21fE2
+Eccl.3.16	6	הַמִּשְׁפָּט֙		 		d/4941	HTd/Ncmsa	הַ/מִּשְׁפָּט֙		21rio
+Eccl.3.16	7	שָׁ֣מָּה		 		8033	HD/Sd	שָׁ֣מָּ/ה		21hum
+Eccl.3.16	8	הָרֶ֔שַׁע		 		d/7562	HTd/Ncmsa	הָ/רֶ֔שַׁע		21UG5
+Eccl.3.16	9	וּמְק֥וֹם		 		c/4725	HC/Ncmsc	וּ/מְק֥וֹם		21tZb
+Eccl.3.16	10	הַצֶּ֖דֶק		 		d/6664	HTd/Ncmsa	הַ/צֶּ֖דֶק		21UEd
+Eccl.3.16	11	שָׁ֥מָּה		 		8033	HD/Sd	שָׁ֥מָּ/ה		21zit
+Eccl.3.16	12	הָרָֽשַׁע		׃ 		d/7562	HTd/Ncmsa	הָ/רָֽשַׁע		21pcg
+Eccl.3.17	1	אָמַ֤רְתִּֽי		 		559	HVqp1cs			211pD
+Eccl.3.17	2	אֲנִי֙		 		589	HPp1cs			21UCh
+Eccl.3.17	3	בְּלִבִּ֔י		 		b/3820 a	HR/Ncmsc/Sp1cs	בְּ/לִבִּ֔/י		21jZZ
+Eccl.3.17	4	אֶת		־		853	HTo			217a3
+Eccl.3.17	5	הַצַּדִּיק֙		 		d/6662	HTd/Aamsa	הַ/צַּדִּיק֙		21k23
+Eccl.3.17	6	וְאֶת		־		c/853	HC/To	וְ/אֶת		21nxs
+Eccl.3.17	7	הָ֣רָשָׁ֔ע		 		d/7563	HTd/Aamsa	הָ֣/רָשָׁ֔ע		21Rs7
+Eccl.3.17	8	יִשְׁפֹּ֖ט		 		8199	HVqi3ms			21x1q
+Eccl.3.17	9	הָאֱלֹהִ֑ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֑ים		21ozK
+Eccl.3.17	10	כִּי		־		3588 a	HC			216Tj
+Eccl.3.17	11	עֵ֣ת		 		6256	HNcbsa			21Wp4
+Eccl.3.17	12	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		21ayu
+Eccl.3.17	13	חֵ֔פֶץ		 		2656	HNcmsa			21izi
+Eccl.3.17	14	וְעַ֥ל		 		c/5921 a	HC/R	וְ/עַ֥ל		21cNi
+Eccl.3.17	15	כָּל		־		3605	HNcmsc			212Z3
+Eccl.3.17	16	הַֽמַּעֲשֶׂ֖ה		 		d/4639	HTd/Ncmsa	הַֽ/מַּעֲשֶׂ֖ה		21bTo
+Eccl.3.17	17	שָֽׁם		׃ 		8033	HD			21hvK
+Eccl.3.18	1	אָמַ֤רְתִּֽי		 		559	HVqp1cs			21XQw
+Eccl.3.18	2	אֲנִי֙		 		589	HPp1cs			21Ssi
+Eccl.3.18	3	בְּלִבִּ֔י		 		b/3820 a	HR/Ncmsc/Sp1cs	בְּ/לִבִּ֔/י		21UtQ
+Eccl.3.18	4	עַל		־		5921 a	HR			21MVx
+Eccl.3.18	5	דִּבְרַת֙		 		1700	HNcfsc			214dp
+Eccl.3.18	6	בְּנֵ֣י		 		1121 a	HNcmpc			21nsw
+Eccl.3.18	7	הָאָדָ֔ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֔ם		21KGj
+Eccl.3.18	8	לְבָרָ֖ם		 		l/1305	HR/Vqc/Sp3mp	לְ/בָרָ֖/ם		218xz
+Eccl.3.18	9	הָאֱלֹהִ֑ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֑ים		21y1Z
+Eccl.3.18	10	וְלִרְא֕וֹת		 		c/l/7200	HC/R/Vqc	וְ/לִ/רְא֕וֹת		21Uq9
+Eccl.3.18	11	שְׁהֶם		־		s/1992	HTr/Pp3mp	שְׁ/הֶם		21TiM
+Eccl.3.18	12	בְּהֵמָ֥ה		 		929	HNcfsa			21NqW
+Eccl.3.18	13	הֵ֖מָּה		 		1992	HPp3mp			21emv
+Eccl.3.18	14	לָהֶֽם		׃ 		l	HR/Sp3mp	לָ/הֶֽם		213r3
+Eccl.3.19	1	כִּי֩		 		3588 a	HC			21sEP
+Eccl.3.19	2	מִקְרֶ֨ה		 		4745	HNcmsa			21BYi
+Eccl.3.19	3	בְֽנֵי		־		1121 a	HNcmpc			21K78
+Eccl.3.19	4	הָאָדָ֜ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֜ם		21LG5
+Eccl.3.19	5	וּמִקְרֶ֣ה		 		c/4745	HC/Ncmsa	וּ/מִקְרֶ֣ה		21pvY
+Eccl.3.19	6	הַבְּהֵמָ֗ה		 		d/929	HTd/Ncfsa	הַ/בְּהֵמָ֗ה		21B6g
+Eccl.3.19	7	וּמִקְרֶ֤ה		 		c/4745	HC/Ncmsa	וּ/מִקְרֶ֤ה		21UDg
+Eccl.3.19	8	אֶחָד֙		 		259	HAcmsa			21Baw
+Eccl.3.19	9	לָהֶ֔ם		 		l	HR/Sp3mp	לָ/הֶ֔ם		21MZ9
+Eccl.3.19	10	כְּמ֥וֹת		 		k/4194	HR/Ncmsc	כְּ/מ֥וֹת		21Svn
+Eccl.3.19	11	זֶה֙		 		2088	HPdxms			21x62
+Eccl.3.19	12	כֵּ֣ן		 		3651 c	HTm			21dQK
+Eccl.3.19	13	מ֣וֹת		 		4194	HNcmsc			21dDm
+Eccl.3.19	14	זֶ֔ה		 		2088	HPdxms			21XwG
+Eccl.3.19	15	וְר֥וּחַ		 		c/7307	HC/Ncbsa	וְ/ר֥וּחַ		21iPC
+Eccl.3.19	16	אֶחָ֖ד		 		259	HAcmsa			218E1
+Eccl.3.19	17	לַכֹּ֑ל		 		l/3605	HRd/Ncmsa	לַ/כֹּ֑ל		214vF
+Eccl.3.19	18	וּמוֹתַ֨ר		 		c/4195	HC/Ncmsc	וּ/מוֹתַ֨ר		21y7z
+Eccl.3.19	19	הָאָדָ֤ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֤ם		21bvs
+Eccl.3.19	20	מִן		־		4480 a	HR			21Gxe
+Eccl.3.19	21	הַבְּהֵמָה֙		 		d/929	HTd/Ncfsa	הַ/בְּהֵמָה֙		21Qjd
+Eccl.3.19	22	אָ֔יִן		 		369	HTn			21t98
+Eccl.3.19	23	כִּ֥י		 		3588 a	HC			21YfW
+Eccl.3.19	24	הַכֹּ֖ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֖ל		21P1s
+Eccl.3.19	25	הָֽבֶל		׃ 		1892	HNcmsa			21a9X
+Eccl.3.20	1	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21RUp
+Eccl.3.20	2	הוֹלֵ֖ךְ		 		1980	HVqrmsa			217Kw
+Eccl.3.20	3	אֶל		־		413	HR			21E6n
+Eccl.3.20	4	מָק֣וֹם		 		4725	HNcmsa			214YU
+Eccl.3.20	5	אֶחָ֑ד		 		259	HAcmsa			21yMS
+Eccl.3.20	6	הַכֹּל֙		 		d/3605	HTd/Ncmsa	הַ/כֹּל֙		21RZD
+Eccl.3.20	7	הָיָ֣ה		 		1961	HVqp3ms			21T97
+Eccl.3.20	8	מִן		־		4480 a	HR			215L1
+Eccl.3.20	9	הֶֽעָפָ֔ר		 		d/6083	HTd/Ncmsa	הֶֽ/עָפָ֔ר		21nY7
+Eccl.3.20	10	וְהַכֹּ֖ל		 		c/d/3605	HC/Td/Ncmsa	וְ/הַ/כֹּ֖ל		21S83
+Eccl.3.20	11	שָׁ֥ב		 		7725	HVqp3ms			21SDb
+Eccl.3.20	12	אֶל		־		413	HR			21DKS
+Eccl.3.20	13	הֶעָפָֽר		׃ 		d/6083	HTd/Ncmsa	הֶ/עָפָֽר		21YKr
+Eccl.3.21	1	מִ֣י		 		4310	HTi			21r66
+Eccl.3.21	2	יוֹדֵ֗עַ		 		3045	HVqrmsa			21TW5
+Eccl.3.21	3	ר֚וּחַ		 		7307	HNcbsc			21KaN
+Eccl.3.21	4	בְּנֵ֣י		 		1121 a	HNcmpc			21FsE
+Eccl.3.21	5	הָאָדָ֔ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֔ם		217Np
+Eccl.3.21	6	הָעֹלָ֥ה		 		d/5927	HTd/Vqrfsa	הָ/עֹלָ֥ה		21965
+Eccl.3.21	7	הִ֖יא		 		1931	HPp3fs			21MeK
+Eccl.3.21	8	לְמָ֑עְלָה		 		l/4605	HR/D/Sd	לְ/מָ֑עְלָ/ה		21Pw8
+Eccl.3.21	9	וְר֨וּחַ֙		 		c/7307	HC/Ncbsc	וְ/ר֨וּחַ֙		21Bxn
+Eccl.3.21	10	הַבְּהֵמָ֔ה		 		d/929	HTd/Ncfsa	הַ/בְּהֵמָ֔ה		21Gne
+Eccl.3.21	11	הַיֹּרֶ֥דֶת		 		d/3381	HTd/Vqrfsa	הַ/יֹּרֶ֥דֶת		21uXm
+Eccl.3.21	12	הִ֖יא		 		1931	HPp3fs			21Cmf
+Eccl.3.21	13	לְמַ֥טָּה		 		l/4295	HR/D	לְ/מַ֥טָּה		21K6T
+Eccl.3.21	14	לָאָֽרֶץ		׃ 		l/776	HRd/Ncbsa	לָ/אָֽרֶץ		21XFF
+Eccl.3.22	1	וְרָאִ֗יתִי		 		c/7200	HC/Vqp1cs	וְ/רָאִ֗יתִי		21gKP
+Eccl.3.22	2	כִּ֣י		 		3588 a	HC			21YUv
+Eccl.3.22	3	אֵ֥ין		 		369	HTn			21HQ9
+Eccl.3.22	4	טוֹב֙		 		2896 a	HAamsa			21D5P
+Eccl.3.22	5	מֵאֲשֶׁ֨ר		 		m/834 c	HR/Tr	מֵ/אֲשֶׁ֨ר		21pVx
+Eccl.3.22	6	יִשְׂמַ֤ח		 		8055	HVqi3ms			21WAq
+Eccl.3.22	7	הָאָדָם֙		 		d/120	HTd/Ncmsa	הָ/אָדָם֙		21PxM
+Eccl.3.22	8	בְּֽמַעֲשָׂ֔יו		 		b/4639	HR/Ncmpc/Sp3ms	בְּֽ/מַעֲשָׂ֔י/ו		21oCH
+Eccl.3.22	9	כִּי		־		3588 a	HC			21tQE
+Eccl.3.22	10	ה֖וּא		 		1931	HPp3ms			21wtX
+Eccl.3.22	11	חֶלְק֑וֹ		 		2506 a	HNcmsc/Sp3ms	חֶלְק֑/וֹ		21Hso
+Eccl.3.22	12	כִּ֣י		 		3588 a	HC			21yS3
+Eccl.3.22	13	מִ֤י		 		4310	HTi			21PHG
+Eccl.3.22	14	יְבִיאֶ֨נּוּ֙		 		935	HVhi3ms/Sp3ms	יְבִיאֶ֨/נּוּ֙		211go
+Eccl.3.22	15	לִרְא֔וֹת		 		l/7200	HR/Vqc	לִ/רְא֔וֹת		21XLB
+Eccl.3.22	16	בְּמֶ֖ה		 		b/4100	HR/Ti	בְּ/מֶ֖ה		21KTJ
+Eccl.3.22	17	שֶׁיִּהְיֶ֥ה		 		s/1961	HTr/Vqi3ms	שֶׁ/יִּהְיֶ֥ה		21twL
+Eccl.3.22	18	אַחֲרָֽיו		׃ 		310 a	HR/Sp3ms	אַחֲרָֽי/ו		213MS
+Eccl.4.1	1	וְשַׁ֣בְתִּֽי		 		c/7725	HC/Vqp1cs	וְ/שַׁ֣בְתִּֽי		21GnD
+Eccl.4.1	2	אֲנִ֗י		 		589	HPp1cs			21rVJ
+Eccl.4.1	3	וָאֶרְאֶה֙		 		c/7200	HC/Vqw1cs	וָ/אֶרְאֶה֙		21w2R
+Eccl.4.1	4	אֶת		־		853	HTo			21JsR
+Eccl.4.1	5	כָּל		־		3605	HNcmsc			21Sv8
+Eccl.4.1	6	הָ֣עֲשֻׁקִ֔ים		 		d/6217	HTd/Vqsmpa	הָ֣/עֲשֻׁקִ֔ים		21adR
+Eccl.4.1	7	אֲשֶׁ֥ר		 		834 a	HTr			21xek
+Eccl.4.1	8	נַעֲשִׂ֖ים		 		6213 a	HVNsmpa			21UEH
+Eccl.4.1	9	תַּ֣חַת		 		8478	HR			21L2G
+Eccl.4.1	10	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21oPm
+Eccl.4.1	11	וְהִנֵּ֣ה		 ׀ 		c/2009	HC/Tm	וְ/הִנֵּ֣ה		21azH
+Eccl.4.1	12	דִּמְעַ֣ת		 		1832	HNcfsc			21fZA
+Eccl.4.1	13	הָעֲשֻׁקִ֗ים		 		d/6217	HTd/Vqsmpa	הָ/עֲשֻׁקִ֗ים		216Hj
+Eccl.4.1	14	וְאֵ֤ין		 		c/369	HC/Tn	וְ/אֵ֤ין		21UCE
+Eccl.4.1	15	לָהֶם֙		 		l	HR/Sp3mp	לָ/הֶם֙		21dvY
+Eccl.4.1	16	מְנַחֵ֔ם		 		5162	HVprmsa			21YkN
+Eccl.4.1	17	וּמִיַּ֤ד		 		c/m/3027	HC/R/Ncbsc	וּ/מִ/יַּ֤ד		21k6s
+Eccl.4.1	18	עֹֽשְׁקֵיהֶם֙		 		6231	HVqrmpc/Sp3mp	עֹֽשְׁקֵי/הֶם֙		21awY
+Eccl.4.1	19	כֹּ֔חַ		 		3581 b	HNcmsa			21Wb1
+Eccl.4.1	20	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		21EAT
+Eccl.4.1	21	לָהֶ֖ם		 		l	HR/Sp3mp	לָ/הֶ֖ם		21MzG
+Eccl.4.1	22	מְנַחֵֽם		׃ 		5162	HVprmsa			21RBM
+Eccl.4.2	1	וְשַׁבֵּ֧חַ		 		c/7623 b	HC/Vpa	וְ/שַׁבֵּ֧חַ		21wzx
+Eccl.4.2	2	אֲנִ֛י		 		589	HPp1cs			217Vm
+Eccl.4.2	3	אֶת		־		853	HTo			21vSy
+Eccl.4.2	4	הַמֵּתִ֖ים		 		d/4191	HTd/Vqrmpa	הַ/מֵּתִ֖ים		21qgp
+Eccl.4.2	5	שֶׁכְּבָ֣ר		 		s/3528	HTr/D	שֶׁ/כְּבָ֣ר		21bcQ
+Eccl.4.2	6	מֵ֑תוּ		 		4191	HVqp3cp			21GFP
+Eccl.4.2	7	מִן		־		4480 a	HR			21QZx
+Eccl.4.2	8	הַ֣חַיִּ֔ים		 		d/2416 a	HTd/Aampa	הַ֣/חַיִּ֔ים		21JH9
+Eccl.4.2	9	אֲשֶׁ֛ר		 		834 a	HTr			21Cdg
+Eccl.4.2	10	הֵ֥מָּה		 		1992	HPp3mp			21Uv6
+Eccl.4.2	11	חַיִּ֖ים		 		2416 a	HAampa			21eec
+Eccl.4.2	12	עֲדֶֽנָה		׃ 		5728	HD/Sh	עֲדֶֽנָ/ה		21bea
+Eccl.4.3	1	וְטוֹב֙		 		c/2896 a	HC/Aamsa	וְ/טוֹב֙		21zx5
+Eccl.4.3	2	מִשְּׁנֵיהֶ֔ם		 		m/8147	HR/Acmdc/Sp3mp	מִ/שְּׁנֵי/הֶ֔ם		21SMW
+Eccl.4.3	3	אֵ֥ת		 		853	HTo			21GYp
+Eccl.4.3	4	אֲשֶׁר		־		834 a	HTr			211GH
+Eccl.4.3	5	עֲדֶ֖ן		 		5728	HD			213QW
+Eccl.4.3	6	לֹ֣א		 		3808	HTn			21tAW
+Eccl.4.3	7	הָיָ֑ה		 		1961	HVqp3ms			21DCB
+Eccl.4.3	8	אֲשֶׁ֤ר		 		834 a	HTr			21r2Z
+Eccl.4.3	9	לֹֽא		־		3808	HTn			21don
+Eccl.4.3	10	רָאָה֙		 		7200	HVqp3ms			21cdc
+Eccl.4.3	11	אֶת		־		853	HTo			21Ybs
+Eccl.4.3	12	הַמַּעֲשֶׂ֣ה		 		d/4639	HTd/Ncmsa	הַ/מַּעֲשֶׂ֣ה		21iFe
+Eccl.4.3	13	הָרָ֔ע		 		d/7451 a	HTd/Aamsa	הָ/רָ֔ע		219w8
+Eccl.4.3	14	אֲשֶׁ֥ר		 		834 a	HTr			219fJ
+Eccl.4.3	15	נַעֲשָׂ֖ה		 		6213 a	HVNp3ms			21rMg
+Eccl.4.3	16	תַּ֥חַת		 		8478	HR			21T3v
+Eccl.4.3	17	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21e37
+Eccl.4.4	1	וְרָאִ֨יתִֽי		 		c/7200	HC/Vqp1cs	וְ/רָאִ֨יתִֽי		21F5j
+Eccl.4.4	2	אֲנִ֜י		 		589	HPp1cs			21drK
+Eccl.4.4	3	אֶת		־		853	HTo			211TS
+Eccl.4.4	4	כָּל		־		3605	HNcmsc			21e65
+Eccl.4.4	5	עָמָ֗ל		 		5999	HNcbsa			21Fkx
+Eccl.4.4	6	וְאֵת֙		 		c/853	HC/To	וְ/אֵת֙		21ZVs
+Eccl.4.4	7	כָּל		־		3605	HNcmsc			21bmu
+Eccl.4.4	8	כִּשְׁר֣וֹן		 		3788	HNcmsc			21eis
+Eccl.4.4	9	הַֽמַּעֲשֶׂ֔ה		 		d/4639	HTd/Ncmsa	הַֽ/מַּעֲשֶׂ֔ה		21B8V
+Eccl.4.4	10	כִּ֛י		 		3588 a	HC			21gjk
+Eccl.4.4	11	הִ֥יא		 		1931	HPp3fs			21tiD
+Eccl.4.4	12	קִנְאַת		־		7068	HNcfsc			21kXw
+Eccl.4.4	13	אִ֖ישׁ		 		376	HNcmsa			21cHm
+Eccl.4.4	14	מֵרֵעֵ֑הוּ		 		m/7453	HR/Ncmsc/Sp3ms	מֵ/רֵעֵ֑/הוּ		21Loa
+Eccl.4.4	15	גַּם		־		1571	HTa			21NW8
+Eccl.4.4	16	זֶ֥ה		 		2088	HPdxms			21Ufy
+Eccl.4.4	17	הֶ֖בֶל		 		1892	HNcmsa			21FCe
+Eccl.4.4	18	וּרְע֥וּת		 		c/7469	HC/Ncfsc	וּ/רְע֥וּת		21CBn
+Eccl.4.4	19	רֽוּחַ		׃ 		7307	HNcbsa			21QFm
+Eccl.4.5	1	הַכְּסִיל֙		 		d/3684	HTd/Aamsa	הַ/כְּסִיל֙		212st
+Eccl.4.5	2	חֹבֵ֣ק		 		2263	HVqrmsa			21rCW
+Eccl.4.5	3	אֶת		־		853	HTo			217gm
+Eccl.4.5	4	יָדָ֔יו		 		3027	HNcbdc/Sp3ms	יָדָ֔י/ו		21zkf
+Eccl.4.5	5	וְאֹכֵ֖ל		 		c/398	HC/Vqrmsa	וְ/אֹכֵ֖ל		21941
+Eccl.4.5	6	אֶת		־		853	HTo			216C3
+Eccl.4.5	7	בְּשָׂרֽוֹ		׃ 		1320	HNcmsc/Sp3ms	בְּשָׂרֽ/וֹ		21WMb
+Eccl.4.6	1	ט֕וֹב		 		2896 a	HAamsa			21ZgJ
+Eccl.4.6	2	מְלֹ֥א		 		4393	HNcmsc			21Ft4
+Eccl.4.6	3	כַ֖ף		 		3709	HNcfsc			21iMP
+Eccl.4.6	4	נָ֑חַת		 		5183 a	HNcfsa			21aom
+Eccl.4.6	5	מִמְּלֹ֥א		 		m/4393	HR/Ncmsc	מִ/מְּלֹ֥א		21xKf
+Eccl.4.6	6	חָפְנַ֛יִם		 		2651	HNcmda			21EnU
+Eccl.4.6	7	עָמָ֖ל		 		5999	HNcbsa			21Zax
+Eccl.4.6	8	וּרְע֥וּת		 		c/7469	HC/Ncfsc	וּ/רְע֥וּת		21Q2e
+Eccl.4.6	9	רֽוּחַ		׃ 		7307	HNcbsa			21ZRJ
+Eccl.4.7	1	וְשַׁ֧בְתִּי		 		c/7725	HC/Vqp1cs	וְ/שַׁ֧בְתִּי		21YEi
+Eccl.4.7	2	אֲנִ֛י		 		589	HPp1cs			21gvb
+Eccl.4.7	3	וָאֶרְאֶ֥ה		 		c/7200	HC/Vqw1cs	וָ/אֶרְאֶ֥ה		21bJa
+Eccl.4.7	4	הֶ֖בֶל		 		1892	HNcmsa			2189f
+Eccl.4.7	5	תַּ֥חַת		 		8478	HR			21re5
+Eccl.4.7	6	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21Xh3
+Eccl.4.8	1	יֵ֣שׁ		 		3426	HTm			21EyU
+Eccl.4.8	2	אֶחָד֩		 		259	HAcmsa			21aci
+Eccl.4.8	3	וְאֵ֨ין		 		c/369	HC/Tn	וְ/אֵ֨ין		21kbc
+Eccl.4.8	4	שֵׁנִ֜י		 		8145	HAomsa			21baF
+Eccl.4.8	5	גַּ֣ם		 		1571	HTa			21ZNU
+Eccl.4.8	6	בֵּ֧ן		 		1121 a	HNcmsa			21KqQ
+Eccl.4.8	7	וָאָ֣ח		 		c/251	HC/Ncmsa	וָ/אָ֣ח		21gLV
+Eccl.4.8	8	אֵֽין		־		369	HTn			21KTp
+Eccl.4.8	9	ל֗וֹ		 		l	HR/Sp3ms	ל֗/וֹ		21rzR
+Eccl.4.8	10	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		21bh3
+Eccl.4.8	11	קֵץ֙		 		7093	HNcmsa			21duZ
+Eccl.4.8	12	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		21YHi
+Eccl.4.8	13	עֲמָל֔וֹ		 		5999	HNcbsc/Sp3ms	עֲמָל֔/וֹ		21GV7
+Eccl.4.8	14	גַּם		־		1571	HTa			21A76
+Eccl.4.8	15	עיניו		 		5869 a	HNcbdc/Sp3ms	עיני/ו	עֵינ֖וֹ	21eHZ
+Eccl.4.8	16	לֹא		־		3808	HTn			21ejK
+Eccl.4.8	17	תִשְׂבַּ֣ע		 		7646	HVqi3fs			21Jb3
+Eccl.4.8	18	עֹ֑שֶׁר		 		6239	HNcmsa			21XXt
+Eccl.4.8	19	וּלְמִ֣י		 ׀ 		c/l/4310	HC/R/Ti	וּ/לְ/מִ֣י		21rKT
+Eccl.4.8	20	אֲנִ֣י		 		589	HPp1cs			21Q8c
+Eccl.4.8	21	עָמֵ֗ל		 		6001 b	HAamsa			21rHh
+Eccl.4.8	22	וּמְחַסֵּ֤ר		 		c/2637	HC/Vprmsa	וּ/מְחַסֵּ֤ר		21mUo
+Eccl.4.8	23	אֶת		־		853	HTo			21Hfj
+Eccl.4.8	24	נַפְשִׁי֙		 		5315	HNcbsc/Sp1cs	נַפְשִׁ/י֙		21ACV
+Eccl.4.8	25	מִטּוֹבָ֔ה		 		m/2896 c	HR/Aafsa	מִ/טּוֹבָ֔ה		21ioH
+Eccl.4.8	26	גַּם		־		1571	HTa			21FCG
+Eccl.4.8	27	זֶ֥ה		 		2088	HPdxms			217Jo
+Eccl.4.8	28	הֶ֛בֶל		 		1892	HNcmsa			21wKF
+Eccl.4.8	29	וְעִנְיַ֥ן		 		c/6045	HC/Ncmsa	וְ/עִנְיַ֥ן		21YU5
+Eccl.4.8	30	רָ֖ע		 		7451 a	HAamsa			21xmV
+Eccl.4.8	31	הֽוּא		׃ 		1931	HPp3ms			21ZvX
+Eccl.4.9	1	טוֹבִ֥ים		 		2896 a	HAampa			217Ch
+Eccl.4.9	2	הַשְּׁנַ֖יִם		 		d/8147	HTd/Acmda	הַ/שְּׁנַ֖יִם		21S67
+Eccl.4.9	3	מִן		־		4480 a	HR			21Hmd
+Eccl.4.9	4	הָאֶחָ֑ד		 		d/259	HTd/Acmsa	הָ/אֶחָ֑ד		214Yz
+Eccl.4.9	5	אֲשֶׁ֧ר		 		834 a	HTr			21zbA
+Eccl.4.9	6	יֵשׁ		־		3426	HTm			21koP
+Eccl.4.9	7	לָהֶ֛ם		 		l	HR/Sp3mp	לָ/הֶ֛ם		21Mdv
+Eccl.4.9	8	שָׂכָ֥ר		 		7939	HNcmsa			21TXv
+Eccl.4.9	9	ט֖וֹב		 		2896 a	HAamsa			21pbV
+Eccl.4.9	10	בַּעֲמָלָֽם		׃ 		b/5999	HR/Ncbsc/Sp3mp	בַּ/עֲמָלָֽ/ם		21MSY
+Eccl.4.10	1	כִּ֣י		 		3588 b	HC			21GXC
+Eccl.4.10	2	אִם		־		518 b	HC			21Y6k
+Eccl.4.10	3	יִפֹּ֔לוּ		 		5307	HVqi3mp			21ctR
+Eccl.4.10	4	הָאֶחָ֖ד		 		d/259	HTd/Acmsa	הָ/אֶחָ֖ד		21Qq3
+Eccl.4.10	5	יָקִ֣ים		 		6965 b	HVhi3ms			21GdR
+Eccl.4.10	6	אֶת		־		853	HTo			21kV4
+Eccl.4.10	7	חֲבֵר֑וֹ		 		2270	HNcmsc/Sp3ms	חֲבֵר֑/וֹ		21Zy7
+Eccl.4.10	8	וְאִ֣יל֗וֹ		 		c/l/337	HC/Tj/R/Sp3ms	וְ/אִ֣י/ל֗/וֹ		21ozy
+Eccl.4.10	9	הָֽאֶחָד֙		 		d/259	HTd/Acmsa	הָֽ/אֶחָד֙		21H6W
+Eccl.4.10	10	שֶׁיִּפּ֔וֹל		 		s/5307	HTr/Vqi3ms	שֶׁ/יִּפּ֔וֹל		21297
+Eccl.4.10	11	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		21Eyi
+Eccl.4.10	12	שֵׁנִ֖י		 		8145	HAomsa			21kz6
+Eccl.4.10	13	לַהֲקִימֽוֹ		׃ 		l/6965 b	HR/Vhc/Sp3ms	לַ/הֲקִימֽ/וֹ		21PZP
+Eccl.4.11	1	גַּ֛ם		 		1571	HTa			21tkv
+Eccl.4.11	2	אִם		־		518 a	HC			21YJk
+Eccl.4.11	3	יִשְׁכְּב֥וּ		 		7901	HVqi3mp			21zp3
+Eccl.4.11	4	שְׁנַ֖יִם		 		8147	HAcmda			21GVz
+Eccl.4.11	5	וְחַ֣ם		 		c/2552	HC/Vqq3ms	וְ/חַ֣ם		21MRd
+Eccl.4.11	6	לָהֶ֑ם		 		l	HR/Sp3mp	לָ/הֶ֑ם		21Ci2
+Eccl.4.11	7	וּלְאֶחָ֖ד		 		c/l/259	HC/R/Acmsa	וּ/לְ/אֶחָ֖ד		21TD8
+Eccl.4.11	8	אֵ֥יךְ		 		349 a	HTi			216R1
+Eccl.4.11	9	יֵחָֽם		׃ 		3179	HVqi3ms			21c7o
+Eccl.4.12	1	וְאִֽם		־		c/518 a	HC/C	וְ/אִֽם		212Ss
+Eccl.4.12	2	יִתְקְפוֹ֙		 		8630	HVqi3ms/Sp3ms	יִתְקְפ/וֹ֙		21JyU
+Eccl.4.12	3	הָאֶחָ֔ד		 		d/259	HTd/Acmsa	הָ/אֶחָ֔ד		21uF7
+Eccl.4.12	4	הַשְּׁנַ֖יִם		 		d/8147	HTd/Acmda	הַ/שְּׁנַ֖יִם		21fbk
+Eccl.4.12	5	יַעַמְד֣וּ		 		5975	HVqi3mp			21RxS
+Eccl.4.12	6	נֶגְדּ֑וֹ		 		5048	HR/Sp3ms	נֶגְדּ֑/וֹ		21PTT
+Eccl.4.12	7	וְהַחוּט֙		 		c/d/2339	HC/Td/Ncmsa	וְ/הַ/חוּט֙		211bY
+Eccl.4.12	8	הַֽמְשֻׁלָּ֔שׁ		 		d/8027	HTd/VPsmsa	הַֽ/מְשֻׁלָּ֔שׁ		21GMz
+Eccl.4.12	9	לֹ֥א		 		3808	HTn			21uCN
+Eccl.4.12	10	בִמְהֵרָ֖ה		 		b/4120	HR/Ncfsa	בִ/מְהֵרָ֖ה		21Wmn
+Eccl.4.12	11	יִנָּתֵֽק		׃ 		5423	HVNi3ms			21Lri
+Eccl.4.13	1	ט֛וֹב		 		2896 a	HAamsa			21ymB
+Eccl.4.13	2	יֶ֥לֶד		 		3206	HNcmsa			21fac
+Eccl.4.13	3	מִסְכֵּ֖ן		 		4542	HAamsa			21X2q
+Eccl.4.13	4	וְחָכָ֑ם		 		c/2450	HC/Aamsa	וְ/חָכָ֑ם		219d7
+Eccl.4.13	5	מִמֶּ֤לֶךְ		 		m/4428	HR/Ncmsa	מִ/מֶּ֤לֶךְ		21bj4
+Eccl.4.13	6	זָקֵן֙		 		2205	HAamsa			21ZRD
+Eccl.4.13	7	וּכְסִ֔יל		 		c/3684	HC/Aamsa	וּ/כְסִ֔יל		21iFV
+Eccl.4.13	8	אֲשֶׁ֛ר		 		834 a	HTr			21JzQ
+Eccl.4.13	9	לֹא		־		3808	HTn			21qbn
+Eccl.4.13	10	יָדַ֥ע		 		3045	HVqp3ms			21WeU
+Eccl.4.13	11	לְהִזָּהֵ֖ר		 		l/2094 b	HR/VNc	לְ/הִזָּהֵ֖ר		21TMW
+Eccl.4.13	12	עֽוֹד		׃ 		5750	HD			21KvW
+Eccl.4.14	1	כִּֽי		־		3588 a	HC			21wz5
+Eccl.4.14	2	מִבֵּ֥ית		 		m/1004 b	HR/Ncmsc	מִ/בֵּ֥ית		21g5b
+Eccl.4.14	3	הָסוּרִ֖ים		 		d/631	HTd/Vqsmpa	הָ/סוּרִ֖ים		216Cg
+Eccl.4.14	4	יָצָ֣א		 		3318	HVqp3ms			21cqw
+Eccl.4.14	5	לִמְלֹ֑ךְ		 		l/4427 a	HR/Vqc	לִ/מְלֹ֑ךְ		2176C
+Eccl.4.14	6	כִּ֛י		 		3588 a	HC			21t1W
+Eccl.4.14	7	גַּ֥ם		 		1571	HTa			21vfm
+Eccl.4.14	8	בְּמַלְכוּת֖וֹ		 		b/4438	HR/Ncfsc/Sp3ms	בְּ/מַלְכוּת֖/וֹ		21pjd
+Eccl.4.14	9	נוֹלַ֥ד		 		3205	HVNp3ms			21Atm
+Eccl.4.14	10	רָֽשׁ		׃ 		7326	HVqrmsa			21vFb
+Eccl.4.15	1	רָאִ֨יתִי֙		 		7200	HVqp1cs			21sFr
+Eccl.4.15	2	אֶת		־		853	HTo			21Q98
+Eccl.4.15	3	כָּל		־		3605	HNcmsc			21e6Q
+Eccl.4.15	4	הַ֣חַיִּ֔ים		 		d/2416 a	HTd/Aampa	הַ֣/חַיִּ֔ים		21Zzk
+Eccl.4.15	5	הַֽמְהַלְּכִ֖ים		 		d/1980	HTd/Vprmpa	הַֽ/מְהַלְּכִ֖ים		21Ynf
+Eccl.4.15	6	תַּ֣חַת		 		8478	HR			215pP
+Eccl.4.15	7	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21Xxj
+Eccl.4.15	8	עִ֚ם		 		5973 a	HR			21eNB
+Eccl.4.15	9	הַיֶּ֣לֶד		 		d/3206	HTd/Ncmsa	הַ/יֶּ֣לֶד		21r8g
+Eccl.4.15	10	הַשֵּׁנִ֔י		 		d/8145	HTd/Aomsa	הַ/שֵּׁנִ֔י		21sJk
+Eccl.4.15	11	אֲשֶׁ֥ר		 		834 a	HTr			21wBJ
+Eccl.4.15	12	יַעֲמֹ֖ד		 		5975	HVqi3ms			21tvR
+Eccl.4.15	13	תַּחְתָּֽיו		׃ 		8478	HR/Sp3ms	תַּחְתָּֽי/ו		21Uoi
+Eccl.4.16	1	אֵֽין		־		369	HTn			21H29
+Eccl.4.16	2	קֵ֣ץ		 		7093	HNcmsa			21m2e
+Eccl.4.16	3	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		21WQ1
+Eccl.4.16	4	הָעָ֗ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֗ם		217uv
+Eccl.4.16	5	לְכֹ֤ל		 		l/3605	HR/Ncmsa	לְ/כֹ֤ל		21Z1J
+Eccl.4.16	6	אֲשֶׁר		־		834 a	HTr			21KZa
+Eccl.4.16	7	הָיָה֙		 		1961	HVqp3ms			212u6
+Eccl.4.16	8	לִפְנֵיהֶ֔ם		 		l/6440	HR/Ncbpc/Sp3mp	לִ/פְנֵי/הֶ֔ם		21CGY
+Eccl.4.16	9	גַּ֥ם		 		1571	HTa			21cy3
+Eccl.4.16	10	הָאַחֲרוֹנִ֖ים		 		d/314	HTd/Aampa	הָ/אַחֲרוֹנִ֖ים		215EE
+Eccl.4.16	11	לֹ֣א		 		3808	HTn			217yo
+Eccl.4.16	12	יִשְׂמְחוּ		־		8055	HVqi3mp			216ot
+Eccl.4.16	13	ב֑וֹ		 		b	HR/Sp3ms	ב֑/וֹ		212Sx
+Eccl.4.16	14	כִּֽי		־		3588 a	HC			214mo
+Eccl.4.16	15	גַם		־		1571	HD			21RqC
+Eccl.4.16	16	זֶ֥ה		 		2088	HPdxms			21ESM
+Eccl.4.16	17	הֶ֖בֶל		 		1892	HNcmsa			21mCp
+Eccl.4.16	18	וְרַעְי֥וֹן		 		c/7475	HC/Ncmsc	וְ/רַעְי֥וֹן		21DCR
+Eccl.4.16	19	רֽוּחַ		׃ 		7307	HNcbsa			219jq
+Eccl.4.17	1	שְׁמֹ֣ר		 		8104	HVqv2ms			21uFy
+Eccl.4.17	2	רגליך		 		7272	HNcfdc/Sp2ms	רגלי/ך	רַגְלְךָ֗	21rnW
+Eccl.4.17	3	כַּאֲשֶׁ֤ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֤ר		21XrY
+Eccl.4.17	4	תֵּלֵךְ֙		 		3212	HVqi2ms			214De
+Eccl.4.17	5	אֶל		־		413	HR			21dPn
+Eccl.4.17	6	בֵּ֣ית		 		1004 b	HNcmsc			21Qve
+Eccl.4.17	7	הָאֱלֹהִ֔ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֔ים		213dz
+Eccl.4.17	8	וְקָר֣וֹב		 		c/7138	HC/Vqa	וְ/קָר֣וֹב		21vcq
+Eccl.4.17	9	לִשְׁמֹ֔עַ		 		l/8085	HR/Vqc	לִ/שְׁמֹ֔עַ		214Ed
+Eccl.4.17	10	מִתֵּ֥ת		 		m/5414	HR/Vqc	מִ/תֵּ֥ת		21kfR
+Eccl.4.17	11	הַכְּסִילִ֖ים		 		d/3684	HTd/Aampa	הַ/כְּסִילִ֖ים		21FUa
+Eccl.4.17	12	זָ֑בַח		 		2077	HNcmsa			21RZP
+Eccl.4.17	13	כִּֽי		־		3588 a	HC			21qLo
+Eccl.4.17	14	אֵינָ֥ם		 		369	HTn/Sp3mp	אֵינָ֥/ם		21UwQ
+Eccl.4.17	15	יוֹדְעִ֖ים		 		3045	HVqrmpa			21EG9
+Eccl.4.17	16	לַעֲשׂ֥וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֥וֹת		21fSj
+Eccl.4.17	17	רָֽע		׃ 		7451 a	HAamsa			21LGP
+Eccl.5.1	1	אַל		־		408	HTn			21oYa
+Eccl.5.1	2	תְּבַהֵ֨ל		 		926	HVpj2ms			21L3V
+Eccl.5.1	3	עַל		־		5921 a	HR			21Nkc
+Eccl.5.1	4	פִּ֜יךָ		 		6310	HNcmsc/Sp2ms	פִּ֜י/ךָ		218qm
+Eccl.5.1	5	וְלִבְּךָ֧		 		c/3820 a	HC/Ncmsc/Sp2ms	וְ/לִבְּ/ךָ֧		21XRb
+Eccl.5.1	6	אַל		־		408	HTn			21AkY
+Eccl.5.1	7	יְמַהֵ֛ר		 		4116 a	HVpj3ms			21e5T
+Eccl.5.1	8	לְהוֹצִ֥יא		 		l/3318	HR/Vhc	לְ/הוֹצִ֥יא		21MGG
+Eccl.5.1	9	דָבָ֖ר		 		1697	HNcmsa			216q3
+Eccl.5.1	10	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		21MDa
+Eccl.5.1	11	הָאֱלֹהִ֑ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֑ים		21WBd
+Eccl.5.1	12	כִּ֣י		 		3588 a	HC			21jGt
+Eccl.5.1	13	הָאֱלֹהִ֤ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֤ים		21tyS
+Eccl.5.1	14	בַּשָּׁמַ֨יִם֙		 		b/8064	HRd/Ncmpa	בַּ/שָּׁמַ֨יִם֙		21k6N
+Eccl.5.1	15	וְאַתָּ֣ה		 		c/859 a	HC/Pp2ms	וְ/אַתָּ֣ה		21mY8
+Eccl.5.1	16	עַל		־		5921 a	HR			21Hod
+Eccl.5.1	17	הָאָ֔רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֔רֶץ		21LbG
+Eccl.5.1	18	עַֽל		־		5921 a	HR			21jJf
+Eccl.5.1	19	כֵּ֛ן		 		3651 c	HTm			21zJw
+Eccl.5.1	20	יִהְי֥וּ		 		1961	HVqj3mp			21Sho
+Eccl.5.1	21	דְבָרֶ֖יךָ		 		1697	HNcmpc/Sp2ms	דְבָרֶ֖י/ךָ		218zu
+Eccl.5.1	22	מְעַטִּֽים		׃ 		4592	HAampa			216TZ
+Eccl.5.2	1	כִּ֛י		 		3588 a	HC			21mQU
+Eccl.5.2	2	בָּ֥א		 		935	HVqp3ms			215oN
+Eccl.5.2	3	הַחֲל֖וֹם		 		d/2472	HTd/Ncmsa	הַ/חֲל֖וֹם		21HQC
+Eccl.5.2	4	בְּרֹ֣ב		 		b/7230	HR/Ncbsc	בְּ/רֹ֣ב		21tFU
+Eccl.5.2	5	עִנְיָ֑ן		 		6045	HNcmsa			21QHV
+Eccl.5.2	6	וְק֥וֹל		 		c/6963 a	HC/Ncmsc	וְ/ק֥וֹל		21ot3
+Eccl.5.2	7	כְּסִ֖יל		 		3684	HAamsa			21HBY
+Eccl.5.2	8	בְּרֹ֥ב		 		b/7230	HR/Ncbsc	בְּ/רֹ֥ב		215H9
+Eccl.5.2	9	דְּבָרִֽים		׃ 		1697	HNcmpa			21eWk
+Eccl.5.3	1	כַּאֲשֶׁר֩		 		k/834 d	HR/Tr	כַּ/אֲשֶׁר֩		21UNQ
+Eccl.5.3	2	תִּדֹּ֨ר		 		5087	HVqi2ms			21GX8
+Eccl.5.3	3	נֶ֜דֶר		 		5088	HNcmsa			21pky
+Eccl.5.3	4	לֵֽאלֹהִ֗ים		 		l/430	HR/Ncmpa	לֵֽ/אלֹהִ֗ים		213N5
+Eccl.5.3	5	אַל		־		408	HTn			21gv9
+Eccl.5.3	6	תְּאַחֵר֙		 		309	HVpj2ms			2128H
+Eccl.5.3	7	לְשַׁלְּמ֔וֹ		 		l/7999 a	HR/Vpc/Sp3ms	לְ/שַׁלְּמ֔/וֹ		21cog
+Eccl.5.3	8	כִּ֛י		 		3588 a	HC			21dVq
+Eccl.5.3	9	אֵ֥ין		 		369	HTn			21SmU
+Eccl.5.3	10	חֵ֖פֶץ		 		2656	HNcmsa			21xRR
+Eccl.5.3	11	בַּכְּסִילִ֑ים		 		b/3684	HRd/Aampa	בַּ/כְּסִילִ֑ים		21NYp
+Eccl.5.3	12	אֵ֥ת		 		853	HTo			21Gjw
+Eccl.5.3	13	אֲשֶׁר		־		834 a	HTr			219Na
+Eccl.5.3	14	תִּדֹּ֖ר		 		5087	HVqi2ms			21xjb
+Eccl.5.3	15	שַׁלֵּֽם		׃ 		7999 a	HVpv2ms			2178y
+Eccl.5.4	1	ט֖וֹב		 		2896 a	HAamsa			21Vgg
+Eccl.5.4	2	אֲשֶׁ֣ר		 		834 a	HTr			21F1H
+Eccl.5.4	3	לֹֽא		־		3808	HTn			21j2J
+Eccl.5.4	4	תִדֹּ֑ר		 		5087	HVqi2ms			21ch4
+Eccl.5.4	5	מִשֶׁתִּדּ֖וֹר		 		m/s/5087	HR/Tr/Vqi2ms	מִ/שֶׁ/תִּדּ֖וֹר		21etU
+Eccl.5.4	6	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		21ean
+Eccl.5.4	7	תְשַׁלֵּֽם		׃ 		7999 a	HVpi2ms			21aJG
+Eccl.5.5	1	אַל		־		408	HTn			21nF8
+Eccl.5.5	2	תִּתֵּ֤ן		 		5414	HVqj2ms			21wEW
+Eccl.5.5	3	אֶת		־		853	HTo			21fJd
+Eccl.5.5	4	פִּ֨יךָ֙		 		6310	HNcmsc/Sp2ms	פִּ֨י/ךָ֙		21eEh
+Eccl.5.5	5	לַחֲטִ֣יא		 		l/2398	HR/Vhc	לַ/חֲטִ֣יא		21K1s
+Eccl.5.5	6	אֶת		־		853	HTo			2176o
+Eccl.5.5	7	בְּשָׂרֶ֔ךָ		 		1320	HNcmsc/Sp2ms	בְּשָׂרֶ֔/ךָ		21omx
+Eccl.5.5	8	וְאַל		־		c/408	HC/Tn	וְ/אַל		21XBe
+Eccl.5.5	9	תֹּאמַר֙		 		559	HVqj2ms			218A2
+Eccl.5.5	10	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		213Qm
+Eccl.5.5	11	הַמַּלְאָ֔ךְ		 		d/4397	HTd/Ncmsa	הַ/מַּלְאָ֔ךְ		21yeG
+Eccl.5.5	12	כִּ֥י		 		3588 a	HC			211NW
+Eccl.5.5	13	שְׁגָגָ֖ה		 		7684	HNcfsa			21f13
+Eccl.5.5	14	הִ֑יא		 		1931	HPp3fs			215on
+Eccl.5.5	15	לָ֣מָּה		 		l/4100	HR/Ti	לָ֣/מָּה		21b2J
+Eccl.5.5	16	יִקְצֹ֤ף		 		7107	HVqi3ms			21MnD
+Eccl.5.5	17	הָֽאֱלֹהִים֙		 		d/430	HTd/Ncmpa	הָֽ/אֱלֹהִים֙		212B3
+Eccl.5.5	18	עַל		־		5921 a	HR			21eAA
+Eccl.5.5	19	קוֹלֶ֔ךָ		 		6963 a	HNcmsc/Sp2ms	קוֹלֶ֔/ךָ		21usA
+Eccl.5.5	20	וְחִבֵּ֖ל		 		c/2254 b	HC/Vpq3ms	וְ/חִבֵּ֖ל		21bmL
+Eccl.5.5	21	אֶת		־		853	HTo			21DK9
+Eccl.5.5	22	מַעֲשֵׂ֥ה		 		4639	HNcmsc			217vQ
+Eccl.5.5	23	יָדֶֽיךָ		׃ 		3027	HNcbdc/Sp2ms	יָדֶֽי/ךָ		21JoL
+Eccl.5.6	1	כִּ֣י		 		3588 a	HC			21Zzg
+Eccl.5.6	2	בְרֹ֤ב		 		b/7230	HR/Ncbsc	בְ/רֹ֤ב		21k3m
+Eccl.5.6	3	חֲלֹמוֹת֙		 		2472	HNcmpa			21Q2N
+Eccl.5.6	4	וַהֲבָלִ֔ים		 		c/1892	HC/Ncmpa	וַ/הֲבָלִ֔ים		21Ggr
+Eccl.5.6	5	וּדְבָרִ֖ים		 		c/1697	HC/Ncmpa	וּ/דְבָרִ֖ים		21hnA
+Eccl.5.6	6	הַרְבֵּ֑ה		 		7235 a	HVha			217tY
+Eccl.5.6	7	כִּ֥י		 		3588 a	HC			212Dp
+Eccl.5.6	8	אֶת		־		853	HTo			21BQa
+Eccl.5.6	9	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21qNm
+Eccl.5.6	10	יְרָֽא		׃ 		3372	HVqv2ms			214xx
+Eccl.5.7	1	אִם		־		518 a	HC			21E57
+Eccl.5.7	2	עֹ֣שֶׁק		 		6233	HNcmsc			21zfG
+Eccl.5.7	3	רָ֠שׁ		 		7326	HVqrmsa			21y3Z
+Eccl.5.7	4	וְגֵ֨זֶל		 		c/1499	HC/Ncmsc	וְ/גֵ֨זֶל		21vtM
+Eccl.5.7	5	מִשְׁפָּ֤ט		 		4941	HNcmsa			21BNu
+Eccl.5.7	6	וָצֶ֨דֶק֙		 		c/6664	HC/Ncmsa	וָ/צֶ֨דֶק֙		21QTj
+Eccl.5.7	7	תִּרְאֶ֣ה		 		7200	HVqi2ms			21Tgd
+Eccl.5.7	8	בַמְּדִינָ֔ה		 		b/4082	HRd/Ncfsa	בַ/מְּדִינָ֔ה		21hAp
+Eccl.5.7	9	אַל		־		408	HTn			21KNK
+Eccl.5.7	10	תִּתְמַ֖הּ		 		8539	HVqj2ms			21nk3
+Eccl.5.7	11	עַל		־		5921 a	HR			21wj3
+Eccl.5.7	12	הַחֵ֑פֶץ		 		d/2656	HTd/Ncmsa	הַ/חֵ֑פֶץ		21vFK
+Eccl.5.7	13	כִּ֣י		 		3588 a	HC			21QNk
+Eccl.5.7	14	גָבֹ֜הַּ		 		1364	HAamsa			21h1i
+Eccl.5.7	15	מֵעַ֤ל		 		m/5921 a	HR/R	מֵ/עַ֤ל		21c5a
+Eccl.5.7	16	גָּבֹ֨הַ֙		 		1364	HAamsa			21MZK
+Eccl.5.7	17	שֹׁמֵ֔ר		 		8104	HVqrmsa			21Hx4
+Eccl.5.7	18	וּגְבֹהִ֖ים		 		c/1364	HC/Aampa	וּ/גְבֹהִ֖ים		21f6t
+Eccl.5.7	19	עֲלֵיהֶֽם		׃ 		5921 a	HR/Sp3mp	עֲלֵי/הֶֽם		21BzF
+Eccl.5.8	1	וְיִתְר֥וֹן		 		c/3504	HC/Ncmsc	וְ/יִתְר֥וֹן		21mrv
+Eccl.5.8	2	אֶ֖רֶץ		 		776	HNcbsa			21TVv
+Eccl.5.8	3	בַּכֹּ֣ל		 		b/3605	HRd/Ncmsa	בַּ/כֹּ֣ל		21ZUH
+Eccl.5.8	4	היא		 		1931	HPp3fs		ה֑וּא	21HWF
+Eccl.5.8	5	מֶ֥לֶךְ		 		4428	HNcmsa			217YX
+Eccl.5.8	6	לְשָׂדֶ֖ה		 		l/7704 b	HR/Ncmsa	לְ/שָׂדֶ֖ה		21caE
+Eccl.5.8	7	נֶעֱבָֽד		׃ 		5647	HVNp3ms			21w2r
+Eccl.5.9	1	אֹהֵ֥ב		 		157	HVqrmsa			21j2a
+Eccl.5.9	2	כֶּ֨סֶף֙		 		3701	HNcmsa			214ei
+Eccl.5.9	3	לֹא		־		3808	HTn			21iQS
+Eccl.5.9	4	יִשְׂבַּ֣ע		 		7646	HVqi3ms			21pu1
+Eccl.5.9	5	כֶּ֔סֶף		 		3701	HNcmsa			219Gr
+Eccl.5.9	6	וּמִֽי		־		c/4310	HC/Ti	וּ/מִֽי		21jGA
+Eccl.5.9	7	אֹהֵ֥ב		 		157	HVqrmsa			21Q9B
+Eccl.5.9	8	בֶּהָמ֖וֹן		 		b/1995 a	HRd/Ncmsa	בֶּ/הָמ֖וֹן		218LK
+Eccl.5.9	9	לֹ֣א		 		3808	HTn			21aWe
+Eccl.5.9	10	תְבוּאָ֑ה		 		8393	HNcfsa			21JRh
+Eccl.5.9	11	גַּם		־		1571	HTa			21iqH
+Eccl.5.9	12	זֶ֖ה		 		2088	HPdxms			214ze
+Eccl.5.9	13	הָֽבֶל		׃ 		1892	HNcmsa			21Eur
+Eccl.5.10	1	בִּרְבוֹת֙		 		b/7235 a	HR/Vqc	בִּ/רְבוֹת֙		21e9g
+Eccl.5.10	2	הַטּוֹבָ֔ה		 		d/2896 c	HTd/Aafsa	הַ/טּוֹבָ֔ה		21hHu
+Eccl.5.10	3	רַבּ֖וּ		 		7235 a	HVqp3cp			21C47
+Eccl.5.10	4	אוֹכְלֶ֑יהָ		 		398	HVqrmpc/Sp3fs	אוֹכְלֶ֑י/הָ		21TWu
+Eccl.5.10	5	וּמַה		־		c/4100	HC/Ti	וּ/מַה		21EWV
+Eccl.5.10	6	כִּשְׁרוֹן֙		 		3788	HNcmsa			21nDr
+Eccl.5.10	7	לִבְעָלֶ֔יהָ		 		l/1167	HR/Ncmpc/Sp3fs	לִ/בְעָלֶ֔י/הָ		21NH6
+Eccl.5.10	8	כִּ֖י		 		3588 b	HC			21PP2
+Eccl.5.10	9	אִם		־		518 b	HC			21sgH
+Eccl.5.10	10	ראית		 		7212	HNcmsc		רְא֥וּת	217YZ
+Eccl.5.10	11	עֵינָֽיו		׃ 		5869 a	HNcbdc/Sp3ms	עֵינָֽי/ו		21Wgd
+Eccl.5.11	1	מְתוּקָה֙		 		4966	HAafsa			21tA5
+Eccl.5.11	2	שְׁנַ֣ת		 		8142	HNcfsc			21FQu
+Eccl.5.11	3	הָעֹבֵ֔ד		 		d/5647	HTd/Vqrmsa	הָ/עֹבֵ֔ד		21rxc
+Eccl.5.11	4	אִם		־		518 a	HC			21185
+Eccl.5.11	5	מְעַ֥ט		 		4592	HNcmsa			21ssA
+Eccl.5.11	6	וְאִם		־		c/518 a	HC/C	וְ/אִם		21un2
+Eccl.5.11	7	הַרְבֵּ֖ה		 		7235 a	HVha			214Ei
+Eccl.5.11	8	יֹאכֵ֑ל		 		398	HVqi3ms			21wp8
+Eccl.5.11	9	וְהַשָּׂבָע֙		 		c/d/7647	HC/Td/Ncmsa	וְ/הַ/שָּׂבָע֙		21fZr
+Eccl.5.11	10	לֶֽעָשִׁ֔יר		 		l/6223	HRd/Aamsa	לֶֽ/עָשִׁ֔יר		21qsm
+Eccl.5.11	11	אֵינֶ֛נּוּ		 		369	HTn/Sp3ms	אֵינֶ֛/נּוּ		21Yvd
+Eccl.5.11	12	מַנִּ֥יחַֽ		 		3240	HVhrmsa			21qo8
+Eccl.5.11	13	ל֖וֹ		 		l	HR/Sp3ms	ל֖/וֹ		21Rvz
+Eccl.5.11	14	לִישֽׁוֹן		׃ 		l/3462	HR/Vqc	לִ/ישֽׁוֹן		21UiP
+Eccl.5.12	1	יֵ֚שׁ		 		3426	HTm			21zc2
+Eccl.5.12	2	רָעָ֣ה		 		7451 c	HNcfsa			21jWU
+Eccl.5.12	3	חוֹלָ֔ה		 		2470 a	HVqrfsa			21WRL
+Eccl.5.12	4	רָאִ֖יתִי		 		7200	HVqp1cs			21MEe
+Eccl.5.12	5	תַּ֣חַת		 		8478	HR			21Lz7
+Eccl.5.12	6	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21C5b
+Eccl.5.12	7	עֹ֛שֶׁר		 		6239	HNcmsa			21KGK
+Eccl.5.12	8	שָׁמ֥וּר		 		8104	HVqsmsa			21V8j
+Eccl.5.12	9	לִבְעָלָ֖יו		 		l/1167	HR/Ncmpc/Sp3ms	לִ/בְעָלָ֖י/ו		21PaR
+Eccl.5.12	10	לְרָעָתֽוֹ		׃ 		l/7451 c	HR/Ncfsc/Sp3ms	לְ/רָעָתֽ/וֹ		21Env
+Eccl.5.13	1	וְאָבַ֛ד		 		c/6	HC/Vqp3ms	וְ/אָבַ֛ד		218Dt
+Eccl.5.13	2	הָעֹ֥שֶׁר		 		d/6239	HTd/Ncmsa	הָ/עֹ֥שֶׁר		21iSw
+Eccl.5.13	3	הַה֖וּא		 		d/1931	HTd/Pp3ms	הַ/ה֖וּא		21cX6
+Eccl.5.13	4	בְּעִנְיַ֣ן		 		b/6045	HR/Ncmsa	בְּ/עִנְיַ֣ן		21nM3
+Eccl.5.13	5	רָ֑ע		 		7451 a	HAamsa			217Xe
+Eccl.5.13	6	וְהוֹלִ֣יד		 		c/3205	HC/Vhp3ms	וְ/הוֹלִ֣יד		21noN
+Eccl.5.13	7	בֵּ֔ן		 		1121 a	HNcmsa			21hHR
+Eccl.5.13	8	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		21CoS
+Eccl.5.13	9	בְּיָד֖וֹ		 		b/3027	HR/Ncbsc/Sp3ms	בְּ/יָד֖/וֹ		21KXg
+Eccl.5.13	10	מְאֽוּמָה		׃ 		3972	HNcfsa			21Gq2
+Eccl.5.14	1	כַּאֲשֶׁ֤ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֤ר		21sk8
+Eccl.5.14	2	יָצָא֙		 		3318	HVqp3ms			21Vfr
+Eccl.5.14	3	מִבֶּ֣טֶן		 		m/990	HR/Ncfsc	מִ/בֶּ֣טֶן		21tkY
+Eccl.5.14	4	אִמּ֔וֹ		 		517	HNcfsc/Sp3ms	אִמּ֔/וֹ		21r5i
+Eccl.5.14	5	עָר֛וֹם		 		6174	HAamsa			212bH
+Eccl.5.14	6	יָשׁ֥וּב		 		7725	HVqi3ms			21wCy
+Eccl.5.14	7	לָלֶ֖כֶת		 		l/3212	HR/Vqc	לָ/לֶ֖כֶת		212ee
+Eccl.5.14	8	כְּשֶׁבָּ֑א		 		k/s/935	HR/Tr/Vqp3ms	כְּ/שֶׁ/בָּ֑א		21b7E
+Eccl.5.14	9	וּמְא֨וּמָה֙		 		c/3972	HC/Ncfsa	וּ/מְא֨וּמָה֙		2145a
+Eccl.5.14	10	לֹא		־		3808	HTn			21Gby
+Eccl.5.14	11	יִשָּׂ֣א		 		5375	HVqi3ms			21t6e
+Eccl.5.14	12	בַעֲמָל֔וֹ		 		b/5999	HR/Ncbsc/Sp3ms	בַ/עֲמָל֔/וֹ		214wi
+Eccl.5.14	13	שֶׁיֹּלֵ֖ךְ		 		s/3212	HTr/Vhi3ms	שֶׁ/יֹּלֵ֖ךְ		21LNA
+Eccl.5.14	14	בְּיָדֽוֹ		׃ 		b/3027	HR/Ncbsc/Sp3ms	בְּ/יָדֽ/וֹ		21bU4
+Eccl.5.15	1	וְגַם		־		c/1571	HC/Ta	וְ/גַם		21R6Q
+Eccl.5.15	2	זֹה֙		 		2090	HPdxms			21LiE
+Eccl.5.15	3	רָעָ֣ה		 		7451 c	HNcfsa			21uCS
+Eccl.5.15	4	חוֹלָ֔ה		 		2470 a	HVqrfsa			21taS
+Eccl.5.15	5	כָּל		־		k/3605	HR/R	כָּ/ל		21Erp
+Eccl.5.15	6	עֻמַּ֥ת		 		5980	HNcfsc			21azc
+Eccl.5.15	7	שֶׁבָּ֖א		 		s/935	HTr/Vqp3ms	שֶׁ/בָּ֖א		21HpH
+Eccl.5.15	8	כֵּ֣ן		 		3651 c	HTm			21wcd
+Eccl.5.15	9	יֵלֵ֑ךְ		 		3212	HVqi3ms			21DR2
+Eccl.5.15	10	וּמַה		־		c/4100	HC/Ti	וּ/מַה		218MF
+Eccl.5.15	11	יִּתְר֣וֹן		 		3504	HNcmsa			215wJ
+Eccl.5.15	12	ל֔וֹ		 		l	HR/Sp3ms	ל֔/וֹ		21AuA
+Eccl.5.15	13	שֶֽׁיַּעֲמֹ֖ל		 		s/5998	HTr/Vqi3ms	שֶֽׁ/יַּעֲמֹ֖ל		21pa7
+Eccl.5.15	14	לָרֽוּחַ		׃ 		l/7307	HRd/Ncbsa	לָ/רֽוּחַ		211Q7
+Eccl.5.16	1	גַּ֥ם		 		1571	HTa			21147
+Eccl.5.16	2	כָּל		־		3605	HNcmsc			21qpX
+Eccl.5.16	3	יָמָ֖יו		 		3117	HNcmpc/Sp3ms	יָמָ֖י/ו		21eEg
+Eccl.5.16	4	בַּחֹ֣שֶׁךְ		 		b/2822	HRd/Ncmsa	בַּ/חֹ֣שֶׁךְ		21FHa
+Eccl.5.16	5	יֹאכֵ֑ל		 		398	HVqi3ms			21ExS
+Eccl.5.16	6	וְכָעַ֥ס		 		c/3707	HC/Vqq3ms	וְ/כָעַ֥ס		2116M
+Eccl.5.16	7	הַרְבֵּ֖ה		 		7235 a	HVha			21nj6
+Eccl.5.16	8	וְחָלְי֥וֹ		 		c/2483	HC/Ncmsc/Sp3ms	וְ/חָלְי֥/וֹ		217hm
+Eccl.5.16	9	וָקָֽצֶף		׃ 		c/7110 a	HC/Ncmsa	וָ/קָֽצֶף		21yrZ
+Eccl.5.17	1	הִנֵּ֞ה		 		2009	HTm			21cpd
+Eccl.5.17	2	אֲשֶׁר		־		834 a	HTr			21QR7
+Eccl.5.17	3	רָאִ֣יתִי		 		7200	HVqp1cs			21388
+Eccl.5.17	4	אָ֗נִי		 		589	HPp1cs			21D9B
+Eccl.5.17	5	ט֣וֹב		 		2896 a	HAamsa			21KQr
+Eccl.5.17	6	אֲשֶׁר		־		834 a	HTr			21bRM
+Eccl.5.17	7	יָפֶ֣ה		 		3303	HAamsa			21TPs
+Eccl.5.17	8	לֶֽאֶכוֹל		־		l/398	HR/Vqc	לֶֽ/אֶכוֹל		21Mef
+Eccl.5.17	9	וְ֠לִשְׁתּוֹת		 		c/l/8354	HC/R/Vqc	וְ֠/לִ/שְׁתּוֹת		21UeD
+Eccl.5.17	10	וְלִרְא֨וֹת		 		c/l/7200	HC/R/Vqc	וְ/לִ/רְא֨וֹת		21Ddz
+Eccl.5.17	11	טוֹבָ֜ה		 		2896 c	HAafsa			21VYG
+Eccl.5.17	12	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		21zd1
+Eccl.5.17	13	עֲמָל֣וֹ		 ׀ 		5999	HNcbsc/Sp3ms	עֲמָל֣/וֹ		21mw6
+Eccl.5.17	14	שֶׁיַּעֲמֹ֣ל		 		s/5998	HTr/Vqi3ms	שֶׁ/יַּעֲמֹ֣ל		214AV
+Eccl.5.17	15	תַּֽחַת		־		8478	HR			21RJM
+Eccl.5.17	16	הַשֶּׁ֗מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֗מֶשׁ		21ZPm
+Eccl.5.17	17	מִסְפַּ֧ר		 		4557	HNcmsc			21aZX
+Eccl.5.17	18	יְמֵי		־		3117	HNcmpc			21QJg
+Eccl.5.17	19	חיו		 		2416 e	HNcmpc/Sp3ms	חי/ו	חַיָּ֛יו	21P5E
+Eccl.5.17	20	אֲשֶׁר		־		834 a	HTr			21sud
+Eccl.5.17	21	נָֽתַן		־		5414	HVqp3ms			21id4
+Eccl.5.17	22	ל֥וֹ		 		l	HR/Sp3ms	ל֥/וֹ		21rbK
+Eccl.5.17	23	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21fQG
+Eccl.5.17	24	כִּי		־		3588 a	HC			21HAz
+Eccl.5.17	25	ה֥וּא		 		1931	HPp3ms			21J4B
+Eccl.5.17	26	חֶלְקֽוֹ		׃ 		2506 a	HNcmsc/Sp3ms	חֶלְקֽ/וֹ		21cc4
+Eccl.5.18	1	גַּ֣ם		 		1571	HTa			21oRq
+Eccl.5.18	2	כָּֽל		־		3605	HNcmsc			21cUw
+Eccl.5.18	3	הָאָדָ֡ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֡ם		21MVU
+Eccl.5.18	4	אֲשֶׁ֣ר		 		834 a	HTr			21CE4
+Eccl.5.18	5	נָֽתַן		־		5414	HVqp3ms			21Li4
+Eccl.5.18	6	ל֣וֹ		 		l	HR/Sp3ms	ל֣/וֹ		21L6s
+Eccl.5.18	7	הָאֱלֹהִים֩		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִים֩		21g5n
+Eccl.5.18	8	עֹ֨שֶׁר		 		6239	HNcmsa			21jmB
+Eccl.5.18	9	וּנְכָסִ֜ים		 		c/5233	HC/Ncmpa	וּ/נְכָסִ֜ים		21kmE
+Eccl.5.18	10	וְהִשְׁלִיט֨וֹ		 		c/7980	HC/Vhp3ms/Sp3ms	וְ/הִשְׁלִיט֨/וֹ		21hyH
+Eccl.5.18	11	לֶאֱכֹ֤ל		 		l/398	HR/Vqc	לֶ/אֱכֹ֤ל		21DMx
+Eccl.5.18	12	מִמֶּ֨נּוּ֙		 		4480 a	HR/Sp1cp	מִמֶּ֨/נּוּ֙		21D1c
+Eccl.5.18	13	וְלָשֵׂ֣את		 		c/l/5375	HC/R/Vqc	וְ/לָ/שֵׂ֣את		21sgn
+Eccl.5.18	14	אֶת		־		853	HTo			21cLA
+Eccl.5.18	15	חֶלְק֔וֹ		 		2506 a	HNcmsc/Sp3ms	חֶלְק֔/וֹ		21Jrt
+Eccl.5.18	16	וְלִשְׂמֹ֖חַ		 		c/l/8055	HC/R/Vqc	וְ/לִ/שְׂמֹ֖חַ		21jwP
+Eccl.5.18	17	בַּעֲמָל֑וֹ		 		b/5999	HR/Ncbsc/Sp3ms	בַּ/עֲמָל֑/וֹ		21XZe
+Eccl.5.18	18	זֹ֕ה		 		2090	HPdxms			21dip
+Eccl.5.18	19	מַתַּ֥ת		 		4991	HNcfsc			21f7v
+Eccl.5.18	20	אֱלֹהִ֖ים		 		430	HNcmpa			215hr
+Eccl.5.18	21	הִֽיא		׃ 		1931	HPp3fs			21RDs
+Eccl.5.19	1	כִּ֚י		 		3588 a	HC			21Tvm
+Eccl.5.19	2	לֹ֣א		 		3808	HTn			211vy
+Eccl.5.19	3	הַרְבֵּ֔ה		 		7235 a	HVha			21JzC
+Eccl.5.19	4	יִזְכֹּ֖ר		 		2142	HVqi3ms			21Pv9
+Eccl.5.19	5	אֶת		־		853	HTo			21u6Y
+Eccl.5.19	6	יְמֵ֣י		 		3117	HNcmpc			21iTM
+Eccl.5.19	7	חַיָּ֑יו		 		2416 e	HNcmpc/Sp3ms	חַיָּ֑י/ו		21jDe
+Eccl.5.19	8	כִּ֧י		 		3588 a	HC			21uHz
+Eccl.5.19	9	הָאֱלֹהִ֛ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֛ים		212iJ
+Eccl.5.19	10	מַעֲנֶ֖ה		 		6031 a	HVhrmsa			21evD
+Eccl.5.19	11	בְּשִׂמְחַ֥ת		 		b/8057	HR/Ncfsc	בְּ/שִׂמְחַ֥ת		21vKo
+Eccl.5.19	12	לִבּֽוֹ		׃ 		3820 a	HNcmsc/Sp3ms	לִבּֽ/וֹ		21mvJ
+Eccl.6.1	1	יֵ֣שׁ		 		3426	HTm			21pDQ
+Eccl.6.1	2	רָעָ֔ה		 		7451 c	HNcfsa			21deG
+Eccl.6.1	3	אֲשֶׁ֥ר		 		834 a	HTr			21Nvj
+Eccl.6.1	4	רָאִ֖יתִי		 		7200	HVqp1cs			21Gye
+Eccl.6.1	5	תַּ֣חַת		 		8478	HR			21qCo
+Eccl.6.1	6	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21h3K
+Eccl.6.1	7	וְרַבָּ֥ה		 		c/7227 a	HC/Aafsa	וְ/רַבָּ֥ה		21USJ
+Eccl.6.1	8	הִ֖יא		 		1931	HPp3fs			21rMp
+Eccl.6.1	9	עַל		־		5921 a	HR			21sd2
+Eccl.6.1	10	הָאָדָֽם		׃ 		d/120	HTd/Ncmsa	הָ/אָדָֽם		21Ssu
+Eccl.6.2	1	אִ֣ישׁ		 		376	HNcmsa			21x1x
+Eccl.6.2	2	אֲשֶׁ֣ר		 		834 a	HTr			21w5T
+Eccl.6.2	3	יִתֶּן		־		5414	HVqi3ms			21FrL
+Eccl.6.2	4	ל֣וֹ		 		l	HR/Sp3ms	ל֣/וֹ		21q3X
+Eccl.6.2	5	הָאֱלֹהִ֡ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֡ים		21YjW
+Eccl.6.2	6	עֹשֶׁר֩		 		6239	HNcmsa			214i9
+Eccl.6.2	7	וּנְכָסִ֨ים		 		c/5233	HC/Ncmpa	וּ/נְכָסִ֨ים		21Afw
+Eccl.6.2	8	וְכָב֜וֹד		 		c/3519	HC/Ncbsa	וְ/כָב֜וֹד		21Vcq
+Eccl.6.2	9	וְֽאֵינֶ֨נּוּ		 		c/369	HC/Tn/Sp3ms	וְֽ/אֵינֶ֨/נּוּ		21eF7
+Eccl.6.2	10	חָסֵ֥ר		 		2638	HAamsa			21wPX
+Eccl.6.2	11	לְנַפְשׁ֣וֹ		 ׀ 		l/5315	HR/Ncbsc/Sp3ms	לְ/נַפְשׁ֣/וֹ		21tUi
+Eccl.6.2	12	מִכֹּ֣ל		 		m/3605	HR/Ncmsa	מִ/כֹּ֣ל		21S6i
+Eccl.6.2	13	אֲשֶׁר		־		834 a	HTr			21KNH
+Eccl.6.2	14	יִתְאַוֶּ֗ה		 		183	HVti3ms			21XUc
+Eccl.6.2	15	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		21KGa
+Eccl.6.2	16	יַשְׁלִיטֶ֤נּוּ		 		7980	HVhi3ms/Sp3ms	יַשְׁלִיטֶ֤/נּוּ		21jzU
+Eccl.6.2	17	הָֽאֱלֹהִים֙		 		d/430	HTd/Ncmpa	הָֽ/אֱלֹהִים֙		213ws
+Eccl.6.2	18	לֶאֱכֹ֣ל		 		l/398	HR/Vqc	לֶ/אֱכֹ֣ל		21nkE
+Eccl.6.2	19	מִמֶּ֔נּוּ		 		4480 a	HR/Sp1cp	מִמֶּ֔/נּוּ		21UeK
+Eccl.6.2	20	כִּ֛י		 		3588 a	HC			21CYD
+Eccl.6.2	21	אִ֥ישׁ		 		376	HNcmsa			219gs
+Eccl.6.2	22	נָכְרִ֖י		 		5237	HAamsa			21GTQ
+Eccl.6.2	23	יֹֽאכֲלֶ֑נּוּ		 		398	HVqi3ms/Sp3ms	יֹֽאכֲלֶ֑/נּוּ		21gKo
+Eccl.6.2	24	זֶ֥ה		 		2088	HPdxms			21oZb
+Eccl.6.2	25	הֶ֛בֶל		 		1892	HNcmsa			21KCy
+Eccl.6.2	26	וָחֳלִ֥י		 		c/2483	HC/Ncmsa	וָ/חֳלִ֥י		21juz
+Eccl.6.2	27	רָ֖ע		 		7451 a	HAamsa			21DH2
+Eccl.6.2	28	הֽוּא		׃ 		1931	HPp3ms			214VF
+Eccl.6.3	1	אִם		־		518 a	HC			2172H
+Eccl.6.3	2	יוֹלִ֣יד		 		3205	HVhi3ms			2125j
+Eccl.6.3	3	אִ֣ישׁ		 		376	HNcmsa			21Vo3
+Eccl.6.3	4	מֵאָ֡ה		 		3967	HAcbsa			21dhD
+Eccl.6.3	5	וְשָׁנִים֩		 		c/8141	HC/Ncfpa	וְ/שָׁנִים֩		216uw
+Eccl.6.3	6	רַבּ֨וֹת		 		7227 a	HAafpa			21zjv
+Eccl.6.3	7	יִֽחְיֶ֜ה		 		2421	HVqi3ms			211Mn
+Eccl.6.3	8	וְרַ֣ב		 ׀ 		c/7227 a	HC/Aamsa	וְ/רַ֣ב		216qW
+Eccl.6.3	9	שֶׁיִּהְי֣וּ		 		s/1961	HTr/Vqi3mp	שֶׁ/יִּהְי֣וּ		21Zjx
+Eccl.6.3	10	יְמֵֽי		־		3117	HNcmpc			21aoZ
+Eccl.6.3	11	שָׁנָ֗יו		 		8141	HNcfpc/Sp3ms	שָׁנָ֗י/ו		21EJP
+Eccl.6.3	12	וְנַפְשׁוֹ֙		 		c/5315	HC/Ncbsc/Sp3ms	וְ/נַפְשׁ/וֹ֙		214HM
+Eccl.6.3	13	לֹא		־		3808	HTn			21EjA
+Eccl.6.3	14	תִשְׂבַּ֣ע		 		7646	HVqi3fs			21E1f
+Eccl.6.3	15	מִן		־		4480 a	HR			21Hwq
+Eccl.6.3	16	הַטּוֹבָ֔ה		 		d/2896 c	HTd/Aafsa	הַ/טּוֹבָ֔ה		21MWU
+Eccl.6.3	17	וְגַם		־		c/1571	HC/Ta	וְ/גַם		21vD2
+Eccl.6.3	18	קְבוּרָ֖ה		 		6900	HNcfsa			21ygZ
+Eccl.6.3	19	לֹא		־		3808	HTn			216YP
+Eccl.6.3	20	הָ֣יְתָה		 		1961	HVqp3fs			21UhH
+Eccl.6.3	21	לּ֑וֹ		 		l	HR/Sp3ms	לּ֑/וֹ		21MSM
+Eccl.6.3	22	אָמַ֕רְתִּי		 		559	HVqp1cs			21TYN
+Eccl.6.3	23	ט֥וֹב		 		2896 a	HAamsa			21cMr
+Eccl.6.3	24	מִמֶּ֖נּוּ		 		4480 a	HR/Sp1cp	מִמֶּ֖/נּוּ		214Up
+Eccl.6.3	25	הַנָּֽפֶל		׃ 		d/5309	HTd/Ncmsa	הַ/נָּֽפֶל		21pa1
+Eccl.6.4	1	כִּֽי		־		3588 a	HC			21GDg
+Eccl.6.4	2	בַהֶ֥בֶל		 		b/1892	HRd/Ncmsa	בַ/הֶ֥בֶל		21ZxK
+Eccl.6.4	3	בָּ֖א		 		935	HVqp3ms			21KpZ
+Eccl.6.4	4	וּבַחֹ֣שֶׁךְ		 		c/b/2822	HC/Rd/Ncmsa	וּ/בַ/חֹ֣שֶׁךְ		21nwq
+Eccl.6.4	5	יֵלֵ֑ךְ		 		3212	HVqi3ms			21Lgy
+Eccl.6.4	6	וּבַחֹ֖שֶׁךְ		 		c/b/2822	HC/Rd/Ncmsa	וּ/בַ/חֹ֖שֶׁךְ		215AY
+Eccl.6.4	7	שְׁמ֥וֹ		 		8034	HNcmsc/Sp3ms	שְׁמ֥/וֹ		21HUX
+Eccl.6.4	8	יְכֻסֶּֽה		׃ 		3680	HVPi3ms			21RYU
+Eccl.6.5	1	גַּם		־		1571	HTa			213Q1
+Eccl.6.5	2	שֶׁ֥מֶשׁ		 		8121	HNcbsa			21ikx
+Eccl.6.5	3	לֹא		־		3808	HTn			215Xt
+Eccl.6.5	4	רָאָ֖ה		 		7200	HVqp3ms			218jj
+Eccl.6.5	5	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		213v4
+Eccl.6.5	6	יָדָ֑ע		 		3045	HVqp3ms			21hFh
+Eccl.6.5	7	נַ֥חַת		 		5183 a	HNcfsa			213it
+Eccl.6.5	8	לָזֶ֖ה		 		l/2088	HR/Pdxms	לָ/זֶ֖ה		21pf7
+Eccl.6.5	9	מִזֶּֽה		׃ 		m/2088	HR/Pdxms	מִ/זֶּֽה		21Dne
+Eccl.6.6	1	וְאִלּ֣וּ		 		c/432	HC/C	וְ/אִלּ֣וּ		21fqZ
+Eccl.6.6	2	חָיָ֗ה		 		2421	HVqp3ms			217ev
+Eccl.6.6	3	אֶ֤לֶף		 		505	HAcbsa			21eWV
+Eccl.6.6	4	שָׁנִים֙		 		8141	HNcfpa			21DUZ
+Eccl.6.6	5	פַּעֲמַ֔יִם		 		6471	HNcfda			21abv
+Eccl.6.6	6	וְטוֹבָ֖ה		 		c/2896 c	HC/Aafsa	וְ/טוֹבָ֖ה		219XH
+Eccl.6.6	7	לֹ֣א		 		3808	HTn			21tui
+Eccl.6.6	8	רָאָ֑ה		 		7200	HVqp3ms			215mW
+Eccl.6.6	9	הֲלֹ֛א		 		i/3808	HTi/Tn	הֲ/לֹ֛א		219p4
+Eccl.6.6	10	אֶל		־		413	HR			211AP
+Eccl.6.6	11	מָק֥וֹם		 		4725	HNcmsa			21Dh6
+Eccl.6.6	12	אֶחָ֖ד		 		259	HAcmsa			21q22
+Eccl.6.6	13	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21Z1p
+Eccl.6.6	14	הוֹלֵֽךְ		׃ 		1980	HVqrmsa			214mF
+Eccl.6.7	1	כָּל		־		3605	HNcmsc			21PJU
+Eccl.6.7	2	עֲמַ֥ל		 		5999	HNcbsc			21eKG
+Eccl.6.7	3	הָאָדָ֖ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֖ם		21Anx
+Eccl.6.7	4	לְפִ֑יהוּ		 		l/6310	HR/Ncmsc/Sp3ms	לְ/פִ֑י/הוּ		21kWB
+Eccl.6.7	5	וְגַם		־		c/1571	HC/Ta	וְ/גַם		2126j
+Eccl.6.7	6	הַנֶּ֖פֶשׁ		 		d/5315	HTd/Ncbsa	הַ/נֶּ֖פֶשׁ		21ZiN
+Eccl.6.7	7	לֹ֥א		 		3808	HTn			21NAb
+Eccl.6.7	8	תִמָּלֵֽא		׃ 		4390	HVNi3fs			21NJS
+Eccl.6.8	1	כִּ֛י		 		3588 a	HC			21S4e
+Eccl.6.8	2	מַה		־		4100	HTi			21cZG
+Eccl.6.8	3	יּוֹתֵ֥ר		 		3148	HNcmsa			21Nqf
+Eccl.6.8	4	לֶחָכָ֖ם		 		l/2450	HRd/Aamsa	לֶ/חָכָ֖ם		21tKV
+Eccl.6.8	5	מִֽן		־		4480 a	HR			21hpd
+Eccl.6.8	6	הַכְּסִ֑יל		 		d/3684	HTd/Aamsa	הַ/כְּסִ֑יל		21CAC
+Eccl.6.8	7	מַה		־		4100	HTi			21MBs
+Eccl.6.8	8	לֶּעָנִ֣י		 		l/6041	HRd/Aamsa	לֶּ/עָנִ֣י		21uCk
+Eccl.6.8	9	יוֹדֵ֔עַ		 		3045	HVqrmsa			21KHf
+Eccl.6.8	10	לַהֲלֹ֖ךְ		 		l/1980	HR/Vqc	לַ/הֲלֹ֖ךְ		21bcM
+Eccl.6.8	11	נֶ֥גֶד		 		5048	HR			21mry
+Eccl.6.8	12	הַחַיִּֽים		׃ 		d/2416 a	HTd/Aampa	הַ/חַיִּֽים		21e4r
+Eccl.6.9	1	ט֛וֹב		 		2896 a	HAamsa			21rFe
+Eccl.6.9	2	מַרְאֵ֥ה		 		4758	HNcmsc			21bu5
+Eccl.6.9	3	עֵינַ֖יִם		 		5869 a	HNcbda			21nfi
+Eccl.6.9	4	מֵֽהֲלָךְ		־		m/1980	HR/Vqc	מֵֽ/הֲלָךְ		21kkD
+Eccl.6.9	5	נָ֑פֶשׁ		 		5315	HNcbsa			21EPr
+Eccl.6.9	6	גַּם		־		1571	HTa			21KoZ
+Eccl.6.9	7	זֶ֥ה		 		2088	HPdxms			21A4n
+Eccl.6.9	8	הֶ֖בֶל		 		1892	HNcmsa			21Eq3
+Eccl.6.9	9	וּרְע֥וּת		 		c/7469	HC/Ncfsc	וּ/רְע֥וּת		214c8
+Eccl.6.9	10	רֽוּחַ		׃ 		7307	HNcbsa			21Npb
+Eccl.6.10	1	מַה		־		4100	HTi			21ETF
+Eccl.6.10	2	שֶּֽׁהָיָ֗ה		 		s/1961	HTr/Vqp3ms	שֶּֽׁ/הָיָ֗ה		21TmV
+Eccl.6.10	3	כְּבָר֙		 		3528	HD			21tBT
+Eccl.6.10	4	נִקְרָ֣א		 		7121	HVNrmsa			21BBm
+Eccl.6.10	5	שְׁמ֔וֹ		 		8034	HNcmsc/Sp3ms	שְׁמ֔/וֹ		21qKL
+Eccl.6.10	6	וְנוֹדָ֖ע		 		c/3045	HC/VNrmsa	וְ/נוֹדָ֖ע		21qip
+Eccl.6.10	7	אֲשֶׁר		־		834 a	HTr			21p4D
+Eccl.6.10	8	ה֣וּא		 		1931	HPp3ms			21G5R
+Eccl.6.10	9	אָדָ֑ם		 		120	HNcmsa			21GXr
+Eccl.6.10	10	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		21XSa
+Eccl.6.10	11	יוּכַ֣ל		 		3201	HVqi3ms			21bsA
+Eccl.6.10	12	לָדִ֔ין		 		l/1777	HR/Vqc	לָ/דִ֔ין		21nnJ
+Eccl.6.10	13	עִ֥ם		 		5973 a	HR			21b2r
+Eccl.6.10	14	שהתקיף		 		s/8630	HTr/Vhc	ש/התקיף	שֶׁתַּקִּ֖יף	21Tzx
+Eccl.6.10	15	מִמֶּֽנּוּ		׃ 		4480 a	HR/Sp3ms	מִמֶּֽ/נּוּ		21nCu
+Eccl.6.11	1	כִּ֛י		 		3588 a	HC			21Gds
+Eccl.6.11	2	יֵשׁ		־		3426	HTm			219cC
+Eccl.6.11	3	דְּבָרִ֥ים		 		1697	HNcmpa			21Y4b
+Eccl.6.11	4	הַרְבֵּ֖ה		 		7235 a	HVha			21RWu
+Eccl.6.11	5	מַרְבִּ֣ים		 		7235 a	HVhrmpa			21MLc
+Eccl.6.11	6	הָ֑בֶל		 		1892	HNcmsa			21DKB
+Eccl.6.11	7	מַה		־		4100	HTi			21h2V
+Eccl.6.11	8	יֹּתֵ֖ר		 		3148	HNcmsa			21Z2k
+Eccl.6.11	9	לָאָדָֽם		׃ 		l/120	HRd/Ncmsa	לָ/אָדָֽם		215VT
+Eccl.6.12	1	כִּ֣י		 		3588 a	HC			218JC
+Eccl.6.12	2	מִֽי		־		4310	HTi			21Lqq
+Eccl.6.12	3	יוֹדֵעַ֩		 		3045	HVqrmsa			21qDM
+Eccl.6.12	4	מַה		־		4100	HTi			21qqx
+Eccl.6.12	5	טּ֨וֹב		 		2896 a	HAamsa			21Q3F
+Eccl.6.12	6	לָֽאָדָ֜ם		 		l/120	HRd/Ncmsa	לָֽ/אָדָ֜ם		212Kw
+Eccl.6.12	7	בַּֽחַיִּ֗ים		 		b/2416 e	HRd/Ncmpa	בַּֽ/חַיִּ֗ים		21jCk
+Eccl.6.12	8	מִסְפַּ֛ר		 		4557	HNcmsc			21jJB
+Eccl.6.12	9	יְמֵי		־		3117	HNcmpc			212Ur
+Eccl.6.12	10	חַיֵּ֥י		 		2416 e	HNcmpc			21bTz
+Eccl.6.12	11	הֶבְל֖וֹ		 		1892	HNcmsc/Sp3ms	הֶבְל֖/וֹ		21CfS
+Eccl.6.12	12	וְיַעֲשֵׂ֣ם		 		c/6213 a	HC/Vqi3ms/Sp3mp	וְ/יַעֲשֵׂ֣/ם		21RZe
+Eccl.6.12	13	כַּצֵּ֑ל		 		k/6738	HRd/Ncmsa	כַּ/צֵּ֑ל		21jDT
+Eccl.6.12	14	אֲשֶׁר֙		 		834 a	HTr			21euw
+Eccl.6.12	15	מִֽי		־		4310	HTi			21WXb
+Eccl.6.12	16	יַגִּ֣יד		 		5046	HVhi3ms			21KPQ
+Eccl.6.12	17	לָֽאָדָ֔ם		 		l/120	HRd/Ncmsa	לָֽ/אָדָ֔ם		21wNE
+Eccl.6.12	18	מַה		־		4100	HTi			21rtc
+Eccl.6.12	19	יִּהְיֶ֥ה		 		1961	HVqi3ms			21xpP
+Eccl.6.12	20	אַחֲרָ֖יו		 		310 a	HR/Sp3ms	אַחֲרָ֖י/ו		21yvH
+Eccl.6.12	21	תַּ֥חַת		 		8478	HR			21456
+Eccl.6.12	22	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21neV
+Eccl.7.1	1	ט֥וֹב		 		2896 a	HAamsa			21bEv
+Eccl.7.1	2	שֵׁ֖ם		 		8034	HNcmsa			21yWa
+Eccl.7.1	3	מִשֶּׁ֣מֶן		 		m/8081	HR/Ncmsa	מִ/שֶּׁ֣מֶן		21PL3
+Eccl.7.1	4	ט֑וֹב		 		2896 a	HAamsa			211SP
+Eccl.7.1	5	וְי֣וֹם		 		c/3117	HC/Ncmsc	וְ/י֣וֹם		21TZB
+Eccl.7.1	6	הַמָּ֔וֶת		 		d/4194	HTd/Ncmsa	הַ/מָּ֔וֶת		21fd5
+Eccl.7.1	7	מִיּ֖וֹם		 		m/3117	HR/Ncmsc	מִ/יּ֖וֹם		21GYA
+Eccl.7.1	8	הִוָּלְדֽוֹ		׃ 		3205	HVNc/Sp3ms	הִוָּלְדֽ/וֹ		21K5D
+Eccl.7.2	1	ט֞וֹב		 		2896 a	HAamsa			217rm
+Eccl.7.2	2	לָלֶ֣כֶת		 		l/3212	HR/Vqc	לָ/לֶ֣כֶת		21aFY
+Eccl.7.2	3	אֶל		־		413	HR			21F4N
+Eccl.7.2	4	בֵּֽית		־		1004 b	HNcmsc			21Q12
+Eccl.7.2	5	אֵ֗בֶל		 		60	HNcmsa			21EF4
+Eccl.7.2	6	מִלֶּ֨כֶת֙		 		m/3212	HR/Vqc	מִ/לֶּ֨כֶת֙		21pmF
+Eccl.7.2	7	אֶל		־		413	HR			21124
+Eccl.7.2	8	בֵּ֣ית		 		1004 b	HNcmsc			21rtz
+Eccl.7.2	9	מִשְׁתֶּ֔ה		 		4960	HNcmsa			21H8n
+Eccl.7.2	10	בַּאֲשֶׁ֕ר		 		b/834 b	HR/Tr	בַּ/אֲשֶׁ֕ר		21dV3
+Eccl.7.2	11	ה֖וּא		 		1931	HPp3ms			21QKM
+Eccl.7.2	12	ס֣וֹף		 		5490	HNcmsc			217pu
+Eccl.7.2	13	כָּל		־		3605	HNcmsc			21dwS
+Eccl.7.2	14	הָאָדָ֑ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֑ם		21A8T
+Eccl.7.2	15	וְהַחַ֖י		 		c/d/2416 a	HC/Td/Ncbsa	וְ/הַ/חַ֖י		21eKy
+Eccl.7.2	16	יִתֵּ֥ן		 		5414	HVqi3ms			2199H
+Eccl.7.2	17	אֶל		־		413	HR			21Eat
+Eccl.7.2	18	לִבּֽוֹ		׃ 		3820 a	HNcmsc/Sp3ms	לִבּֽ/וֹ		21GJt
+Eccl.7.3	1	ט֥וֹב		 		2896 a	HAamsa			21aUT
+Eccl.7.3	2	כַּ֖עַס		 		3708 a	HNcmsa			21thm
+Eccl.7.3	3	מִשְּׂחֹ֑ק		 		m/7814	HR/Ncmsa	מִ/שְּׂחֹ֑ק		21o4f
+Eccl.7.3	4	כִּֽי		־		3588 a	HC			21iaj
+Eccl.7.3	5	בְרֹ֥עַ		 		b/7455	HR/Ncmsc	בְ/רֹ֥עַ		21BKq
+Eccl.7.3	6	פָּנִ֖ים		 		6440	HNcbpa			21zK3
+Eccl.7.3	7	יִ֥יטַב		 		3190	HVqi3ms			21rJJ
+Eccl.7.3	8	לֵֽב		׃ 		3820 a	HNcmsa			21uEK
+Eccl.7.4	1	לֵ֤ב		 		3820 a	HNcmsc			2131Q
+Eccl.7.4	2	חֲכָמִים֙		 		2450	HAampa			218XT
+Eccl.7.4	3	בְּבֵ֣ית		 		b/1004 b	HR/Ncmsc	בְּ/בֵ֣ית		21KRB
+Eccl.7.4	4	אֵ֔בֶל		 		60	HNcmsa			21Vir
+Eccl.7.4	5	וְלֵ֥ב		 		c/3820 a	HC/Ncmsc	וְ/לֵ֥ב		21Bi2
+Eccl.7.4	6	כְּסִילִ֖ים		 		3684	HAampa			21DdX
+Eccl.7.4	7	בְּבֵ֥ית		 		b/1004 b	HR/Ncmsc	בְּ/בֵ֥ית		21FaQ
+Eccl.7.4	8	שִׂמְחָֽה		׃ 		8057	HNcfsa			21MTx
+Eccl.7.5	1	ט֕וֹב		 		2896 a	HAamsa			21eeu
+Eccl.7.5	2	לִשְׁמֹ֖עַ		 		l/8085	HR/Vqc	לִ/שְׁמֹ֖עַ		21u2K
+Eccl.7.5	3	גַּעֲרַ֣ת		 		1606	HNcfsc			21Ji5
+Eccl.7.5	4	חָכָ֑ם		 		2450	HAamsa			21sRx
+Eccl.7.5	5	מֵאִ֕ישׁ		 		m/376	HR/Ncmsa	מֵ/אִ֕ישׁ		21oGS
+Eccl.7.5	6	שֹׁמֵ֖עַ		 		8085	HVqrmsa			21ojQ
+Eccl.7.5	7	שִׁ֥יר		 		7892 a	HNcbsc			218eL
+Eccl.7.5	8	כְּסִילִֽים		׃ 		3684	HAampa			21JUj
+Eccl.7.6	1	כִּ֣י		 		3588 a	HC			21Gmx
+Eccl.7.6	2	כְק֤וֹל		 		k/6963 a	HR/Ncmsc	כְ/ק֤וֹל		21zqp
+Eccl.7.6	3	הַסִּירִים֙		 		d/5518 b	HTd/Ncfpa	הַ/סִּירִים֙		21Z4n
+Eccl.7.6	4	תַּ֣חַת		 		8478	HR			21EBC
+Eccl.7.6	5	הַסִּ֔יר		 		d/5518 a	HTd/Ncbsa	הַ/סִּ֔יר		21Qrj
+Eccl.7.6	6	כֵּ֖ן		 		3651 c	HTm			21zcn
+Eccl.7.6	7	שְׂחֹ֣ק		 		7814	HNcmsc			21htk
+Eccl.7.6	8	הַכְּסִ֑יל		 		d/3684	HTd/Aamsa	הַ/כְּסִ֑יל		21mPM
+Eccl.7.6	9	וְגַם		־		c/1571	HC/Ta	וְ/גַם		21rNM
+Eccl.7.6	10	זֶ֖ה		 		2088	HPdxms			21mxT
+Eccl.7.6	11	הָֽבֶל		׃ 		1892	HNcmsa			21JFY
+Eccl.7.7	1	כִּ֥י		 		3588 a	HC			21tNW
+Eccl.7.7	2	הָעֹ֖שֶׁק		 		d/6233	HTd/Ncmsa	הָ/עֹ֖שֶׁק		21vVg
+Eccl.7.7	3	יְהוֹלֵ֣ל		 		1984 b	HVmi3ms			21GsN
+Eccl.7.7	4	חָכָ֑ם		 		2450	HAamsa			21ESe
+Eccl.7.7	5	וִֽיאַבֵּ֥ד		 		c/6	HC/Vpi3ms	וִֽ/יאַבֵּ֥ד		212xq
+Eccl.7.7	6	אֶת		־		853	HTo			21Gta
+Eccl.7.7	7	לֵ֖ב		 		3820 a	HNcmsa			21NA7
+Eccl.7.7	8	מַתָּנָֽה		׃ 		4979	HNcfsa			219KR
+Eccl.7.8	1	ט֛וֹב		 		2896 a	HAamsa			21R5N
+Eccl.7.8	2	אַחֲרִ֥ית		 		319	HNcfsc			21Rom
+Eccl.7.8	3	דָּבָ֖ר		 		1697	HNcmsa			21L7X
+Eccl.7.8	4	מֵֽרֵאשִׁית֑וֹ		 		m/7225	HR/Ncfsc/Sp3ms	מֵֽ/רֵאשִׁית֑/וֹ		21ZEr
+Eccl.7.8	5	ט֥וֹב		 		2896 a	HAamsa			21G6B
+Eccl.7.8	6	אֶֽרֶךְ		־		750	HAamsc			21a5r
+Eccl.7.8	7	ר֖וּחַ		 		7307	HNcbsa			21CBu
+Eccl.7.8	8	מִגְּבַהּ		־		m/1362	HR/Aamsc	מִ/גְּבַהּ		21h7x
+Eccl.7.8	9	רֽוּחַ		׃ 		7307	HNcbsa			21vJb
+Eccl.7.9	1	אַל		־		408	HTn			21aNN
+Eccl.7.9	2	תְּבַהֵ֥ל		 		926	HVpj2ms			21kZd
+Eccl.7.9	3	בְּרֽוּחֲךָ֖		 		b/7307	HR/Ncbsc/Sp2ms	בְּ/רֽוּחֲ/ךָ֖		21p5b
+Eccl.7.9	4	לִכְע֑וֹס		 		l/3707	HR/Vqc	לִ/כְע֑וֹס		21X2y
+Eccl.7.9	5	כִּ֣י		 		3588 a	HC			21PMj
+Eccl.7.9	6	כַ֔עַס		 		3708 a	HNcmsa			21ZCR
+Eccl.7.9	7	בְּחֵ֥יק		 		b/2436	HR/Ncmsc	בְּ/חֵ֥יק		21m4e
+Eccl.7.9	8	כְּסִילִ֖ים		 		3684	HAampa			21PRD
+Eccl.7.9	9	יָנֽוּחַ		׃ 		5117	HVqi3ms			21kKo
+Eccl.7.10	1	אַל		־		408	HTn			212fb
+Eccl.7.10	2	תֹּאמַר֙		 		559	HVqj2ms			21NeN
+Eccl.7.10	3	מֶ֣ה		 		4100	HTi			215Jm
+Eccl.7.10	4	הָיָ֔ה		 		1961	HVqp3ms			21GUj
+Eccl.7.10	5	שֶׁ֤הַיָּמִים֙		 		s/d/3117	HTr/Td/Ncmpa	שֶׁ֤/הַ/יָּמִים֙		21aUh
+Eccl.7.10	6	הָרִ֣אשֹׁנִ֔ים		 		d/7223	HTd/Aampa	הָ/רִ֣אשֹׁנִ֔ים		21ik6
+Eccl.7.10	7	הָי֥וּ		 		1961	HVqp3cp			21R15
+Eccl.7.10	8	טוֹבִ֖ים		 		2896 a	HAampa			21fmL
+Eccl.7.10	9	מֵאֵ֑לֶּה		 		m/428	HR/Pdxcp	מֵ/אֵ֑לֶּה		21Vez
+Eccl.7.10	10	כִּ֛י		 		3588 a	HC			215sh
+Eccl.7.10	11	לֹ֥א		 		3808	HTn			21Dmo
+Eccl.7.10	12	מֵחָכְמָ֖ה		 		m/2451	HR/Ncfsa	מֵ/חָכְמָ֖ה		21S76
+Eccl.7.10	13	שָׁאַ֥לְתָּ		 		7592	HVqp2ms			213U9
+Eccl.7.10	14	עַל		־		5921 a	HR			213iN
+Eccl.7.10	15	זֶֽה		׃ 		2088	HPdxms			215vj
+Eccl.7.11	1	טוֹבָ֥ה		 		2896 a	HAafsa			21iTL
+Eccl.7.11	2	חָכְמָ֖ה		 		2451	HNcfsa			21Vwr
+Eccl.7.11	3	עִֽם		־		5973 a	HR			21Qra
+Eccl.7.11	4	נַחֲלָ֑ה		 		5159	HNcfsa			21aLf
+Eccl.7.11	5	וְיֹתֵ֖ר		 		c/3148	HC/Ncmsa	וְ/יֹתֵ֖ר		21B4a
+Eccl.7.11	6	לְרֹאֵ֥י		 		l/7200	HR/Vqrmpc	לְ/רֹאֵ֥י		21KJD
+Eccl.7.11	7	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21wfG
+Eccl.7.12	1	כִּ֛י		 		3588 a	HC			21QVj
+Eccl.7.12	2	בְּצֵ֥ל		 		b/6738	HR/Ncmsa	בְּ/צֵ֥ל		21tLr
+Eccl.7.12	3	הַֽחָכְמָ֖ה		 		d/2451	HTd/Ncfsa	הַֽ/חָכְמָ֖ה		21xhW
+Eccl.7.12	4	בְּצֵ֣ל		 		b/6738	HR/Ncmsa	בְּ/צֵ֣ל		21UrB
+Eccl.7.12	5	הַכָּ֑סֶף		 		d/3701	HTd/Ncmsa	הַ/כָּ֑סֶף		21NGV
+Eccl.7.12	6	וְיִתְר֣וֹן		 		c/3504	HC/Ncmsc	וְ/יִתְר֣וֹן		21GWv
+Eccl.7.12	7	דַּ֔עַת		 		1847	HNcfsa			21Eei
+Eccl.7.12	8	הַֽחָכְמָ֖ה		 		d/2451	HTd/Ncfsa	הַֽ/חָכְמָ֖ה		21L97
+Eccl.7.12	9	תְּחַיֶּ֥ה		 		2421	HVpi3fs			21uSP
+Eccl.7.12	10	בְעָלֶֽיהָ		׃ 		1167	HNcmpc/Sp3fs	בְעָלֶֽי/הָ		21vkL
+Eccl.7.13	1	רְאֵ֖ה		 		7200	HVqv2ms			2164X
+Eccl.7.13	2	אֶת		־		853	HTo			21UXX
+Eccl.7.13	3	מַעֲשֵׂ֣ה		 		4639	HNcmsc			21mec
+Eccl.7.13	4	הָאֱלֹהִ֑ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֑ים		21oQV
+Eccl.7.13	5	כִּ֣י		 		3588 a	HC			21NrV
+Eccl.7.13	6	מִ֤י		 		4310	HTi			21am3
+Eccl.7.13	7	יוּכַל֙		 		3201	HVqi3ms			21pwA
+Eccl.7.13	8	לְתַקֵּ֔ן		 		l/8626	HR/Vpc	לְ/תַקֵּ֔ן		21tJ1
+Eccl.7.13	9	אֵ֖ת		 		853	HTo			21wT4
+Eccl.7.13	10	אֲשֶׁ֥ר		 		834 a	HTr			214QP
+Eccl.7.13	11	עִוְּתֽוֹ		׃ 		5791	HVpp3ms/Sp3ms	עִוְּתֽ/וֹ		21esN
+Eccl.7.14	1	בְּי֤וֹם		 		b/3117	HR/Ncmsc	בְּ/י֤וֹם		21tos
+Eccl.7.14	2	טוֹבָה֙		 		2896 c	HAafsa			21YNQ
+Eccl.7.14	3	הֱיֵ֣ה		 		1961	HVqv2ms			21H41
+Eccl.7.14	4	בְט֔וֹב		 		b/2896 b	HR/Aamsa	בְ/ט֔וֹב		21uyq
+Eccl.7.14	5	וּבְי֥וֹם		 		c/b/3117	HC/R/Ncmsc	וּ/בְ/י֥וֹם		21i8S
+Eccl.7.14	6	רָעָ֖ה		 		7451 c	HNcfsa			216z9
+Eccl.7.14	7	רְאֵ֑ה		 		7200	HVqv2ms			215Py
+Eccl.7.14	8	גַּ֣ם		 		1571	HTa			21AHL
+Eccl.7.14	9	אֶת		־		853	HTo			21xF2
+Eccl.7.14	10	זֶ֤ה		 		2088	HPdxms			21rbR
+Eccl.7.14	11	לְעֻמַּת		־		l/5980	HR/Ncfsc	לְ/עֻמַּת		21deN
+Eccl.7.14	12	זֶה֙		 		2088	HPdxms			21m4c
+Eccl.7.14	13	עָשָׂ֣ה		 		6213 a	HVqp3ms			21Lrp
+Eccl.7.14	14	הָֽאֱלֹהִ֔ים		 		d/430	HTd/Ncmpa	הָֽ/אֱלֹהִ֔ים		21c4q
+Eccl.7.14	15	עַל		־		5921 a	HR			21xqq
+Eccl.7.14	16	דִּבְרַ֗ת		 		1700	HNcfsc			21XdH
+Eccl.7.14	17	שֶׁלֹּ֨א		 		s/3808	HTr/Tn	שֶׁ/לֹּ֨א		21NvG
+Eccl.7.14	18	יִמְצָ֧א		 		4672	HVqi3ms			21vnB
+Eccl.7.14	19	הָֽאָדָ֛ם		 		d/120	HTd/Ncmsa	הָֽ/אָדָ֛ם		21U2p
+Eccl.7.14	20	אַחֲרָ֖יו		 		310 a	HR/Sp3ms	אַחֲרָ֖י/ו		21SG8
+Eccl.7.14	21	מְאֽוּמָה		׃ 		3972	HNcfsa			21kbN
+Eccl.7.15	1	אֶת		־		853	HTo			216mC
+Eccl.7.15	2	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21jug
+Eccl.7.15	3	רָאִ֖יתִי		 		7200	HVqp1cs			21Vkq
+Eccl.7.15	4	בִּימֵ֣י		 		b/3117	HR/Ncmpc	בִּ/ימֵ֣י		21kRy
+Eccl.7.15	5	הֶבְלִ֑י		 		1892	HNcmsc/Sp1cs	הֶבְלִ֑/י		214Jr
+Eccl.7.15	6	יֵ֤שׁ		 		3426	HTm			21AJD
+Eccl.7.15	7	צַדִּיק֙		 		6662	HAamsa			21w7S
+Eccl.7.15	8	אֹבֵ֣ד		 		6	HVqrmsa			21bwc
+Eccl.7.15	9	בְּצִדְק֔וֹ		 		b/6664	HR/Ncmsc/Sp3ms	בְּ/צִדְק֔/וֹ		21tSL
+Eccl.7.15	10	וְיֵ֣שׁ		 		c/3426	HC/Tm	וְ/יֵ֣שׁ		21HZZ
+Eccl.7.15	11	רָשָׁ֔ע		 		7563	HAamsa			21Bo3
+Eccl.7.15	12	מַאֲרִ֖יךְ		 		748	HVhrmsa			21Mos
+Eccl.7.15	13	בְּרָעָתֽוֹ		׃ 		b/7451 c	HR/Ncfsc/Sp3ms	בְּ/רָעָתֽ/וֹ		21JJB
+Eccl.7.16	1	אַל		־		408	HTn			21yAj
+Eccl.7.16	2	תְּהִ֤י		 		1961	HVqj2ms			21Gon
+Eccl.7.16	3	צַדִּיק֙		 		6662	HAamsa			21Fu4
+Eccl.7.16	4	הַרְבֵּ֔ה		 		7235 a	HVha			21UxF
+Eccl.7.16	5	וְאַל		־		c/408	HC/Tn	וְ/אַל		21u5M
+Eccl.7.16	6	תִּתְחַכַּ֖ם		 		2449	HVtj2ms			21jQ2
+Eccl.7.16	7	יוֹתֵ֑ר		 		3148	HNcmsa			2126m
+Eccl.7.16	8	לָ֖מָּה		 		l/4100	HR/Ti	לָ֖/מָּה		21pu5
+Eccl.7.16	9	תִּשּׁוֹמֵֽם		׃ 		8074	HVri2ms			21eof
+Eccl.7.17	1	אַל		־		408	HTn			214Th
+Eccl.7.17	2	תִּרְשַׁ֥ע		 		7561	HVqj2ms			21x6W
+Eccl.7.17	3	הַרְבֵּ֖ה		 		7235 a	HVha			21Dux
+Eccl.7.17	4	וְאַל		־		c/408	HC/Tn	וְ/אַל		21txJ
+Eccl.7.17	5	תְּהִ֣י		 		1961	HVqj2ms			21pBm
+Eccl.7.17	6	סָכָ֑ל		 		5530	HNcmsa			21HLf
+Eccl.7.17	7	לָ֥מָּה		 		l/4100	HR/Ti	לָ֥/מָּה		21gJx
+Eccl.7.17	8	תָמ֖וּת		 		4191	HVqi2ms			21rPn
+Eccl.7.17	9	בְּלֹ֥א		 		b/3808	HR/Tn	בְּ/לֹ֥א		21BPG
+Eccl.7.17	10	עִתֶּֽךָ		׃ 		6256	HNcbsc/Sp2ms	עִתֶּֽ/ךָ		21jZJ
+Eccl.7.18	1	ט֚וֹב		 		2896 a	HAamsa			21xoW
+Eccl.7.18	2	אֲשֶׁ֣ר		 		834 a	HTr			21ZXZ
+Eccl.7.18	3	תֶּאֱחֹ֣ז		 		270	HVqi2ms			21ybM
+Eccl.7.18	4	בָּזֶ֔ה		 		b/2088	HR/Pdxms	בָּ/זֶ֔ה		21JT8
+Eccl.7.18	5	וְגַם		־		c/1571	HC/Ta	וְ/גַם		21T2X
+Eccl.7.18	6	מִזֶּ֖ה		 		m/2088	HR/Pdxms	מִ/זֶּ֖ה		212GL
+Eccl.7.18	7	אַל		־		408	HTn			21e2V
+Eccl.7.18	8	תַּנַּ֣ח		 		3240	HVhj2ms			21dGs
+Eccl.7.18	9	אֶת		־		853	HTo			212Mh
+Eccl.7.18	10	יָדֶ֑ךָ		 		3027	HNcbsc/Sp2ms	יָדֶ֑/ךָ		21J1i
+Eccl.7.18	11	כִּֽי		־		3588 a	HC			21xua
+Eccl.7.18	12	יְרֵ֥א		 		3373	HAamsc			217BX
+Eccl.7.18	13	אֱלֹהִ֖ים		 		430	HNcmpa			21mim
+Eccl.7.18	14	יֵצֵ֥א		 		3318	HVqi3ms			21Hbd
+Eccl.7.18	15	אֶת		־		853	HTo			21SSi
+Eccl.7.18	16	כֻּלָּֽם		׃ 		3605	HNcmsc/Sp3mp	כֻּלָּֽ/ם		21iS2
+Eccl.7.19	1	הַֽחָכְמָ֖ה		 		d/2451	HTd/Ncfsa	הַֽ/חָכְמָ֖ה		21Ua3
+Eccl.7.19	2	תָּעֹ֣ז		 		5810	HVqi3fs			21X8d
+Eccl.7.19	3	לֶחָכָ֑ם		 		l/2450	HRd/Aamsa	לֶ/חָכָ֑ם		21ASF
+Eccl.7.19	4	מֵֽעֲשָׂרָה֙		 		m/6235	HR/Acmsa	מֵֽ/עֲשָׂרָה֙		21qNw
+Eccl.7.19	5	שַׁלִּיטִ֔ים		 		7989	HAampa			213PW
+Eccl.7.19	6	אֲשֶׁ֥ר		 		834 a	HTr			21ZDB
+Eccl.7.19	7	הָי֖וּ		 		1961	HVqp3cp			21Fr5
+Eccl.7.19	8	בָּעִֽיר		׃ 		b/5892 b	HRd/Ncfsa	בָּ/עִֽיר		2131V
+Eccl.7.20	1	כִּ֣י		 		3588 a	HC			21iWv
+Eccl.7.20	2	אָדָ֔ם		 		120	HNcmsa			21vzh
+Eccl.7.20	3	אֵ֥ין		 		369	HTn			21G27
+Eccl.7.20	4	צַדִּ֖יק		 		6662	HAamsa			21Jbv
+Eccl.7.20	5	בָּאָ֑רֶץ		 		b/776	HRd/Ncbsa	בָּ/אָ֑רֶץ		21oWA
+Eccl.7.20	6	אֲשֶׁ֥ר		 		834 a	HTr			21ZK9
+Eccl.7.20	7	יַעֲשֶׂה		־		6213 a	HVqi3ms			21yjm
+Eccl.7.20	8	טּ֖וֹב		 		2896 b	HAamsa			21yxA
+Eccl.7.20	9	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		217ug
+Eccl.7.20	10	יֶחֱטָֽא		׃ 		2398	HVqi3ms			21PGz
+Eccl.7.21	1	גַּ֤ם		 		1571	HTa			21wpp
+Eccl.7.21	2	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		21PeV
+Eccl.7.21	3	הַדְּבָרִים֙		 		d/1697	HTd/Ncmpa	הַ/דְּבָרִים֙		21zGh
+Eccl.7.21	4	אֲשֶׁ֣ר		 		834 a	HTr			218sY
+Eccl.7.21	5	יְדַבֵּ֔רוּ		 		1696	HVpi3mp			21Jdo
+Eccl.7.21	6	אַל		־		408	HTn			216E3
+Eccl.7.21	7	תִּתֵּ֖ן		 		5414	HVqj2ms			216P5
+Eccl.7.21	8	לִבֶּ֑ךָ		 		3820 a	HNcmsc/Sp2ms	לִבֶּ֑/ךָ		21apQ
+Eccl.7.21	9	אֲשֶׁ֥ר		 		834 a	HTr			21BqY
+Eccl.7.21	10	לֹֽא		־		3808	HTn			2149o
+Eccl.7.21	11	תִשְׁמַ֥ע		 		8085	HVqi2ms			21fF6
+Eccl.7.21	12	אֶֽת		־		853	HTo			2192K
+Eccl.7.21	13	עַבְדְּךָ֖		 		5650	HNcmsc/Sp2ms	עַבְדְּ/ךָ֖		21tGz
+Eccl.7.21	14	מְקַלְלֶֽךָ		׃ 		7043	HVprmsc/Sp2ms	מְקַלְלֶֽ/ךָ		21YrC
+Eccl.7.22	1	כִּ֛י		 		3588 a	HC			21VrZ
+Eccl.7.22	2	גַּם		־		1571	HTa			21C6S
+Eccl.7.22	3	פְּעָמִ֥ים		 		6471	HNcfpa			21vxb
+Eccl.7.22	4	רַבּ֖וֹת		 		7227 a	HAafpa			21kjb
+Eccl.7.22	5	יָדַ֣ע		 		3045	HVqp3ms			212Vu
+Eccl.7.22	6	לִבֶּ֑ךָ		 		3820 a	HNcmsc/Sp2ms	לִבֶּ֑/ךָ		21L3Q
+Eccl.7.22	7	אֲשֶׁ֥ר		 		834 a	HTr			21HGZ
+Eccl.7.22	8	גַּם		־		1571	HTa			2164C
+Eccl.7.22	9	את		 		859 c	HPp2ms		אַתָּ֖ה	216RY
+Eccl.7.22	10	קִלַּ֥לְתָּ		 		7043	HVpp2ms			21pXr
+Eccl.7.22	11	אֲחֵרִֽים		׃ 		312	HAampa			21WEX
+Eccl.7.23	1	כָּל		־		3605	HNcmsc			21e9D
+Eccl.7.23	2	זֹ֖ה		 		2090	HPdxms			21peZ
+Eccl.7.23	3	נִסִּ֣יתִי		 		5254	HVpp1cs			21CNe
+Eccl.7.23	4	בַֽחָכְמָ֑ה		 		b/2451	HRd/Ncfsa	בַֽ/חָכְמָ֑ה		21nm5
+Eccl.7.23	5	אָמַ֣רְתִּי		 		559	HVqp1cs			21orh
+Eccl.7.23	6	אֶחְכָּ֔מָה		 		2449	HVqh1cs			21Acg
+Eccl.7.23	7	וְהִ֖יא		 		c/1931	HC/Pp3fs	וְ/הִ֖יא		21D85
+Eccl.7.23	8	רְחוֹקָ֥ה		 		7350	HAafsa			21BUn
+Eccl.7.23	9	מִמֶּֽנִּי		׃ 		4480 a	HR/Sp1cs	מִמֶּֽ/נִּי		21UF1
+Eccl.7.24	1	רָח֖וֹק		 		7350	HAamsa			21zco
+Eccl.7.24	2	מַה		־		4100	HTi			21GBT
+Eccl.7.24	3	שֶּׁהָיָ֑ה		 		s/1961	HTr/Vqp3ms	שֶּׁ/הָיָ֑ה		21h66
+Eccl.7.24	4	וְעָמֹ֥ק		 ׀ 		c/6013	HC/Aamsa	וְ/עָמֹ֥ק		216Dk
+Eccl.7.24	5	עָמֹ֖ק		 		6013	HAamsa			21r7r
+Eccl.7.24	6	מִ֥י		 		4310	HTi			21oJg
+Eccl.7.24	7	יִמְצָאֶֽנּוּ		׃ 		4672	HVqi3ms/Sp3ms	יִמְצָאֶֽ/נּוּ		21me1
+Eccl.7.25	1	סַבּ֨וֹתִֽי		 		5437	HVqp1cs			21oxa
+Eccl.7.25	2	אֲנִ֤י		 		589	HPp1cs			21YiJ
+Eccl.7.25	3	וְלִבִּי֙		 		c/3820 a	HC/Ncmsc/Sp1cs	וְ/לִבִּ/י֙		21Ypk
+Eccl.7.25	4	לָדַ֣עַת		 		l/3045	HR/Vqc	לָ/דַ֣עַת		21C33
+Eccl.7.25	5	וְלָת֔וּר		 		c/l/8446	HC/R/Vqc	וְ/לָ/ת֔וּר		21W8V
+Eccl.7.25	6	וּבַקֵּ֥שׁ		 		c/1245	HC/Vpc	וּ/בַקֵּ֥שׁ		212Z4
+Eccl.7.25	7	חָכְמָ֖ה		 		2451	HNcfsa			21uX2
+Eccl.7.25	8	וְחֶשְׁבּ֑וֹן		 		c/2808	HC/Ncmsa	וְ/חֶשְׁבּ֑וֹן		21TPk
+Eccl.7.25	9	וְלָדַ֨עַת֙		 		c/l/3045	HC/R/Vqc	וְ/לָ/דַ֨עַת֙		21hdw
+Eccl.7.25	10	רֶ֣שַׁע		 		7562	HNcmsa			21LaJ
+Eccl.7.25	11	כֶּ֔סֶל		 		3689	HNcmsa			21ZkJ
+Eccl.7.25	12	וְהַסִּכְל֖וּת		 		c/d/5531 b	HC/Td/Ncfsa	וְ/הַ/סִּכְל֖וּת		21rrP
+Eccl.7.25	13	הוֹלֵלֽוֹת		׃ 		1947	HNcfpa			21fqW
+Eccl.7.26	1	וּמוֹצֶ֨א		 		c/4672	HC/Vqrmsa	וּ/מוֹצֶ֨א		21sNS
+Eccl.7.26	2	אֲנִ֜י		 		589	HPp1cs			21Rij
+Eccl.7.26	3	מַ֣ר		 		4751	HAamsa			21rq9
+Eccl.7.26	4	מִמָּ֗וֶת		 		m/4194	HR/Ncmsa	מִ/מָּ֗וֶת		212pQ
+Eccl.7.26	5	אֶת		־		853	HTo			21hDH
+Eccl.7.26	6	הָֽאִשָּׁה֙		 		d/802	HTd/Ncfsa	הָֽ/אִשָּׁה֙		21zCX
+Eccl.7.26	7	אֲשֶׁר		־		834 a	HTr			21BTq
+Eccl.7.26	8	הִ֨יא		 		1931	HPp3fs			21qmD
+Eccl.7.26	9	מְצוֹדִ֧ים		 		4685 b	HNcbpa			21T54
+Eccl.7.26	10	וַחֲרָמִ֛ים		 		c/2764 b	HC/Ncmpa	וַ/חֲרָמִ֛ים		21KK7
+Eccl.7.26	11	לִבָּ֖הּ		 		3820 a	HNcmsc/Sp3fs	לִבָּ֖/הּ		21xrB
+Eccl.7.26	12	אֲסוּרִ֣ים		 		612	HNcmpa			212tb
+Eccl.7.26	13	יָדֶ֑יהָ		 		3027	HNcbdc/Sp3fs	יָדֶ֑י/הָ		21AAU
+Eccl.7.26	14	ט֞וֹב		 		2896 a	HAamsa			21fKo
+Eccl.7.26	15	לִפְנֵ֤י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֤י		21hrP
+Eccl.7.26	16	הָאֱלֹהִים֙		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִים֙		21NXB
+Eccl.7.26	17	יִמָּלֵ֣ט		 		4422	HVNi3ms			21cv9
+Eccl.7.26	18	מִמֶּ֔נָּה		 		4480 a	HR/Sp3fs	מִמֶּ֔/נָּה		218HL
+Eccl.7.26	19	וְחוֹטֵ֖א		 		c/2398	HC/Vqrmsa	וְ/חוֹטֵ֖א		21sDr
+Eccl.7.26	20	יִלָּ֥כֶד		 		3920	HVNi3ms			21Xyc
+Eccl.7.26	21	בָּֽהּ		׃ 		b	HR/Sp3fs	בָּֽ/הּ		21nYo
+Eccl.7.27	1	רְאֵה֙		 		7200	HVqv2ms			21pow
+Eccl.7.27	2	זֶ֣ה		 		2088	HPdxms			21j9W
+Eccl.7.27	3	מָצָ֔אתִי		 		4672	HVqp1cs			21c3J
+Eccl.7.27	4	אָמְרָ֖ה		 		559	HVqp3fs			21a5b
+Eccl.7.27	5	קֹהֶ֑לֶת		 		6953	HNcmsa			21wEY
+Eccl.7.27	6	אַחַ֥ת		 		259	HAcfsa			21EQ4
+Eccl.7.27	7	לְאַחַ֖ת		 		l/259	HR/Acfsa	לְ/אַחַ֖ת		21avL
+Eccl.7.27	8	לִמְצֹ֥א		 		l/4672	HR/Vqc	לִ/מְצֹ֥א		217ej
+Eccl.7.27	9	חֶשְׁבּֽוֹן		׃ 		2808	HNcmsa			21amD
+Eccl.7.28	1	אֲשֶׁ֛ר		 		834 a	HTr			21VUr
+Eccl.7.28	2	עוֹד		־		5750	HD			21yB6
+Eccl.7.28	3	בִּקְשָׁ֥ה		 		1245	HVpp3fs			21c5N
+Eccl.7.28	4	נַפְשִׁ֖י		 		5315	HNcbsc/Sp1cs	נַפְשִׁ֖/י		21T55
+Eccl.7.28	5	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		21peT
+Eccl.7.28	6	מָצָ֑אתִי		 		4672	HVqp1cs			21Ksj
+Eccl.7.28	7	אָדָ֞ם		 		120	HNcmsa			21Z3e
+Eccl.7.28	8	אֶחָ֤ד		 		259	HAcmsa			21Kzf
+Eccl.7.28	9	מֵאֶ֨לֶף֙		 		m/505	HR/Acbsa	מֵ/אֶ֨לֶף֙		21orc
+Eccl.7.28	10	מָצָ֔אתִי		 		4672	HVqp1cs			2162Y
+Eccl.7.28	11	וְאִשָּׁ֥ה		 		c/802	HC/Ncfsa	וְ/אִשָּׁ֥ה		21k5t
+Eccl.7.28	12	בְכָל		־		b/3605	HR/Ncmsc	בְ/כָל		21KZM
+Eccl.7.28	13	אֵ֖לֶּה		 		428	HPdxcp			21rez
+Eccl.7.28	14	לֹ֥א		 		3808	HTn			21HUJ
+Eccl.7.28	15	מָצָֽאתִי		׃ 		4672	HVqp1cs			21psq
+Eccl.7.29	1	לְבַד֙		 		l/905	HR/Ncmsa	לְ/בַד֙		21WRG
+Eccl.7.29	2	רְאֵה		־		7200	HVqv2ms			21wbu
+Eccl.7.29	3	זֶ֣ה		 		2088	HPdxms			21Bav
+Eccl.7.29	4	מָצָ֔אתִי		 		4672	HVqp1cs			21GVi
+Eccl.7.29	5	אֲשֶׁ֨ר		 		834 a	HTr			21Csn
+Eccl.7.29	6	עָשָׂ֧ה		 		6213 a	HVqp3ms			21R9z
+Eccl.7.29	7	הָאֱלֹהִ֛ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֛ים		21tn3
+Eccl.7.29	8	אֶת		־		853	HTo			21uiF
+Eccl.7.29	9	הָאָדָ֖ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֖ם		21hmQ
+Eccl.7.29	10	יָשָׁ֑ר		 		3477	HAamsa			21pj9
+Eccl.7.29	11	וְהֵ֥מָּה		 		c/1992	HC/Pp3mp	וְ/הֵ֥מָּה		21gza
+Eccl.7.29	12	בִקְשׁ֖וּ		 		1245	HVpp3cp			21nh4
+Eccl.7.29	13	חִשְּׁבֹנ֥וֹת		 		2810	HNcmpa			21yip
+Eccl.7.29	14	רַבִּֽים		׃ 		7227 a	HAampa			21yhX
+Eccl.8.1	1	מִ֚י		 		4310	HTi			21Rr8
+Eccl.8.1	2	כְּהֶ֣חָכָ֔ם		 		k/d/2450	HR/Td/Aamsa	כְּ/הֶ֣/חָכָ֔ם		21q3q
+Eccl.8.1	3	וּמִ֥י		 		c/4310	HC/Ti	וּ/מִ֥י		21zBj
+Eccl.8.1	4	יוֹדֵ֖עַ		 		3045	HVqrmsa			21mM8
+Eccl.8.1	5	פֵּ֣שֶׁר		 		6592	HNcmsc			21Boi
+Eccl.8.1	6	דָּבָ֑ר		 		1697	HNcmsa			219tu
+Eccl.8.1	7	חָכְמַ֤ת		 		2451	HNcfsc			21cJ2
+Eccl.8.1	8	אָדָם֙		 		120	HNcmsa			21qwa
+Eccl.8.1	9	תָּאִ֣יר		 		215	HVhi3fs			21U6p
+Eccl.8.1	10	פָּנָ֔יו		 		6440	HNcbpc/Sp3ms	פָּנָ֔י/ו		21gi1
+Eccl.8.1	11	וְעֹ֥ז		 		c/5797	HC/Ncmsc	וְ/עֹ֥ז		21zuP
+Eccl.8.1	12	פָּנָ֖יו		 		6440	HNcbpc/Sp3ms	פָּנָ֖י/ו		21RH3
+Eccl.8.1	13	יְשֻׁנֶּֽא		׃ 		8132	HVPi3ms			21tap
+Eccl.8.2	1	אֲנִי֙		 		589	HPp1cs			21dpu
+Eccl.8.2	2	פִּי		־		6310	HNcmsc			21bEm
+Eccl.8.2	3	מֶ֣לֶךְ		 		4428	HNcmsa			21jsC
+Eccl.8.2	4	שְׁמ֔וֹר		 		8104	HVqv2ms			21VLV
+Eccl.8.2	5	וְעַ֕ל		 		c/5921 a	HC/R	וְ/עַ֕ל		21RYi
+Eccl.8.2	6	דִּבְרַ֖ת		 		1700	HNcfsc			21VMS
+Eccl.8.2	7	שְׁבוּעַ֥ת		 		7621	HNcfsc			21WwP
+Eccl.8.2	8	אֱלֹהִֽים		׃ 		430	HNcmpa			219hJ
+Eccl.8.3	1	אַל		־		408	HTn			21wDc
+Eccl.8.3	2	תִּבָּהֵ֤ל		 		926	HVNj2ms			211ME
+Eccl.8.3	3	מִפָּנָיו֙		 		m/6440	HR/Ncbpc/Sp3ms	מִ/פָּנָי/ו֙		21bxs
+Eccl.8.3	4	תֵּלֵ֔ךְ		 		3212	HVqi2ms			21Eya
+Eccl.8.3	5	אַֽל		־		408	HTn			21bTU
+Eccl.8.3	6	תַּעֲמֹ֖ד		 		5975	HVqj2ms			21Wzj
+Eccl.8.3	7	בְּדָבָ֣ר		 		b/1697	HR/Ncmsa	בְּ/דָבָ֣ר		21xVG
+Eccl.8.3	8	רָ֑ע		 		7451 a	HAamsa			21Ehm
+Eccl.8.3	9	כִּ֛י		 		3588 a	HC			21CAK
+Eccl.8.3	10	כָּל		־		3605	HNcmsa			21o3f
+Eccl.8.3	11	אֲשֶׁ֥ר		 		834 a	HTr			21e88
+Eccl.8.3	12	יַחְפֹּ֖ץ		 		2654 a	HVqi3ms			21f25
+Eccl.8.3	13	יַעֲשֶֽׂה		׃ 		6213 a	HVqi3ms			21Hww
+Eccl.8.4	1	בַּאֲשֶׁ֥ר		 		b/834 b	HR/Tr	בַּ/אֲשֶׁ֥ר		21TVz
+Eccl.8.4	2	דְּבַר		־		1697	HNcmsc			21LRb
+Eccl.8.4	3	מֶ֖לֶךְ		 		4428	HNcmsa			21HAt
+Eccl.8.4	4	שִׁלְט֑וֹן		 		7983	HNcmsa			21nGv
+Eccl.8.4	5	וּמִ֥י		 		c/4310	HC/Ti	וּ/מִ֥י		21iiv
+Eccl.8.4	6	יֹֽאמַר		־		559	HVqi3ms			21CVL
+Eccl.8.4	7	ל֖וֹ		 		l	HR/Sp3ms	ל֖/וֹ		219vz
+Eccl.8.4	8	מַֽה		־		4100	HTi			21NTb
+Eccl.8.4	9	תַּעֲשֶֽׂה		׃ 		6213 a	HVqi2ms			21cvb
+Eccl.8.5	1	שׁוֹמֵ֣ר		 		8104	HVqrmsc			21B7J
+Eccl.8.5	2	מִצְוָ֔ה		 		4687	HNcfsa			21XBu
+Eccl.8.5	3	לֹ֥א		 		3808	HTn			21uMM
+Eccl.8.5	4	יֵדַ֖ע		 		3045	HVqi3ms			21XBy
+Eccl.8.5	5	דָּבָ֣ר		 		1697	HNcmsa			21Gch
+Eccl.8.5	6	רָ֑ע		 		7451 a	HAamsa			21tZs
+Eccl.8.5	7	וְעֵ֣ת		 		c/6256	HC/Ncbsa	וְ/עֵ֣ת		21Sx5
+Eccl.8.5	8	וּמִשְׁפָּ֔ט		 		c/4941	HC/Ncmsa	וּ/מִשְׁפָּ֔ט		21mYa
+Eccl.8.5	9	יֵדַ֖ע		 		3045	HVqi3ms			21Fc9
+Eccl.8.5	10	לֵ֥ב		 		3820 a	HNcmsa			2163V
+Eccl.8.5	11	חָכָֽם		׃ 		2450	HAamsa			21xVx
+Eccl.8.6	1	כִּ֣י		 		3588 a	HC			21ZMa
+Eccl.8.6	2	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		21K9n
+Eccl.8.6	3	חֵ֔פֶץ		 		2656	HNcmsa			21rsj
+Eccl.8.6	4	יֵ֖שׁ		 		3426	HTm			21QzN
+Eccl.8.6	5	עֵ֣ת		 		6256	HNcbsa			21zQg
+Eccl.8.6	6	וּמִשְׁפָּ֑ט		 		c/4941	HC/Ncmsa	וּ/מִשְׁפָּ֑ט		21s54
+Eccl.8.6	7	כִּֽי		־		3588 a	HC			21ZxQ
+Eccl.8.6	8	רָעַ֥ת		 		7451 c	HNcfsc			21mBQ
+Eccl.8.6	9	הָאָדָ֖ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֖ם		21kmu
+Eccl.8.6	10	רַבָּ֥ה		 		7227 a	HAafsa			21Rpd
+Eccl.8.6	11	עָלָֽיו		׃ 		5921 a	HR/Sp3ms	עָלָֽי/ו		212xG
+Eccl.8.7	1	כִּֽי		־		3588 a	HC			21ex2
+Eccl.8.7	2	אֵינֶ֥נּוּ		 		369	HTn/Sp3ms	אֵינֶ֥/נּוּ		213VA
+Eccl.8.7	3	יֹדֵ֖עַ		 		3045	HVqrmsa			21XVR
+Eccl.8.7	4	מַה		־		4100	HTi			21Lx1
+Eccl.8.7	5	שֶּׁיִּֽהְיֶ֑ה		 		s/1961	HTr/Vqi3ms	שֶּׁ/יִּֽהְיֶ֑ה		217zA
+Eccl.8.7	6	כִּ֚י		 		3588 a	HC			21bE4
+Eccl.8.7	7	כַּאֲשֶׁ֣ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֣ר		21qcU
+Eccl.8.7	8	יִֽהְיֶ֔ה		 		1961	HVqi3ms			218e9
+Eccl.8.7	9	מִ֖י		 		4310	HTi			21iuc
+Eccl.8.7	10	יַגִּ֥יד		 		5046	HVhi3ms			214pW
+Eccl.8.7	11	לֽוֹ		׃ 		l	HR/Sp3ms	לֽ/וֹ		21tDy
+Eccl.8.8	1	אֵ֣ין		 		369	HTn			21NLe
+Eccl.8.8	2	אָדָ֞ם		 		120	HNcmsa			21GtD
+Eccl.8.8	3	שַׁלִּ֤יט		 		7989	HAamsa			21mwz
+Eccl.8.8	4	בָּר֨וּחַ֙		 		b/7307	HRd/Ncbsa	בָּ/ר֨וּחַ֙		21v4c
+Eccl.8.8	5	לִכְל֣וֹא		 		l/3607	HR/Vqc	לִ/כְל֣וֹא		21SkK
+Eccl.8.8	6	אֶת		־		853	HTo			215xn
+Eccl.8.8	7	הָר֔וּחַ		 		d/7307	HTd/Ncbsa	הָ/ר֔וּחַ		21U8y
+Eccl.8.8	8	וְאֵ֤ין		 		c/369	HC/Tn	וְ/אֵ֤ין		21G3b
+Eccl.8.8	9	שִׁלְטוֹן֙		 		7983	HNcmsa			21i4K
+Eccl.8.8	10	בְּי֣וֹם		 		b/3117	HR/Ncmsc	בְּ/י֣וֹם		21Vhq
+Eccl.8.8	11	הַמָּ֔וֶת		 		d/4194	HTd/Ncmsa	הַ/מָּ֔וֶת		218w5
+Eccl.8.8	12	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		21XKu
+Eccl.8.8	13	מִשְׁלַ֖חַת		 		4917	HNcfsa			21N3Z
+Eccl.8.8	14	בַּמִּלְחָמָ֑ה		 		b/4421	HRd/Ncfsa	בַּ/מִּלְחָמָ֑ה		2172P
+Eccl.8.8	15	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		21u1j
+Eccl.8.8	16	יְמַלֵּ֥ט		 		4422	HVpi3ms			21DBw
+Eccl.8.8	17	רֶ֖שַׁע		 		7562	HNcmsa			21KyH
+Eccl.8.8	18	אֶת		־		853	HTo			21sK9
+Eccl.8.8	19	בְּעָלָֽיו		׃ 		1167	HNcmpc/Sp3ms	בְּעָלָֽי/ו		21soG
+Eccl.8.9	1	אֶת		־		853	HTo			21Ggv
+Eccl.8.9	2	כָּל		־		3605	HNcmsc			21NRv
+Eccl.8.9	3	זֶ֤ה		 		2088	HPdxms			21fdT
+Eccl.8.9	4	רָאִ֨יתִי֙		 		7200	HVqp1cs			21qex
+Eccl.8.9	5	וְנָת֣וֹן		 		c/5414	HC/Vqa	וְ/נָת֣וֹן		21GE5
+Eccl.8.9	6	אֶת		־		853	HTo			214oz
+Eccl.8.9	7	לִבִּ֔י		 		3820 a	HNcmsc/Sp1cs	לִבִּ֔/י		216kG
+Eccl.8.9	8	לְכָֽל		־		l/3605	HR/Ncmsc	לְ/כָֽל		21Wuj
+Eccl.8.9	9	מַעֲשֶׂ֔ה		 		4639	HNcmsa			216jv
+Eccl.8.9	10	אֲשֶׁ֥ר		 		834 a	HTr			21WSR
+Eccl.8.9	11	נַעֲשָׂ֖ה		 		6213 a	HVNp3ms			21xRq
+Eccl.8.9	12	תַּ֣חַת		 		8478	HR			21xiv
+Eccl.8.9	13	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21Vhb
+Eccl.8.9	14	עֵ֗ת		 		6256	HNcbsa			21Kra
+Eccl.8.9	15	אֲשֶׁ֨ר		 		834 a	HTr			21FB9
+Eccl.8.9	16	שָׁלַ֧ט		 		7980	HVqp3ms			21WPN
+Eccl.8.9	17	הָאָדָ֛ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֛ם		21zbb
+Eccl.8.9	18	בְּאָדָ֖ם		 		b/120	HR/Ncmsa	בְּ/אָדָ֖ם		21W6k
+Eccl.8.9	19	לְרַ֥ע		 		l/7451 b	HR/Aamsa	לְ/רַ֥ע		21dcc
+Eccl.8.9	20	לֽוֹ		׃ 		l	HR/Sp3ms	לֽ/וֹ		213fz
+Eccl.8.10	1	וּבְכֵ֡ן		 		c/b/3651 c	HC/R/D	וּ/בְ/כֵ֡ן		21pV4
+Eccl.8.10	2	רָאִיתִי֩		 		7200	HVqp1cs			21K76
+Eccl.8.10	3	רְשָׁעִ֨ים		 		7563	HAampa			21Xvh
+Eccl.8.10	4	קְבֻרִ֜ים		 		6912	HVqsmpa			21F23
+Eccl.8.10	5	וָבָ֗אוּ		 		c/935	HC/Vqp3cp	וָ/בָ֗אוּ		21t9z
+Eccl.8.10	6	וּמִמְּק֤וֹם		 		c/m/4725	HC/R/Ncmsc	וּ/מִ/מְּק֤וֹם		21whu
+Eccl.8.10	7	קָדוֹשׁ֙		 		6918	HAamsa			21ose
+Eccl.8.10	8	יְהַלֵּ֔כוּ		 		1980	HVpi3mp			21min
+Eccl.8.10	9	וְיִֽשְׁתַּכְּח֥וּ		 		c/7911	HC/Vti3mp	וְ/יִֽשְׁתַּכְּח֥וּ		21iic
+Eccl.8.10	10	בָעִ֖יר		 		b/5892 b	HRd/Ncfsa	בָ/עִ֖יר		21uQX
+Eccl.8.10	11	אֲשֶׁ֣ר		 		834 a	HTr			21fqr
+Eccl.8.10	12	כֵּן		־		3651 a	HTm			21gRQ
+Eccl.8.10	13	עָשׂ֑וּ		 		6213 a	HVqp3cp			21oC6
+Eccl.8.10	14	גַּם		־		1571	HTa			21AB9
+Eccl.8.10	15	זֶ֖ה		 		2088	HPdxms			216Bi
+Eccl.8.10	16	הָֽבֶל		׃ 		1892	HNcmsa			21TKQ
+Eccl.8.11	1	אֲשֶׁר֙		 		834 a	HTr			21sX9
+Eccl.8.11	2	אֵין		־		369	HTn			21CNX
+Eccl.8.11	3	נַעֲשָׂ֣ה		 		6213 a	HVNp3ms			215Jx
+Eccl.8.11	4	פִתְגָ֔ם		 		6599	HNcmsc			21K8B
+Eccl.8.11	5	מַעֲשֵׂ֥ה		 		4639	HNcmsc			21qTM
+Eccl.8.11	6	הָרָעָ֖ה		 		d/7451 c	HTd/Ncfsa	הָ/רָעָ֖ה		21kST
+Eccl.8.11	7	מְהֵרָ֑ה		 		4120	HNcfsa			219ok
+Eccl.8.11	8	עַל		־		5921 a	HR			21G8f
+Eccl.8.11	9	כֵּ֡ן		 		3651 c	HTm			21bjL
+Eccl.8.11	10	מָלֵ֞א		 		4390	HVqp3ms			21ant
+Eccl.8.11	11	לֵ֧ב		 		3820 a	HNcmsc			214aq
+Eccl.8.11	12	בְּֽנֵי		־		1121 a	HNcmpc			21xLT
+Eccl.8.11	13	הָאָדָ֛ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֛ם		21fns
+Eccl.8.11	14	בָּהֶ֖ם		 		b	HR/Sp3mp	בָּ/הֶ֖ם		21p9L
+Eccl.8.11	15	לַעֲשׂ֥וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֥וֹת		21ZUC
+Eccl.8.11	16	רָֽע		׃ 		7451 a	HAamsa			21JCj
+Eccl.8.12	1	אֲשֶׁ֣ר		 		834 a	HTr			21cTb
+Eccl.8.12	2	חֹטֶ֗א		 		2398	HVqrmsa			21EZX
+Eccl.8.12	3	עֹשֶׂ֥ה		 		6213 a	HVqrmsa			21Y8E
+Eccl.8.12	4	רָ֛ע		 		7451 a	HAamsa			21WfP
+Eccl.8.12	5	מְאַ֖ת		 		3967	HAcbsc			21EHX
+Eccl.8.12	6	וּמַאֲרִ֣יךְ		 		c/748	HC/Vhrmsa	וּ/מַאֲרִ֣יךְ		21htV
+Eccl.8.12	7	ל֑וֹ		 		l	HR/Sp3ms	ל֑/וֹ		21dnq
+Eccl.8.12	8	כִּ֚י		 		3588 a	HC			21Bfr
+Eccl.8.12	9	גַּם		־		1571	HTa			21n3U
+Eccl.8.12	10	יוֹדֵ֣עַ		 		3045	HVqrmsa			21UYs
+Eccl.8.12	11	אָ֔נִי		 		589	HPp1cs			21T4t
+Eccl.8.12	12	אֲשֶׁ֤ר		 		834 a	HTr			21CXn
+Eccl.8.12	13	יִהְיֶה		־		1961	HVqi3ms			21eoV
+Eccl.8.12	14	טּוֹב֙		 		2896 a	HAamsa			21z2s
+Eccl.8.12	15	לְיִרְאֵ֣י		 		l/3372	HR/Aampc	לְ/יִרְאֵ֣י		21eW4
+Eccl.8.12	16	הָאֱלֹהִ֔ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֔ים		21Kox
+Eccl.8.12	17	אֲשֶׁ֥ר		 		834 a	HTr			21RGB
+Eccl.8.12	18	יִֽירְא֖וּ		 		3372	HVqi3mp			21Upn
+Eccl.8.12	19	מִלְּפָנָֽיו		׃ 		m/l/6440	HR/R/Ncbpc/Sp3ms	מִ/לְּ/פָנָֽי/ו		21dXz
+Eccl.8.13	1	וְטוֹב֙		 		c/2896 a	HC/Aamsa	וְ/טוֹב֙		21Bbn
+Eccl.8.13	2	לֹֽא		־		3808	HTn			211Zv
+Eccl.8.13	3	יִהְיֶ֣ה		 		1961	HVqi3ms			21TB4
+Eccl.8.13	4	לָֽרָשָׁ֔ע		 		l/7563	HRd/Aamsa	לָֽ/רָשָׁ֔ע		21oG9
+Eccl.8.13	5	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		21prm
+Eccl.8.13	6	יַאֲרִ֥יךְ		 		748	HVhi3ms			21rwi
+Eccl.8.13	7	יָמִ֖ים		 		3117	HNcmpa			21EAA
+Eccl.8.13	8	כַּצֵּ֑ל		 		k/6738	HRd/Ncmsa	כַּ/צֵּ֑ל		21LxY
+Eccl.8.13	9	אֲשֶׁ֛ר		 		834 a	HTr			21Frb
+Eccl.8.13	10	אֵינֶ֥נּוּ		 		369	HTn/Sp3ms	אֵינֶ֥/נּוּ		21HJn
+Eccl.8.13	11	יָרֵ֖א		 		3373	HVqrmsa			21LuD
+Eccl.8.13	12	מִלִּפְנֵ֥י		 		m/l/6440	HR/R/Ncbpc	מִ/לִּ/פְנֵ֥י		21XnL
+Eccl.8.13	13	אֱלֹהִֽים		׃ 		430	HNcmpa			21sUy
+Eccl.8.14	1	יֶשׁ		־		3426	HTm			217nT
+Eccl.8.14	2	הֶבֶל֮		 		1892	HNcmsa			21yyf
+Eccl.8.14	3	אֲשֶׁ֣ר		 		834 a	HTr			214Zw
+Eccl.8.14	4	נַעֲשָׂ֣ה		 		6213 a	HVNp3ms			21JqE
+Eccl.8.14	5	עַל		־		5921 a	HR			21rnt
+Eccl.8.14	6	הָאָרֶץ֒		 		d/776	HTd/Ncbsa	הָ/אָרֶץ֒		21DiF
+Eccl.8.14	7	אֲשֶׁ֣ר		 ׀ 		834 a	HTr			21eUy
+Eccl.8.14	8	יֵ֣שׁ		 		3426	HTm			21Vak
+Eccl.8.14	9	צַדִּיקִ֗ים		 		6662	HAampa			21oiN
+Eccl.8.14	10	אֲשֶׁ֨ר		 		834 a	HTr			21vnQ
+Eccl.8.14	11	מַגִּ֤יעַ		 		5060	HVhrmsa			21gEr
+Eccl.8.14	12	אֲלֵהֶם֙		 		413	HR/Sp3mp	אֲלֵ/הֶם֙		21WLF
+Eccl.8.14	13	כְּמַעֲשֵׂ֣ה		 		k/4639	HR/Ncmsc	כְּ/מַעֲשֵׂ֣ה		21wGZ
+Eccl.8.14	14	הָרְשָׁעִ֔ים		 		d/7563	HTd/Aampa	הָ/רְשָׁעִ֔ים		21HVd
+Eccl.8.14	15	וְיֵ֣שׁ		 		c/3426	HC/Tm	וְ/יֵ֣שׁ		21Fze
+Eccl.8.14	16	רְשָׁעִ֔ים		 		7563	HAampa			21ZHY
+Eccl.8.14	17	שֶׁמַּגִּ֥יעַ		 		s/5060	HTr/Vhrmsa	שֶׁ/מַּגִּ֥יעַ		211sU
+Eccl.8.14	18	אֲלֵהֶ֖ם		 		413	HR/Sp3mp	אֲלֵ/הֶ֖ם		21CGv
+Eccl.8.14	19	כְּמַעֲשֵׂ֣ה		 		k/4639	HR/Ncmsc	כְּ/מַעֲשֵׂ֣ה		21xTA
+Eccl.8.14	20	הַצַּדִּיקִ֑ים		 		d/6662	HTd/Aampa	הַ/צַּדִּיקִ֑ים		21isH
+Eccl.8.14	21	אָמַ֕רְתִּי		 		559	HVqp1cs			21nJS
+Eccl.8.14	22	שֶׁגַּם		־		s/1571	HTr/D	שֶׁ/גַּם		21cUx
+Eccl.8.14	23	זֶ֖ה		 		2088	HPdxms			21a6i
+Eccl.8.14	24	הָֽבֶל		׃ 		1892	HNcmsa			21Jfc
+Eccl.8.15	1	וְשִׁבַּ֤חְתִּֽי		 		c/7623 b	HC/Vpp1cs	וְ/שִׁבַּ֤חְתִּֽי		21hEY
+Eccl.8.15	2	אֲנִי֙		 		589	HPp1cs			21ijZ
+Eccl.8.15	3	אֶת		־		853	HTo			21u83
+Eccl.8.15	4	הַשִּׂמְחָ֔ה		 		d/8057	HTd/Ncfsa	הַ/שִּׂמְחָ֔ה		21NzX
+Eccl.8.15	5	אֲשֶׁ֨ר		 		834 a	HTr			2117r
+Eccl.8.15	6	אֵֽין		־		369	HTn			21ZU1
+Eccl.8.15	7	ט֤וֹב		 		2896 a	HAamsa			21otL
+Eccl.8.15	8	לָֽאָדָם֙		 		l/120	HRd/Ncmsa	לָֽ/אָדָם֙		21um7
+Eccl.8.15	9	תַּ֣חַת		 		8478	HR			21KjJ
+Eccl.8.15	10	הַשֶּׁ֔מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֔מֶשׁ		21fiM
+Eccl.8.15	11	כִּ֛י		 		3588 b	HC			21dcf
+Eccl.8.15	12	אִם		־		518 b	HC			21KEb
+Eccl.8.15	13	לֶאֱכ֥וֹל		 		l/398	HR/Vqc	לֶ/אֱכ֥וֹל		21hC2
+Eccl.8.15	14	וְלִשְׁתּ֖וֹת		 		c/l/8354	HC/R/Vqc	וְ/לִ/שְׁתּ֖וֹת		214fq
+Eccl.8.15	15	וְלִשְׂמ֑וֹחַ		 		c/l/8055	HC/R/Vqc	וְ/לִ/שְׂמ֑וֹחַ		21sEG
+Eccl.8.15	16	וְה֞וּא		 		c/1931	HC/Pp3ms	וְ/ה֞וּא		21HuD
+Eccl.8.15	17	יִלְוֶ֣נּוּ		 		3867 a	HVqi3ms/Sp3ms	יִלְוֶ֣/נּוּ		213KB
+Eccl.8.15	18	בַעֲמָל֗וֹ		 		b/5999	HR/Ncbsc/Sp3ms	בַ/עֲמָל֗/וֹ		21q7m
+Eccl.8.15	19	יְמֵ֥י		 		3117	HNcmpc			21bTg
+Eccl.8.15	20	חַיָּ֛יו		 		2416 e	HNcmpc/Sp3ms	חַיָּ֛י/ו		21Aw1
+Eccl.8.15	21	אֲשֶׁר		־		834 a	HTr			21AqN
+Eccl.8.15	22	נָֽתַן		־		5414	HVqp3ms			2176m
+Eccl.8.15	23	ל֥וֹ		 		l	HR/Sp3ms	ל֥/וֹ		216a2
+Eccl.8.15	24	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21g5k
+Eccl.8.15	25	תַּ֥חַת		 		8478	HR			21wJN
+Eccl.8.15	26	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21bGZ
+Eccl.8.16	1	כַּאֲשֶׁ֨ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֨ר		21pX4
+Eccl.8.16	2	נָתַ֤תִּי		 		5414	HVqp1cs			21J7k
+Eccl.8.16	3	אֶת		־		853	HTo			21AuP
+Eccl.8.16	4	לִבִּי֙		 		3820 a	HNcmsc/Sp1cs	לִבִּ/י֙		21syM
+Eccl.8.16	5	לָדַ֣עַת		 		l/3045	HR/Vqc	לָ/דַ֣עַת		21ayp
+Eccl.8.16	6	חָכְמָ֔ה		 		2451	HNcfsa			21zG9
+Eccl.8.16	7	וְלִרְאוֹת֙		 		c/l/7200	HC/R/Vqc	וְ/לִ/רְאוֹת֙		21DUx
+Eccl.8.16	8	אֶת		־		853	HTo			21G26
+Eccl.8.16	9	הָ֣עִנְיָ֔ן		 		d/6045	HTd/Ncmsa	הָ֣/עִנְיָ֔ן		21r7o
+Eccl.8.16	10	אֲשֶׁ֥ר		 		834 a	HTr			21kDi
+Eccl.8.16	11	נַעֲשָׂ֖ה		 		6213 a	HVNp3ms			21VnV
+Eccl.8.16	12	עַל		־		5921 a	HR			21J24
+Eccl.8.16	13	הָאָ֑רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֑רֶץ		21s9A
+Eccl.8.16	14	כִּ֣י		 		3588 a	HC			21vhV
+Eccl.8.16	15	גַ֤ם		 		1571	HD			21kFL
+Eccl.8.16	16	בַּיּוֹם֙		 		b/3117	HRd/Ncmsa	בַּ/יּוֹם֙		21xfx
+Eccl.8.16	17	וּבַלַּ֔יְלָה		 		c/b/3915	HC/Rd/Ncmsa	וּ/בַ/לַּ֔יְלָה		21aHo
+Eccl.8.16	18	שֵׁנָ֕ה		 		8142	HNcfsa			21pSV
+Eccl.8.16	19	בְּעֵינָ֖יו		 		b/5869 a	HR/Ncbdc/Sp3ms	בְּ/עֵינָ֖י/ו		21LrK
+Eccl.8.16	20	אֵינֶ֥נּוּ		 		369	HTn/Sp3ms	אֵינֶ֥/נּוּ		213sH
+Eccl.8.16	21	רֹאֶֽה		׃ 		7200	HVqrmsa			21vzR
+Eccl.8.17	1	וְרָאִיתִי֮		 		c/7200	HC/Vqq1cs	וְ/רָאִיתִי֮		21ZCZ
+Eccl.8.17	2	אֶת		־		853	HTo			21SJf
+Eccl.8.17	3	כָּל		־		3605	HNcmsc			21wVm
+Eccl.8.17	4	מַעֲשֵׂ֣ה		 		4639	HNcmsc			21Qmg
+Eccl.8.17	5	הָאֱלֹהִים֒		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִים֒		21n9A
+Eccl.8.17	6	כִּי֩		 		3588 a	HC			21dXa
+Eccl.8.17	7	לֹ֨א		 		3808	HTn			219Nr
+Eccl.8.17	8	יוּכַ֜ל		 		3201	HVqi3ms			21FSa
+Eccl.8.17	9	הָאָדָ֗ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֗ם		211UN
+Eccl.8.17	10	לִמְצוֹא֙		 		l/4672	HR/Vqc	לִ/מְצוֹא֙		21cin
+Eccl.8.17	11	אֶת		־		853	HTo			21bE5
+Eccl.8.17	12	הַֽמַּעֲשֶׂה֙		 		d/4639	HTd/Ncmsa	הַֽ/מַּעֲשֶׂה֙		21qW4
+Eccl.8.17	13	אֲשֶׁ֣ר		 		834 a	HTr			21S49
+Eccl.8.17	14	נַעֲשָׂ֣ה		 		6213 a	HVNp3ms			21TSp
+Eccl.8.17	15	תַֽחַת		־		8478	HR			21Vea
+Eccl.8.17	16	הַשֶּׁ֔מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֔מֶשׁ		21Ca6
+Eccl.8.17	17	בְּ֠שֶׁל		 		b/s/7945	HR/Tr/R	בְּ֠/שֶׁ/ל		21tEM
+Eccl.8.17	18	אֲשֶׁ֨ר		 		834 a	HTr			21qkk
+Eccl.8.17	19	יַעֲמֹ֧ל		 		5998	HVqi3ms			21CTn
+Eccl.8.17	20	הָאָדָ֛ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֛ם		21EJ6
+Eccl.8.17	21	לְבַקֵּ֖שׁ		 		l/1245	HR/Vpc	לְ/בַקֵּ֖שׁ		21bDE
+Eccl.8.17	22	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		21Q8d
+Eccl.8.17	23	יִמְצָ֑א		 		4672	HVqi3ms			21vNa
+Eccl.8.17	24	וְגַ֨ם		 		c/1571	HC/Ta	וְ/גַ֨ם		213VZ
+Eccl.8.17	25	אִם		־		518 a	HC			21WTF
+Eccl.8.17	26	יֹאמַ֤ר		 		559	HVqi3ms			21Cbt
+Eccl.8.17	27	הֶֽחָכָם֙		 		d/2450	HTd/Aamsa	הֶֽ/חָכָם֙		21cnB
+Eccl.8.17	28	לָדַ֔עַת		 		l/3045	HR/Vqc	לָ/דַ֔עַת		21dS2
+Eccl.8.17	29	לֹ֥א		 		3808	HTn			21ckH
+Eccl.8.17	30	יוּכַ֖ל		 		3201	HVqi3ms			21rGf
+Eccl.8.17	31	לִמְצֹֽא		׃ 		l/4672	HR/Vqc	לִ/מְצֹֽא		21NLP
+Eccl.9.1	1	כִּ֣י		 		3588 a	HC			21aVA
+Eccl.9.1	2	אֶת		־		853	HTo			21FZ7
+Eccl.9.1	3	כָּל		־		3605	HNcmsc			21ML5
+Eccl.9.1	4	זֶ֞ה		 		2088	HPdxms			21vua
+Eccl.9.1	5	נָתַ֤תִּי		 		5414	HVqp1cs			21v3n
+Eccl.9.1	6	אֶל		־		413	HR			21zNk
+Eccl.9.1	7	לִבִּי֙		 		3820 a	HNcmsc/Sp1cs	לִבִּ/י֙		21W9D
+Eccl.9.1	8	וְלָב֣וּר		 		c/l/952	HC/R/Vqc	וְ/לָ/ב֣וּר		21yYE
+Eccl.9.1	9	אֶת		־		853	HTo			21Aok
+Eccl.9.1	10	כָּל		־		3605	HNcmsc			21uxn
+Eccl.9.1	11	זֶ֔ה		 		2088	HPdxms			217cw
+Eccl.9.1	12	אֲשֶׁ֨ר		 		834 a	HTr			21JhN
+Eccl.9.1	13	הַצַּדִּיקִ֧ים		 		d/6662	HTd/Aampa	הַ/צַּדִּיקִ֧ים		212Xh
+Eccl.9.1	14	וְהַחֲכָמִ֛ים		 		c/d/2450	HC/Td/Aampa	וְ/הַ/חֲכָמִ֛ים		21oMP
+Eccl.9.1	15	וַעֲבָדֵיהֶ֖ם		 		c/5652	HC/Ncmpc/Sp3mp	וַ/עֲבָדֵי/הֶ֖ם		21fMQ
+Eccl.9.1	16	בְּיַ֣ד		 		b/3027	HR/Ncbsc	בְּ/יַ֣ד		21ngx
+Eccl.9.1	17	הָאֱלֹהִ֑ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֑ים		219eB
+Eccl.9.1	18	גַּֽם		־		1571	HTa			21cbT
+Eccl.9.1	19	אַהֲבָ֣ה		 		160	HNcfsa			21u2m
+Eccl.9.1	20	גַם		־		1571	HD			21mwg
+Eccl.9.1	21	שִׂנְאָ֗ה		 		8135	HNcfsa			21YcV
+Eccl.9.1	22	אֵ֤ין		 		369	HTn			21Yny
+Eccl.9.1	23	יוֹדֵ֨עַ֙		 		3045	HVqrmsa			21orY
+Eccl.9.1	24	הָֽאָדָ֔ם		 		d/120	HTd/Ncmsa	הָֽ/אָדָ֔ם		212jV
+Eccl.9.1	25	הַכֹּ֖ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֖ל		21w3o
+Eccl.9.1	26	לִפְנֵיהֶֽם		׃ 		l/6440	HR/Ncbpc/Sp3mp	לִ/פְנֵי/הֶֽם		21qch
+Eccl.9.2	1	הַכֹּ֞ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֞ל		21VmY
+Eccl.9.2	2	כַּאֲשֶׁ֣ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֣ר		21uLw
+Eccl.9.2	3	לַכֹּ֗ל		 		l/3605	HRd/Ncmsa	לַ/כֹּ֗ל		21eWY
+Eccl.9.2	4	מִקְרֶ֨ה		 		4745	HNcmsa			21BaQ
+Eccl.9.2	5	אֶחָ֜ד		 		259	HAcmsa			2198x
+Eccl.9.2	6	לַצַּדִּ֤יק		 		l/6662	HRd/Aamsa	לַ/צַּדִּ֤יק		21jFf
+Eccl.9.2	7	וְלָרָשָׁע֙		 		c/l/7563	HC/Rd/Aamsa	וְ/לָ/רָשָׁע֙		21GR3
+Eccl.9.2	8	לַטּוֹב֙		 		l/2896 a	HRd/Aamsa	לַ/טּוֹב֙		21qQN
+Eccl.9.2	9	וְלַטָּה֣וֹר		 		c/l/2889	HC/Rd/Aamsa	וְ/לַ/טָּה֣וֹר		21aee
+Eccl.9.2	10	וְלַטָּמֵ֔א		 		c/l/2931	HC/Rd/Aamsa	וְ/לַ/טָּמֵ֔א		21CqB
+Eccl.9.2	11	וְלַזֹּבֵ֔חַ		 		c/l/2076	HC/Rd/Vqrmsa	וְ/לַ/זֹּבֵ֔חַ		21UWF
+Eccl.9.2	12	וְלַאֲשֶׁ֖ר		 		c/l/834 a	HC/R/Tr	וְ/לַ/אֲשֶׁ֖ר		212Ha
+Eccl.9.2	13	אֵינֶ֣נּוּ		 		369	HTn/Sp3ms	אֵינֶ֣/נּוּ		21EnP
+Eccl.9.2	14	זֹבֵ֑חַ		 		2076	HVqrmsa			21nb6
+Eccl.9.2	15	כַּטּוֹב֙		 		k/2896 a	HRd/Aamsa	כַּ/טּוֹב֙		21YMF
+Eccl.9.2	16	כַּֽחֹטֶ֔א		 		k/2398	HRd/Vqrmsa	כַּֽ/חֹטֶ֔א		21BAm
+Eccl.9.2	17	הַנִּשְׁבָּ֕ע		 		d/7650	HTd/VNrmsa	הַ/נִּשְׁבָּ֕ע		21xLv
+Eccl.9.2	18	כַּאֲשֶׁ֖ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֖ר		21ENs
+Eccl.9.2	19	שְׁבוּעָ֥ה		 		7621	HNcfsa			21f29
+Eccl.9.2	20	יָרֵֽא		׃ 		3372	HVqrmsa			21nbb
+Eccl.9.3	1	זֶ֣ה		 ׀ 		2088	HPdxms			213zy
+Eccl.9.3	2	רָ֗ע		 		7451 b	HAamsa			21UBC
+Eccl.9.3	3	בְּכֹ֤ל		 		b/3605	HR/Ncmsa	בְּ/כֹ֤ל		212Bp
+Eccl.9.3	4	אֲשֶֽׁר		־		834 a	HTr			21YVx
+Eccl.9.3	5	נַעֲשָׂה֙		 		6213 a	HVNp3ms			212iX
+Eccl.9.3	6	תַּ֣חַת		 		8478	HR			21kav
+Eccl.9.3	7	הַשֶּׁ֔מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֔מֶשׁ		21enN
+Eccl.9.3	8	כִּֽי		־		3588 a	HC			21vBq
+Eccl.9.3	9	מִקְרֶ֥ה		 		4745	HNcmsa			21xhr
+Eccl.9.3	10	אֶחָ֖ד		 		259	HAcmsa			2192H
+Eccl.9.3	11	לַכֹּ֑ל		 		l/3605	HRd/Ncmsa	לַ/כֹּ֑ל		21xhx
+Eccl.9.3	12	וְגַ֣ם		 		c/1571	HC/Ta	וְ/גַ֣ם		21TLE
+Eccl.9.3	13	לֵ֣ב		 		3820 a	HNcmsc			216mu
+Eccl.9.3	14	בְּֽנֵי		־		1121 a	HNcmpc			21zyy
+Eccl.9.3	15	הָ֠אָדָם		 		d/120	HTd/Ncmsa	הָ֠/אָדָם		21KhN
+Eccl.9.3	16	מָלֵא		־		4390	HVqp3ms			21zbv
+Eccl.9.3	17	רָ֨ע		 		7451 a	HAamsa			21nXx
+Eccl.9.3	18	וְהוֹלֵל֤וֹת		 		c/1947	HC/Ncfpa	וְ/הוֹלֵל֤וֹת		21RhB
+Eccl.9.3	19	בִּלְבָבָם֙		 		b/3824	HR/Ncmsc/Sp3mp	בִּ/לְבָבָ/ם֙		21HmR
+Eccl.9.3	20	בְּחַיֵּיהֶ֔ם		 		b/2416 e	HR/Ncmpc/Sp3mp	בְּ/חַיֵּי/הֶ֔ם		21XWV
+Eccl.9.3	21	וְאַחֲרָ֖יו		 		c/310 a	HC/R/Sp3ms	וְ/אַחֲרָ֖י/ו		21jR8
+Eccl.9.3	22	אֶל		־		413	HR			217jg
+Eccl.9.3	23	הַמֵּתִֽים		׃ 		d/4191	HTd/Vqrmpa	הַ/מֵּתִֽים		21m9m
+Eccl.9.4	1	כִּי		־		3588 a	HC			21aDj
+Eccl.9.4	2	מִי֙		 		4310	HTi			21oib
+Eccl.9.4	3	אֲשֶׁ֣ר		 		834 a	HTr			21sBE
+Eccl.9.4	4	יבחר		 		977	HVPi3ms		יְחֻבַּ֔ר	214BE
+Eccl.9.4	5	אֶ֥ל		 		413	HR			21gsX
+Eccl.9.4	6	כָּל		־		3605	HNcmsc			21yBx
+Eccl.9.4	7	הַחַיִּ֖ים		 		d/2416 a	HTd/Aampa	הַ/חַיִּ֖ים		21vE1
+Eccl.9.4	8	יֵ֣שׁ		 		3426	HTm			21896
+Eccl.9.4	9	בִּטָּח֑וֹן		 		986	HNcmsa			21Xy3
+Eccl.9.4	10	כִּֽי		־		3588 a	HC			21TH8
+Eccl.9.4	11	לְכֶ֤לֶב		 		l/3611	HR/Ncmsa	לְ/כֶ֤לֶב		215Ve
+Eccl.9.4	12	חַי֙		 		2416 a	HAamsa			21t5T
+Eccl.9.4	13	ה֣וּא		 		1931	HPp3ms			21ssX
+Eccl.9.4	14	ט֔וֹב		 		2896 a	HAamsa			217TK
+Eccl.9.4	15	מִן		־		4480 a	HR			21wiu
+Eccl.9.4	16	הָאַרְיֵ֖ה		 		d/738 b	HTd/Ncmsa	הָ/אַרְיֵ֖ה		21gBQ
+Eccl.9.4	17	הַמֵּֽת		׃ 		d/4191	HTd/Vqrmsa	הַ/מֵּֽת		21gVx
+Eccl.9.5	1	כִּ֧י		 		3588 a	HC			21Q1t
+Eccl.9.5	2	הַֽחַיִּ֛ים		 		d/2416 a	HTd/Aampa	הַֽ/חַיִּ֛ים		21pZm
+Eccl.9.5	3	יוֹדְעִ֖ים		 		3045	HVqrmpa			21qGV
+Eccl.9.5	4	שֶׁיָּמֻ֑תוּ		 		s/4191	HTr/Vqi3mp	שֶׁ/יָּמֻ֑תוּ		21TBs
+Eccl.9.5	5	וְהַמֵּתִ֞ים		 		c/d/4191	HC/Td/Vqrmpa	וְ/הַ/מֵּתִ֞ים		21sYk
+Eccl.9.5	6	אֵינָ֧ם		 		369	HTn/Sp3mp	אֵינָ֧/ם		21yZ9
+Eccl.9.5	7	יוֹדְעִ֣ים		 		3045	HVqrmpa			21Ee6
+Eccl.9.5	8	מְא֗וּמָה		 		3972	HNcfsa			21LvK
+Eccl.9.5	9	וְאֵֽין		־		c/369	HC/Tn	וְ/אֵֽין		21NsV
+Eccl.9.5	10	ע֤וֹד		 		5750	HD			21spB
+Eccl.9.5	11	לָהֶם֙		 		l	HR/Sp3mp	לָ/הֶם֙		21QM1
+Eccl.9.5	12	שָׂכָ֔ר		 		7939	HNcmsa			21WMi
+Eccl.9.5	13	כִּ֥י		 		3588 a	HC			21p5C
+Eccl.9.5	14	נִשְׁכַּ֖ח		 		7911	HVNp3ms			21pLh
+Eccl.9.5	15	זִכְרָֽם		׃ 		2143	HNcmsc/Sp3mp	זִכְרָֽ/ם		215n2
+Eccl.9.6	1	גַּ֣ם		 		1571	HTa			21WG2
+Eccl.9.6	2	אַהֲבָתָ֧ם		 		160	HNcfsc/Sp3mp	אַהֲבָתָ֧/ם		21ddN
+Eccl.9.6	3	גַּם		־		1571	HTa			21oga
+Eccl.9.6	4	שִׂנְאָתָ֛ם		 		8135	HNcfsc/Sp3mp	שִׂנְאָתָ֛/ם		21yLm
+Eccl.9.6	5	גַּם		־		1571	HTa			21mAF
+Eccl.9.6	6	קִנְאָתָ֖ם		 		7068	HNcfsc/Sp3mp	קִנְאָתָ֖/ם		2193w
+Eccl.9.6	7	כְּבָ֣ר		 		3528	HD			21XGn
+Eccl.9.6	8	אָבָ֑דָה		 		6	HVqp3fs			21gnt
+Eccl.9.6	9	וְחֵ֨לֶק		 		c/2506 a	HC/Ncmsa	וְ/חֵ֨לֶק		21Ycp
+Eccl.9.6	10	אֵין		־		369	HTn			21kGw
+Eccl.9.6	11	לָהֶ֥ם		 		l	HR/Sp3mp	לָ/הֶ֥ם		218xG
+Eccl.9.6	12	עוֹד֙		 		5750	HD			21X9f
+Eccl.9.6	13	לְעוֹלָ֔ם		 		l/5769	HR/Ncmsa	לְ/עוֹלָ֔ם		21gBY
+Eccl.9.6	14	בְּכֹ֥ל		 		b/3605	HR/Ncmsa	בְּ/כֹ֥ל		21JSS
+Eccl.9.6	15	אֲשֶֽׁר		־		834 a	HTr			21hzi
+Eccl.9.6	16	נַעֲשָׂ֖ה		 		6213 a	HVNp3ms			21xKZ
+Eccl.9.6	17	תַּ֥חַת		 		8478	HR			21GD6
+Eccl.9.6	18	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21e1w
+Eccl.9.7	1	לֵ֣ךְ		 		3212	HVqv2ms			21fK1
+Eccl.9.7	2	אֱכֹ֤ל		 		398	HVqv2ms			21UV1
+Eccl.9.7	3	בְּשִׂמְחָה֙		 		b/8057	HR/Ncfsa	בְּ/שִׂמְחָה֙		21pJ8
+Eccl.9.7	4	לַחְמֶ֔ךָ		 		3899	HNcbsc/Sp2ms	לַחְמֶ֔/ךָ		21d2D
+Eccl.9.7	5	וּֽשֲׁתֵ֥ה		 		c/8354	HC/Vqv2ms	וּֽ/שֲׁתֵ֥ה		21pY9
+Eccl.9.7	6	בְלֶב		־		b/3820 a	HR/Ncmsc	בְ/לֶב		21GAq
+Eccl.9.7	7	ט֖וֹב		 		2896 a	HAamsa			21ViK
+Eccl.9.7	8	יֵינֶ֑ךָ		 		3196	HNcmsc/Sp2ms	יֵינֶ֑/ךָ		21bs2
+Eccl.9.7	9	כִּ֣י		 		3588 a	HC			2165v
+Eccl.9.7	10	כְבָ֔ר		 		3528	HD			21ULQ
+Eccl.9.7	11	רָצָ֥ה		 		7521	HVqp3ms			21B9j
+Eccl.9.7	12	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21bWi
+Eccl.9.7	13	אֶֽת		־		853	HTo			21xoF
+Eccl.9.7	14	מַעֲשֶֽׂיךָ		׃ 		4639	HNcmpc/Sp2ms	מַעֲשֶֽׂי/ךָ		21hCv
+Eccl.9.8	1	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		21Mci
+Eccl.9.8	2	עֵ֕ת		 		6256	HNcbsa			21f9n
+Eccl.9.8	3	יִהְי֥וּ		 		1961	HVqi3mp			214Rf
+Eccl.9.8	4	בְגָדֶ֖יךָ		 		899 b	HNcmpc/Sp2ms	בְגָדֶ֖י/ךָ		21Qyd
+Eccl.9.8	5	לְבָנִ֑ים		 		3836	HAampa			21C76
+Eccl.9.8	6	וְשֶׁ֖מֶן		 		c/8081	HC/Ncmsa	וְ/שֶׁ֖מֶן		21CYo
+Eccl.9.8	7	עַל		־		5921 a	HR			21Bra
+Eccl.9.8	8	רֹאשְׁךָ֥		 		7218 a	HNcmsc/Sp2ms	רֹאשְׁ/ךָ֥		2159X
+Eccl.9.8	9	אַל		־		408	HTn			21j6b
+Eccl.9.8	10	יֶחְסָֽר		׃ 		2637	HVqj3ms			21KgL
+Eccl.9.9	1	רְאֵ֨ה		 		7200	HVqv2ms			21BFU
+Eccl.9.9	2	חַיִּ֜ים		 		2416 e	HNcmpa			21Js9
+Eccl.9.9	3	עִם		־		5973 a	HR			218Do
+Eccl.9.9	4	אִשָּׁ֣ה		 		802	HNcfsa			21m6D
+Eccl.9.9	5	אֲשֶׁר		־		834 a	HTr			21agh
+Eccl.9.9	6	אָהַ֗בְתָּ		 		157	HVqp2ms			21xGb
+Eccl.9.9	7	כָּל		־		3605	HNcmsc			21Vmg
+Eccl.9.9	8	יְמֵי֙		 		3117	HNcmpc			21GWL
+Eccl.9.9	9	חַיֵּ֣י		 		2416 e	HNcmpc			21adp
+Eccl.9.9	10	הֶבְלֶ֔ךָ		 		1892	HNcmsc/Sp2ms	הֶבְלֶ֔/ךָ		21mEM
+Eccl.9.9	11	אֲשֶׁ֤ר		 		834 a	HTr			21t5b
+Eccl.9.9	12	נָֽתַן		־		5414	HVqp3ms			21MmC
+Eccl.9.9	13	לְךָ֙		 		l	HR/Sp2ms	לְ/ךָ֙		21VtE
+Eccl.9.9	14	תַּ֣חַת		 		8478	HR			218yT
+Eccl.9.9	15	הַשֶּׁ֔מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֔מֶשׁ		21YE4
+Eccl.9.9	16	כֹּ֖ל		 		3605	HNcmsc			21gwY
+Eccl.9.9	17	יְמֵ֣י		 		3117	HNcmpc			21um2
+Eccl.9.9	18	הֶבְלֶ֑ךָ		 		1892	HNcmsc/Sp2ms	הֶבְלֶ֑/ךָ		21WPk
+Eccl.9.9	19	כִּ֣י		 		3588 a	HC			21J9S
+Eccl.9.9	20	ה֤וּא		 		1931	HPp3ms			21Uh6
+Eccl.9.9	21	חֶלְקְךָ֙		 		2506 a	HNcmsc/Sp2ms	חֶלְקְ/ךָ֙		21kWu
+Eccl.9.9	22	בַּֽחַיִּ֔ים		 		b/2416 e	HRd/Ncmpa	בַּֽ/חַיִּ֔ים		21r5S
+Eccl.9.9	23	וּבַעֲמָ֣לְךָ֔		 		c/b/5999	HC/R/Ncbsc/Sp2ms	וּ/בַ/עֲמָ֣לְ/ךָ֔		21q8B
+Eccl.9.9	24	אֲשֶׁר		־		834 a	HTr			21HNg
+Eccl.9.9	25	אַתָּ֥ה		 		859 a	HPp2ms			21hZZ
+Eccl.9.9	26	עָמֵ֖ל		 		6001 b	HAamsa			21n3Z
+Eccl.9.9	27	תַּ֥חַת		 		8478	HR			21nVk
+Eccl.9.9	28	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21cwR
+Eccl.9.10	1	כֹּ֠ל		 		3605	HNcmsa			21JQf
+Eccl.9.10	2	אֲשֶׁ֨ר		 		834 a	HTr			21aoK
+Eccl.9.10	3	תִּמְצָ֧א		 		4672	HVqi3fs			21HF8
+Eccl.9.10	4	יָֽדְךָ֛		 		3027	HNcbsc/Sp2ms	יָֽדְ/ךָ֛		21WMt
+Eccl.9.10	5	לַעֲשׂ֥וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֥וֹת		21tCm
+Eccl.9.10	6	בְּכֹחֲךָ֖		 		b/3581 b	HR/Ncmsc/Sp2ms	בְּ/כֹחֲ/ךָ֖		21ibj
+Eccl.9.10	7	עֲשֵׂ֑ה		 		6213 a	HVqv2ms			21KiT
+Eccl.9.10	8	כִּי֩		 		3588 a	HC			21ovU
+Eccl.9.10	9	אֵ֨ין		 		369	HTn			21H8i
+Eccl.9.10	10	מַעֲשֶׂ֤ה		 		4639	HNcmsa			21kBK
+Eccl.9.10	11	וְחֶשְׁבּוֹן֙		 		c/2808	HC/Ncmsa	וְ/חֶשְׁבּוֹן֙		218p9
+Eccl.9.10	12	וְדַ֣עַת		 		c/1847	HC/Ncfsa	וְ/דַ֣עַת		21Vib
+Eccl.9.10	13	וְחָכְמָ֔ה		 		c/2451	HC/Ncfsa	וְ/חָכְמָ֔ה		21FXw
+Eccl.9.10	14	בִּשְׁא֕וֹל		 		b/7585	HR/Np	בִּ/שְׁא֕וֹל		21ZWD
+Eccl.9.10	15	אֲשֶׁ֥ר		 		834 a	HTr			21roj
+Eccl.9.10	16	אַתָּ֖ה		 		859 a	HPp2ms			21dta
+Eccl.9.10	17	הֹלֵ֥ךְ		 		1980	HVqrmsa			21vv9
+Eccl.9.10	18	שָֽׁמָּה		׃ ס 		8033	HD/Sd	שָֽׁמָּ/ה		21bPu
+Eccl.9.11	1	שַׁ֜בְתִּי		 	1	7725	HVqp1cs			21t52
+Eccl.9.11	2	וְרָאֹ֣ה		 		c/7200	HC/Vqa	וְ/רָאֹ֣ה		212qG
+Eccl.9.11	3	תַֽחַת		־		8478	HR			21naz
+Eccl.9.11	4	הַשֶּׁ֗מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֗מֶשׁ		21QW6
+Eccl.9.11	5	כִּ֣י		 		3588 a	HC			21vQm
+Eccl.9.11	6	לֹא֩		 		3808	HTn			21gSo
+Eccl.9.11	7	לַקַּלִּ֨ים		 		l/7031	HRd/Aampa	לַ/קַּלִּ֨ים		21ToF
+Eccl.9.11	8	הַמֵּר֜וֹץ		 		d/4793	HTd/Ncmsa	הַ/מֵּר֜וֹץ		21R76
+Eccl.9.11	9	וְלֹ֧א		 		c/3808	HC/Tn	וְ/לֹ֧א		215TM
+Eccl.9.11	10	לַגִּבּוֹרִ֣ים		 		l/1368	HRd/Aampa	לַ/גִּבּוֹרִ֣ים		21cH4
+Eccl.9.11	11	הַמִּלְחָמָ֗ה		 		d/4421	HTd/Ncfsa	הַ/מִּלְחָמָ֗ה		21ygk
+Eccl.9.11	12	וְ֠גַם		 		c/1571	HC/Ta	וְ֠/גַם		2172b
+Eccl.9.11	13	לֹ֣א		 		3808	HTn			21Qs2
+Eccl.9.11	14	לַחֲכָמִ֥ים		 		l/2450	HRd/Aampa	לַ/חֲכָמִ֥ים		21X1j
+Eccl.9.11	15	לֶ֨חֶם֙		 		3899	HNcbsa			21pMk
+Eccl.9.11	16	וְגַ֨ם		 		c/1571	HC/Ta	וְ/גַ֨ם		21E9Z
+Eccl.9.11	17	לֹ֤א		 		3808	HTn			21DJR
+Eccl.9.11	18	לַנְּבֹנִים֙		 		l/995	HRd/VNrmpa	לַ/נְּבֹנִים֙		21ov1
+Eccl.9.11	19	עֹ֔שֶׁר		 		6239	HNcmsa			21wXN
+Eccl.9.11	20	וְגַ֛ם		 		c/1571	HC/Ta	וְ/גַ֛ם		21Nnf
+Eccl.9.11	21	לֹ֥א		 		3808	HTn			21eJu
+Eccl.9.11	22	לַיֹּדְעִ֖ים		 		l/3045	HRd/Vqrmpa	לַ/יֹּדְעִ֖ים		21uoD
+Eccl.9.11	23	חֵ֑ן		 		2580	HNcmsa			21vu4
+Eccl.9.11	24	כִּי		־		3588 a	HC			21YQo
+Eccl.9.11	25	עֵ֥ת		 		6256	HNcbsa			21f8m
+Eccl.9.11	26	וָפֶ֖גַע		 		c/6294	HC/Ncmsa	וָ/פֶ֖גַע		21BZr
+Eccl.9.11	27	יִקְרֶ֥ה		 		7136 a	HVqi3ms			21k2R
+Eccl.9.11	28	אֶת		־		853	HTo			21cC4
+Eccl.9.11	29	כֻּלָּֽם		׃ 		3605	HNcmsc/Sp3mp	כֻּלָּֽ/ם		21f6y
+Eccl.9.12	1	כִּ֡י		 		3588 a	HC			21Gy9
+Eccl.9.12	2	גַּם֩		 		1571	HTa			21etw
+Eccl.9.12	3	לֹֽא		־		3808	HTn			21GQd
+Eccl.9.12	4	יֵדַ֨ע		 		3045	HVqi3ms			21tAQ
+Eccl.9.12	5	הָאָדָ֜ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֜ם		21Yrt
+Eccl.9.12	6	אֶת		־		853	HTo			21SbN
+Eccl.9.12	7	עִתּ֗וֹ		 		6256	HNcbsc/Sp3ms	עִתּ֗/וֹ		21B2y
+Eccl.9.12	8	כַּדָּגִים֙		 		k/1709	HRd/Ncmpa	כַּ/דָּגִים֙		21PYY
+Eccl.9.12	9	שֶׁנֶּֽאֱחָזִים֙		 		s/270	HTr/VNsmpa	שֶׁ/נֶּֽאֱחָזִים֙		21bZi
+Eccl.9.12	10	בִּמְצוֹדָ֣ה		 		b/4685 c	HR/Ncfsa	בִּ/מְצוֹדָ֣ה		21fXs
+Eccl.9.12	11	רָעָ֔ה		 		7451 a	HAafsa			21dHg
+Eccl.9.12	12	וְכַ֨צִּפֳּרִ֔ים		 		c/k/6833	HC/Rd/Ncbpa	וְ/כַ֨/צִּפֳּרִ֔ים		21Cdu
+Eccl.9.12	13	הָאֲחֻז֖וֹת		 		d/270	HTd/Vqsfpa	הָ/אֲחֻז֖וֹת		21s9p
+Eccl.9.12	14	בַּפָּ֑ח		 		b/6341 a	HRd/Ncmsa	בַּ/פָּ֑ח		21Bxx
+Eccl.9.12	15	כָּהֵ֗ם		 		k/1992	HR/Pp3mp	כָּ/הֵ֗ם		21wPL
+Eccl.9.12	16	יֽוּקָשִׁים֙		 		3369	HVPsmpa			21YXi
+Eccl.9.12	17	בְּנֵ֣י		 		1121 a	HNcmpc			216gk
+Eccl.9.12	18	הָֽאָדָ֔ם		 		d/120	HTd/Ncmsa	הָֽ/אָדָ֔ם		21YsR
+Eccl.9.12	19	לְעֵ֣ת		 		l/6256	HR/Ncbsc	לְ/עֵ֣ת		21YJ7
+Eccl.9.12	20	רָעָ֔ה		 		7451 a	HAafsa			21xNg
+Eccl.9.12	21	כְּשֶׁתִּפּ֥וֹל		 		k/s/5307	HR/Tr/Vqi3fs	כְּ/שֶׁ/תִּפּ֥וֹל		21SPi
+Eccl.9.12	22	עֲלֵיהֶ֖ם		 		5921 a	HR/Sp3mp	עֲלֵי/הֶ֖ם		21dr4
+Eccl.9.12	23	פִּתְאֹֽם		׃ 		6597	HD			21ynz
+Eccl.9.13	1	גַּם		־		1571	HTa			21oiU
+Eccl.9.13	2	זֹ֛ה		 		2090	HPdxms			21uRP
+Eccl.9.13	3	רָאִ֥יתִי		 		7200	HVqp1cs			21bJx
+Eccl.9.13	4	חָכְמָ֖ה		 		2451	HNcfsa			21etm
+Eccl.9.13	5	תַּ֣חַת		 		8478	HR			214jW
+Eccl.9.13	6	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		21M3G
+Eccl.9.13	7	וּגְדוֹלָ֥ה		 		c/1419 a	HC/Aafsa	וּ/גְדוֹלָ֥ה		21FQm
+Eccl.9.13	8	הִ֖יא		 		1931	HPp3fs			21DYw
+Eccl.9.13	9	אֵלָֽי		׃ 		413	HR/Sp1cs	אֵלָֽ/י		21oAy
+Eccl.9.14	1	עִ֣יר		 		5892 b	HNcfsa			213Rx
+Eccl.9.14	2	קְטַנָּ֔ה		 		6996 a	HAafsa			21rH2
+Eccl.9.14	3	וַאֲנָשִׁ֥ים		 		c/376	HC/Ncmpa	וַ/אֲנָשִׁ֥ים		212rT
+Eccl.9.14	4	בָּ֖הּ		 		b	HR/Sp3fs	בָּ֖/הּ		21jsw
+Eccl.9.14	5	מְעָ֑ט		 		4592	HNcmsa			21VR2
+Eccl.9.14	6	וּבָֽא		־		c/935	HC/Vqp3ms	וּ/בָֽא		21MrQ
+Eccl.9.14	7	אֵלֶ֜יהָ		 		413	HR/Sp3fs	אֵלֶ֜י/הָ		21Fu8
+Eccl.9.14	8	מֶ֤לֶךְ		 		4428	HNcmsa			21QCB
+Eccl.9.14	9	גָּדוֹל֙		 		1419 a	HAamsa			21VcL
+Eccl.9.14	10	וְסָבַ֣ב		 		c/5437	HC/Vqp3ms	וְ/סָבַ֣ב		21YS7
+Eccl.9.14	11	אֹתָ֔הּ		 		853	HTo/Sp3fs	אֹתָ֔/הּ		21ST2
+Eccl.9.14	12	וּבָנָ֥ה		 		c/1129	HC/Vqp3ms	וּ/בָנָ֥ה		21FHd
+Eccl.9.14	13	עָלֶ֖יהָ		 		5921 a	HR/Sp3fs	עָלֶ֖י/הָ		21WGC
+Eccl.9.14	14	מְצוֹדִ֥ים		 		4685 a	HNcmpa			218Jt
+Eccl.9.14	15	גְּדֹלִֽים		׃ 		1419 a	HAampa			21s3S
+Eccl.9.15	1	וּמָ֣צָא		 		c/4672	HC/Vqp3ms	וּ/מָ֣צָא		21QE7
+Eccl.9.15	2	בָ֗הּ		 		b	HR/Sp3fs	בָ֗/הּ		21JPF
+Eccl.9.15	3	אִ֤ישׁ		 		376	HNcmsa			21t2f
+Eccl.9.15	4	מִסְכֵּן֙		 		4542	HAamsa			21AAs
+Eccl.9.15	5	חָכָ֔ם		 		2450	HAamsa			21yit
+Eccl.9.15	6	וּמִלַּט		־		c/4422	HC/Vpp3ms	וּ/מִלַּט		21wBS
+Eccl.9.15	7	ה֥וּא		 		1931	HPp3ms			212sV
+Eccl.9.15	8	אֶת		־		853	HTo			21FwG
+Eccl.9.15	9	הָעִ֖יר		 		d/5892 b	HTd/Ncfsa	הָ/עִ֖יר		21dCM
+Eccl.9.15	10	בְּחָכְמָת֑וֹ		 		b/2451	HR/Ncfsc/Sp3ms	בְּ/חָכְמָת֑/וֹ		21H1T
+Eccl.9.15	11	וְאָדָם֙		 		c/120	HC/Ncmsa	וְ/אָדָם֙		21P6r
+Eccl.9.15	12	לֹ֣א		 		3808	HTn			21tD1
+Eccl.9.15	13	זָכַ֔ר		 		2142	HVqp3ms			216AA
+Eccl.9.15	14	אֶת		־		853	HTo			21RNc
+Eccl.9.15	15	הָאִ֥ישׁ		 		d/376	HTd/Ncmsa	הָ/אִ֥ישׁ		21veg
+Eccl.9.15	16	הַמִּסְכֵּ֖ן		 		d/4542	HTd/Aamsa	הַ/מִּסְכֵּ֖ן		217W8
+Eccl.9.15	17	הַהּֽוּא		׃ 		d/1931	HTd/Pp3ms	הַ/הּֽוּא		21zSa
+Eccl.9.16	1	וְאָמַ֣רְתִּי		 		c/559	HC/Vqp1cs	וְ/אָמַ֣רְתִּי		21BQz
+Eccl.9.16	2	אָ֔נִי		 		589	HPp1cs			21GKS
+Eccl.9.16	3	טוֹבָ֥ה		 		2896 a	HAafsa			21Mwc
+Eccl.9.16	4	חָכְמָ֖ה		 		2451	HNcfsa			21kPm
+Eccl.9.16	5	מִגְּבוּרָ֑ה		 		m/1369	HR/Ncfsa	מִ/גְּבוּרָ֑ה		21Gtv
+Eccl.9.16	6	וְחָכְמַ֤ת		 		c/2451	HC/Ncfsc	וְ/חָכְמַ֤ת		21wvJ
+Eccl.9.16	7	הַמִּסְכֵּן֙		 		d/4542	HTd/Aamsa	הַ/מִּסְכֵּן֙		21HWW
+Eccl.9.16	8	בְּזוּיָ֔ה		 		959	HVqsfsa			21fR1
+Eccl.9.16	9	וּדְבָרָ֖יו		 		c/1697	HC/Ncmpc/Sp3ms	וּ/דְבָרָ֖י/ו		21Z4q
+Eccl.9.16	10	אֵינָ֥ם		 		369	HTn/Sp3mp	אֵינָ֥/ם		21qyW
+Eccl.9.16	11	נִשְׁמָעִֽים		׃ 		8085	HVNsmpa			211vK
+Eccl.9.17	1	דִּבְרֵ֣י		 		1697	HNcmpc			21vcs
+Eccl.9.17	2	חֲכָמִ֔ים		 		2450	HAampa			21jVW
+Eccl.9.17	3	בְּנַ֖חַת		 		b/5183 a	HR/Ncfsa	בְּ/נַ֖חַת		21q6h
+Eccl.9.17	4	נִשְׁמָעִ֑ים		 		8085	HVNsmpa			21TXT
+Eccl.9.17	5	מִזַּעֲקַ֥ת		 		m/2201	HR/Ncfsc	מִ/זַּעֲקַ֥ת		21i5i
+Eccl.9.17	6	מוֹשֵׁ֖ל		 		4910	HVqrmsa			21n6o
+Eccl.9.17	7	בַּכְּסִילִֽים		׃ 		b/3684	HRd/Aampa	בַּ/כְּסִילִֽים		21V2Z
+Eccl.9.18	1	טוֹבָ֥ה		 		2896 a	HAafsa			21vB3
+Eccl.9.18	2	חָכְמָ֖ה		 		2451	HNcfsa			21h8U
+Eccl.9.18	3	מִכְּלֵ֣י		 		m/3627	HR/Ncmpc	מִ/כְּלֵ֣י		21HP6
+Eccl.9.18	4	קְרָ֑ב		 		7128	HNcmsa			21qeA
+Eccl.9.18	5	וְחוֹטֶ֣א		 		c/2398	HC/Vqrmsa	וְ/חוֹטֶ֣א		213Hf
+Eccl.9.18	6	אֶחָ֔ד		 		259	HAcmsa			217G6
+Eccl.9.18	7	יְאַבֵּ֥ד		 		6	HVpi3ms			212aw
+Eccl.9.18	8	טוֹבָ֥ה		 		2896 c	HAafsa			21G9q
+Eccl.9.18	9	הַרְבֵּֽה		׃ 		7235 a	HVha			21TE9
+Eccl.10.1	1	זְב֣וּבֵי		 		2070	HNcmpc			215ne
+Eccl.10.1	2	מָ֔וֶת		 		4194	HNcmsa			21Pq7
+Eccl.10.1	3	יַבְאִ֥ישׁ		 		887	HVhi3ms			212XE
+Eccl.10.1	4	יַבִּ֖יעַ		 		5042	HVhi3ms			21k2P
+Eccl.10.1	5	שֶׁ֣מֶן		 		8081	HNcmsc			21bQB
+Eccl.10.1	6	רוֹקֵ֑חַ		 		7543	HVqrmsa			21hLv
+Eccl.10.1	7	יָקָ֛ר		 		3368	HAamsa			21FwW
+Eccl.10.1	8	מֵחָכְמָ֥ה		 		m/2451	HR/Ncfsa	מֵ/חָכְמָ֥ה		21ZCU
+Eccl.10.1	9	מִכָּב֖וֹד		 		m/3519	HR/Ncbsa	מִ/כָּב֖וֹד		21f6s
+Eccl.10.1	10	סִכְל֥וּת		 		5531 b	HNcfsc			2162L
+Eccl.10.1	11	מְעָֽט		׃ 		4592	HAamsa			21apE
+Eccl.10.2	1	לֵ֤ב		 		3820 a	HNcmsa			217uo
+Eccl.10.2	2	חָכָם֙		 		2450	HAamsa			21io8
+Eccl.10.2	3	לִֽימִינ֔וֹ		 		l/3225	HR/Ncfsc/Sp3ms	לִֽ/ימִינ֔/וֹ		21wub
+Eccl.10.2	4	וְלֵ֥ב		 		c/3820 a	HC/Ncmsa	וְ/לֵ֥ב		217qB
+Eccl.10.2	5	כְּסִ֖יל		 		3684	HAamsa			21BM6
+Eccl.10.2	6	לִשְׂמֹאלֽוֹ		׃ 		l/8040	HR/Ncmsc/Sp3ms	לִ/שְׂמֹאלֽ/וֹ		219ci
+Eccl.10.3	1	וְגַם		־		c/1571	HC/Ta	וְ/גַם		21wpi
+Eccl.10.3	2	בַּדֶּ֛רֶךְ		 		b/1870	HRd/Ncbsa	בַּ/דֶּ֛רֶךְ		21JEg
+Eccl.10.3	3	כשהסכל		 		k/s/d/5530	HR/Tr/Td/Ncmsa	כ/ש/ה/סכל	כְּשֶׁסָּכָ֥ל	21pMT
+Eccl.10.3	4	הֹלֵ֖ךְ		 		1980	HVqrmsa			21Bqk
+Eccl.10.3	5	לִבּ֣וֹ		 		3820 a	HNcmsc/Sp3ms	לִבּ֣/וֹ		21hjj
+Eccl.10.3	6	חָסֵ֑ר		 		2638	HVqp3ms			21QL7
+Eccl.10.3	7	וְאָמַ֥ר		 		c/559	HC/Vqq3ms	וְ/אָמַ֥ר		21cRW
+Eccl.10.3	8	לַכֹּ֖ל		 		l/3605	HRd/Ncmsa	לַ/כֹּ֖ל		21iWB
+Eccl.10.3	9	סָכָ֥ל		 		5530	HNcmsa			21u7g
+Eccl.10.3	10	הֽוּא		׃ 		1931	HPp3ms			21F46
+Eccl.10.4	1	אִם		־		518 a	HC			21AFT
+Eccl.10.4	2	ר֤וּחַ		 		7307	HNcbsc			21c3h
+Eccl.10.4	3	הַמּוֹשֵׁל֙		 		d/4910	HTd/Vqrmsa	הַ/מּוֹשֵׁל֙		21L9o
+Eccl.10.4	4	תַּעֲלֶ֣ה		 		5927	HVqi3fs			21JVQ
+Eccl.10.4	5	עָלֶ֔יךָ		 		5921 a	HR/Sp2ms	עָלֶ֔י/ךָ		21xdb
+Eccl.10.4	6	מְקוֹמְךָ֖		 		4725	HNcmsc/Sp2ms	מְקוֹמְ/ךָ֖		21Moi
+Eccl.10.4	7	אַל		־		408	HTn			21eqW
+Eccl.10.4	8	תַּנַּ֑ח		 		3240	HVhj2ms			21x8B
+Eccl.10.4	9	כִּ֣י		 		3588 a	HC			21WgT
+Eccl.10.4	10	מַרְפֵּ֔א		 		4832	HNcmsa			21e9Z
+Eccl.10.4	11	יַנִּ֖יחַ		 		3240	HVhi3ms			21fc3
+Eccl.10.4	12	חֲטָאִ֥ים		 		2399	HNcmpa			21Ucu
+Eccl.10.4	13	גְּדוֹלִֽים		׃ 		1419 a	HAampa			218Vy
+Eccl.10.5	1	יֵ֣שׁ		 		3426	HTm			21rKw
+Eccl.10.5	2	רָעָ֔ה		 		7451 c	HNcfsa			21S1Z
+Eccl.10.5	3	רָאִ֖יתִי		 		7200	HVqp1cs			21mBn
+Eccl.10.5	4	תַּ֣חַת		 		8478	HR			21Ney
+Eccl.10.5	5	הַשָּׁ֑מֶשׁ		 		d/8121	HTd/Ncbsa	הַ/שָּׁ֑מֶשׁ		212Bq
+Eccl.10.5	6	כִּשְׁגָגָ֕ה		 		k/7684	HR/Ncfsa	כִּ/שְׁגָגָ֕ה		21nKy
+Eccl.10.5	7	שֶׁיֹּצָ֖א		 		s/3318	HTr/Vqrfsa	שֶׁ/יֹּצָ֖א		21aC7
+Eccl.10.5	8	מִלִּפְנֵ֥י		 		m/l/6440	HR/R/Ncbpc	מִ/לִּ/פְנֵ֥י		21Sxm
+Eccl.10.5	9	הַשַּׁלִּֽיט		׃ 		d/7989	HTd/Aamsa	הַ/שַּׁלִּֽיט		213Cx
+Eccl.10.6	1	נִתַּ֣ן		 		5414	HVNp3ms			2153W
+Eccl.10.6	2	הַסֶּ֔כֶל		 		d/5529	HTd/Ncmsa	הַ/סֶּ֔כֶל		21nTK
+Eccl.10.6	3	בַּמְּרוֹמִ֖ים		 		b/4791	HRd/Ncmpa	בַּ/מְּרוֹמִ֖ים		21sBD
+Eccl.10.6	4	רַבִּ֑ים		 		7227 a	HAampa			21ztw
+Eccl.10.6	5	וַעֲשִׁירִ֖ים		 		c/6223	HC/Aampa	וַ/עֲשִׁירִ֖ים		21jaw
+Eccl.10.6	6	בַּשֵּׁ֥פֶל		 		b/8216	HRd/Ncmsa	בַּ/שֵּׁ֥פֶל		21zfC
+Eccl.10.6	7	יֵשֵֽׁבוּ		׃ 		3427	HVqi3mp			21y6N
+Eccl.10.7	1	רָאִ֥יתִי		 		7200	HVqp1cs			21cUK
+Eccl.10.7	2	עֲבָדִ֖ים		 		5650	HNcmpa			21F7R
+Eccl.10.7	3	עַל		־		5921 a	HR			21YQ7
+Eccl.10.7	4	סוּסִ֑ים		 		5483 b	HNcmpa			215UP
+Eccl.10.7	5	וְשָׂרִ֛ים		 		c/8269	HC/Ncmpa	וְ/שָׂרִ֛ים		21cDe
+Eccl.10.7	6	הֹלְכִ֥ים		 		1980	HVqrmpa			21BtX
+Eccl.10.7	7	כַּעֲבָדִ֖ים		 		k/5650	HR/Ncmpa	כַּ/עֲבָדִ֖ים		218bP
+Eccl.10.7	8	עַל		־		5921 a	HR			21rbM
+Eccl.10.7	9	הָאָֽרֶץ		׃ 		d/776	HTd/Ncbsa	הָ/אָֽרֶץ		21gcX
+Eccl.10.8	1	חֹפֵ֥ר		 		2658	HVqrmsa			21VzD
+Eccl.10.8	2	גּוּמָּ֖ץ		 		1475	HNcmsa			21Lnv
+Eccl.10.8	3	בּ֣וֹ		 		b	HR/Sp3ms	בּ֣/וֹ		21FN2
+Eccl.10.8	4	יִפּ֑וֹל		 		5307	HVqi3ms			21kTA
+Eccl.10.8	5	וּפֹרֵ֥ץ		 		c/6555	HC/Vqrmsa	וּ/פֹרֵ֥ץ		21bQM
+Eccl.10.8	6	גָּדֵ֖ר		 		1447	HNcmsa			21rRy
+Eccl.10.8	7	יִשְּׁכֶ֥נּוּ		 		5391 a	HVqi3ms/Sp3ms	יִשְּׁכֶ֥/נּוּ		21HcR
+Eccl.10.8	8	נָחָֽשׁ		׃ 		5175	HNcmsa			219vS
+Eccl.10.9	1	מַסִּ֣יעַ		 		5265	HVhrmsa			21mbL
+Eccl.10.9	2	אֲבָנִ֔ים		 		68	HNcfpa			214U9
+Eccl.10.9	3	יֵעָצֵ֖ב		 		6087 a	HVNi3ms			21Vvg
+Eccl.10.9	4	בָּהֶ֑ם		 		b	HR/Sp3mp	בָּ/הֶ֑ם		21oYz
+Eccl.10.9	5	בּוֹקֵ֥עַ		 		1234	HVqrmsa			21dD2
+Eccl.10.9	6	עֵצִ֖ים		 		6086	HNcmpa			212t9
+Eccl.10.9	7	יִסָּ֥כֶן		 		5533 a	HVNi3ms			21fou
+Eccl.10.9	8	בָּֽם		׃ 		b	HR/Sp3mp	בָּֽ/ם		21DL4
+Eccl.10.10	1	אִם		־		518 a	HC			21vkx
+Eccl.10.10	2	קֵהָ֣ה		 		6949	HVpp3ms			21SdW
+Eccl.10.10	3	הַבַּרְזֶ֗ל		 		d/1270	HTd/Ncmsa	הַ/בַּרְזֶ֗ל		219jg
+Eccl.10.10	4	וְהוּא֙		 		c/1931	HC/Pp3ms	וְ/הוּא֙		21mAC
+Eccl.10.10	5	לֹא		־		3808	HTn			21LKt
+Eccl.10.10	6	פָנִ֣ים		 		6440	HNcbpa			21Q5x
+Eccl.10.10	7	קִלְקַ֔ל		 		7043	HVlp3ms			21TaA
+Eccl.10.10	8	וַחֲיָלִ֖ים		 		c/2428	HC/Ncmpa	וַ/חֲיָלִ֖ים		214d7
+Eccl.10.10	9	יְגַבֵּ֑ר		 		1396	HVpi3ms			21jMY
+Eccl.10.10	10	וְיִתְר֥וֹן		 		c/3504	HC/Ncmsc	וְ/יִתְר֥וֹן		21eip
+Eccl.10.10	11	הכשיר		 		3787	HVhc		הַכְשֵׁ֖ר	21jhu
+Eccl.10.10	12	חָכְמָֽה		׃ 		2451	HNcfsa			215Aa
+Eccl.10.11	1	אִם		־		518 a	HC			21zuz
+Eccl.10.11	2	יִשֹּׁ֥ךְ		 		5391 a	HVqi3ms			21BTS
+Eccl.10.11	3	הַנָּחָ֖שׁ		 		d/5175	HTd/Ncmsa	הַ/נָּחָ֖שׁ		21Hdk
+Eccl.10.11	4	בְּלוֹא		־		b/3808	HR/Tn	בְּ/לוֹא		21tbG
+Eccl.10.11	5	לָ֑חַשׁ		 		3908	HNcmsa			218hT
+Eccl.10.11	6	וְאֵ֣ין		 		c/369	HC/Tn	וְ/אֵ֣ין		211EK
+Eccl.10.11	7	יִתְר֔וֹן		 		3504	HNcmsa			21UYd
+Eccl.10.11	8	לְבַ֖עַל		 		l/1167	HR/Ncmsc	לְ/בַ֖עַל		21w2J
+Eccl.10.11	9	הַלָּשֽׁוֹן		׃ 		d/3956	HTd/Ncbsa	הַ/לָּשֽׁוֹן		21UcZ
+Eccl.10.12	1	דִּבְרֵ֥י		 		1697	HNcmpc			21SZA
+Eccl.10.12	2	פִי		־		6310	HNcmsc			21WeX
+Eccl.10.12	3	חָכָ֖ם		 		2450	HAamsa			21FoN
+Eccl.10.12	4	חֵ֑ן		 		2580	HNcmsa			21BK2
+Eccl.10.12	5	וְשִׂפְת֥וֹת		 		c/8193	HC/Ncfpc	וְ/שִׂפְת֥וֹת		21qoQ
+Eccl.10.12	6	כְּסִ֖יל		 		3684	HAamsa			21DV4
+Eccl.10.12	7	תְּבַלְּעֶֽנּוּ		׃ 		1104	HVpi3fs/Sp3ms	תְּבַלְּעֶֽ/נּוּ		21iex
+Eccl.10.13	1	תְּחִלַּ֥ת		 		8462	HNcfsc			21LMe
+Eccl.10.13	2	דִּבְרֵי		־		1697	HNcmpc			21zuk
+Eccl.10.13	3	פִ֖יהוּ		 		6310	HNcmsc/Sp3ms	פִ֖י/הוּ		215hm
+Eccl.10.13	4	סִכְל֑וּת		 		5531 b	HNcfsa			21a8a
+Eccl.10.13	5	וְאַחֲרִ֣ית		 		c/319	HC/Ncfsc	וְ/אַחֲרִ֣ית		21Avd
+Eccl.10.13	6	פִּ֔יהוּ		 		6310	HNcmsc/Sp3ms	פִּ֔י/הוּ		216nG
+Eccl.10.13	7	הוֹלֵל֖וּת		 		1948	HNcfsa			21p6C
+Eccl.10.13	8	רָעָֽה		׃ 		7451 a	HAafsa			21Dn5
+Eccl.10.14	1	וְהַסָּכָ֖ל		 		c/d/5530	HC/Td/Ncmsa	וְ/הַ/סָּכָ֖ל		217mc
+Eccl.10.14	2	יַרְבֶּ֣ה		 		7235 a	HVhi3ms			21icW
+Eccl.10.14	3	דְבָרִ֑ים		 		1697	HNcmpa			21WQu
+Eccl.10.14	4	לֹא		־		3808	HTn			21rMa
+Eccl.10.14	5	יֵדַ֤ע		 		3045	HVqi3ms			21H5x
+Eccl.10.14	6	הָאָדָם֙		 		d/120	HTd/Ncmsa	הָ/אָדָם֙		21Lft
+Eccl.10.14	7	מַה		־		4100	HTi			21bTD
+Eccl.10.14	8	שֶׁיִּֽהְיֶ֔ה		 		s/1961	HTr/Vqi3ms	שֶׁ/יִּֽהְיֶ֔ה		21W19
+Eccl.10.14	9	וַאֲשֶׁ֤ר		 		c/834 a	HC/Tr	וַ/אֲשֶׁ֤ר		21CUd
+Eccl.10.14	10	יִֽהְיֶה֙		 		1961	HVqi3ms			21dBb
+Eccl.10.14	11	מֵֽאַחֲרָ֔יו		 		m/310 a	HR/R/Sp3ms	מֵֽ/אַחֲרָ֔י/ו		21oQH
+Eccl.10.14	12	מִ֖י		 		4310	HTi			21FgV
+Eccl.10.14	13	יַגִּ֥יד		 		5046	HVhi3ms			21sAH
+Eccl.10.14	14	לֽוֹ		׃ 		l	HR/Sp3ms	לֽ/וֹ		21fPE
+Eccl.10.15	1	עֲמַ֥ל		 		5999	HNcbsc			21kFY
+Eccl.10.15	2	הַכְּסִילִ֖ים		 		d/3684	HTd/Aampa	הַ/כְּסִילִ֖ים		21oVM
+Eccl.10.15	3	תְּיַגְּעֶ֑נּוּ		 		3021	HVpi3fs/Sp3ms	תְּיַגְּעֶ֑/נּוּ		21DD6
+Eccl.10.15	4	אֲשֶׁ֥ר		 		834 a	HTr			21T6s
+Eccl.10.15	5	לֹֽא		־		3808	HTn			21UTG
+Eccl.10.15	6	יָדַ֖ע		 		3045	HVqp3ms			21TjC
+Eccl.10.15	7	לָלֶ֥כֶת		 		l/3212	HR/Vqc	לָ/לֶ֥כֶת		21B7W
+Eccl.10.15	8	אֶל		־		413	HR			21ggZ
+Eccl.10.15	9	עִֽיר		׃ 		5892 b	HNcfsa			21sDo
+Eccl.10.16	1	אִֽי		־		337	HTj			21hQe
+Eccl.10.16	2	לָ֣ךְ		 		l	HR/Sp2fs	לָ֣/ךְ		21Fmq
+Eccl.10.16	3	אֶ֔רֶץ		 		776	HNcbsa			214ga
+Eccl.10.16	4	שֶׁמַּלְכֵּ֖ךְ		 		s/4428	HTr/Ncmsc/Sp2fs	שֶׁ/מַּלְכֵּ֖/ךְ		21qZF
+Eccl.10.16	5	נָ֑עַר		 		5288	HNcmsa			21o7p
+Eccl.10.16	6	וְשָׂרַ֖יִךְ		 		c/8269	HC/Ncmpc/Sp2fs	וְ/שָׂרַ֖יִ/ךְ		21BQB
+Eccl.10.16	7	בַּבֹּ֥קֶר		 		b/1242	HRd/Ncmsa	בַּ/בֹּ֥קֶר		21dbJ
+Eccl.10.16	8	יֹאכֵֽלוּ		׃ 		398	HVqi3mp			215tL
+Eccl.10.17	1	אַשְׁרֵ֣יךְ		 		835	HNcmpc/Sp2fs	אַשְׁרֵ֣י/ךְ		21Pj9
+Eccl.10.17	2	אֶ֔רֶץ		 		776	HNcbsa			21YJJ
+Eccl.10.17	3	שֶׁמַּלְכֵּ֖ךְ		 		s/4428	HTr/Ncmsc/Sp2fs	שֶׁ/מַּלְכֵּ֖/ךְ		213Kp
+Eccl.10.17	4	בֶּן		־		1121 a	HNcmsc			21YWx
+Eccl.10.17	5	חוֹרִ֑ים		 		2715	HNcmpa			21d4u
+Eccl.10.17	6	וְשָׂרַ֨יִךְ֙		 		c/8269	HC/Ncmpc/Sp2fs	וְ/שָׂרַ֨יִ/ךְ֙		216vh
+Eccl.10.17	7	בָּעֵ֣ת		 		b/6256	HRd/Ncbsa	בָּ/עֵ֣ת		21rLV
+Eccl.10.17	8	יֹאכֵ֔לוּ		 		398	HVqi3mp			21PfL
+Eccl.10.17	9	בִּגְבוּרָ֖ה		 		b/1369	HR/Ncfsa	בִּ/גְבוּרָ֖ה		21YQQ
+Eccl.10.17	10	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		21Dr2
+Eccl.10.17	11	בַשְּׁתִֽי		׃ 		b/8358	HRd/Ncmsa	בַ/שְּׁתִֽי		21AAN
+Eccl.10.18	1	בַּעֲצַלְתַּ֖יִם		 		b/6103	HR/Ncfda	בַּ/עֲצַלְתַּ֖יִם		21FAQ
+Eccl.10.18	2	יִמַּ֣ךְ		 		4355	HVNi3ms			21bz3
+Eccl.10.18	3	הַמְּקָרֶ֑ה		 		d/4746	HTd/Ncmsa	הַ/מְּקָרֶ֑ה		21VeC
+Eccl.10.18	4	וּבְשִׁפְל֥וּת		 		c/b/8220	HC/R/Ncfsc	וּ/בְ/שִׁפְל֥וּת		21gEf
+Eccl.10.18	5	יָדַ֖יִם		 		3027	HNcbda			211Vr
+Eccl.10.18	6	יִדְלֹ֥ף		 		1811	HVqi3ms			21gUg
+Eccl.10.18	7	הַבָּֽיִת		׃ 		d/1004 b	HTd/Ncmsa	הַ/בָּֽיִת		21xr5
+Eccl.10.19	1	לִשְׂחוֹק֙		 		l/7814	HR/Ncmsa	לִ/שְׂחוֹק֙		21G11
+Eccl.10.19	2	עֹשִׂ֣ים		 		6213 a	HVqrmpa			21D9v
+Eccl.10.19	3	לֶ֔חֶם		 		3899	HNcbsa			21ZoM
+Eccl.10.19	4	וְיַ֖יִן		 		c/3196	HC/Ncmsa	וְ/יַ֖יִן		21bCV
+Eccl.10.19	5	יְשַׂמַּ֣ח		 		8055	HVpi3ms			21fVR
+Eccl.10.19	6	חַיִּ֑ים		 		2416 e	HAampa			21aDa
+Eccl.10.19	7	וְהַכֶּ֖סֶף		 		c/d/3701	HC/Td/Ncmsa	וְ/הַ/כֶּ֖סֶף		21ZXK
+Eccl.10.19	8	יַעֲנֶ֥ה		 		6030 b	HVqi3ms			21frz
+Eccl.10.19	9	אֶת		־		853	HTo			21EPL
+Eccl.10.19	10	הַכֹּֽל		׃ 		d/3605	HTd/Ncmsa	הַ/כֹּֽל		21zXD
+Eccl.10.20	1	גַּ֣ם		 		1571	HTa			214tD
+Eccl.10.20	2	בְּמַדָּֽעֲךָ֗		 		b/4093	HR/Ncmsc/Sp2ms	בְּ/מַדָּֽעֲ/ךָ֗		2164m
+Eccl.10.20	3	מֶ֚לֶךְ		 		4428	HNcmsa			21juf
+Eccl.10.20	4	אַל		־		408	HTn			211Wx
+Eccl.10.20	5	תְּקַלֵּ֔ל		 		7043	HVpj2ms			21FjT
+Eccl.10.20	6	וּבְחַדְרֵי֙		 		c/b/2315	HC/R/Ncmpc	וּ/בְ/חַדְרֵי֙		21fFL
+Eccl.10.20	7	מִשְׁכָּ֣בְךָ֔		 		4904	HNcmsc/Sp2ms	מִשְׁכָּ֣בְ/ךָ֔		21iyy
+Eccl.10.20	8	אַל		־		408	HTn			21fXN
+Eccl.10.20	9	תְּקַלֵּ֖ל		 		7043	HVpj2ms			21L79
+Eccl.10.20	10	עָשִׁ֑יר		 		6223	HAamsa			212g9
+Eccl.10.20	11	כִּ֣י		 		3588 a	HC			21PUa
+Eccl.10.20	12	ע֤וֹף		 		5775	HNcmsc			21r3q
+Eccl.10.20	13	הַשָּׁמַ֨יִם֙		 		d/8064	HTd/Ncmpa	הַ/שָּׁמַ֨יִם֙		21i7e
+Eccl.10.20	14	יוֹלִ֣יךְ		 		3212	HVhi3ms			21Mem
+Eccl.10.20	15	אֶת		־		853	HTo			21wNK
+Eccl.10.20	16	הַקּ֔וֹל		 		d/6963 a	HTd/Ncmsa	הַ/קּ֔וֹל		21bwY
+Eccl.10.20	17	וּבַ֥עַל		 		c/1167	HC/Ncmsc	וּ/בַ֥עַל		215e6
+Eccl.10.20	18	הכנפים		 		d/3671	HTd/Ncfda	ה/כנפים	כְּנָפַ֖יִם	21yr6
+Eccl.10.20	19	יַגֵּ֥יד		 		5046	HVhi3ms			21vA4
+Eccl.10.20	20	דָּבָֽר		׃ 		1697	HNcmsa			21KEn
+Eccl.11.1	1	שַׁלַּ֥ח		 		7971	HVpv2ms			21cPC
+Eccl.11.1	2	לַחְמְךָ֖		 		3899	HNcbsc/Sp2ms	לַחְמְ/ךָ֖		21Eoc
+Eccl.11.1	3	עַל		־		5921 a	HR			21Pdv
+Eccl.11.1	4	פְּנֵ֣י		 		6440	HNcbpc			21S7t
+Eccl.11.1	5	הַמָּ֑יִם		 		d/4325	HTd/Ncmpa	הַ/מָּ֑יִם		218F2
+Eccl.11.1	6	כִּֽי		־		3588 a	HC			21T2K
+Eccl.11.1	7	בְרֹ֥ב		 		b/7230	HR/Ncbsc	בְ/רֹ֥ב		21ouG
+Eccl.11.1	8	הַיָּמִ֖ים		 		d/3117	HTd/Ncmpa	הַ/יָּמִ֖ים		21xxG
+Eccl.11.1	9	תִּמְצָאֶֽנּוּ		׃ 		4672	HVqi2ms/Sp3ms	תִּמְצָאֶֽ/נּוּ		21vin
+Eccl.11.2	1	תֶּן		־		5414	HVqv2ms			21KSD
+Eccl.11.2	2	חֵ֥לֶק		 		2506 a	HNcmsa			21Eiv
+Eccl.11.2	3	לְשִׁבְעָ֖ה		 		l/7651	HR/Acmsa	לְ/שִׁבְעָ֖ה		21xpK
+Eccl.11.2	4	וְגַ֣ם		 		c/1571	HC/Ta	וְ/גַ֣ם		21Nix
+Eccl.11.2	5	לִשְׁמוֹנָ֑ה		 		l/8083	HR/Acmsa	לִ/שְׁמוֹנָ֑ה		21q1J
+Eccl.11.2	6	כִּ֚י		 		3588 a	HC			21Vg9
+Eccl.11.2	7	לֹ֣א		 		3808	HTn			21642
+Eccl.11.2	8	תֵדַ֔ע		 		3045	HVqi2ms			21sWs
+Eccl.11.2	9	מַה		־		4100	HTi			21mUy
+Eccl.11.2	10	יִּהְיֶ֥ה		 		1961	HVqi3ms			21v3c
+Eccl.11.2	11	רָעָ֖ה		 		7451 c	HNcfsa			21m6p
+Eccl.11.2	12	עַל		־		5921 a	HR			21BZu
+Eccl.11.2	13	הָאָֽרֶץ		׃ 		d/776	HTd/Ncbsa	הָ/אָֽרֶץ		21bwe
+Eccl.11.3	1	אִם		־		518 a	HC			21AWj
+Eccl.11.3	2	יִמָּלְא֨וּ		 		4390	HVNi3mp			21z96
+Eccl.11.3	3	הֶעָבִ֥ים		 		d/5645	HTd/Ncbpa	הֶ/עָבִ֥ים		21ufK
+Eccl.11.3	4	גֶּ֨שֶׁם֙		 		1653	HNcmsa			213CT
+Eccl.11.3	5	עַל		־		5921 a	HR			21Uhd
+Eccl.11.3	6	הָאָ֣רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֣רֶץ		211i2
+Eccl.11.3	7	יָרִ֔יקוּ		 		7324	HVhi3mp			21Lzv
+Eccl.11.3	8	וְאִם		־		c/518 a	HC/C	וְ/אִם		21Lun
+Eccl.11.3	9	יִפּ֥וֹל		 		5307	HVqi3ms			21PbF
+Eccl.11.3	10	עֵ֛ץ		 		6086	HNcmsa			21suR
+Eccl.11.3	11	בַּדָּר֖וֹם		 		b/1864	HRd/Ncmsa	בַּ/דָּר֖וֹם		21LXw
+Eccl.11.3	12	וְאִ֣ם		 		c/518 a	HC/C	וְ/אִ֣ם		21una
+Eccl.11.3	13	בַּצָּפ֑וֹן		 		b/6828	HRd/Ncfsa	בַּ/צָּפ֑וֹן		21em6
+Eccl.11.3	14	מְק֛וֹם		 		4725	HNcmsc			21157
+Eccl.11.3	15	שֶׁיִּפּ֥וֹל		 		s/5307	HTr/Vqi3ms	שֶׁ/יִּפּ֥וֹל		21quT
+Eccl.11.3	16	הָעֵ֖ץ		 		d/6086	HTd/Ncmsa	הָ/עֵ֖ץ		216Vo
+Eccl.11.3	17	שָׁ֥ם		 		8033	HD			21E91
+Eccl.11.3	18	יְהֽוּא		׃ 		1933 b	HVqi3ms			213Cf
+Eccl.11.4	1	שֹׁמֵ֥ר		 		8104	HVqrmsc			21bsi
+Eccl.11.4	2	ר֖וּחַ		 		7307	HNcbsa			21MWq
+Eccl.11.4	3	לֹ֣א		 		3808	HTn			2134f
+Eccl.11.4	4	יִזְרָ֑ע		 		2232	HVqi3ms			21aVY
+Eccl.11.4	5	וְרֹאֶ֥ה		 		c/7200	HC/Vqrmsa	וְ/רֹאֶ֥ה		21hNg
+Eccl.11.4	6	בֶעָבִ֖ים		 		b/5645	HRd/Ncbpa	בֶ/עָבִ֖ים		21G8o
+Eccl.11.4	7	לֹ֥א		 		3808	HTn			213Gd
+Eccl.11.4	8	יִקְצֽוֹר		׃ 		7114 b	HVqi3ms			21iWk
+Eccl.11.5	1	כַּאֲשֶׁ֨ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֨ר		21mCg
+Eccl.11.5	2	אֵֽינְךָ֤		 		369	HTn/Sp2ms	אֵֽינְ/ךָ֤		21tq2
+Eccl.11.5	3	יוֹדֵ֨עַ֙		 		3045	HVqrmsa			21V3N
+Eccl.11.5	4	מַה		־		4100	HTi			21hKH
+Eccl.11.5	5	דֶּ֣רֶךְ		 		1870	HNcbsc			21NHj
+Eccl.11.5	6	הָר֔וּחַ		 		d/7307	HTd/Ncbsa	הָ/ר֔וּחַ		21Pym
+Eccl.11.5	7	כַּעֲצָמִ֖ים		 		k/6106	HR/Ncfpa	כַּ/עֲצָמִ֖ים		21D5E
+Eccl.11.5	8	בְּבֶ֣טֶן		 		b/990	HR/Ncfsc	בְּ/בֶ֣טֶן		21rsU
+Eccl.11.5	9	הַמְּלֵאָ֑ה		 		d/4392	HTd/Aafsa	הַ/מְּלֵאָ֑ה		21nrb
+Eccl.11.5	10	כָּ֗כָה		 		3602	HD			21hgT
+Eccl.11.5	11	לֹ֤א		 		3808	HTn			21ycN
+Eccl.11.5	12	תֵדַע֙		 		3045	HVqi2ms			218Zr
+Eccl.11.5	13	אֶת		־		853	HTo			21Lrg
+Eccl.11.5	14	מַעֲשֵׂ֣ה		 		4639	HNcmsc			211L6
+Eccl.11.5	15	הָֽאֱלֹהִ֔ים		 		d/430	HTd/Ncmpa	הָֽ/אֱלֹהִ֔ים		21159
+Eccl.11.5	16	אֲשֶׁ֥ר		 		834 a	HTr			21yeC
+Eccl.11.5	17	יַעֲשֶׂ֖ה		 		6213 a	HVqi3ms			21Wj8
+Eccl.11.5	18	אֶת		־		853	HTo			21reX
+Eccl.11.5	19	הַכֹּֽל		׃ 		d/3605	HTd/Ncmsa	הַ/כֹּֽל		21Lng
+Eccl.11.6	1	בַּבֹּ֨קֶר֙		 		b/1242	HRd/Ncmsa	בַּ/בֹּ֨קֶר֙		21CzS
+Eccl.11.6	2	זְרַ֣ע		 		2232	HVqv2ms			21RCv
+Eccl.11.6	3	אֶת		־		853	HTo			21x1h
+Eccl.11.6	4	זַרְעֶ֔ךָ		 		2233	HNcmsc/Sp2ms	זַרְעֶ֔/ךָ		21YBK
+Eccl.11.6	5	וְלָעֶ֖רֶב		 		c/l/6153	HC/Rd/Ncmsa	וְ/לָ/עֶ֖רֶב		21GL3
+Eccl.11.6	6	אַל		־		408	HTn			21r2t
+Eccl.11.6	7	תַּנַּ֣ח		 		3240	HVhj2ms			21rWe
+Eccl.11.6	8	יָדֶ֑ךָ		 		3027	HNcbsc/Sp2ms	יָדֶ֑/ךָ		21zto
+Eccl.11.6	9	כִּי֩		 		3588 a	HC			21pCR
+Eccl.11.6	10	אֵֽינְךָ֨		 		369	HTn/Sp2ms	אֵֽינְ/ךָ֨		217YV
+Eccl.11.6	11	יוֹדֵ֜ע		 		3045	HVqrmsa			21K4a
+Eccl.11.6	12	אֵ֣י		 		335	HTi			21N17
+Eccl.11.6	13	זֶ֤ה		 		2088	HPdxms			213Nb
+Eccl.11.6	14	יִכְשָׁר֙		 		3787	HVqi3ms			21AES
+Eccl.11.6	15	הֲזֶ֣ה		 		i/2088	HTi/Pdxms	הֲ/זֶ֣ה		21hh3
+Eccl.11.6	16	אוֹ		־		176 a	HC			218xp
+Eccl.11.6	17	זֶ֔ה		 		2088	HPdxms			21wfD
+Eccl.11.6	18	וְאִם		־		c/518 a	HC/C	וְ/אִם		21Lka
+Eccl.11.6	19	שְׁנֵיהֶ֥ם		 		8147	HAcmdc/Sp3mp	שְׁנֵי/הֶ֥ם		21irT
+Eccl.11.6	20	כְּאֶחָ֖ד		 		k/259	HR/Acmsa	כְּ/אֶחָ֖ד		2122j
+Eccl.11.6	21	טוֹבִֽים		׃ 		2896 a	HAampa			212eE
+Eccl.11.7	1	וּמָת֖וֹק		 		c/4966	HC/Aamsa	וּ/מָת֖וֹק		21sGR
+Eccl.11.7	2	הָא֑וֹר		 		d/216	HTd/Ncbsa	הָ/א֑וֹר		21FKm
+Eccl.11.7	3	וְט֥וֹב		 		c/2896 a	HC/Aamsa	וְ/ט֥וֹב		21eb4
+Eccl.11.7	4	לַֽעֵינַ֖יִם		 		l/5869 a	HRd/Ncbda	לַֽ/עֵינַ֖יִם		21fqb
+Eccl.11.7	5	לִרְא֥וֹת		 		l/7200	HR/Vqc	לִ/רְא֥וֹת		21DUs
+Eccl.11.7	6	אֶת		־		853	HTo			21NwS
+Eccl.11.7	7	הַשָּֽׁמֶשׁ		׃ 		d/8121	HTd/Ncbsa	הַ/שָּֽׁמֶשׁ		21SdY
+Eccl.11.8	1	כִּ֣י		 		3588 b	HC			211bU
+Eccl.11.8	2	אִם		־		518 b	HC			21jno
+Eccl.11.8	3	שָׁנִ֥ים		 		8141	HNcfpa			21E7d
+Eccl.11.8	4	הַרְבֵּ֛ה		 		7235 a	HVha			21z2B
+Eccl.11.8	5	יִחְיֶ֥ה		 		2421	HVqi3ms			21WGp
+Eccl.11.8	6	הָאָדָ֖ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֖ם		21CRu
+Eccl.11.8	7	בְּכֻלָּ֣ם		 		b/3605	HR/Ncmsc/Sp3mp	בְּ/כֻלָּ֣/ם		21fwL
+Eccl.11.8	8	יִשְׂמָ֑ח		 		8055	HVqj3ms			21FAr
+Eccl.11.8	9	וְיִזְכֹּר֙		 		c/2142	HC/Vqj3ms	וְ/יִזְכֹּר֙		21TtK
+Eccl.11.8	10	אֶת		־		853	HTo			21Bqs
+Eccl.11.8	11	יְמֵ֣י		 		3117	HNcmpc			21UA1
+Eccl.11.8	12	הַחֹ֔שֶׁךְ		 		d/2822	HTd/Ncmsa	הַ/חֹ֔שֶׁךְ		21gLR
+Eccl.11.8	13	כִּֽי		־		3588 a	HC			21T3A
+Eccl.11.8	14	הַרְבֵּ֥ה		 		7235 a	HVha			21tvs
+Eccl.11.8	15	יִהְי֖וּ		 		1961	HVqi3mp			21gbJ
+Eccl.11.8	16	כָּל		־		3605	HNcmsa			21pr6
+Eccl.11.8	17	שֶׁבָּ֥א		 		s/935	HTr/Vqp3ms	שֶׁ/בָּ֥א		21T9M
+Eccl.11.8	18	הָֽבֶל		׃ 		1892	HNcmsa			21P1q
+Eccl.11.9	1	שְׂמַ֧ח		 		8055	HVqv2ms			21LYS
+Eccl.11.9	2	בָּח֣וּר		 		970	HNcmsa			21SKN
+Eccl.11.9	3	בְּיַלְדוּתֶ֗יךָ		 		b/3208	HR/Ncfpc/Sp2ms	בְּ/יַלְדוּתֶ֗י/ךָ		21BbD
+Eccl.11.9	4	וִֽיטִֽיבְךָ֤		 		c/3190	HC/Vhj3ms/Sp2ms	וִֽ/יטִֽיבְ/ךָ֤		21VEJ
+Eccl.11.9	5	לִבְּךָ֙		 		3820 a	HNcmsc/Sp2ms	לִבְּ/ךָ֙		21yhg
+Eccl.11.9	6	בִּימֵ֣י		 		b/3117	HR/Ncmpc	בִּ/ימֵ֣י		21T7C
+Eccl.11.9	7	בְחוּרוֹתֶ֔ךָ		 		979	HNcbpc/Sp2ms	בְחוּרוֹתֶ֔/ךָ		21smW
+Eccl.11.9	8	וְהַלֵּךְ֙		 		c/1980	HC/Vpv2ms	וְ/הַלֵּךְ֙		21DB1
+Eccl.11.9	9	בְּדַרְכֵ֣י		 		b/1870	HR/Ncbpc	בְּ/דַרְכֵ֣י		21Uz3
+Eccl.11.9	10	לִבְּךָ֔		 		3820 a	HNcmsc/Sp2ms	לִבְּ/ךָ֔		217xd
+Eccl.11.9	11	וּבְמַרְאֵ֖י		 		c/b/4758	HC/R/Ncmpc	וּ/בְ/מַרְאֵ֖י		21We7
+Eccl.11.9	12	עֵינֶ֑יךָ		 		5869 a	HNcbdc/Sp2ms	עֵינֶ֑י/ךָ		21ab8
+Eccl.11.9	13	וְדָ֕ע		 		c/3045	HC/Vqv2ms	וְ/דָ֕ע		21umg
+Eccl.11.9	14	כִּ֧י		 		3588 a	HC			21DQn
+Eccl.11.9	15	עַל		־		5921 a	HR			21Pv1
+Eccl.11.9	16	כָּל		־		3605	HNcmsc			21qti
+Eccl.11.9	17	אֵ֛לֶּה		 		428	HPdxcp			21y7b
+Eccl.11.9	18	יְבִֽיאֲךָ֥		 		935	HVhi3ms/Sp2ms	יְבִֽיאֲ/ךָ֥		21mPV
+Eccl.11.9	19	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21X7Q
+Eccl.11.9	20	בַּמִּשְׁפָּֽט		׃ 		b/4941	HRd/Ncmsa	בַּ/מִּשְׁפָּֽט		21Ls7
+Eccl.11.10	1	וְהָסֵ֥ר		 		c/5493	HC/Vhv2ms	וְ/הָסֵ֥ר		21pbK
+Eccl.11.10	2	כַּ֨עַס֙		 		3708 a	HNcmsa			21bd9
+Eccl.11.10	3	מִלִּבֶּ֔ךָ		 		m/3820 a	HR/Ncmsc/Sp2ms	מִ/לִּבֶּ֔/ךָ		2166B
+Eccl.11.10	4	וְהַעֲבֵ֥ר		 		c/5674 a	HC/Vhv2ms	וְ/הַעֲבֵ֥ר		21UxB
+Eccl.11.10	5	רָעָ֖ה		 		7451 c	HNcfsa			21EQ6
+Eccl.11.10	6	מִבְּשָׂרֶ֑ךָ		 		m/1320	HR/Ncmsc/Sp2ms	מִ/בְּשָׂרֶ֑/ךָ		21Hsg
+Eccl.11.10	7	כִּֽי		־		3588 a	HC			21CV5
+Eccl.11.10	8	הַיַּלְד֥וּת		 		d/3208	HTd/Ncfsa	הַ/יַּלְד֥וּת		21KuH
+Eccl.11.10	9	וְהַֽשַּׁחֲר֖וּת		 		c/d/7839	HC/Td/Ncfsa	וְ/הַֽ/שַּׁחֲר֖וּת		21174
+Eccl.11.10	10	הָֽבֶל		׃ 		1892	HNcmsa			21Nyn
+Eccl.12.1	1	וּזְכֹר֙		 		c/2142	HC/Vqv2ms	וּ/זְכֹר֙		21L6v
+Eccl.12.1	2	אֶת		־		853	HTo			21mn4
+Eccl.12.1	3	בּ֣וֹרְאֶ֔יךָ		 		1254 a	HVqrmpc/Sp2ms	בּ֣וֹרְאֶ֔י/ךָ		21Sga
+Eccl.12.1	4	בִּימֵ֖י		 		b/3117	HR/Ncmpc	בִּ/ימֵ֖י		21zPm
+Eccl.12.1	5	בְּחוּרֹתֶ֑יךָ		 		979	HNcbpc/Sp2ms	בְּחוּרֹתֶ֑י/ךָ		21dP1
+Eccl.12.1	6	עַ֣ד		 		5704	HR			21G4w
+Eccl.12.1	7	אֲשֶׁ֤ר		 		834 a	HTr			21bsJ
+Eccl.12.1	8	לֹא		־		3808	HTn			21WFx
+Eccl.12.1	9	יָבֹ֨אוּ֙		 		935	HVqi3mp			21fnp
+Eccl.12.1	10	יְמֵ֣י		 		3117	HNcmpc			2131T
+Eccl.12.1	11	הָֽרָעָ֔ה		 		d/7451 c	HTd/Ncfsa	הָֽ/רָעָ֔ה		21CPt
+Eccl.12.1	12	וְהִגִּ֣יעוּ		 		c/5060	HC/Vhq3cp	וְ/הִגִּ֣יעוּ		21beX
+Eccl.12.1	13	שָׁנִ֔ים		 		8141	HNcfpa			21RAc
+Eccl.12.1	14	אֲשֶׁ֣ר		 		834 a	HTr			211AV
+Eccl.12.1	15	תֹּאמַ֔ר		 		559	HVqi2ms			214TA
+Eccl.12.1	16	אֵֽין		־		369	HTn			21Dxr
+Eccl.12.1	17	לִ֥י		 		l	HR/Sp1cs	לִ֥/י		21Xre
+Eccl.12.1	18	בָהֶ֖ם		 		b	HR/Sp3mp	בָ/הֶ֖ם		219xv
+Eccl.12.1	19	חֵֽפֶץ		׃ 		2656	HNcmsa			21wci
+Eccl.12.2	1	עַ֠ד		 		5704	HR			21MpA
+Eccl.12.2	2	אֲשֶׁ֨ר		 		834 a	HTr			21Una
+Eccl.12.2	3	לֹֽא		־		3808	HTn			21jgC
+Eccl.12.2	4	תֶחְשַׁ֤ךְ		 		2821	HVqi3fs			21EC9
+Eccl.12.2	5	הַשֶּׁ֨מֶשׁ֙		 		d/8121	HTd/Ncbsa	הַ/שֶּׁ֨מֶשׁ֙		21Ati
+Eccl.12.2	6	וְהָא֔וֹר		 		c/d/216	HC/Td/Ncbsa	וְ/הָ/א֔וֹר		21BDF
+Eccl.12.2	7	וְהַיָּרֵ֖חַ		 		c/d/3394	HC/Td/Ncmsa	וְ/הַ/יָּרֵ֖חַ		21cw6
+Eccl.12.2	8	וְהַכּוֹכָבִ֑ים		 		c/d/3556	HC/Td/Ncmpa	וְ/הַ/כּוֹכָבִ֑ים		21xcg
+Eccl.12.2	9	וְשָׁ֥בוּ		 		c/7725	HC/Vqq3cp	וְ/שָׁ֥בוּ		213hZ
+Eccl.12.2	10	הֶעָבִ֖ים		 		d/5645	HTd/Ncbpa	הֶ/עָבִ֖ים		21Gh2
+Eccl.12.2	11	אַחַ֥ר		 		310 a	HR			21tTX
+Eccl.12.2	12	הַגָּֽשֶׁם		׃ 		d/1653	HTd/Ncmsa	הַ/גָּֽשֶׁם		21Khz
+Eccl.12.3	1	בַּיּ֗וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֗וֹם		21A9P
+Eccl.12.3	2	שֶׁיָּזֻ֨עוּ֙		 		s/2111	HTr/Vqi3mp	שֶׁ/יָּזֻ֨עוּ֙		21kHE
+Eccl.12.3	3	שֹׁמְרֵ֣י		 		8104	HVqrmpc			213yK
+Eccl.12.3	4	הַבַּ֔יִת		 		d/1004 b	HTd/Ncmsa	הַ/בַּ֔יִת		218ib
+Eccl.12.3	5	וְהִֽתְעַוְּת֖וּ		 		c/5791	HC/Vtq3cp	וְ/הִֽתְעַוְּת֖וּ		21cZW
+Eccl.12.3	6	אַנְשֵׁ֣י		 		376	HNcmpc			21qur
+Eccl.12.3	7	הֶחָ֑יִל		 		d/2428	HTd/Ncmsa	הֶ/חָ֑יִל		21kHk
+Eccl.12.3	8	וּבָטְל֤וּ		 		c/988	HC/Vqq3cp	וּ/בָטְל֤וּ		216Dh
+Eccl.12.3	9	הַטֹּֽחֲנוֹת֙		 		d/2912	HTd/Ncfpa	הַ/טֹּֽחֲנוֹת֙		21oAs
+Eccl.12.3	10	כִּ֣י		 		3588 a	HC			219eG
+Eccl.12.3	11	מִעֵ֔טוּ		 		4591	HVpp3cp			21PZV
+Eccl.12.3	12	וְחָשְׁכ֥וּ		 		c/2821	HC/Vqq3cp	וְ/חָשְׁכ֥וּ		21GDR
+Eccl.12.3	13	הָרֹא֖וֹת		 		d/7200	HTd/Vqrfpa	הָ/רֹא֖וֹת		2183x
+Eccl.12.3	14	בָּאֲרֻבּֽוֹת		׃ 		b/699	HRd/Ncfpa	בָּ/אֲרֻבּֽוֹת		21JGH
+Eccl.12.4	1	וְסֻגְּר֤וּ		 		c/5462	HC/VPq3cp	וְ/סֻגְּר֤וּ		21XV5
+Eccl.12.4	2	דְלָתַ֨יִם֙		 		1817 c	HNcfda			219Xx
+Eccl.12.4	3	בַּשּׁ֔וּק		 		b/7784	HRd/Ncmsa	בַּ/שּׁ֔וּק		21hrb
+Eccl.12.4	4	בִּשְׁפַ֖ל		 		b/8217	HR/Vqc	בִּ/שְׁפַ֖ל		211hG
+Eccl.12.4	5	ק֣וֹל		 		6963 a	HNcmsc			21qmG
+Eccl.12.4	6	הַֽטַּחֲנָ֑ה		 		d/2913	HTd/Ncfsa	הַֽ/טַּחֲנָ֑ה		21VX8
+Eccl.12.4	7	וְיָקוּם֙		 		c/6965 b	HC/Vqi3ms	וְ/יָקוּם֙		219yf
+Eccl.12.4	8	לְק֣וֹל		 		l/6963 a	HR/Ncmsc	לְ/ק֣וֹל		214wk
+Eccl.12.4	9	הַצִּפּ֔וֹר		 		d/6833	HTd/Ncbsa	הַ/צִּפּ֔וֹר		21wip
+Eccl.12.4	10	וְיִשַּׁ֖חוּ		 		c/7817	HC/VNi3mp	וְ/יִשַּׁ֖חוּ		21cyY
+Eccl.12.4	11	כָּל		־		3605	HNcmsc			21vHx
+Eccl.12.4	12	בְּנ֥וֹת		 		1323	HNcfpc			21FX1
+Eccl.12.4	13	הַשִּֽׁיר		׃ 		d/7892 a	HTd/Ncbsa	הַ/שִּֽׁיר		21eb2
+Eccl.12.5	1	גַּ֣ם		 		1571	HTa			21c6H
+Eccl.12.5	2	מִגָּבֹ֤הַּ		 		m/1364	HR/Aamsa	מִ/גָּבֹ֤הַּ		21aZW
+Eccl.12.5	3	יִרָ֨אוּ֙		 		3372	HVqi3mp			215aX
+Eccl.12.5	4	וְחַתְחַתִּ֣ים		 		c/2849	HC/Ncmpa	וְ/חַתְחַתִּ֣ים		21U87
+Eccl.12.5	5	בַּדֶּ֔רֶךְ		 		b/1870	HRd/Ncbsa	בַּ/דֶּ֔רֶךְ		21NqP
+Eccl.12.5	6	וְיָנֵ֤אץ		 		c/5006	HC/Vhi3ms	וְ/יָנֵ֤אץ		21mnj
+Eccl.12.5	7	הַשָּׁקֵד֙		 		d/8247	HTd/Ncmsa	הַ/שָּׁקֵד֙		213KS
+Eccl.12.5	8	וְיִסְתַּבֵּ֣ל		 		c/5445	HC/Vti3ms	וְ/יִסְתַּבֵּ֣ל		21MZD
+Eccl.12.5	9	הֶֽחָגָ֔ב		 		d/2284	HTd/Ncmsa	הֶֽ/חָגָ֔ב		218qW
+Eccl.12.5	10	וְתָפֵ֖ר		 		c/6565 a	HC/Vhi3fs	וְ/תָפֵ֖ר		21FvR
+Eccl.12.5	11	הָֽאֲבִיּוֹנָ֑ה		 		d/35	HTd/Ncfsa	הָֽ/אֲבִיּוֹנָ֑ה		21G9D
+Eccl.12.5	12	כִּֽי		־		3588 a	HC			21VL7
+Eccl.12.5	13	הֹלֵ֤ךְ		 		1980	HVqrmsa			216Zy
+Eccl.12.5	14	הָאָדָם֙		 		d/120	HTd/Ncmsa	הָ/אָדָם֙		21S9D
+Eccl.12.5	15	אֶל		־		413	HR			21PJd
+Eccl.12.5	16	בֵּ֣ית		 		1004 b	HNcmsc			21nWN
+Eccl.12.5	17	עוֹלָמ֔וֹ		 		5769	HNcmsc/Sp3ms	עוֹלָמ֔/וֹ		21Jus
+Eccl.12.5	18	וְסָבְב֥וּ		 		c/5437	HC/Vqq3cp	וְ/סָבְב֥וּ		21WyJ
+Eccl.12.5	19	בָשּׁ֖וּק		 		b/7784	HRd/Ncmsa	בָ/שּׁ֖וּק		21AS9
+Eccl.12.5	20	הַסֹּפְדִֽים		׃ 		d/5594	HTd/Vqrmpa	הַ/סֹּפְדִֽים		21Kp3
+Eccl.12.6	1	עַ֣ד		 		5704	HR			219db
+Eccl.12.6	2	אֲשֶׁ֤ר		 		834 a	HTr			21o7X
+Eccl.12.6	3	לֹֽא		־		3808	HTn			21WoY
+Eccl.12.6	4	ירחק		 		7368	HVqi3ms		יֵרָתֵק֙	211bu
+Eccl.12.6	5	חֶ֣בֶל		 		2256 a	HNcbsc			21c5u
+Eccl.12.6	6	הַכֶּ֔סֶף		 		d/3701	HTd/Ncmsa	הַ/כֶּ֔סֶף		21LeR
+Eccl.12.6	7	וְתָרֻ֖ץ		 		c/7533	HC/Vqi3fs	וְ/תָרֻ֖ץ		21vkF
+Eccl.12.6	8	גֻּלַּ֣ת		 		1543	HNcfsc			21skP
+Eccl.12.6	9	הַזָּהָ֑ב		 		d/2091	HTd/Ncmsa	הַ/זָּהָ֑ב		21MnR
+Eccl.12.6	10	וְתִשָּׁ֤בֶר		 		c/7665	HC/VNi3fs	וְ/תִשָּׁ֤בֶר		216Ze
+Eccl.12.6	11	כַּד֙		 		3537	HNcfsa			21oeq
+Eccl.12.6	12	עַל		־		5921 a	HR			21XJ4
+Eccl.12.6	13	הַמַּבּ֔וּעַ		 		d/4002	HTd/Ncmsa	הַ/מַּבּ֔וּעַ		21VLE
+Eccl.12.6	14	וְנָרֹ֥ץ		 		c/7533	HC/VNq3ms	וְ/נָרֹ֥ץ		21RRT
+Eccl.12.6	15	הַגַּלְגַּ֖ל		 		d/1534	HTd/Ncmsa	הַ/גַּלְגַּ֖ל		211WQ
+Eccl.12.6	16	אֶל		־		413	HR			21GpM
+Eccl.12.6	17	הַבּֽוֹר		׃ 		d/953 a	HTd/Ncmsa	הַ/בּֽוֹר		21sbU
+Eccl.12.7	1	וְיָשֹׁ֧ב		 		c/7725	HC/Vqi3ms	וְ/יָשֹׁ֧ב		21WbS
+Eccl.12.7	2	הֶעָפָ֛ר		 		d/6083	HTd/Ncmsa	הֶ/עָפָ֛ר		21JSM
+Eccl.12.7	3	עַל		־		5921 a	HR			21LLT
+Eccl.12.7	4	הָאָ֖רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֖רֶץ		219QD
+Eccl.12.7	5	כְּשֶׁהָיָ֑ה		 		k/s/1961	HR/Tr/Vqp3ms	כְּ/שֶׁ/הָיָ֑ה		21Wuu
+Eccl.12.7	6	וְהָר֣וּחַ		 		c/d/7307	HC/Td/Ncbsa	וְ/הָ/ר֣וּחַ		21Pyy
+Eccl.12.7	7	תָּשׁ֔וּב		 		7725	HVqi3fs			21pqj
+Eccl.12.7	8	אֶל		־		413	HR			212yD
+Eccl.12.7	9	הָאֱלֹהִ֖ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֖ים		21ydy
+Eccl.12.7	10	אֲשֶׁ֥ר		 		834 a	HTr			21Au7
+Eccl.12.7	11	נְתָנָֽהּ		׃ 		5414	HVqp3ms/Sp3fs	נְתָנָֽ/הּ		21GwZ
+Eccl.12.8	1	הֲבֵ֧ל		 		1892	HNcmsc			21dXD
+Eccl.12.8	2	הֲבָלִ֛ים		 		1892	HNcmpa			213Wn
+Eccl.12.8	3	אָמַ֥ר		 		559	HVqp3ms			216dK
+Eccl.12.8	4	הַקּוֹהֶ֖לֶת		 		d/6953	HTd/Ncmsa	הַ/קּוֹהֶ֖לֶת		21sKp
+Eccl.12.8	5	הַכֹּ֥ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֥ל		21icY
+Eccl.12.8	6	הָֽבֶל		׃ 		1892	HNcmsa			21bVT
+Eccl.12.9	1	וְיֹתֵ֕ר		 		c/3148	HC/Ncmsa	וְ/יֹתֵ֕ר		21Vdb
+Eccl.12.9	2	שֶׁהָיָ֥ה		 		s/1961	HTr/Vqp3ms	שֶׁ/הָיָ֥ה		21GEn
+Eccl.12.9	3	קֹהֶ֖לֶת		 		6953	HNcmsa			21JcF
+Eccl.12.9	4	חָכָ֑ם		 		2450	HAamsa			21GWd
+Eccl.12.9	5	ע֗וֹד		 		5750	HD			21S7b
+Eccl.12.9	6	לִמַּד		־		3925	HVpp3ms			21FMA
+Eccl.12.9	7	דַּ֨עַת֙		 		1847	HNcfsa			217jb
+Eccl.12.9	8	אֶת		־		853	HTo			21acY
+Eccl.12.9	9	הָעָ֔ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֔ם		21kuq
+Eccl.12.9	10	וְאִזֵּ֣ן		 		c/239	HC/Vpp3ms	וְ/אִזֵּ֣ן		2176D
+Eccl.12.9	11	וְחִקֵּ֔ר		 		c/2713	HC/Vpp3ms	וְ/חִקֵּ֔ר		21sYV
+Eccl.12.9	12	תִּקֵּ֖ן		 		8626	HVpp3ms			21fgo
+Eccl.12.9	13	מְשָׁלִ֥ים		 		4912	HNcmpa			21C3i
+Eccl.12.9	14	הַרְבֵּֽה		׃ 		7235 a	HVha			21K31
+Eccl.12.10	1	בִּקֵּ֣שׁ		 		1245	HVpp3ms			21Mxg
+Eccl.12.10	2	קֹהֶ֔לֶת		 		6953	HNcmsa			21UVY
+Eccl.12.10	3	לִמְצֹ֖א		 		l/4672	HR/Vqc	לִ/מְצֹ֖א		21ive
+Eccl.12.10	4	דִּבְרֵי		־		1697	HNcmpc			21m9N
+Eccl.12.10	5	חֵ֑פֶץ		 		2656	HNcmsa			21Gyf
+Eccl.12.10	6	וְכָת֥וּב		 		c/3789	HC/Vqsmsa	וְ/כָת֥וּב		21j6U
+Eccl.12.10	7	יֹ֖שֶׁר		 		3476	HNcmsa			21T8G
+Eccl.12.10	8	דִּבְרֵ֥י		 		1697	HNcmpc			21h69
+Eccl.12.10	9	אֱמֶֽת		׃ 		571	HNcfsa			21Hpm
+Eccl.12.11	1	דִּבְרֵ֤י		 		1697	HNcmpc			21U2e
+Eccl.12.11	2	חֲכָמִים֙		 		2450	HAampa			21UaK
+Eccl.12.11	3	כַּדָּ֣רְבֹנ֔וֹת		 		k/1861 b	HRd/Ncbpa	כַּ/דָּ֣רְבֹנ֔וֹת		21FLe
+Eccl.12.11	4	וּֽכְמַשְׂמְר֥וֹת		 		c/k/4930	HC/R/Ncbpa	וּֽ/כְ/מַשְׂמְר֥וֹת		21TjF
+Eccl.12.11	5	נְטוּעִ֖ים		 		5193	HVqsmpa			21tFS
+Eccl.12.11	6	בַּעֲלֵ֣י		 		1167	HNcmpc			21wv4
+Eccl.12.11	7	אֲסֻפּ֑וֹת		 		627	HNcfpa			211QE
+Eccl.12.11	8	נִתְּנ֖וּ		 		5414	HVNp3cp			21HFk
+Eccl.12.11	9	מֵרֹעֶ֥ה		 		m/7462 b	HR/Vqrmsa	מֵ/רֹעֶ֥ה		21bMt
+Eccl.12.11	10	אֶחָֽד		׃ 		259	HAcmsa			21fjp
+Eccl.12.12	1	וְיֹתֵ֥ר		 		c/3148	HC/Ncmsa	וְ/יֹתֵ֥ר		21hSe
+Eccl.12.12	2	מֵהֵ֖מָּה		 		m/1992	HR/Pdxmp	מֵ/הֵ֖מָּה		21JDi
+Eccl.12.12	3	בְּנִ֣י		 		1121 a	HNcmsc/Sp1cs	בְּנִ֣/י		21pLR
+Eccl.12.12	4	הִזָּהֵ֑ר		 		2094 b	HVNv2ms			21UUk
+Eccl.12.12	5	עֲשׂ֨וֹת		 		6213 a	HVqc			21FGD
+Eccl.12.12	6	סְפָרִ֤ים		 		5612 a	HNcmpa			21cjX
+Eccl.12.12	7	הַרְבֵּה֙		 		7235 a	HVha			21BD2
+Eccl.12.12	8	אֵ֣ין		 		369	HTn			21fQf
+Eccl.12.12	9	קֵ֔ץ		 		7093	HNcmsa			21cFY
+Eccl.12.12	10	וְלַ֥הַג		 		c/3854	HC/Ncmsa	וְ/לַ֥הַג		21czF
+Eccl.12.12	11	הַרְבֵּ֖ה		 		7235 a	HVha			21BK6
+Eccl.12.12	12	יְגִעַ֥ת		 		3024	HNcfsc			21drG
+Eccl.12.12	13	בָּשָֽׂר		׃ 		1320	HNcmsa			21tUv
+Eccl.12.13	1	ס֥וֹף		 		5490	HNcmsc			21VQ4
+Eccl.12.13	2	דָּבָ֖ר		 		1697	HNcmsa			21S5J
+Eccl.12.13	3	הַכֹּ֣ל		 		d/3605	HTd/Ncmsa	הַ/כֹּ֣ל		21bwb
+Eccl.12.13	4	נִשְׁמָ֑ע		 		8085	HVNp3ms			21gNm
+Eccl.12.13	5	אֶת		־		853	HTo			21ZtA
+Eccl.12.13	6	הָאֱלֹהִ֤ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֤ים		21u1F
+Eccl.12.13	7	יְרָא֙		 		3372	HVqv2ms			21agt
+Eccl.12.13	8	וְאֶת		־		c/853	HC/To	וְ/אֶת		21csz
+Eccl.12.13	9	מִצְוֺתָ֣יו		 		4687	HNcfpc/Sp3ms	מִצְוֺתָ֣י/ו		21wNM
+Eccl.12.13	10	שְׁמ֔וֹר		 		8104	HVqv2ms			21rRN
+Eccl.12.13	11	כִּי		־		3588 a	HC			21Ade
+Eccl.12.13	12	זֶ֖ה		 		2088	HPdxms			21KH4
+Eccl.12.13	13	כָּל		־		3605	HNcmsc			21kAt
+Eccl.12.13	14	הָאָדָֽם		׃ 		d/120	HTd/Ncmsa	הָ/אָדָֽם		21JGi
+Eccl.12.14	1	כִּ֤י		 		3588 a	HC			21KWf
+Eccl.12.14	2	אֶת		־		853	HTo			21mD6
+Eccl.12.14	3	כָּל		־		3605	HNcmsc			21xhB
+Eccl.12.14	4	מַֽעֲשֶׂ֔ה		 		4639	HNcmsa			2175Z
+Eccl.12.14	5	הָאֱלֹהִ֛ים		 		d/430	HTd/Ncmpa	הָ/אֱלֹהִ֛ים		21vHP
+Eccl.12.14	6	יָבִ֥א		 		935	HVhi3ms			21CmX
+Eccl.12.14	7	בְמִשְׁפָּ֖ט		 		b/4941	HR/Ncmsa	בְ/מִשְׁפָּ֖ט		21rpF
+Eccl.12.14	8	עַ֣ל		 		5921 a	HR			2117V
+Eccl.12.14	9	כָּל		־		3605	HNcmsc			21qbi
+Eccl.12.14	10	נֶעְלָ֑ם		 		5956	HVNrmsa			21WH5
+Eccl.12.14	11	אִם		־		518 a	HC			21Wu9
+Eccl.12.14	12	ט֖וֹב		 		2896 a	HAamsa			21Wfj
+Eccl.12.14	13	וְאִם		־		c/518 a	HC/C	וְ/אִם		21MRr
+Eccl.12.14	14	רָֽע		׃ 		7451 a	HAamsa			21d46

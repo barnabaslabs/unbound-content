@@ -1,0 +1,3046 @@
+ref	pos	text	before	after	para	lemma	morph	segs	qere	wid
+Esth.1.1	1	וַיְהִ֖י		 	1	c/1961	HC/Vqw3ms	וַ/יְהִ֖י		17xeN
+Esth.1.1	2	בִּימֵ֣י		 		b/3117	HR/Ncmpc	בִּ/ימֵ֣י		17Nvk
+Esth.1.1	3	אֲחַשְׁוֵר֑וֹשׁ		 		325	HNp			17TyA
+Esth.1.1	4	ה֣וּא		 		1931	HPp3ms			17vuQ
+Esth.1.1	5	אֲחַשְׁוֵר֗וֹשׁ		 		325	HNp			17TSc
+Esth.1.1	6	הַמֹּלֵךְ֙		 		d/4427 a	HTd/Vqrmsa	הַ/מֹּלֵךְ֙		17k5P
+Esth.1.1	7	מֵהֹ֣דּוּ		 		m/1912	HR/Np	מֵ/הֹ֣דּוּ		17nPh
+Esth.1.1	8	וְעַד		־		c/5704	HC/R	וְ/עַד		17LN3
+Esth.1.1	9	כּ֔וּשׁ		 		3568 a	HNp			17Qzf
+Esth.1.1	10	שֶׁ֛בַע		 		7651	HAcfsa			17aPd
+Esth.1.1	11	וְעֶשְׂרִ֥ים		 		c/6242	HC/Acbpa	וְ/עֶשְׂרִ֥ים		17eYX
+Esth.1.1	12	וּמֵאָ֖ה		 		c/3967	HC/Acbsa	וּ/מֵאָ֖ה		17C5U
+Esth.1.1	13	מְדִינָֽה		׃ 		4082	HNcfsa			17qNN
+Esth.1.2	1	בַּיָּמִ֖ים		 		b/3117	HRd/Ncmpa	בַּ/יָּמִ֖ים		17EVS
+Esth.1.2	2	הָהֵ֑ם		 		d/1992	HTd/Pp3mp	הָ/הֵ֑ם		17PB6
+Esth.1.2	3	כְּשֶׁ֣בֶת		 ׀ 		k/3427	HR/Vqc	כְּ/שֶׁ֣בֶת		1737c
+Esth.1.2	4	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17x9c
+Esth.1.2	5	אֲחַשְׁוֵר֗וֹשׁ		 		325	HNp			17yNB
+Esth.1.2	6	עַ֚ל		 		5921 a	HR			1729t
+Esth.1.2	7	כִּסֵּ֣א		 		3678	HNcmsc			17KZG
+Esth.1.2	8	מַלְכוּת֔וֹ		 		4438	HNcfsc/Sp3ms	מַלְכוּת֔/וֹ		17TZE
+Esth.1.2	9	אֲשֶׁ֖ר		 		834 a	HTr			17thY
+Esth.1.2	10	בְּשׁוּשַׁ֥ן		 		b/7800	HR/Np	בְּ/שׁוּשַׁ֥ן		17JM7
+Esth.1.2	11	הַבִּירָֽה		׃ 		d/1002	HTd/Ncfsa	הַ/בִּירָֽה		17fpo
+Esth.1.3	1	בִּשְׁנַ֤ת		 		b/8141	HR/Ncfsc	בִּ/שְׁנַ֤ת		17W26
+Esth.1.3	2	שָׁלוֹשׁ֙		 		7969	HAcfsa			17yw4
+Esth.1.3	3	לְמָלְכ֔וֹ		 		l/4427 a	HR/Vqc/Sp3ms	לְ/מָלְכ֔/וֹ		17jbg
+Esth.1.3	4	עָשָׂ֣ה		 		6213 a	HVqp3ms			17USR
+Esth.1.3	5	מִשְׁתֶּ֔ה		 		4960	HNcmsa			17v6U
+Esth.1.3	6	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		175SS
+Esth.1.3	7	שָׂרָ֖יו		 		8269	HNcmpc/Sp3ms	שָׂרָ֖י/ו		17GzE
+Esth.1.3	8	וַעֲבָדָ֑יו		 		c/5650	HC/Ncmpc/Sp3ms	וַ/עֲבָדָ֑י/ו		17qCU
+Esth.1.3	9	חֵ֣יל		 ׀ 		2428	HNcmsc			17g2y
+Esth.1.3	10	פָּרַ֣ס		 		6539	HNp			17jQb
+Esth.1.3	11	וּמָדַ֗י		 		c/4074	HC/Np	וּ/מָדַ֗י		17794
+Esth.1.3	12	הַֽפַּרְתְּמִ֛ים		 		d/6579	HTd/Ncmpa	הַֽ/פַּרְתְּמִ֛ים		17CsU
+Esth.1.3	13	וְשָׂרֵ֥י		 		c/8269	HC/Ncmpc	וְ/שָׂרֵ֥י		17XR4
+Esth.1.3	14	הַמְּדִינ֖וֹת		 		d/4082	HTd/Ncfpa	הַ/מְּדִינ֖וֹת		17KvS
+Esth.1.3	15	לְפָנָֽיו		׃ 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָֽי/ו		17dBc
+Esth.1.4	1	בְּהַרְאֹת֗וֹ		 		b/7200	HR/Vhc/Sp3ms	בְּ/הַרְאֹת֗/וֹ		17nAB
+Esth.1.4	2	אֶת		־		853	HTo			17kfX
+Esth.1.4	3	עֹ֨שֶׁר֙		 		6239	HNcmsc			17Wkf
+Esth.1.4	4	כְּב֣וֹד		 		3519	HNcbsc			17wrL
+Esth.1.4	5	מַלְכוּת֔וֹ		 		4438	HNcfsc/Sp3ms	מַלְכוּת֔/וֹ		173TL
+Esth.1.4	6	וְאֶ֨ת		־		c/853	HC/To	וְ/אֶ֨ת		17LeN
+Esth.1.4	7	יְקָ֔ר		 		3366	HNcmsc			17sMn
+Esth.1.4	8	תִּפְאֶ֖רֶת		 		8597	HNcfsc			17Y3z
+Esth.1.4	9	גְּדוּלָּת֑וֹ		 		1420	HNcfsc/Sp3ms	גְּדוּלָּת֑/וֹ		17NQN
+Esth.1.4	10	יָמִ֣ים		 		3117	HNcmpa			17uLf
+Esth.1.4	11	רַבִּ֔ים		 		7227 a	HAampa			17kA7
+Esth.1.4	12	שְׁמוֹנִ֥ים		 		8084	HAcbpa			173TS
+Esth.1.4	13	וּמְאַ֖ת		 		c/3967	HC/Acbsc	וּ/מְאַ֖ת		17NFp
+Esth.1.4	14	יֽוֹם		׃ 		3117	HNcmsa			177am
+Esth.1.5	1	וּבִמְל֣וֹאת		 ׀ 		c/b/4390	HC/R/Vqc	וּ/בִ/מְל֣וֹאת		17hh7
+Esth.1.5	2	הַיָּמִ֣ים		 		d/3117	HTd/Ncmpa	הַ/יָּמִ֣ים		17BsK
+Esth.1.5	3	הָאֵ֗לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֗לֶּה		17fsu
+Esth.1.5	4	עָשָׂ֣ה		 		6213 a	HVqp3ms			178M6
+Esth.1.5	5	הַמֶּ֡לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֡לֶךְ		17wM5
+Esth.1.5	6	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		17qty
+Esth.1.5	7	הָעָ֣ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֣ם		175gQ
+Esth.1.5	8	הַנִּמְצְאִים֩		 		d/4672	HTd/VNrmpa	הַ/נִּמְצְאִים֩		17Xw6
+Esth.1.5	9	בְּשׁוּשַׁ֨ן		 		b/7800	HR/Np	בְּ/שׁוּשַׁ֨ן		17eHJ
+Esth.1.5	10	הַבִּירָ֜ה		 		d/1002	HTd/Ncfsa	הַ/בִּירָ֜ה		17H6L
+Esth.1.5	11	לְמִגָּ֧דוֹל		 		l/m/1419 a	HR/R/Aamsa	לְ/מִ/גָּ֧דוֹל		17bmv
+Esth.1.5	12	וְעַד		־		c/5704	HC/R	וְ/עַד		17FV9
+Esth.1.5	13	קָטָ֛ן		 		6996 a	HAamsa			17Xm1
+Esth.1.5	14	מִשְׁתֶּ֖ה		 		4960	HNcmsa			17UE6
+Esth.1.5	15	שִׁבְעַ֣ת		 		7651	HAcmsc			17goK
+Esth.1.5	16	יָמִ֑ים		 		3117	HNcmpa			17CyH
+Esth.1.5	17	בַּחֲצַ֕ר		 		b/2691 a	HR/Ncbsc	בַּ/חֲצַ֕ר		17A4a
+Esth.1.5	18	גִּנַּ֥ת		 		1594	HNcfsc			175Pr
+Esth.1.5	19	בִּיתַ֖ן		 		1055	HNcmsc			17L4k
+Esth.1.5	20	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17Mnv
+Esth.1.6	1	ח֣וּר		 ׀ 		2353	HNcmsa			17mwU
+Esth.1.6	2	כַּרְפַּ֣ס		 		3768	HNcmsa			17tKT
+Esth.1.6	3	וּתְכֵ֗לֶת		 		c/8504	HC/Ncfsa	וּ/תְכֵ֗לֶת		17NRT
+Esth.1.6	4	אָחוּז֙		 		270	HVqsmsa			17sRU
+Esth.1.6	5	בְּחַבְלֵי		־		b/2256 a	HR/Ncbpc	בְּ/חַבְלֵי		17Wxq
+Esth.1.6	6	ב֣וּץ		 		948	HNcmsa			179qY
+Esth.1.6	7	וְאַרְגָּמָ֔ן		 		c/713	HC/Ncmsa	וְ/אַרְגָּמָ֔ן		17n5f
+Esth.1.6	8	עַל		־		5921 a	HR			17YUq
+Esth.1.6	9	גְּלִ֥ילֵי		 		1550 b	HNcmpc			17fQr
+Esth.1.6	10	כֶ֖סֶף		 		3701	HNcmsa			17L7t
+Esth.1.6	11	וְעַמּ֣וּדֵי		 		c/5982	HC/Ncmpc	וְ/עַמּ֣וּדֵי		17A74
+Esth.1.6	12	שֵׁ֑שׁ		 		8336 a	HAcfsa			17dNE
+Esth.1.6	13	מִטּ֣וֹת		 ׀ 		4296	HNcfpc			17xdF
+Esth.1.6	14	זָהָ֣ב		 		2091	HNcmsa			17AYg
+Esth.1.6	15	וָכֶ֗סֶף		 		c/3701	HC/Ncmsa	וָ/כֶ֗סֶף		17Ls9
+Esth.1.6	16	עַ֛ל		 		5921 a	HR			17Snp
+Esth.1.6	17	רִֽצְפַ֥ת		 		7531 a	HNcfsc			1787B
+Esth.1.6	18	בַּהַט		־		923	HNcmsa			17nLp
+Esth.1.6	19	וָשֵׁ֖שׁ		 		c/8336 a	HC/Acfsa	וָ/שֵׁ֖שׁ		17PzC
+Esth.1.6	20	וְדַ֥ר		 		c/1858	HC/Ncmsa	וְ/דַ֥ר		17NPq
+Esth.1.6	21	וְסֹחָֽרֶת		׃ 		c/5508	HC/Ncfsa	וְ/סֹחָֽרֶת		17d5m
+Esth.1.7	1	וְהַשְׁקוֹת֙		 		c/8248	HC/Vhc	וְ/הַשְׁקוֹת֙		17BYa
+Esth.1.7	2	בִּכְלֵ֣י		 		b/3627	HR/Ncmpc	בִּ/כְלֵ֣י		17LJh
+Esth.1.7	3	זָהָ֔ב		 		2091	HNcmsa			17tRR
+Esth.1.7	4	וְכֵלִ֖ים		 		c/3627	HC/Ncmpa	וְ/כֵלִ֖ים		17Q7E
+Esth.1.7	5	מִכֵּלִ֣ים		 		m/3627	HR/Ncmpa	מִ/כֵּלִ֣ים		17dv1
+Esth.1.7	6	שׁוֹנִ֑ים		 		8138 a	HVqrmpa			17QwM
+Esth.1.7	7	וְיֵ֥ין		 		c/3196	HC/Ncmsc	וְ/יֵ֥ין		17a62
+Esth.1.7	8	מַלְכ֛וּת		 		4438	HNcfsa			17KvD
+Esth.1.7	9	רָ֖ב		 		7227 a	HAamsa			17GLz
+Esth.1.7	10	כְּיַ֥ד		 		k/3027	HR/Ncbsc	כְּ/יַ֥ד		17BU7
+Esth.1.7	11	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17iy2
+Esth.1.8	1	וְהַשְּׁתִיָּ֥ה		 		c/d/8360	HC/Td/Ncfsa	וְ/הַ/שְּׁתִיָּ֥ה		17zQ2
+Esth.1.8	2	כַדָּ֖ת		 		k/1881	HRd/Ncfsa	כַ/דָּ֖ת		17Wxx
+Esth.1.8	3	אֵ֣ין		 		369	HTn			17jQ8
+Esth.1.8	4	אֹנֵ֑ס		 		597	HVqrmsa			17Haa
+Esth.1.8	5	כִּי		־		3588 a	HC			17fJN
+Esth.1.8	6	כֵ֣ן		 ׀ 		3651 c	HD			179KV
+Esth.1.8	7	יִסַּ֣ד		 		3245	HVpp3ms			17F1s
+Esth.1.8	8	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17dns
+Esth.1.8	9	עַ֚ל		 		5921 a	HR			17GK3
+Esth.1.8	10	כָּל		־		3605	HNcmsc			17nRZ
+Esth.1.8	11	רַ֣ב		 		7227 b	HNcmsc			17cpb
+Esth.1.8	12	בֵּית֔וֹ		 		1004 b	HNcmsc/Sp3ms	בֵּית֔/וֹ		17zio
+Esth.1.8	13	לַעֲשׂ֖וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֖וֹת		17Qsh
+Esth.1.8	14	כִּרְצ֥וֹן		 		k/7522	HR/Ncmsc	כִּ/רְצ֥וֹן		17zTj
+Esth.1.8	15	אִישׁ		־		376	HNcmsa			17fPi
+Esth.1.8	16	וָאִֽישׁ		׃ 		c/376	HC/Ncmsa	וָ/אִֽישׁ		17GYe
+Esth.1.9	1	גַּ֚ם		 		1571	HTa			17Bbz
+Esth.1.9	2	וַשְׁתִּ֣י		 		2060	HNp			17VA9
+Esth.1.9	3	הַמַּלְכָּ֔ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֔ה		17fV3
+Esth.1.9	4	עָשְׂתָ֖ה		 		6213 a	HVqp3fs			17Sov
+Esth.1.9	5	מִשְׁתֵּ֣ה		 		4960	HNcmsc			17V27
+Esth.1.9	6	נָשִׁ֑ים		 		802	HNcfpa			17ifp
+Esth.1.9	7	בֵּ֚ית		 		1004 b	HNcmsc			177ZG
+Esth.1.9	8	הַמַּלְכ֔וּת		 		d/4438	HTd/Ncfsa	הַ/מַּלְכ֔וּת		17B2d
+Esth.1.9	9	אֲשֶׁ֖ר		 		834 a	HTr			17ewe
+Esth.1.9	10	לַמֶּ֥לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֥לֶךְ		17SV6
+Esth.1.9	11	אֲחַשְׁוֵרֽוֹשׁ		׃ ס 		325	HNp			17G83
+Esth.1.10	1	בַּיּוֹם֙		 	1	b/3117	HRd/Ncmsa	בַּ/יּוֹם֙		17vzS
+Esth.1.10	2	הַשְּׁבִיעִ֔י		 		d/7637	HTd/Aomsa	הַ/שְּׁבִיעִ֔י		17Gq9
+Esth.1.10	3	כְּט֥וֹב		 		k/2896 a	HR/Vqc	כְּ/ט֥וֹב		173y8
+Esth.1.10	4	לֵב		־		3820 a	HNcmsc			17TXw
+Esth.1.10	5	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17Y4K
+Esth.1.10	6	בַּיָּ֑יִן		 		b/3196	HRd/Ncmsa	בַּ/יָּ֑יִן		17C32
+Esth.1.10	7	אָמַ֡ר		 		559	HVqp3ms			17aMT
+Esth.1.10	8	לִ֠מְהוּמָן		 		l/4104	HR/Np	לִ֠/מְהוּמָן		17Cof
+Esth.1.10	9	בִּזְּתָ֨א		 		968	HNp			17YWU
+Esth.1.10	10	חַרְבוֹנָ֜א		 		2726	HNp			17rAQ
+Esth.1.10	11	בִּגְתָ֤א		 		903	HNp			17fLi
+Esth.1.10	12	וַאֲבַגְתָא֙		 		c/5	HC/Np	וַ/אֲבַגְתָא֙		17Ptj
+Esth.1.10	13	זֵתַ֣ר		 		2242	HNp			17AJj
+Esth.1.10	14	וְכַרְכַּ֔ס		 		c/3752	HC/Np	וְ/כַרְכַּ֔ס		179Hv
+Esth.1.10	15	שִׁבְעַת֙		 		7651	HAcmsc			17j1i
+Esth.1.10	16	הַסָּ֣רִיסִ֔ים		 		d/5631	HTd/Ncmpa	הַ/סָּ֣רִיסִ֔ים		17J9J
+Esth.1.10	17	הַמְשָׁ֣רְתִ֔ים		 		d/8334	HTd/Vprmpa	הַ/מְשָׁ֣רְתִ֔ים		17U4n
+Esth.1.10	18	אֶת		־		854	HR			172Kt
+Esth.1.10	19	פְּנֵ֖י		 		6440	HNcbpc			17RmH
+Esth.1.10	20	הַמֶּ֥לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֥לֶךְ		17SWL
+Esth.1.10	21	אֲחַשְׁוֵרֽוֹשׁ		׃ 		325	HNp			1775P
+Esth.1.11	1	לְ֠הָבִיא		 		l/935	HR/Vhc	לְ֠/הָבִיא		173Lj
+Esth.1.11	2	אֶת		־		853	HTo			17Qa3
+Esth.1.11	3	וַשְׁתִּ֧י		 		2060	HNp			17WTe
+Esth.1.11	4	הַמַּלְכָּ֛ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֛ה		176VM
+Esth.1.11	5	לִפְנֵ֥י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֥י		17sKn
+Esth.1.11	6	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17oAj
+Esth.1.11	7	בְּכֶ֣תֶר		 		b/3804	HR/Ncmsc	בְּ/כֶ֣תֶר		17AxB
+Esth.1.11	8	מַלְכ֑וּת		 		4438	HNcfsa			17Ap3
+Esth.1.11	9	לְהַרְא֨וֹת		 		l/7200	HR/Vhc	לְ/הַרְא֨וֹת		17CEu
+Esth.1.11	10	הָֽעַמִּ֤ים		 		d/5971 a	HTd/Ncmpa	הָֽ/עַמִּ֤ים		17zpy
+Esth.1.11	11	וְהַשָּׂרִים֙		 		c/d/8269	HC/Td/Ncmpa	וְ/הַ/שָּׂרִים֙		17FiN
+Esth.1.11	12	אֶת		־		853	HTo			17cLk
+Esth.1.11	13	יָפְיָ֔הּ		 		3308	HNcmsc/Sp3fs	יָפְיָ֔/הּ		1792v
+Esth.1.11	14	כִּֽי		־		3588 a	HC			17j63
+Esth.1.11	15	טוֹבַ֥ת		 		2896 a	HAafsc			17LFW
+Esth.1.11	16	מַרְאֶ֖ה		 		4758	HNcmsa			17FbT
+Esth.1.11	17	הִֽיא		׃ 		1931	HPp3fs			17Bx7
+Esth.1.12	1	וַתְּמָאֵ֞ן		 		c/3985	HC/Vpw3fs	וַ/תְּמָאֵ֞ן		17btu
+Esth.1.12	2	הַמַּלְכָּ֣ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֣ה		17rTK
+Esth.1.12	3	וַשְׁתִּ֗י		 		2060	HNp			17SHw
+Esth.1.12	4	לָבוֹא֙		 		l/935	HR/Vqc	לָ/בוֹא֙		17VuH
+Esth.1.12	5	בִּדְבַ֣ר		 		b/1697	HR/Ncmsc	בִּ/דְבַ֣ר		17Axb
+Esth.1.12	6	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17xva
+Esth.1.12	7	אֲשֶׁ֖ר		 		834 a	HTr			17NrT
+Esth.1.12	8	בְּיַ֣ד		 		b/3027	HR/Ncbsc	בְּ/יַ֣ד		17iAD
+Esth.1.12	9	הַסָּרִיסִ֑ים		 		d/5631	HTd/Ncmpa	הַ/סָּרִיסִ֑ים		17372
+Esth.1.12	10	וַיִּקְצֹ֤ף		 		c/7107	HC/Vqw3ms	וַ/יִּקְצֹ֤ף		17FMU
+Esth.1.12	11	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17SaV
+Esth.1.12	12	מְאֹ֔ד		 		3966	HD			174W9
+Esth.1.12	13	וַחֲמָת֖וֹ		 		c/2534	HC/Ncfsc/Sp3ms	וַ/חֲמָת֖/וֹ		17MmM
+Esth.1.12	14	בָּעֲרָ֥ה		 		1197 a	HVqp3fs			17wJn
+Esth.1.12	15	בֽוֹ		׃ 		b	HR/Sp3ms	בֽ/וֹ		17CQo
+Esth.1.13	1	וַיֹּ֣אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֣אמֶר		17XyU
+Esth.1.13	2	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17BG4
+Esth.1.13	3	לַחֲכָמִ֖ים		 		l/2450	HRd/Aampa	לַ/חֲכָמִ֖ים		17YHH
+Esth.1.13	4	יֹדְעֵ֣י		 		3045	HVqrmpc			17sHf
+Esth.1.13	5	הָֽעִתִּ֑ים		 		d/6256	HTd/Ncbpa	הָֽ/עִתִּ֑ים		17iee
+Esth.1.13	6	כִּי		־		3588 a	HC			173eS
+Esth.1.13	7	כֵן֙		 		3651 c	HD			17ddd
+Esth.1.13	8	דְּבַ֣ר		 		1697	HNcmsc			17hxo
+Esth.1.13	9	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17TW6
+Esth.1.13	10	לִפְנֵ֕י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֕י		17PVx
+Esth.1.13	11	כָּל		־		3605	HNcmsc			17PGK
+Esth.1.13	12	יֹדְעֵ֖י		 		3045	HVqrmpc			17U4a
+Esth.1.13	13	דָּ֥ת		 		1881	HNcfsa			17dSQ
+Esth.1.13	14	וָדִֽין		׃ 		c/1779	HC/Ncmsa	וָ/דִֽין		17Qbs
+Esth.1.14	1	וְהַקָּרֹ֣ב		 		c/d/7138	HC/Td/Aamsa	וְ/הַ/קָּרֹ֣ב		17ndZ
+Esth.1.14	2	אֵלָ֗יו		 		413	HR/Sp3ms	אֵלָ֗י/ו		17Xa1
+Esth.1.14	3	כַּרְשְׁנָ֤א		 		3771	HNp			173yJ
+Esth.1.14	4	שֵׁתָר֙		 		8369	HNp			17B6c
+Esth.1.14	5	אַדְמָ֣תָא		 		133	HNp			17bju
+Esth.1.14	6	תַרְשִׁ֔ישׁ		 		8659	HNp			17cn3
+Esth.1.14	7	מֶ֥רֶס		 		4825	HNp			177mS
+Esth.1.14	8	מַרְסְנָ֖א		 		4826	HNp			17dJe
+Esth.1.14	9	מְמוּכָ֑ן		 		4462	HNp			17WvG
+Esth.1.14	10	שִׁבְעַ֞ת		 		7651	HAcmsc			17RXg
+Esth.1.14	11	שָׂרֵ֣י		 ׀ 		8269	HNcmpc			17pqY
+Esth.1.14	12	פָּרַ֣ס		 		6539	HNp			17n9v
+Esth.1.14	13	וּמָדַ֗י		 		c/4074	HC/Np	וּ/מָדַ֗י		17gYe
+Esth.1.14	14	רֹאֵי֙		 		7200	HVqrmpc			17eXj
+Esth.1.14	15	פְּנֵ֣י		 		6440	HNcbpc			178ro
+Esth.1.14	16	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17v5z
+Esth.1.14	17	הַיֹּשְׁבִ֥ים		 		d/3427	HTd/Vqrmpa	הַ/יֹּשְׁבִ֥ים		17bCC
+Esth.1.14	18	רִאשֹׁנָ֖ה		 		7223	HAafsa			176By
+Esth.1.14	19	בַּמַּלְכֽוּת		׃ 		b/4438	HRd/Ncfsa	בַּ/מַּלְכֽוּת		17CZB
+Esth.1.15	1	כְּדָת֙		 		k/1881	HR/Ncfsa	כְּ/דָת֙		17VTb
+Esth.1.15	2	מַֽה		־		4100	HTi			176qf
+Esth.1.15	3	לַּעֲשׂ֔וֹת		 		l/6213 a	HR/Vqc	לַּ/עֲשׂ֔וֹת		17efz
+Esth.1.15	4	בַּמַּלְכָּ֖ה		 		b/4436	HRd/Ncfsa	בַּ/מַּלְכָּ֖ה		17QG5
+Esth.1.15	5	וַשְׁתִּ֑י		 		2060	HNp			173k3
+Esth.1.15	6	עַ֣ל		 ׀ 		5921 a	HR			171rL
+Esth.1.15	7	אֲשֶׁ֣ר		 		834 a	HTr			17W2c
+Esth.1.15	8	לֹֽא		־		3808	HTn			17mL3
+Esth.1.15	9	עָשְׂתָ֗ה		 		6213 a	HVqp3fs			17zfc
+Esth.1.15	10	אֶֽת		־		853	HTo			17sYp
+Esth.1.15	11	מַאֲמַר֙		 		3982	HNcmsc			17GvF
+Esth.1.15	12	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17dAC
+Esth.1.15	13	אֲחַשְׁוֵר֔וֹשׁ		 		325	HNp			17i4W
+Esth.1.15	14	בְּיַ֖ד		 		b/3027	HR/Ncbsc	בְּ/יַ֖ד		17chR
+Esth.1.15	15	הַסָּרִיסִֽים		׃ ס 		d/5631	HTd/Ncmpa	הַ/סָּרִיסִֽים		17Ddq
+Esth.1.16	1	וַיֹּ֣אמֶר		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֣אמֶר		17dSp
+Esth.1.16	2	מומכן		 		4462	HNp		מְמוּכָ֗ן	17ecS
+Esth.1.16	3	לִפְנֵ֤י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֤י		17Xzm
+Esth.1.16	4	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17CCj
+Esth.1.16	5	וְהַשָּׂרִ֔ים		 		c/d/8269	HC/Td/Ncmpa	וְ/הַ/שָּׂרִ֔ים		17gV8
+Esth.1.16	6	לֹ֤א		 		3808	HTn			17Czz
+Esth.1.16	7	עַל		־		5921 a	HR			17uXX
+Esth.1.16	8	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17xCL
+Esth.1.16	9	לְבַדּ֔וֹ		 		l/905	HR/Ncmsc/Sp3ms	לְ/בַדּ֔/וֹ		17Qnr
+Esth.1.16	10	עָוְתָ֖ה		 		5753 b	HVqp3fs			176kU
+Esth.1.16	11	וַשְׁתִּ֣י		 		2060	HNp			17qry
+Esth.1.16	12	הַמַּלְכָּ֑ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֑ה		17bvP
+Esth.1.16	13	כִּ֤י		 		3588 a	HC			17wjj
+Esth.1.16	14	עַל		־		5921 a	HR			17Tn7
+Esth.1.16	15	כָּל		־		3605	HNcmsc			17hEs
+Esth.1.16	16	הַשָּׂרִים֙		 		d/8269	HTd/Ncmpa	הַ/שָּׂרִים֙		17xAF
+Esth.1.16	17	וְעַל		־		c/5921 a	HC/R	וְ/עַל		17qg1
+Esth.1.16	18	כָּל		־		3605	HNcmsc			176w9
+Esth.1.16	19	הָ֣עַמִּ֔ים		 		d/5971 a	HTd/Ncmpa	הָ֣/עַמִּ֔ים		17wA4
+Esth.1.16	20	אֲשֶׁ֕ר		 		834 a	HTr			17ibe
+Esth.1.16	21	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17v8V
+Esth.1.16	22	מְדִינ֖וֹת		 		4082	HNcfpc			17T2S
+Esth.1.16	23	הַמֶּ֥לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֥לֶךְ		17tkJ
+Esth.1.16	24	אֲחַשְׁוֵרֽוֹשׁ		׃ 		325	HNp			17EXL
+Esth.1.17	1	כִּֽי		־		3588 a	HC			17ZPN
+Esth.1.17	2	יֵצֵ֤א		 		3318	HVqi3ms			17q1G
+Esth.1.17	3	דְבַר		־		1697	HNcmsc			17bYD
+Esth.1.17	4	הַמַּלְכָּה֙		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּה֙		17v2F
+Esth.1.17	5	עַל		־		5921 a	HR			177vt
+Esth.1.17	6	כָּל		־		3605	HNcmsc			17kDm
+Esth.1.17	7	הַנָּשִׁ֔ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֔ים		17doW
+Esth.1.17	8	לְהַבְז֥וֹת		 		l/959	HR/Vhc	לְ/הַבְז֥וֹת		17eRa
+Esth.1.17	9	בַּעְלֵיהֶ֖ן		 		1167	HNcmpc/Sp3fp	בַּעְלֵי/הֶ֖ן		17kDf
+Esth.1.17	10	בְּעֵינֵיהֶ֑ן		 		b/5869 a	HR/Ncbdc/Sp3fp	בְּ/עֵינֵי/הֶ֑ן		1763G
+Esth.1.17	11	בְּאָמְרָ֗ם		 		b/559	HR/Vqc/Sp3mp	בְּ/אָמְרָ֗/ם		17WPn
+Esth.1.17	12	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		171jv
+Esth.1.17	13	אֲחַשְׁוֵר֡וֹשׁ		 		325	HNp			17cK8
+Esth.1.17	14	אָמַ֞ר		 		559	HVqp3ms			17DDb
+Esth.1.17	15	לְהָבִ֨יא		 		l/935	HR/Vhc	לְ/הָבִ֨יא		17RCg
+Esth.1.17	16	אֶת		־		853	HTo			175KE
+Esth.1.17	17	וַשְׁתִּ֧י		 		2060	HNp			17qVd
+Esth.1.17	18	הַמַּלְכָּ֛ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֛ה		17koG
+Esth.1.17	19	לְפָנָ֖יו		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָ֖י/ו		17e6B
+Esth.1.17	20	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		178GY
+Esth.1.17	21	בָֽאָה		׃ 		935	HVqp3fs			17GpK
+Esth.1.18	1	וְֽהַיּ֨וֹם		 		c/d/3117	HC/Td/Ncmsa	וְֽ/הַ/יּ֨וֹם		1768C
+Esth.1.18	2	הַזֶּ֜ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֜ה		17CMz
+Esth.1.18	3	תֹּאמַ֣רְנָה		 ׀ 		559	HVqi3fp			17D4c
+Esth.1.18	4	שָׂר֣וֹת		 		8282	HNcfpc			17ta1
+Esth.1.18	5	פָּֽרַס		־		6539	HNp			17JnD
+Esth.1.18	6	וּמָדַ֗י		 		c/4074	HC/Np	וּ/מָדַ֗י		17jfz
+Esth.1.18	7	אֲשֶׁ֤ר		 		834 a	HTr			17ErQ
+Esth.1.18	8	שָֽׁמְעוּ֙		 		8085	HVqp3cp			174fv
+Esth.1.18	9	אֶת		־		853	HTo			17yDv
+Esth.1.18	10	דְּבַ֣ר		 		1697	HNcmsc			17jyT
+Esth.1.18	11	הַמַּלְכָּ֔ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֔ה		17Unh
+Esth.1.18	12	לְכֹ֖ל		 		l/3605	HR/Ncmsc	לְ/כֹ֖ל		17QH2
+Esth.1.18	13	שָׂרֵ֣י		 		8269	HNcmpc			17xxn
+Esth.1.18	14	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17ou4
+Esth.1.18	15	וּכְדַ֖י		 		c/k/1767	HC/R/Ncmsc	וּ/כְ/דַ֖י		173KZ
+Esth.1.18	16	בִּזָּי֥וֹן		 		963	HNcmsa			17jNE
+Esth.1.18	17	וָקָֽצֶף		׃ 		c/7110 a	HC/Ncmsa	וָ/קָֽצֶף		17hj3
+Esth.1.19	1	אִם		־		518 a	HC			17iDs
+Esth.1.19	2	עַל		־		5921 a	HR			176Lo
+Esth.1.19	3	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17JZq
+Esth.1.19	4	ט֗וֹב		 		2895	HAamsa			17ZpQ
+Esth.1.19	5	יֵצֵ֤א		 		3318	HVqj3ms			179gS
+Esth.1.19	6	דְבַר		־		1697	HNcmsc			17LAe
+Esth.1.19	7	מַלְכוּת֙		 		4438	HNcfsa			17qK3
+Esth.1.19	8	מִלְּפָנָ֔יו		 		m/l/6440	HR/R/Ncbpc/Sp3ms	מִ/לְּ/פָנָ֔י/ו		171Cv
+Esth.1.19	9	וְיִכָּתֵ֛ב		 		c/3789	HC/VNi3ms	וְ/יִכָּתֵ֛ב		17PBQ
+Esth.1.19	10	בְּדָתֵ֥י		 		b/1881	HR/Ncfpc	בְּ/דָתֵ֥י		17mr5
+Esth.1.19	11	פָֽרַס		־		6539	HNp			17QDu
+Esth.1.19	12	וּמָדַ֖י		 		c/4074	HC/Np	וּ/מָדַ֖י		17PbY
+Esth.1.19	13	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		17Ew6
+Esth.1.19	14	יַעֲב֑וֹר		 		5674 a	HVqi3ms			1774R
+Esth.1.19	15	אֲשֶׁ֨ר		 		834 a	HTr			176zt
+Esth.1.19	16	לֹֽא		־		3808	HTn			17zEm
+Esth.1.19	17	תָב֜וֹא		 		935	HVqi3fs			172dm
+Esth.1.19	18	וַשְׁתִּ֗י		 		2060	HNp			17uYh
+Esth.1.19	19	לִפְנֵי֙		 		l/6440	HR/Ncbpc	לִ/פְנֵי֙		17YxK
+Esth.1.19	20	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17aSJ
+Esth.1.19	21	אֲחַשְׁוֵר֔וֹשׁ		 		325	HNp			17Kz2
+Esth.1.19	22	וּמַלְכוּתָהּ֙		 		c/4438	HC/Ncfsc/Sp3fs	וּ/מַלְכוּתָ/הּ֙		17YhQ
+Esth.1.19	23	יִתֵּ֣ן		 		5414	HVqi3ms			17azZ
+Esth.1.19	24	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17oiy
+Esth.1.19	25	לִרְעוּתָ֖הּ		 		l/7468	HR/Ncfsc/Sp3fs	לִ/רְעוּתָ֖/הּ		17gPX
+Esth.1.19	26	הַטּוֹבָ֥ה		 		d/2896 a	HTd/Aafsa	הַ/טּוֹבָ֥ה		17gtq
+Esth.1.19	27	מִמֶּֽנָּה		׃ 		4480 a	HR/Sp3fs	מִמֶּֽ/נָּה		17HSQ
+Esth.1.20	1	וְנִשְׁמַע֩		 		c/8085	HC/VNq3ms	וְ/נִשְׁמַע֩		17fbB
+Esth.1.20	2	פִּתְגָ֨ם		 		6599	HNcmsc			17k1L
+Esth.1.20	3	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		172tS
+Esth.1.20	4	אֲשֶֽׁר		־		834 a	HTr			17EVu
+Esth.1.20	5	יַעֲשֶׂה֙		 		6213 a	HVqi3ms			17ygU
+Esth.1.20	6	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17swV
+Esth.1.20	7	מַלְכוּת֔וֹ		 		4438	HNcfsc/Sp3ms	מַלְכוּת֔/וֹ		17HjU
+Esth.1.20	8	כִּ֥י		 		3588 a	HC			17d3U
+Esth.1.20	9	רַבָּ֖ה		 		7227 a	HAafsa			17NtK
+Esth.1.20	10	הִ֑יא		 		1931	HPp3fs			17U94
+Esth.1.20	11	וְכָל		־		c/3605	HC/Ncmsc	וְ/כָל		17zqr
+Esth.1.20	12	הַנָּשִׁ֗ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֗ים		176JA
+Esth.1.20	13	יִתְּנ֤וּ		 		5414	HVqi3mp			17JyD
+Esth.1.20	14	יְקָר֙		 		3366	HNcmsa			17jjy
+Esth.1.20	15	לְבַעְלֵיהֶ֔ן		 		l/1167	HR/Ncmpc/Sp3fp	לְ/בַעְלֵי/הֶ֔ן		1779E
+Esth.1.20	16	לְמִגָּד֖וֹל		 		l/m/1419 a	HR/R/Aamsa	לְ/מִ/גָּד֖וֹל		17Zuo
+Esth.1.20	17	וְעַד		־		c/5704	HC/R	וְ/עַד		17LXS
+Esth.1.20	18	קָטָֽן		׃ 		6996 a	HAamsa			17mR4
+Esth.1.21	1	וַיִּיטַב֙		 		c/3190	HC/Vqw3ms	וַ/יִּיטַב֙		17MC8
+Esth.1.21	2	הַדָּבָ֔ר		 		d/1697	HTd/Ncmsa	הַ/דָּבָ֔ר		17BnR
+Esth.1.21	3	בְּעֵינֵ֥י		 		b/5869 a	HR/Ncbdc	בְּ/עֵינֵ֥י		17PUg
+Esth.1.21	4	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17pUN
+Esth.1.21	5	וְהַשָּׂרִ֑ים		 		c/d/8269	HC/Td/Ncmpa	וְ/הַ/שָּׂרִ֑ים		17gc8
+Esth.1.21	6	וַיַּ֥עַשׂ		 		c/6213 a	HC/Vqw3ms	וַ/יַּ֥עַשׂ		17Lsp
+Esth.1.21	7	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17SAE
+Esth.1.21	8	כִּדְבַ֥ר		 		k/1697	HR/Ncmsc	כִּ/דְבַ֥ר		173gY
+Esth.1.21	9	מְמוּכָֽן		׃ 		4462	HNp			17RuM
+Esth.1.22	1	וַיִּשְׁלַ֤ח		 		c/7971	HC/Vqw3ms	וַ/יִּשְׁלַ֤ח		17WFU
+Esth.1.22	2	סְפָרִים֙		 		5612 a	HNcmpa			17BJv
+Esth.1.22	3	אֶל		־		413	HR			17ExP
+Esth.1.22	4	כָּל		־		3605	HNcmsc			17ypu
+Esth.1.22	5	מְדִינ֣וֹת		 		4082	HNcfpc			17mP3
+Esth.1.22	6	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17V8b
+Esth.1.22	7	אֶל		־		413	HR			17suQ
+Esth.1.22	8	מְדִינָ֤ה		 		4082	HNcfsa			171Su
+Esth.1.22	9	וּמְדִינָה֙		 		c/4082	HC/Ncfsa	וּ/מְדִינָה֙		17MEz
+Esth.1.22	10	כִּכְתָבָ֔הּ		 		k/3791	HR/Ncmsc/Sp3fs	כִּ/כְתָבָ֔/הּ		17Q2u
+Esth.1.22	11	וְאֶל		־		c/413	HC/R	וְ/אֶל		17yT5
+Esth.1.22	12	עַ֥ם		 		5971 a	HNcmsa			17b5Q
+Esth.1.22	13	וָעָ֖ם		 		c/5971 a	HC/Ncmsa	וָ/עָ֖ם		17F88
+Esth.1.22	14	כִּלְשׁוֹנ֑וֹ		 		k/3956	HR/Ncbsc/Sp3ms	כִּ/לְשׁוֹנ֑/וֹ		17AXb
+Esth.1.22	15	לִהְי֤וֹת		 		l/1961	HR/Vqc	לִ/הְי֤וֹת		17Wjz
+Esth.1.22	16	כָּל		־		3605	HNcmsc			17bPJ
+Esth.1.22	17	אִישׁ֙		 		376	HNcmsa			17hS1
+Esth.1.22	18	שֹׂרֵ֣ר		 		8323	HVqrmsa			17h53
+Esth.1.22	19	בְּבֵית֔וֹ		 		b/1004 b	HR/Ncmsc/Sp3ms	בְּ/בֵית֔/וֹ		17vpK
+Esth.1.22	20	וּמְדַבֵּ֖ר		 		c/1696	HC/Vprmsa	וּ/מְדַבֵּ֖ר		17G6E
+Esth.1.22	21	כִּלְשׁ֥וֹן		 		k/3956	HR/Ncbsc	כִּ/לְשׁ֥וֹן		174vX
+Esth.1.22	22	עַמּֽוֹ		׃ פ 		5971 a	HNcmsc/Sp3ms	עַמּֽ/וֹ		17X1R
+Esth.2.1	1	אַחַר֙		 	1	310 a	HR			17bsu
+Esth.2.1	2	הַדְּבָרִ֣ים		 		d/1697	HTd/Ncmpa	הַ/דְּבָרִ֣ים		17Ygn
+Esth.2.1	3	הָאֵ֔לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֔לֶּה		172gM
+Esth.2.1	4	כְּשֹׁ֕ךְ		 		k/7918	HR/Vqc	כְּ/שֹׁ֕ךְ		17pAw
+Esth.2.1	5	חֲמַ֖ת		 		2534	HNcfsc			17mVV
+Esth.2.1	6	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17FMa
+Esth.2.1	7	אֲחַשְׁוֵר֑וֹשׁ		 		325	HNp			17KPU
+Esth.2.1	8	זָכַ֤ר		 		2142	HVqp3ms			17ki2
+Esth.2.1	9	אֶת		־		853	HTo			175pZ
+Esth.2.1	10	וַשְׁתִּי֙		 		2060	HNp			17HWo
+Esth.2.1	11	וְאֵ֣ת		 		c/853	HC/To	וְ/אֵ֣ת		17zkA
+Esth.2.1	12	אֲשֶׁר		־		834 a	HTr			17JMT
+Esth.2.1	13	עָשָׂ֔תָה		 		6213 a	HVqp3fs			17jEX
+Esth.2.1	14	וְאֵ֥ת		 		c/853	HC/To	וְ/אֵ֥ת		17uUA
+Esth.2.1	15	אֲשֶׁר		־		834 a	HTr			17tKf
+Esth.2.1	16	נִגְזַ֖ר		 		1504	HVNp3ms			17awE
+Esth.2.1	17	עָלֶֽיהָ		׃ 		5921 a	HR/Sp3fs	עָלֶֽי/הָ		17yNT
+Esth.2.2	1	וַיֹּאמְר֥וּ		 		c/559	HC/Vqw3mp	וַ/יֹּאמְר֥וּ		17Azu
+Esth.2.2	2	נַעֲרֵֽי		־		5288	HNcmpc			17884
+Esth.2.2	3	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17XMu
+Esth.2.2	4	מְשָׁרְתָ֑יו		 		8334	HVprmpc/Sp3ms	מְשָׁרְתָ֑י/ו		17mrn
+Esth.2.2	5	יְבַקְשׁ֥וּ		 		1245	HVpj3mp			17Xh9
+Esth.2.2	6	לַמֶּ֛לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֛לֶךְ		17D3a
+Esth.2.2	7	נְעָר֥וֹת		 		5291	HNcfpa			17wEr
+Esth.2.2	8	בְּתוּל֖וֹת		 		1330	HNcfpa			17Rvc
+Esth.2.2	9	טוֹב֥וֹת		 		2896 a	HAafpc			17c6V
+Esth.2.2	10	מַרְאֶֽה		׃ 		4758	HNcmsa			178eM
+Esth.2.3	1	וְיַפְקֵ֨ד		 		c/6485 a	HC/Vhj3ms	וְ/יַפְקֵ֨ד		17xkK
+Esth.2.3	2	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17rGa
+Esth.2.3	3	פְּקִידִים֮		 		6496	HNcmpa			17fp1
+Esth.2.3	4	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17Y9g
+Esth.2.3	5	מְדִינ֣וֹת		 		4082	HNcfpc			17mGU
+Esth.2.3	6	מַלְכוּתוֹ֒		 		4438	HNcfsc/Sp3ms	מַלְכוּת/וֹ֒		17gBW
+Esth.2.3	7	וְיִקְבְּצ֣וּ		 		c/6908	HC/Vqj3mp	וְ/יִקְבְּצ֣וּ		17eLD
+Esth.2.3	8	אֶת		־		853	HTo			1793F
+Esth.2.3	9	כָּל		־		3605	HNcmsc			17eyL
+Esth.2.3	10	נַעֲרָֽה		־		5291	HNcfsa			17pm7
+Esth.2.3	11	בְ֠תוּלָה		 		1330	HNcfsa			17teU
+Esth.2.3	12	טוֹבַ֨ת		 		2896 a	HAafsc			17c58
+Esth.2.3	13	מַרְאֶ֜ה		 		4758	HNcmsa			17MRA
+Esth.2.3	14	אֶל		־		413	HR			17xp4
+Esth.2.3	15	שׁוּשַׁ֤ן		 		7800	HNp			17Hki
+Esth.2.3	16	הַבִּירָה֙		 		d/1002	HTd/Ncfsa	הַ/בִּירָה֙		17QvZ
+Esth.2.3	17	אֶל		־		413	HR			17S38
+Esth.2.3	18	בֵּ֣ית		 		1004 b	HNcmsc			17eN1
+Esth.2.3	19	הַנָּשִׁ֔ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֔ים		17HoD
+Esth.2.3	20	אֶל		־		413	HR			17P5s
+Esth.2.3	21	יַ֥ד		 		3027	HNcbsc			175QX
+Esth.2.3	22	הֵגֶ֛א		 		1896	HNp			17Mxy
+Esth.2.3	23	סְרִ֥יס		 		5631	HNcmsc			17w6u
+Esth.2.3	24	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17e3z
+Esth.2.3	25	שֹׁמֵ֣ר		 		8104	HVqrmsc			172c6
+Esth.2.3	26	הַנָּשִׁ֑ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֑ים		173RL
+Esth.2.3	27	וְנָת֖וֹן		 		c/5414	HC/Vqa	וְ/נָת֖וֹן		17JUf
+Esth.2.3	28	תַּמְרוּקֵיהֶֽן		׃ 		8562	HNcmpc/Sp3fp	תַּמְרוּקֵי/הֶֽן		17ce9
+Esth.2.4	1	וְהַֽנַּעֲרָ֗ה		 		c/d/5291	HC/Td/Ncfsa	וְ/הַֽ/נַּעֲרָ֗ה		17dPK
+Esth.2.4	2	אֲשֶׁ֤ר		 		834 a	HTr			17vLv
+Esth.2.4	3	תִּיטַב֙		 		3190	HVqi3fs			17UrG
+Esth.2.4	4	בְּעֵינֵ֣י		 		b/5869 a	HR/Ncbdc	בְּ/עֵינֵ֣י		17Sxc
+Esth.2.4	5	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17xwN
+Esth.2.4	6	תִּמְלֹ֖ךְ		 		4427 a	HVqj3fs			17GjY
+Esth.2.4	7	תַּ֣חַת		 		8478	HR			17KNo
+Esth.2.4	8	וַשְׁתִּ֑י		 		2060	HNp			17NLD
+Esth.2.4	9	וַיִּיטַ֧ב		 		c/3190	HC/Vqw3ms	וַ/יִּיטַ֧ב		17GUh
+Esth.2.4	10	הַדָּבָ֛ר		 		d/1697	HTd/Ncmsa	הַ/דָּבָ֛ר		175aF
+Esth.2.4	11	בְּעֵינֵ֥י		 		b/5869 a	HR/Ncbdc	בְּ/עֵינֵ֥י		17taY
+Esth.2.4	12	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17EZz
+Esth.2.4	13	וַיַּ֥עַשׂ		 		c/6213 a	HC/Vqw3ms	וַ/יַּ֥עַשׂ		17Hnw
+Esth.2.4	14	כֵּֽן		׃ ס 		3651 c	HTm			17pXi
+Esth.2.5	1	אִ֣ישׁ		 	1	376	HNcmsa			17Nq4
+Esth.2.5	2	יְהוּדִ֔י		 		3064	HNgmsa			17rZH
+Esth.2.5	3	הָיָ֖ה		 		1961	HVqp3ms			17GtT
+Esth.2.5	4	בְּשׁוּשַׁ֣ן		 		b/7800	HR/Np	בְּ/שׁוּשַׁ֣ן		17kwz
+Esth.2.5	5	הַבִּירָ֑ה		 		d/1002	HTd/Ncfsa	הַ/בִּירָ֑ה		17tc4
+Esth.2.5	6	וּשְׁמ֣וֹ		 		c/8034	HC/Ncmsc/Sp3ms	וּ/שְׁמ֣/וֹ		17CMD
+Esth.2.5	7	מָרְדֳּכַ֗י		 		4782	HNp			175eq
+Esth.2.5	8	בֶּ֣ן		 		1121 a	HNcmsc			17Cj2
+Esth.2.5	9	יָאִ֧יר		 		2971	HNp			17Ttm
+Esth.2.5	10	בֶּן		־		1121 a	HNcmsc			176Vi
+Esth.2.5	11	שִׁמְעִ֛י		 		8096	HNp			17V8W
+Esth.2.5	12	בֶּן		־		1121 a	HNcmsc			17zg2
+Esth.2.5	13	קִ֖ישׁ		 		7027	HNp			17gXh
+Esth.2.5	14	אִ֥ישׁ		 		1145+	HNcmsa			173iR
+Esth.2.5	15	יְמִינִֽי		׃ 		1145	HNgmsa			17RoG
+Esth.2.6	1	אֲשֶׁ֤ר		 		834 a	HTr			17jP7
+Esth.2.6	2	הָגְלָה֙		 		1540	HVHp3ms			17vCn
+Esth.2.6	3	מִיר֣וּשָׁלַ֔יִם		 		m/3389	HR/Np	מִ/יר֣וּשָׁלַ֔יִם		17jv3
+Esth.2.6	4	עִם		־		5973 a	HR			17ggL
+Esth.2.6	5	הַגֹּלָה֙		 		d/1473	HTd/Ncfsa	הַ/גֹּלָה֙		17MVq
+Esth.2.6	6	אֲשֶׁ֣ר		 		834 a	HTr			17g1y
+Esth.2.6	7	הָגְלְתָ֔ה		 		1540	HVHp3fs			17CBH
+Esth.2.6	8	עִ֖ם		 		5973 a	HR			173t6
+Esth.2.6	9	יְכָנְיָ֣ה		 		3204	HNp			17g33
+Esth.2.6	10	מֶֽלֶךְ		־		4428	HNcmsc			17LDn
+Esth.2.6	11	יְהוּדָ֑ה		 		3063	HNp			173jG
+Esth.2.6	12	אֲשֶׁ֣ר		 		834 a	HTr			17WDP
+Esth.2.6	13	הֶגְלָ֔ה		 		1540	HVhp3ms			17eeF
+Esth.2.6	14	נְבוּכַדְנֶאצַּ֖ר		 		5019	HNp			17idA
+Esth.2.6	15	מֶ֥לֶךְ		 		4428	HNcmsc			17Z4D
+Esth.2.6	16	בָּבֶֽל		׃ 		894	HNp			17VMC
+Esth.2.7	1	וַיְהִ֨י		 		c/1961	HC/Vqw3ms	וַ/יְהִ֨י		17K8W
+Esth.2.7	2	אֹמֵ֜ן		 		539	HVqrmsa			176RX
+Esth.2.7	3	אֶת		־		853	HTo			17bYm
+Esth.2.7	4	הֲדַסָּ֗ה		 		1919	HNp			17M7H
+Esth.2.7	5	הִ֤יא		 		1931	HPp3fs			17gcK
+Esth.2.7	6	אֶסְתֵּר֙		 		635	HNp			17p7s
+Esth.2.7	7	בַּת		־		1323	HNcfsc			17ZBR
+Esth.2.7	8	דֹּד֔וֹ		 		1730	HNcmsc/Sp3ms	דֹּד֔/וֹ		17ACh
+Esth.2.7	9	כִּ֛י		 		3588 a	HC			17mnL
+Esth.2.7	10	אֵ֥ין		 		369	HTn			1789r
+Esth.2.7	11	לָ֖הּ		 		l	HR/Sp3fs	לָ֖/הּ		17GmF
+Esth.2.7	12	אָ֣ב		 		1	HNcmsa			17fcv
+Esth.2.7	13	וָאֵ֑ם		 		c/517	HC/Ncfsa	וָ/אֵ֑ם		17knb
+Esth.2.7	14	וְהַנַּעֲרָ֤ה		 		c/d/5291	HC/Td/Ncfsa	וְ/הַ/נַּעֲרָ֤ה		17Qpj
+Esth.2.7	15	יְפַת		־		3303	HAafsc			17MDS
+Esth.2.7	16	תֹּ֨אַר֙		 		8389	HNcmsa			17YBx
+Esth.2.7	17	וְטוֹבַ֣ת		 		c/2896 a	HC/Aafsc	וְ/טוֹבַ֣ת		17kMZ
+Esth.2.7	18	מַרְאֶ֔ה		 		4758	HNcmsa			17uqC
+Esth.2.7	19	וּבְמ֤וֹת		 		c/b/4194	HC/R/Ncmsc	וּ/בְ/מ֤וֹת		17VY5
+Esth.2.7	20	אָבִ֨יהָ֙		 		1	HNcmsc/Sp3fs	אָבִ֨י/הָ֙		17WJY
+Esth.2.7	21	וְאִמָּ֔הּ		 		c/517	HC/Ncfsc/Sp3fs	וְ/אִמָּ֔/הּ		17brh
+Esth.2.7	22	לְקָחָ֧הּ		 		3947	HVqp3ms/Sp3fs	לְקָחָ֧/הּ		17w1U
+Esth.2.7	23	מָרְדֳּכַ֛י		 		4782	HNp			17aqT
+Esth.2.7	24	ל֖וֹ		 		l	HR/Sp3ms	ל֖/וֹ		17zXi
+Esth.2.7	25	לְבַֽת		׃ 		l/1323	HR/Ncfsa	לְ/בַֽת		17H8a
+Esth.2.8	1	וַיְהִ֗י		 		c/1961	HC/Vqw3ms	וַ/יְהִ֗י		17Sjh
+Esth.2.8	2	בְּהִשָּׁמַ֤ע		 		b/8085	HR/VNc	בְּ/הִשָּׁמַ֤ע		17oYp
+Esth.2.8	3	דְּבַר		־		1697	HNcmsc			17Pht
+Esth.2.8	4	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17idy
+Esth.2.8	5	וְדָת֔וֹ		 		c/1881	HC/Ncfsc/Sp3ms	וְ/דָת֔/וֹ		17PU6
+Esth.2.8	6	וּֽבְהִקָּבֵ֞ץ		 		c/b/6908	HC/R/VNc	וּֽ/בְ/הִקָּבֵ֞ץ		17FCP
+Esth.2.8	7	נְעָר֥וֹת		 		5291	HNcfpa			17YuY
+Esth.2.8	8	רַבּ֛וֹת		 		7227 a	HAafpa			178Js
+Esth.2.8	9	אֶל		־		413	HR			17FyK
+Esth.2.8	10	שׁוּשַׁ֥ן		 		7800	HNp			17XjR
+Esth.2.8	11	הַבִּירָ֖ה		 		d/1002	HTd/Ncfsa	הַ/בִּירָ֖ה		17jaD
+Esth.2.8	12	אֶל		־		413	HR			17W7V
+Esth.2.8	13	יַ֣ד		 		3027	HNcbsc			17U2Y
+Esth.2.8	14	הֵגָ֑י		 		1896	HNp			178na
+Esth.2.8	15	וַתִּלָּקַ֤ח		 		c/3947	HC/VNw3fs	וַ/תִּלָּקַ֤ח		17sgw
+Esth.2.8	16	אֶסְתֵּר֙		 		635	HNp			17MDX
+Esth.2.8	17	אֶל		־		413	HR			17pPp
+Esth.2.8	18	בֵּ֣ית		 		1004 b	HNcmsc			17ieN
+Esth.2.8	19	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17Csj
+Esth.2.8	20	אֶל		־		413	HR			17rHn
+Esth.2.8	21	יַ֥ד		 		3027	HNcbsc			17ViB
+Esth.2.8	22	הֵגַ֖י		 		1896	HNp			17CFo
+Esth.2.8	23	שֹׁמֵ֥ר		 		8104	HVqrmsc			175Ja
+Esth.2.8	24	הַנָּשִֽׁים		׃ 		d/802	HTd/Ncfpa	הַ/נָּשִֽׁים		17UXS
+Esth.2.9	1	וַתִּיטַ֨ב		 		c/3190	HC/Vqw3fs	וַ/תִּיטַ֨ב		17YQ8
+Esth.2.9	2	הַנַּעֲרָ֣ה		 		d/5291	HTd/Ncfsa	הַ/נַּעֲרָ֣ה		17Abd
+Esth.2.9	3	בְעֵינָיו֮		 		b/5869 a	HR/Ncbdc/Sp3ms	בְ/עֵינָי/ו֮		172UV
+Esth.2.9	4	וַתִּשָּׂ֣א		 		c/5375	HC/Vqw3fs	וַ/תִּשָּׂ֣א		17ZtS
+Esth.2.9	5	חֶ֣סֶד		 		2617 a	HNcmsa			17gMU
+Esth.2.9	6	לְפָנָיו֒		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָי/ו֒		17nWb
+Esth.2.9	7	וַ֠יְבַהֵל		 		c/926	HC/Vpw3ms	וַ֠/יְבַהֵל		17GXk
+Esth.2.9	8	אֶת		־		853	HTo			17TZa
+Esth.2.9	9	תַּמְרוּקֶ֤יהָ		 		8562	HNcmpc/Sp3fs	תַּמְרוּקֶ֤י/הָ		175qp
+Esth.2.9	10	וְאֶת		־		c/853	HC/To	וְ/אֶת		17uHZ
+Esth.2.9	11	מָנוֹתֶ֨הָ֙		 		4490	HNcfpc/Sp3fs	מָנוֹתֶ֨/הָ֙		17pAL
+Esth.2.9	12	לָתֵ֣ת		 		l/5414	HR/Vqc	לָ/תֵ֣ת		17hSr
+Esth.2.9	13	לָ֔הּ		 		l	HR/Sp3fs	לָ֔/הּ		17ZMk
+Esth.2.9	14	וְאֵת֙		 		c/853	HC/To	וְ/אֵת֙		17irW
+Esth.2.9	15	שֶׁ֣בַע		 		7651	HAcfsa			17x72
+Esth.2.9	16	הַנְּעָר֔וֹת		 		d/5291	HTd/Ncfpa	הַ/נְּעָר֔וֹת		17FYV
+Esth.2.9	17	הָרְאֻי֥וֹת		 		d/7200	HTd/Vqsfpa	הָ/רְאֻי֥וֹת		17Uoo
+Esth.2.9	18	לָֽתֶת		־		l/5414	HR/Vqc	לָֽ/תֶת		17sC3
+Esth.2.9	19	לָ֖הּ		 		l	HR/Sp3fs	לָ֖/הּ		174CS
+Esth.2.9	20	מִבֵּ֣ית		 		m/1004 b	HR/Ncmsc	מִ/בֵּ֣ית		176n2
+Esth.2.9	21	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17HqY
+Esth.2.9	22	וַיְשַׁנֶּ֧הָ		 		c/8138 a	HC/Vpw3ms/Sp3fs	וַ/יְשַׁנֶּ֧/הָ		17BFZ
+Esth.2.9	23	וְאֶת		־		c/853	HC/To	וְ/אֶת		17shy
+Esth.2.9	24	נַעֲרוֹתֶ֛יהָ		 		5291	HNcfpc/Sp3fs	נַעֲרוֹתֶ֛י/הָ		17nzj
+Esth.2.9	25	לְט֖וֹב		 		l/2896 a	HR/Aamsc	לְ/ט֖וֹב		17vpT
+Esth.2.9	26	בֵּ֥ית		 		1004 b	HNcmsc			173Sx
+Esth.2.9	27	הַנָּשִֽׁים		׃ 		d/802	HTd/Ncfpa	הַ/נָּשִֽׁים		17qVv
+Esth.2.10	1	לֹא		־		3808	HTn			17Kov
+Esth.2.10	2	הִגִּ֣ידָה		 		5046	HVhp3fs			17HNy
+Esth.2.10	3	אֶסְתֵּ֔ר		 		635	HNp			17Ta6
+Esth.2.10	4	אֶת		־		853	HTo			17ER2
+Esth.2.10	5	עַמָּ֖הּ		 		5971 a	HNcmsc/Sp3fs	עַמָּ֖/הּ		17yP1
+Esth.2.10	6	וְאֶת		־		c/853	HC/To	וְ/אֶת		17w4T
+Esth.2.10	7	מֽוֹלַדְתָּ֑הּ		 		4138	HNcfsc/Sp3fs	מֽוֹלַדְתָּ֑/הּ		17Cyx
+Esth.2.10	8	כִּ֧י		 		3588 a	HC			17qTT
+Esth.2.10	9	מָרְדֳּכַ֛י		 		4782	HNp			17m55
+Esth.2.10	10	צִוָּ֥ה		 		6680	HVpp3ms			17AF1
+Esth.2.10	11	עָלֶ֖יהָ		 		5921 a	HR/Sp3fs	עָלֶ֖י/הָ		175ED
+Esth.2.10	12	אֲשֶׁ֥ר		 		834 a	HTr			17zCS
+Esth.2.10	13	לֹא		־		3808	HTn			17LsC
+Esth.2.10	14	תַגִּֽיד		׃ 		5046	HVhi3fs			17B4x
+Esth.2.11	1	וּבְכָל		־		c/b/3605	HC/R/Ncmsc	וּ/בְ/כָל		17JB6
+Esth.2.11	2	י֣וֹם		 		3117	HNcmsa			17LzS
+Esth.2.11	3	וָי֔וֹם		 		c/3117	HC/Ncmsa	וָ/י֔וֹם		1783E
+Esth.2.11	4	מָרְדֳּכַי֙		 		4782	HNp			17hQD
+Esth.2.11	5	מִתְהַלֵּ֔ךְ		 		1980	HVtrmsa			17LZD
+Esth.2.11	6	לִפְנֵ֖י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֖י		176bH
+Esth.2.11	7	חֲצַ֣ר		 		2691 a	HNcbsc			17Ekx
+Esth.2.11	8	בֵּית		־		1004 b	HNcmsc			17PG7
+Esth.2.11	9	הַנָּשִׁ֑ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֑ים		17EL8
+Esth.2.11	10	לָדַ֨עַת֙		 		l/3045	HR/Vqc	לָ/דַ֨עַת֙		17ufm
+Esth.2.11	11	אֶת		־		853	HTo			17XSi
+Esth.2.11	12	שְׁל֣וֹם		 		7965	HNcmsc			17ELV
+Esth.2.11	13	אֶסְתֵּ֔ר		 		635	HNp			17Y6w
+Esth.2.11	14	וּמַה		־		c/4100	HC/Ti	וּ/מַה		17qLR
+Esth.2.11	15	יֵּעָשֶׂ֖ה		 		6213 a	HVNi3ms			17vfq
+Esth.2.11	16	בָּֽהּ		׃ 		b	HR/Sp3fs	בָּֽ/הּ		17Qsx
+Esth.2.12	1	וּבְהַגִּ֡יעַ		 		c/b/5060	HC/R/Vhc	וּ/בְ/הַגִּ֡יעַ		178KZ
+Esth.2.12	2	תֹּר֩		 		8447	HNcmsc			17GXq
+Esth.2.12	3	נַעֲרָ֨ה		 		5291	HNcfsa			17iCi
+Esth.2.12	4	וְנַעֲרָ֜ה		 		c/5291	HC/Ncfsa	וְ/נַעֲרָ֜ה		17vwH
+Esth.2.12	5	לָב֣וֹא		 ׀ 		l/935	HR/Vqc	לָ/ב֣וֹא		17dbM
+Esth.2.12	6	אֶל		־		413	HR			17Dqb
+Esth.2.12	7	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17kCD
+Esth.2.12	8	אֲחַשְׁוֵר֗וֹשׁ		 		325	HNp			17XgW
+Esth.2.12	9	מִקֵּץ֩		 		m/7093	HR/Ncmsc	מִ/קֵּץ֩		176PV
+Esth.2.12	10	הֱי֨וֹת		 		1961	HVqc			17qGs
+Esth.2.12	11	לָ֜הּ		 		l	HR/Sp3fs	לָ֜/הּ		17w7p
+Esth.2.12	12	כְּדָ֤ת		 		k/1881	HR/Ncfsc	כְּ/דָ֤ת		17k7H
+Esth.2.12	13	הַנָּשִׁים֙		 		d/802	HTd/Ncfpa	הַ/נָּשִׁים֙		17r6F
+Esth.2.12	14	שְׁנֵ֣ים		 		8147	HAcmda			17Ugz
+Esth.2.12	15	עָשָׂ֣ר		 		6240	HAcmsa			17Mjg
+Esth.2.12	16	חֹ֔דֶשׁ		 		2320	HNcmsa			17mdR
+Esth.2.12	17	כִּ֛י		 		3588 a	HC			17eWA
+Esth.2.12	18	כֵּ֥ן		 		3651 c	HTm			17CqN
+Esth.2.12	19	יִמְלְא֖וּ		 		4390	HVqi3mp			17Cpt
+Esth.2.12	20	יְמֵ֣י		 		3117	HNcmpc			17aSi
+Esth.2.12	21	מְרוּקֵיהֶ֑ן		 		4795	HNcmpc/Sp3fp	מְרוּקֵי/הֶ֑ן		177VU
+Esth.2.12	22	שִׁשָּׁ֤ה		 		8337	HAcmsa			17eK3
+Esth.2.12	23	חֳדָשִׁים֙		 		2320	HNcmpa			17c63
+Esth.2.12	24	בְּשֶׁ֣מֶן		 		b/8081	HR/Ncmsc	בְּ/שֶׁ֣מֶן		17TuL
+Esth.2.12	25	הַמֹּ֔ר		 		d/4753	HTd/Ncmsa	הַ/מֹּ֔ר		17emQ
+Esth.2.12	26	וְשִׁשָּׁ֤ה		 		c/8337	HC/Acmsa	וְ/שִׁשָּׁ֤ה		17uf4
+Esth.2.12	27	חֳדָשִׁים֙		 		2320	HNcmpa			17jQv
+Esth.2.12	28	בַּבְּשָׂמִ֔ים		 		b/1314	HRd/Ncmpa	בַּ/בְּשָׂמִ֔ים		17ME1
+Esth.2.12	29	וּבְתַמְרוּקֵ֖י		 		c/b/8562	HC/R/Ncmpc	וּ/בְ/תַמְרוּקֵ֖י		17ht4
+Esth.2.12	30	הַנָּשִֽׁים		׃ 		d/802	HTd/Ncfpa	הַ/נָּשִֽׁים		173Yo
+Esth.2.13	1	וּבָזֶ֕ה		 		c/b/2088	HC/R/Pdxms	וּ/בָ/זֶ֕ה		17pYb
+Esth.2.13	2	הַֽנַּעֲרָ֖ה		 		d/5291	HTd/Ncfsa	הַֽ/נַּעֲרָ֖ה		17g5u
+Esth.2.13	3	בָּאָ֣ה		 		935	HVqrfsa			17w6U
+Esth.2.13	4	אֶל		־		413	HR			17ifL
+Esth.2.13	5	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17LZU
+Esth.2.13	6	אֵת֩		 		853	HTo			17yHT
+Esth.2.13	7	כָּל		־		3605	HNcmsa			179Dq
+Esth.2.13	8	אֲשֶׁ֨ר		 		834 a	HTr			177Vg
+Esth.2.13	9	תֹּאמַ֜ר		 		559	HVqi3fs			173LR
+Esth.2.13	10	יִנָּ֤תֵֽן		 		5414	HVNi3ms			17vdQ
+Esth.2.13	11	לָהּ֙		 		l	HR/Sp3fs	לָ/הּ֙		17zAa
+Esth.2.13	12	לָב֣וֹא		 		l/935	HR/Vqc	לָ/ב֣וֹא		17HK3
+Esth.2.13	13	עִמָּ֔הּ		 		5973 a	HR/Sp3fs	עִמָּ֔/הּ		17sCi
+Esth.2.13	14	מִבֵּ֥ית		 		m/1004 b	HR/Ncmsc	מִ/בֵּ֥ית		17S3d
+Esth.2.13	15	הַנָּשִׁ֖ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֖ים		17RFe
+Esth.2.13	16	עַד		־		5704	HR			17PfQ
+Esth.2.13	17	בֵּ֥ית		 		1004 b	HNcmsc			17AwN
+Esth.2.13	18	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17khc
+Esth.2.14	1	בָּעֶ֣רֶב		 ׀ 		b/6153	HRd/Ncmsa	בָּ/עֶ֣רֶב		17kYA
+Esth.2.14	2	הִ֣יא		 		1931	HPp3fs			17u6F
+Esth.2.14	3	בָאָ֗ה		 		935	HVqrfsa			17PYJ
+Esth.2.14	4	וּ֠בַבֹּקֶר		 		c/b/1242	HC/Rd/Ncmsa	וּ֠/בַ/בֹּקֶר		171Za
+Esth.2.14	5	הִ֣יא		 		1931	HPp3fs			17gam
+Esth.2.14	6	שָׁבָ֞ה		 		7725	HVqrfsa			17un5
+Esth.2.14	7	אֶל		־		413	HR			17WSe
+Esth.2.14	8	בֵּ֤ית		 		1004 b	HNcmsc			17AFs
+Esth.2.14	9	הַנָּשִׁים֙		 		d/802	HTd/Ncfpa	הַ/נָּשִׁים֙		17aJe
+Esth.2.14	10	שֵׁנִ֔י		 		8145	HAomsa			17g2t
+Esth.2.14	11	אֶל		־		413	HR			178HV
+Esth.2.14	12	יַ֧ד		 		3027	HNcbsc			17j8W
+Esth.2.14	13	שַֽׁעֲשְׁגַ֛ז		 		8190	HNp			17h73
+Esth.2.14	14	סְרִ֥יס		 		5631	HNcmsc			179Yh
+Esth.2.14	15	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17SkM
+Esth.2.14	16	שֹׁמֵ֣ר		 		8104	HVqrmsc			17yXK
+Esth.2.14	17	הַפִּֽילַגְשִׁ֑ים		 		d/6370	HTd/Ncfpa	הַ/פִּֽילַגְשִׁ֑ים		17hDf
+Esth.2.14	18	לֹא		־		3808	HTn			17PuA
+Esth.2.14	19	תָב֥וֹא		 		935	HVqi3fs			17myi
+Esth.2.14	20	עוֹד֙		 		5750	HD			17YLn
+Esth.2.14	21	אֶל		־		413	HR			17AXU
+Esth.2.14	22	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17reD
+Esth.2.14	23	כִּ֣י		 		3588 b	HC			17VFM
+Esth.2.14	24	אִם		־		518 b	HC			17SGf
+Esth.2.14	25	חָפֵ֥ץ		 		2654 a	HVqp3ms			179jX
+Esth.2.14	26	בָּ֛הּ		 		b	HR/Sp3fs	בָּ֛/הּ		176t4
+Esth.2.14	27	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17Yu7
+Esth.2.14	28	וְנִקְרְאָ֥ה		 		c/7121	HC/VNp3fs	וְ/נִקְרְאָ֥ה		17vL9
+Esth.2.14	29	בְשֵֽׁם		׃ 		b/8034	HR/Ncmsa	בְ/שֵֽׁם		17G2d
+Esth.2.15	1	וּבְהַגִּ֣יעַ		 		c/b/5060	HC/R/Vhc	וּ/בְ/הַגִּ֣יעַ		17xY3
+Esth.2.15	2	תֹּר		־		8447	HNcmsc			17Zmd
+Esth.2.15	3	אֶסְתֵּ֣ר		 		635	HNp			17Wyn
+Esth.2.15	4	בַּת		־		1323	HNcfsc			17njg
+Esth.2.15	5	אֲבִיחַ֣יִל		 		32	HNp			17L6G
+Esth.2.15	6	דֹּ֣ד		 		1730	HNcmsc			17EDP
+Esth.2.15	7	מָרְדֳּכַ֡י		 		4782	HNp			17QUP
+Esth.2.15	8	אֲשֶׁר֩		 		834 a	HTr			17fv8
+Esth.2.15	9	לָקַֽח		־		3947	HVqp3ms			172SX
+Esth.2.15	10	ל֨וֹ		 		l	HR/Sp3ms	ל֨/וֹ		17pwZ
+Esth.2.15	11	לְבַ֜ת		 		l/1323	HR/Ncfsa	לְ/בַ֜ת		17KKJ
+Esth.2.15	12	לָב֣וֹא		 		l/935	HR/Vqc	לָ/ב֣וֹא		17U9v
+Esth.2.15	13	אֶל		־		413	HR			173V4
+Esth.2.15	14	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17gJ1
+Esth.2.15	15	לֹ֤א		 		3808	HTn			17rWk
+Esth.2.15	16	בִקְשָׁה֙		 		1245	HVpp3fs			176gQ
+Esth.2.15	17	דָּבָ֔ר		 		1697	HNcmsa			17mSF
+Esth.2.15	18	כִּ֠י		 		3588 a	HC			17awX
+Esth.2.15	19	אִ֣ם		 		518 a	HC			17wik
+Esth.2.15	20	אֶת		־		853	HTo			17CVM
+Esth.2.15	21	אֲשֶׁ֥ר		 		834 a	HTr			17gbT
+Esth.2.15	22	יֹאמַ֛ר		 		559	HVqi3ms			17wMq
+Esth.2.15	23	הֵגַ֥י		 		1896	HNp			172GY
+Esth.2.15	24	סְרִיס		־		5631	HNcmsc			17Doj
+Esth.2.15	25	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17m3h
+Esth.2.15	26	שֹׁמֵ֣ר		 		8104	HVqrmsc			17Djb
+Esth.2.15	27	הַנָּשִׁ֑ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֑ים		17F5r
+Esth.2.15	28	וַתְּהִ֤י		 		c/1961	HC/Vqw3fs	וַ/תְּהִ֤י		17V4p
+Esth.2.15	29	אֶסְתֵּר֙		 		635	HNp			17HsZ
+Esth.2.15	30	נֹשֵׂ֣את		 		5375	HVqrfsc			17DgA
+Esth.2.15	31	חֵ֔ן		 		2580	HNcmsa			17QCa
+Esth.2.15	32	בְּעֵינֵ֖י		 		b/5869 a	HR/Ncbdc	בְּ/עֵינֵ֖י		17nps
+Esth.2.15	33	כָּל		־		3605	HNcmsc			17oA2
+Esth.2.15	34	רֹאֶֽיהָ		׃ 		7200	HVqrmpc/Sp3fs	רֹאֶֽי/הָ		17CYW
+Esth.2.16	1	וַתִּלָּקַ֨ח		 		c/3947	HC/VNw3fs	וַ/תִּלָּקַ֨ח		17TDs
+Esth.2.16	2	אֶסְתֵּ֜ר		 		635	HNp			17fhx
+Esth.2.16	3	אֶל		־		413	HR			17JPp
+Esth.2.16	4	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17dWm
+Esth.2.16	5	אֲחַשְׁוֵרוֹשׁ֙		 		325	HNp			17BYg
+Esth.2.16	6	אֶל		־		413	HR			179by
+Esth.2.16	7	בֵּ֣ית		 		1004 b	HNcmsc			17VRt
+Esth.2.16	8	מַלְכוּת֔וֹ		 		4438	HNcfsc/Sp3ms	מַלְכוּת֔/וֹ		17CPS
+Esth.2.16	9	בַּחֹ֥דֶשׁ		 		b/2320	HRd/Ncmsa	בַּ/חֹ֥דֶשׁ		17fiV
+Esth.2.16	10	הָעֲשִׂירִ֖י		 		d/6224	HTd/Aomsa	הָ/עֲשִׂירִ֖י		17vAa
+Esth.2.16	11	הוּא		־		1931	HPp3ms			178Na
+Esth.2.16	12	חֹ֣דֶשׁ		 		2320	HNcmsc			17RZN
+Esth.2.16	13	טֵבֵ֑ת		 		2887	HNp			17krV
+Esth.2.16	14	בִּשְׁנַת		־		b/8141	HR/Ncfsc	בִּ/שְׁנַת		17sQy
+Esth.2.16	15	שֶׁ֖בַע		 		7651	HAcfsa			17asy
+Esth.2.16	16	לְמַלְכוּתֽוֹ		׃ 		l/4438	HR/Ncfsc/Sp3ms	לְ/מַלְכוּתֽ/וֹ		17rxG
+Esth.2.17	1	וַיֶּאֱהַ֨ב		 		c/157	HC/Vqw3ms	וַ/יֶּאֱהַ֨ב		176fj
+Esth.2.17	2	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17oGi
+Esth.2.17	3	אֶת		־		853	HTo			17PrG
+Esth.2.17	4	אֶסְתֵּר֙		 		635	HNp			17Ao4
+Esth.2.17	5	מִכָּל		־		m/3605	HR/Ncmsc	מִ/כָּל		17fjK
+Esth.2.17	6	הַנָּשִׁ֔ים		 		d/802	HTd/Ncfpa	הַ/נָּשִׁ֔ים		17Dwm
+Esth.2.17	7	וַתִּשָּׂא		־		c/5375	HC/Vqw3fs	וַ/תִּשָּׂא		1731Z
+Esth.2.17	8	חֵ֥ן		 		2580	HNcmsa			17nRw
+Esth.2.17	9	וָחֶ֛סֶד		 		c/2617 a	HC/Ncmsa	וָ/חֶ֛סֶד		17qjY
+Esth.2.17	10	לְפָנָ֖יו		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָ֖י/ו		172oH
+Esth.2.17	11	מִכָּל		־		m/3605	HR/Ncmsc	מִ/כָּל		17H3W
+Esth.2.17	12	הַבְּתוּלֹ֑ת		 		d/1330	HTd/Ncfpa	הַ/בְּתוּלֹ֑ת		17wQL
+Esth.2.17	13	וַיָּ֤שֶׂם		 		c/7760 a	HC/Vqw3ms	וַ/יָּ֤שֶׂם		174LW
+Esth.2.17	14	כֶּֽתֶר		־		3804	HNcmsc			17q4j
+Esth.2.17	15	מַלְכוּת֙		 		4438	HNcfsa			17Jdu
+Esth.2.17	16	בְּרֹאשָׁ֔הּ		 		b/7218 a	HR/Ncmsc/Sp3fs	בְּ/רֹאשָׁ֔/הּ		17cgg
+Esth.2.17	17	וַיַּמְלִיכֶ֖הָ		 		c/4427 a	HC/Vhw3ms/Sp3fs	וַ/יַּמְלִיכֶ֖/הָ		17x5W
+Esth.2.17	18	תַּ֥חַת		 		8478	HR			17s3h
+Esth.2.17	19	וַשְׁתִּֽי		׃ 		2060	HNp			17ymv
+Esth.2.18	1	וַיַּ֨עַשׂ		 		c/6213 a	HC/Vqw3ms	וַ/יַּ֨עַשׂ		1762T
+Esth.2.18	2	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17NmZ
+Esth.2.18	3	מִשְׁתֶּ֣ה		 		4960	HNcmsa			17RD4
+Esth.2.18	4	גָד֗וֹל		 		1419 a	HAamsa			17Xjv
+Esth.2.18	5	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		17WVH
+Esth.2.18	6	שָׂרָיו֙		 		8269	HNcmpc/Sp3ms	שָׂרָי/ו֙		17WMK
+Esth.2.18	7	וַעֲבָדָ֔יו		 		c/5650	HC/Ncmpc/Sp3ms	וַ/עֲבָדָ֔י/ו		17ctU
+Esth.2.18	8	אֵ֖ת		 		853	HTo			17CmP
+Esth.2.18	9	מִשְׁתֵּ֣ה		 		4960	HNcmsc			17LY2
+Esth.2.18	10	אֶסְתֵּ֑ר		 		635	HNp			17k7w
+Esth.2.18	11	וַהֲנָחָ֤ה		 		c/2010	HC/Ncfsa	וַ/הֲנָחָ֤ה		17JFy
+Esth.2.18	12	לַמְּדִינוֹת֙		 		l/4082	HRd/Ncfpa	לַ/מְּדִינוֹת֙		17Amf
+Esth.2.18	13	עָשָׂ֔ה		 		6213 a	HVqp3ms			17i9m
+Esth.2.18	14	וַיִּתֵּ֥ן		 		c/5414	HC/Vqw3ms	וַ/יִּתֵּ֥ן		17FCo
+Esth.2.18	15	מַשְׂאֵ֖ת		 		4864	HNcfsa			17wNS
+Esth.2.18	16	כְּיַ֥ד		 		k/3027	HR/Ncbsc	כְּ/יַ֥ד		17XPV
+Esth.2.18	17	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17K9E
+Esth.2.19	1	וּבְהִקָּבֵ֥ץ		 		c/b/6908	HC/R/VNc	וּ/בְ/הִקָּבֵ֥ץ		17sNR
+Esth.2.19	2	בְּתוּל֖וֹת		 		1330	HNcfpa			17pww
+Esth.2.19	3	שֵׁנִ֑ית		 		8145	HAofsa			17d1k
+Esth.2.19	4	וּמָרְדֳּכַ֖י		 		c/4782	HC/Np	וּ/מָרְדֳּכַ֖י		17Gpp
+Esth.2.19	5	יֹשֵׁ֥ב		 		3427	HVqrmsa			17T85
+Esth.2.19	6	בְּשַֽׁעַר		־		b/8179	HR/Ncmsc	בְּ/שַֽׁעַר		17E2x
+Esth.2.19	7	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17vUM
+Esth.2.20	1	אֵ֣ין		 		369	HTn			17pMW
+Esth.2.20	2	אֶסְתֵּ֗ר		 		635	HNp			17fiZ
+Esth.2.20	3	מַגֶּ֤דֶת		 		5046	HVhrfsa			17FQf
+Esth.2.20	4	מֽוֹלַדְתָּהּ֙		 		4138	HNcfsc/Sp3fs	מֽוֹלַדְתָּ/הּ֙		17Gbx
+Esth.2.20	5	וְאֶת		־		c/853	HC/To	וְ/אֶת		17H82
+Esth.2.20	6	עַמָּ֔הּ		 		5971 a	HNcmsc/Sp3fs	עַמָּ֔/הּ		17XaZ
+Esth.2.20	7	כַּאֲשֶׁ֛ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֛ר		17RGz
+Esth.2.20	8	צִוָּ֥ה		 		6680	HVpp3ms			17tQ1
+Esth.2.20	9	עָלֶ֖יהָ		 		5921 a	HR/Sp3fs	עָלֶ֖י/הָ		17oSR
+Esth.2.20	10	מָרְדֳּכָ֑י		 		4782	HNp			17rUR
+Esth.2.20	11	וְאֶת		־		c/853	HC/To	וְ/אֶת		17NME
+Esth.2.20	12	מַאֲמַ֤ר		 		3982	HNcmsc			17eQs
+Esth.2.20	13	מָרְדֳּכַי֙		 		4782	HNp			17fE2
+Esth.2.20	14	אֶסְתֵּ֣ר		 		635	HNp			17rio
+Esth.2.20	15	עֹשָׂ֔ה		 		6213 a	HVqrfsa			17hum
+Esth.2.20	16	כַּאֲשֶׁ֛ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֛ר		17UG5
+Esth.2.20	17	הָיְתָ֥ה		 		1961	HVqp3fs			17tZb
+Esth.2.20	18	בְאָמְנָ֖ה		 		b/545	HR/Ncfsa	בְ/אָמְנָ֖ה		17UEd
+Esth.2.20	19	אִתּֽוֹ		׃ ס 		854	HR/Sp3ms	אִתּֽ/וֹ		17zit
+Esth.2.21	1	בַּיָּמִ֣ים		 	1	b/3117	HRd/Ncmpa	בַּ/יָּמִ֣ים		17pcg
+Esth.2.21	2	הָהֵ֔ם		 		d/1992	HTd/Pp3mp	הָ/הֵ֔ם		171pD
+Esth.2.21	3	וּמָרְדֳּכַ֖י		 		c/4782	HC/Np	וּ/מָרְדֳּכַ֖י		17UCh
+Esth.2.21	4	יֹשֵׁ֣ב		 		3427	HVqrmsa			17jZZ
+Esth.2.21	5	בְּשַֽׁעַר		־		b/8179	HR/Ncmsc	בְּ/שַֽׁעַר		177a3
+Esth.2.21	6	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17k23
+Esth.2.21	7	קָצַף֩		 		7107	HVqp3ms			17nxs
+Esth.2.21	8	בִּגְתָ֨ן		 		904	HNp			17Rs7
+Esth.2.21	9	וָתֶ֜רֶשׁ		 		c/8657	HC/Np	וָ/תֶ֜רֶשׁ		17x1q
+Esth.2.21	10	שְׁנֵֽי		־		8147	HAcmdc			17ozK
+Esth.2.21	11	סָרִיסֵ֤י		 		5631	HNcmpc			176Tj
+Esth.2.21	12	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17Wp4
+Esth.2.21	13	מִשֹּׁמְרֵ֣י		 		m/8104	HR/Vqrmpc	מִ/שֹּׁמְרֵ֣י		17ayu
+Esth.2.21	14	הַסַּ֔ף		 		d/5592 b	HTd/Ncmsa	הַ/סַּ֔ף		17izi
+Esth.2.21	15	וַיְבַקְשׁוּ֙		 		c/1245	HC/Vpw3mp	וַ/יְבַקְשׁוּ֙		17cNi
+Esth.2.21	16	לִשְׁלֹ֣חַ		 		l/7971	HR/Vqc	לִ/שְׁלֹ֣חַ		172Z3
+Esth.2.21	17	יָ֔ד		 		3027	HNcbsa			17bTo
+Esth.2.21	18	בַּמֶּ֖לֶךְ		 		b/4428	HRd/Ncmsa	בַּ/מֶּ֖לֶךְ		17hvK
+Esth.2.21	19	אֲחַשְׁוֵֽרֹשׁ		׃ 		325	HNp			17XQw
+Esth.2.22	1	וַיִּוָּדַ֤ע		 		c/3045	HC/VNw3ms	וַ/יִּוָּדַ֤ע		17Ssi
+Esth.2.22	2	הַדָּבָר֙		 		d/1697	HTd/Ncmsa	הַ/דָּבָר֙		17UtQ
+Esth.2.22	3	לְמָרְדֳּכַ֔י		 		l/4782	HR/Np	לְ/מָרְדֳּכַ֔י		17MVx
+Esth.2.22	4	וַיַּגֵּ֖ד		 		c/5046	HC/Vhw3ms	וַ/יַּגֵּ֖ד		174dp
+Esth.2.22	5	לְאֶסְתֵּ֣ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֣ר		17nsw
+Esth.2.22	6	הַמַּלְכָּ֑ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֑ה		17KGj
+Esth.2.22	7	וַתֹּ֧אמֶר		 		c/559	HC/Vqw3fs	וַ/תֹּ֧אמֶר		178xz
+Esth.2.22	8	אֶסְתֵּ֛ר		 		635	HNp			17y1Z
+Esth.2.22	9	לַמֶּ֖לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֖לֶךְ		17Uq9
+Esth.2.22	10	בְּשֵׁ֥ם		 		b/8034	HR/Ncmsc	בְּ/שֵׁ֥ם		17TiM
+Esth.2.22	11	מָרְדֳּכָֽי		׃ 		4782	HNp			17NqW
+Esth.2.23	1	וַיְבֻקַּ֤שׁ		 		c/1245	HC/VPw3ms	וַ/יְבֻקַּ֤שׁ		17emv
+Esth.2.23	2	הַדָּבָר֙		 		d/1697	HTd/Ncmsa	הַ/דָּבָר֙		173r3
+Esth.2.23	3	וַיִּמָּצֵ֔א		 		c/4672	HC/VNw3ms	וַ/יִּמָּצֵ֔א		17sEP
+Esth.2.23	4	וַיִּתָּל֥וּ		 		c/8518	HC/VNw3mp	וַ/יִּתָּל֥וּ		17BYi
+Esth.2.23	5	שְׁנֵיהֶ֖ם		 		8147	HAcmdc/Sp3mp	שְׁנֵי/הֶ֖ם		17K78
+Esth.2.23	6	עַל		־		5921 a	HR			17LG5
+Esth.2.23	7	עֵ֑ץ		 		6086	HNcmsa			17pvY
+Esth.2.23	8	וַיִּכָּתֵ֗ב		 		c/3789	HC/VNw3ms	וַ/יִּכָּתֵ֗ב		17B6g
+Esth.2.23	9	בְּסֵ֛פֶר		 		b/5612 a	HR/Ncmsc	בְּ/סֵ֛פֶר		17UDg
+Esth.2.23	10	דִּבְרֵ֥י		 		1697	HNcmpc			17Baw
+Esth.2.23	11	הַיָּמִ֖ים		 		d/3117	HTd/Ncmpa	הַ/יָּמִ֖ים		17MZ9
+Esth.2.23	12	לִפְנֵ֥י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֥י		17Svn
+Esth.2.23	13	הַמֶּֽלֶךְ		׃ פ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17x62
+Esth.3.1	1	אַחַ֣ר		 ׀ 	1	310 a	HR			17dQK
+Esth.3.1	2	הַדְּבָרִ֣ים		 		d/1697	HTd/Ncmpa	הַ/דְּבָרִ֣ים		17dDm
+Esth.3.1	3	הָאֵ֗לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֗לֶּה		17XwG
+Esth.3.1	4	גִּדַּל֩		 		1431	HVpp3ms			17iPC
+Esth.3.1	5	הַמֶּ֨לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ		178E1
+Esth.3.1	6	אֲחַשְׁוֵר֜וֹשׁ		 		325	HNp			174vF
+Esth.3.1	7	אֶת		־		853	HTo			17y7z
+Esth.3.1	8	הָמָ֧ן		 		2001	HNp			17bvs
+Esth.3.1	9	בֶּֽן		־		1121 a	HNcmsc			17Gxe
+Esth.3.1	10	הַמְּדָ֛תָא		 		4099	HNp			17Qjd
+Esth.3.1	11	הָאֲגָגִ֖י		 		d/91	HTd/Ngmsa	הָ/אֲגָגִ֖י		17t98
+Esth.3.1	12	וַֽיְנַשְּׂאֵ֑הוּ		 		c/5375	HC/Vpw3ms/Sp3ms	וַֽ/יְנַשְּׂאֵ֑/הוּ		17YfW
+Esth.3.1	13	וַיָּ֨שֶׂם֙		 		c/7760 a	HC/Vqw3ms	וַ/יָּ֨שֶׂם֙		17P1s
+Esth.3.1	14	אֶת		־		853	HTo			17a9X
+Esth.3.1	15	כִּסְא֔וֹ		 		3678	HNcmsc/Sp3ms	כִּסְא֔/וֹ		17RUp
+Esth.3.1	16	מֵעַ֕ל		 		m/5921 a	HR/R	מֵ/עַ֕ל		177Kw
+Esth.3.1	17	כָּל		־		3605	HNcmsc			17E6n
+Esth.3.1	18	הַשָּׂרִ֖ים		 		d/8269	HTd/Ncmpa	הַ/שָּׂרִ֖ים		174YU
+Esth.3.1	19	אֲשֶׁ֥ר		 		834 a	HTr			17yMS
+Esth.3.1	20	אִתּֽוֹ		׃ 		854	HR/Sp3ms	אִתּֽ/וֹ		17RZD
+Esth.3.2	1	וְכָל		־		c/3605	HC/Ncmsc	וְ/כָל		17T97
+Esth.3.2	2	עַבְדֵ֨י		 		5650	HNcmpc			175L1
+Esth.3.2	3	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17nY7
+Esth.3.2	4	אֲשֶׁר		־		834 a	HTr			17S83
+Esth.3.2	5	בְּשַׁ֣עַר		 		b/8179	HR/Ncmsc	בְּ/שַׁ֣עַר		17SDb
+Esth.3.2	6	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17DKS
+Esth.3.2	7	כֹּרְעִ֤ים		 		3766	HVqrmpa			17YKr
+Esth.3.2	8	וּמִֽשְׁתַּחֲוִים֙		 		c/7812	HC/Vvrmpa	וּ/מִֽשְׁתַּחֲוִים֙		17r66
+Esth.3.2	9	לְהָמָ֔ן		 		l/2001	HR/Np	לְ/הָמָ֔ן		17TW5
+Esth.3.2	10	כִּי		־		3588 a	HC			17KaN
+Esth.3.2	11	כֵ֖ן		 		3651 c	HD			17FsE
+Esth.3.2	12	צִוָּה		־		6680	HVpp3ms			177Np
+Esth.3.2	13	ל֣וֹ		 		l	HR/Sp3ms	ל֣/וֹ		17965
+Esth.3.2	14	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17MeK
+Esth.3.2	15	וּמָ֨רְדֳּכַ֔י		 		c/4782	HC/Np	וּ/מָ֨רְדֳּכַ֔י		17Pw8
+Esth.3.2	16	לֹ֥א		 		3808	HTn			17Bxn
+Esth.3.2	17	יִכְרַ֖ע		 		3766	HVqi3ms			17Gne
+Esth.3.2	18	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		17uXm
+Esth.3.2	19	יִֽשְׁתַּחֲוֶֽה		׃ 		7812	HVvi3ms			17Cmf
+Esth.3.3	1	וַיֹּ֨אמְר֜וּ		 		c/559	HC/Vqw3mp	וַ/יֹּ֨אמְר֜וּ		17K6T
+Esth.3.3	2	עַבְדֵ֥י		 		5650	HNcmpc			17XFF
+Esth.3.3	3	הַמֶּ֛לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֛לֶךְ		17gKP
+Esth.3.3	4	אֲשֶׁר		־		834 a	HTr			17YUv
+Esth.3.3	5	בְּשַׁ֥עַר		 		b/8179	HR/Ncmsc	בְּ/שַׁ֥עַר		17HQ9
+Esth.3.3	6	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17D5P
+Esth.3.3	7	לְמָרְדֳּכָ֑י		 		l/4782	HR/Np	לְ/מָרְדֳּכָ֑י		17pVx
+Esth.3.3	8	מַדּ֨וּעַ֙		 		4069	HTi			17WAq
+Esth.3.3	9	אַתָּ֣ה		 		859 a	HPp2ms			17PxM
+Esth.3.3	10	עוֹבֵ֔ר		 		5674 a	HVqrmsa			17oCH
+Esth.3.3	11	אֵ֖ת		 		853	HTo			17tQE
+Esth.3.3	12	מִצְוַ֥ת		 		4687	HNcfsc			17wtX
+Esth.3.3	13	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17Hso
+Esth.3.4	1	וַיְהִ֗י		 		c/1961	HC/Vqw3ms	וַ/יְהִ֗י		17yS3
+Esth.3.4	2	באמרם		 		b/559	HR/Vqc/Sp3mp	ב/אמר/ם	כְּאָמְרָ֤ם	17PHG
+Esth.3.4	3	אֵלָיו֙		 		413	HR/Sp3ms	אֵלָי/ו֙		17XLB
+Esth.3.4	4	י֣וֹם		 		3117	HNcmsa			17KTJ
+Esth.3.4	5	וָי֔וֹם		 		c/3117	HC/Ncmsa	וָ/י֔וֹם		17twL
+Esth.3.4	6	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		173MS
+Esth.3.4	7	שָׁמַ֖ע		 		8085	HVqp3ms			17GnD
+Esth.3.4	8	אֲלֵיהֶ֑ם		 		413	HR/Sp3mp	אֲלֵי/הֶ֑ם		17rVJ
+Esth.3.4	9	וַיַּגִּ֣ידוּ		 		c/5046	HC/Vhw3mp	וַ/יַּגִּ֣ידוּ		17w2R
+Esth.3.4	10	לְהָמָ֗ן		 		l/2001	HR/Np	לְ/הָמָ֗ן		17JsR
+Esth.3.4	11	לִרְאוֹת֙		 		l/7200	HR/Vqc	לִ/רְאוֹת֙		17Sv8
+Esth.3.4	12	הֲיַֽעַמְדוּ֙		 		i/5975	HTi/Vqi3mp	הֲ/יַֽעַמְדוּ֙		17adR
+Esth.3.4	13	דִּבְרֵ֣י		 		1697	HNcmpc			17xek
+Esth.3.4	14	מָרְדֳּכַ֔י		 		4782	HNp			17UEH
+Esth.3.4	15	כִּֽי		־		3588 a	HC			17L2G
+Esth.3.4	16	הִגִּ֥יד		 		5046	HVhp3ms			17oPm
+Esth.3.4	17	לָהֶ֖ם		 		l	HR/Sp3mp	לָ/הֶ֖ם		17azH
+Esth.3.4	18	אֲשֶׁר		־		834 a	HTr			17fZA
+Esth.3.4	19	ה֥וּא		 		1931	HPp3ms			176Hj
+Esth.3.4	20	יְהוּדִֽי		׃ 		3064	HNgmsa			17UCE
+Esth.3.5	1	וַיַּ֣רְא		 		c/7200	HC/Vqw3ms	וַ/יַּ֣רְא		17dvY
+Esth.3.5	2	הָמָ֔ן		 		2001	HNp			17YkN
+Esth.3.5	3	כִּי		־		3588 a	HC			17k6s
+Esth.3.5	4	אֵ֣ין		 		369	HTn			17awY
+Esth.3.5	5	מָרְדֳּכַ֔י		 		4782	HNp			17Wb1
+Esth.3.5	6	כֹּרֵ֥עַ		 		3766	HVqrmsa			17EAT
+Esth.3.5	7	וּמִֽשְׁתַּחֲוֶ֖ה		 		c/7812	HC/Vvrmsa	וּ/מִֽשְׁתַּחֲוֶ֖ה		17MzG
+Esth.3.5	8	ל֑וֹ		 		l	HR/Sp3ms	ל֑/וֹ		17RBM
+Esth.3.5	9	וַיִּמָּלֵ֥א		 		c/4390	HC/VNw3ms	וַ/יִּמָּלֵ֥א		17wzx
+Esth.3.5	10	הָמָ֖ן		 		2001	HNp			177Vm
+Esth.3.5	11	חֵמָֽה		׃ 		2534	HNcfsa			17vSy
+Esth.3.6	1	וַיִּ֣בֶז		 		c/959	HC/Vqw3ms	וַ/יִּ֣בֶז		17qgp
+Esth.3.6	2	בְּעֵינָ֗יו		 		b/5869 a	HR/Ncbdc/Sp3ms	בְּ/עֵינָ֗י/ו		17bcQ
+Esth.3.6	3	לִשְׁלֹ֤ח		 		l/7971	HR/Vqc	לִ/שְׁלֹ֤ח		17GFP
+Esth.3.6	4	יָד֙		 		3027	HNcbsa			17QZx
+Esth.3.6	5	בְּמָרְדֳּכַ֣י		 		b/4782	HR/Np	בְּ/מָרְדֳּכַ֣י		17JH9
+Esth.3.6	6	לְבַדּ֔וֹ		 		l/905	HR/Ncmsc/Sp3ms	לְ/בַדּ֔/וֹ		17Cdg
+Esth.3.6	7	כִּֽי		־		3588 a	HC			17Uv6
+Esth.3.6	8	הִגִּ֥ידוּ		 		5046	HVhp3cp			17eec
+Esth.3.6	9	ל֖וֹ		 		l	HR/Sp3ms	ל֖/וֹ		17bea
+Esth.3.6	10	אֶת		־		853	HTo			17zx5
+Esth.3.6	11	עַ֣ם		 		5971 a	HNcmsc			17SMW
+Esth.3.6	12	מָרְדֳּכָ֑י		 		4782	HNp			17GYp
+Esth.3.6	13	וַיְבַקֵּ֣שׁ		 		c/1245	HC/Vpw3ms	וַ/יְבַקֵּ֣שׁ		171GH
+Esth.3.6	14	הָמָ֗ן		 		2001	HNp			173QW
+Esth.3.6	15	לְהַשְׁמִ֧יד		 		l/8045	HR/Vhc	לְ/הַשְׁמִ֧יד		17tAW
+Esth.3.6	16	אֶת		־		853	HTo			17DCB
+Esth.3.6	17	כָּל		־		3605	HNcmsc			17r2Z
+Esth.3.6	18	הַיְּהוּדִ֛ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֛ים		17don
+Esth.3.6	19	אֲשֶׁ֛ר		 		834 a	HTr			17cdc
+Esth.3.6	20	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17Ybs
+Esth.3.6	21	מַלְכ֥וּת		 		4438	HNcfsc			17iFe
+Esth.3.6	22	אֲחַשְׁוֵר֖וֹשׁ		 		325	HNp			179w8
+Esth.3.6	23	עַ֥ם		 		5971 a	HNcmsc			179fJ
+Esth.3.6	24	מָרְדֳּכָֽי		׃ 		4782	HNp			17rMg
+Esth.3.7	1	בַּחֹ֤דֶשׁ		 		b/2320	HRd/Ncmsa	בַּ/חֹ֤דֶשׁ		17T3v
+Esth.3.7	2	הָרִאשׁוֹן֙		 		d/7223	HTd/Aomsa	הָ/רִאשׁוֹן֙		17e37
+Esth.3.7	3	הוּא		־		1931	HPp3ms			17F5j
+Esth.3.7	4	חֹ֣דֶשׁ		 		2320	HNcmsc			17drK
+Esth.3.7	5	נִיסָ֔ן		 		5212	HNp			171TS
+Esth.3.7	6	בִּשְׁנַת֙		 		b/8141	HR/Ncfsc	בִּ/שְׁנַת֙		17e65
+Esth.3.7	7	שְׁתֵּ֣ים		 		8147	HAcfda			17Fkx
+Esth.3.7	8	עֶשְׂרֵ֔ה		 		6240	HAcfsa			17ZVs
+Esth.3.7	9	לַמֶּ֖לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֖לֶךְ		17bmu
+Esth.3.7	10	אֲחַשְׁוֵר֑וֹשׁ		 		325	HNp			17eis
+Esth.3.7	11	הִפִּ֣יל		 		5307	HVhp3ms			17B8V
+Esth.3.7	12	פּוּר֩		 		6332	HNcmsa			17gjk
+Esth.3.7	13	ה֨וּא		 		1931	HPp3ms			17tiD
+Esth.3.7	14	הַגּוֹרָ֜ל		 		d/1486	HTd/Ncmsa	הַ/גּוֹרָ֜ל		17kXw
+Esth.3.7	15	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		17cHm
+Esth.3.7	16	הָמָ֗ן		 		2001	HNp			17Loa
+Esth.3.7	17	מִיּ֧וֹם		 ׀ 		m/3117	HR/Ncmsa	מִ/יּ֧וֹם		17NW8
+Esth.3.7	18	לְי֛וֹם		 		l/3117	HR/Ncmsa	לְ/י֛וֹם		17Ufy
+Esth.3.7	19	וּמֵחֹ֛דֶשׁ		 		c/m/2320	HC/R/Ncmsa	וּ/מֵ/חֹ֛דֶשׁ		17FCe
+Esth.3.7	20	לְחֹ֥דֶשׁ		 		l/2320	HR/Ncmsa	לְ/חֹ֥דֶשׁ		17CBn
+Esth.3.7	21	שְׁנֵים		־		8147	HAcmda			17QFm
+Esth.3.7	22	עָשָׂ֖ר		 		6240	HAcmsa			172st
+Esth.3.7	23	הוּא		־		1931	HPp3ms			17rCW
+Esth.3.7	24	חֹ֥דֶשׁ		 		2320	HNcmsc			177gm
+Esth.3.7	25	אֲדָֽר		׃ ס 		143	HNp			17zkf
+Esth.3.8	1	וַיֹּ֤אמֶר		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֤אמֶר		17941
+Esth.3.8	2	הָמָן֙		 		2001	HNp			176C3
+Esth.3.8	3	לַמֶּ֣לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֣לֶךְ		17WMb
+Esth.3.8	4	אֲחַשְׁוֵר֔וֹשׁ		 		325	HNp			17ZgJ
+Esth.3.8	5	יֶשְׁנ֣וֹ		 		3426	HTm/Sp3ms	יֶשְׁנ֣/וֹ		17Ft4
+Esth.3.8	6	עַם		־		5971 a	HNcmsa			17iMP
+Esth.3.8	7	אֶחָ֗ד		 		259	HAcmsa			17aom
+Esth.3.8	8	מְפֻזָּ֤ר		 		6340	HVPsmsa			17xKf
+Esth.3.8	9	וּמְפֹרָד֙		 		c/6504	HC/VPsmsa	וּ/מְפֹרָד֙		17EnU
+Esth.3.8	10	בֵּ֣ין		 		996	HR			17Zax
+Esth.3.8	11	הָֽעַמִּ֔ים		 		d/5971 a	HTd/Ncmpa	הָֽ/עַמִּ֔ים		17Q2e
+Esth.3.8	12	בְּכֹ֖ל		 		b/3605	HR/Ncmsc	בְּ/כֹ֖ל		17ZRJ
+Esth.3.8	13	מְדִינ֣וֹת		 		4082	HNcfpc			17YEi
+Esth.3.8	14	מַלְכוּתֶ֑ךָ		 		4438	HNcfsc/Sp2ms	מַלְכוּתֶ֑/ךָ		17gvb
+Esth.3.8	15	וְדָתֵיהֶ֞ם		 		c/1881	HC/Ncfpc/Sp3mp	וְ/דָתֵי/הֶ֞ם		17bJa
+Esth.3.8	16	שֹׁנ֣וֹת		 		8138 a	HVqrfpa			1789f
+Esth.3.8	17	מִכָּל		־		m/3605	HR/Ncmsc	מִ/כָּל		17re5
+Esth.3.8	18	עָ֗ם		 		5971 a	HNcmsa			17Xh3
+Esth.3.8	19	וְאֶת		־		c/853	HC/To	וְ/אֶת		17EyU
+Esth.3.8	20	דָּתֵ֤י		 		1881	HNcfpc			17aci
+Esth.3.8	21	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17kbc
+Esth.3.8	22	אֵינָ֣ם		 		369	HTn/Sp3mp	אֵינָ֣/ם		17baF
+Esth.3.8	23	עֹשִׂ֔ים		 		6213 a	HVqrmpa			17ZNU
+Esth.3.8	24	וְלַמֶּ֥לֶךְ		 		c/l/4428	HC/Rd/Ncmsa	וְ/לַ/מֶּ֥לֶךְ		17KqQ
+Esth.3.8	25	אֵין		־		369	HTn			17gLV
+Esth.3.8	26	שֹׁוֶ֖ה		 		7737 a	HVqrmsa			17KTp
+Esth.3.8	27	לְהַנִּיחָֽם		׃ 		l/3240	HR/Vhc/Sp3mp	לְ/הַנִּיחָֽ/ם		17rzR
+Esth.3.9	1	אִם		־		518 a	HC			17bh3
+Esth.3.9	2	עַל		־		5921 a	HR			17duZ
+Esth.3.9	3	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17YHi
+Esth.3.9	4	ט֔וֹב		 		2895	HAamsa			17GV7
+Esth.3.9	5	יִכָּתֵ֖ב		 		3789	HVNi3ms			17A76
+Esth.3.9	6	לְאַבְּדָ֑ם		 		l/6	HR/Vpc/Sp3mp	לְ/אַבְּדָ֑/ם		17eHZ
+Esth.3.9	7	וַעֲשֶׂ֨רֶת		 		c/6235	HC/Acmsc	וַ/עֲשֶׂ֨רֶת		17ycY
+Esth.3.9	8	אֲלָפִ֜ים		 		505	HAcbpa			17ejK
+Esth.3.9	9	כִּכַּר		־		3603	HNcbsc			17Jb3
+Esth.3.9	10	כֶּ֗סֶף		 		3701	HNcmsa			17XXt
+Esth.3.9	11	אֶשְׁקוֹל֙		 		8254	HVqi1cs			17rKT
+Esth.3.9	12	עַל		־		5921 a	HR			17Q8c
+Esth.3.9	13	יְדֵי֙		 		3027	HNcbdc			17rHh
+Esth.3.9	14	עֹשֵׂ֣י		 		6213 a	HVqrmpc			17mUo
+Esth.3.9	15	הַמְּלָאכָ֔ה		 		d/4399	HTd/Ncfsa	הַ/מְּלָאכָ֔ה		17Hfj
+Esth.3.9	16	לְהָבִ֖יא		 		l/935	HR/Vhc	לְ/הָבִ֖יא		17ACV
+Esth.3.9	17	אֶל		־		413	HR			17ioH
+Esth.3.9	18	גִּנְזֵ֥י		 		1595	HNcmpc			17FCG
+Esth.3.9	19	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		177Jo
+Esth.3.10	1	וַיָּ֧סַר		 		c/5493	HC/Vhw3ms	וַ/יָּ֧סַר		17wKF
+Esth.3.10	2	הַמֶּ֛לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֛לֶךְ		17YU5
+Esth.3.10	3	אֶת		־		853	HTo			17xmV
+Esth.3.10	4	טַבַּעְתּ֖וֹ		 		2885	HNcfsc/Sp3ms	טַבַּעְתּ֖/וֹ		17ZvX
+Esth.3.10	5	מֵעַ֣ל		 		m/5921 a	HR/R	מֵ/עַ֣ל		177Ch
+Esth.3.10	6	יָד֑וֹ		 		3027	HNcbsc/Sp3ms	יָד֑/וֹ		17S67
+Esth.3.10	7	וַֽיִּתְּנָ֗הּ		 		c/5414	HC/Vqw3ms/Sp3fs	וַֽ/יִּתְּנָ֗/הּ		17Hmd
+Esth.3.10	8	לְהָמָ֧ן		 		l/2001	HR/Np	לְ/הָמָ֧ן		174Yz
+Esth.3.10	9	בֶּֽן		־		1121 a	HNcmsc			17zbA
+Esth.3.10	10	הַמְּדָ֛תָא		 		4099	HNp			17koP
+Esth.3.10	11	הָאֲגָגִ֖י		 		d/91	HTd/Ngmsa	הָ/אֲגָגִ֖י		17Mdv
+Esth.3.10	12	צֹרֵ֥ר		 		6887 d	HVqrmsc			17TXv
+Esth.3.10	13	הַיְּהוּדִֽים		׃ 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִֽים		17pbV
+Esth.3.11	1	וַיֹּ֤אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֤אמֶר		17MSY
+Esth.3.11	2	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17GXC
+Esth.3.11	3	לְהָמָ֔ן		 		l/2001	HR/Np	לְ/הָמָ֔ן		17Y6k
+Esth.3.11	4	הַכֶּ֖סֶף		 		d/3701	HTd/Ncmsa	הַ/כֶּ֖סֶף		17ctR
+Esth.3.11	5	נָת֣וּן		 		5414	HVqsmsa			17Qq3
+Esth.3.11	6	לָ֑ךְ		 		l	HR/Sp2fs	לָ֑/ךְ		17GdR
+Esth.3.11	7	וְהָעָ֕ם		 		c/d/5971 a	HC/Td/Ncmsa	וְ/הָ/עָ֕ם		17kV4
+Esth.3.11	8	לַעֲשׂ֥וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֥וֹת		17Zy7
+Esth.3.11	9	בּ֖וֹ		 		b	HR/Sp3ms	בּ֖/וֹ		17ozy
+Esth.3.11	10	כַּטּ֥וֹב		 		k/2896 a	HRd/Aamsa	כַּ/טּ֥וֹב		17H6W
+Esth.3.11	11	בְּעֵינֶֽיךָ		׃ 		b/5869 a	HR/Ncbdc/Sp2ms	בְּ/עֵינֶֽי/ךָ		17297
+Esth.3.12	1	וַיִּקָּרְאוּ֩		 		c/7121	HC/VNw3mp	וַ/יִּקָּרְאוּ֩		17Eyi
+Esth.3.12	2	סֹפְרֵ֨י		 		5608 b	HNcmpc			17kz6
+Esth.3.12	3	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17PZP
+Esth.3.12	4	בַּחֹ֣דֶשׁ		 		b/2320	HRd/Ncmsa	בַּ/חֹ֣דֶשׁ		17tkv
+Esth.3.12	5	הָרִאשׁ֗וֹן		 		d/7223	HTd/Aomsa	הָ/רִאשׁ֗וֹן		17YJk
+Esth.3.12	6	בִּשְׁלוֹשָׁ֨ה		 		b/7969	HR/Acmsa	בִּ/שְׁלוֹשָׁ֨ה		17zp3
+Esth.3.12	7	עָשָׂ֣ר		 		6240	HAcmsa			17GVz
+Esth.3.12	8	יוֹם֮		 		3117	HNcmsa			17MRd
+Esth.3.12	9	בּוֹ֒		 		b	HR/Sp3ms	בּ/וֹ֒		17Ci2
+Esth.3.12	10	וַיִּכָּתֵ֣ב		 		c/3789	HC/VNw3ms	וַ/יִּכָּתֵ֣ב		17TD8
+Esth.3.12	11	כְּֽכָל		־		k/3605	HR/Ncmsa	כְּֽ/כָל		176R1
+Esth.3.12	12	אֲשֶׁר		־		834 a	HTr			17c7o
+Esth.3.12	13	צִוָּ֣ה		 		6680	HVpp3ms			172Ss
+Esth.3.12	14	הָמָ֡ן		 		2001	HNp			17JyU
+Esth.3.12	15	אֶ֣ל		 		413	HR			17uF7
+Esth.3.12	16	אֲחַשְׁדַּרְפְּנֵֽי		־		323	HNcmpc			17fbk
+Esth.3.12	17	הַ֠מֶּלֶךְ		 		d/4428	HTd/Ncmsa	הַ֠/מֶּלֶךְ		17RxS
+Esth.3.12	18	וְֽאֶל		־		c/413	HC/R	וְֽ/אֶל		17PTT
+Esth.3.12	19	הַפַּח֞וֹת		 		d/6346	HTd/Ncmpa	הַ/פַּח֞וֹת		171bY
+Esth.3.12	20	אֲשֶׁ֣ר		 ׀ 		834 a	HTr			17GMz
+Esth.3.12	21	עַל		־		5921 a	HR			17uCN
+Esth.3.12	22	מְדִינָ֣ה		 		4082	HNcfsa			17Wmn
+Esth.3.12	23	וּמְדִינָ֗ה		 		c/4082	HC/Ncfsa	וּ/מְדִינָ֗ה		17Lri
+Esth.3.12	24	וְאֶל		־		c/413	HC/R	וְ/אֶל		17ymB
+Esth.3.12	25	שָׂ֤רֵי		 		8269	HNcmpc			17fac
+Esth.3.12	26	עַם֙		 		5971 a	HNcmsa			17X2q
+Esth.3.12	27	וָעָ֔ם		 		c/5971 a	HC/Ncmsa	וָ/עָ֔ם		179d7
+Esth.3.12	28	מְדִינָ֤ה		 		4082	HNcfsa			17bj4
+Esth.3.12	29	וּמְדִינָה֙		 		c/4082	HC/Ncfsa	וּ/מְדִינָה֙		17ZRD
+Esth.3.12	30	כִּכְתָבָ֔הּ		 		k/3791	HR/Ncmsc/Sp3fs	כִּ/כְתָבָ֔/הּ		17iFV
+Esth.3.12	31	וְעַ֥ם		 		c/5971 a	HC/Ncmsa	וְ/עַ֥ם		17JzQ
+Esth.3.12	32	וָעָ֖ם		 		c/5971 a	HC/Ncmsa	וָ/עָ֖ם		17qbn
+Esth.3.12	33	כִּלְשׁוֹנ֑וֹ		 		k/3956	HR/Ncbsc/Sp3ms	כִּ/לְשׁוֹנ֑/וֹ		17WeU
+Esth.3.12	34	בְּשֵׁ֨ם		 		b/8034	HR/Ncmsc	בְּ/שֵׁ֨ם		17TMW
+Esth.3.12	35	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17KvW
+Esth.3.12	36	אֲחַשְׁוֵרֹשׁ֙		 		325	HNp			17wz5
+Esth.3.12	37	נִכְתָּ֔ב		 		3789	HVNsmsa			17g5b
+Esth.3.12	38	וְנֶחְתָּ֖ם		 		c/2856	HC/VNsmsa	וְ/נֶחְתָּ֖ם		176Cg
+Esth.3.12	39	בְּטַבַּ֥עַת		 		b/2885	HR/Ncfsc	בְּ/טַבַּ֥עַת		17cqw
+Esth.3.12	40	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		1776C
+Esth.3.13	1	וְנִשְׁל֨וֹחַ		 		c/7971	HC/VNa	וְ/נִשְׁל֨וֹחַ		17t1W
+Esth.3.13	2	סְפָרִ֜ים		 		5612 a	HNcmpa			17vfm
+Esth.3.13	3	בְּיַ֣ד		 		b/3027	HR/Ncbsc	בְּ/יַ֣ד		17pjd
+Esth.3.13	4	הָרָצִים֮		 		d/7323	HTd/Vqrmpa	הָ/רָצִים֮		17Atm
+Esth.3.13	5	אֶל		־		413	HR			17vFb
+Esth.3.13	6	כָּל		־		3605	HNcmsc			17sFr
+Esth.3.13	7	מְדִינ֣וֹת		 		4082	HNcfpc			17Q98
+Esth.3.13	8	הַמֶּלֶךְ֒		 		d/4428	HTd/Ncmsa	הַ/מֶּלֶךְ֒		17e6Q
+Esth.3.13	9	לְהַשְׁמִ֡יד		 		l/8045	HR/Vhc	לְ/הַשְׁמִ֡יד		17Zzk
+Esth.3.13	10	לַהֲרֹ֣ג		 		l/2026	HR/Vqc	לַ/הֲרֹ֣ג		17Ynf
+Esth.3.13	11	וּלְאַבֵּ֣ד		 		c/l/6	HC/R/Vpc	וּ/לְ/אַבֵּ֣ד		175pP
+Esth.3.13	12	אֶת		־		853	HTo			17Xxj
+Esth.3.13	13	כָּל		־		3605	HNcmsc			17eNB
+Esth.3.13	14	הַ֠יְּהוּדִים		 		d/3064	HTd/Ngmpa	הַ֠/יְּהוּדִים		17r8g
+Esth.3.13	15	מִנַּ֨עַר		 		m/5288	HR/Ncmsa	מִ/נַּ֨עַר		17sJk
+Esth.3.13	16	וְעַד		־		c/5704	HC/R	וְ/עַד		17wBJ
+Esth.3.13	17	זָקֵ֜ן		 		2205	HAamsa			17tvR
+Esth.3.13	18	טַ֤ף		 		2945	HNcmsa			17Uoi
+Esth.3.13	19	וְנָשִׁים֙		 		c/802	HC/Ncfpa	וְ/נָשִׁים֙		17H29
+Esth.3.13	20	בְּי֣וֹם		 		b/3117	HR/Ncmsa	בְּ/י֣וֹם		17m2e
+Esth.3.13	21	אֶחָ֔ד		 		259	HAcmsa			17WQ1
+Esth.3.13	22	בִּשְׁלוֹשָׁ֥ה		 		b/7969	HR/Acmsa	בִּ/שְׁלוֹשָׁ֥ה		177uv
+Esth.3.13	23	עָשָׂ֛ר		 		6240	HAcmsa			17Z1J
+Esth.3.13	24	לְחֹ֥דֶשׁ		 		l/2320	HR/Ncmsa	לְ/חֹ֥דֶשׁ		17KZa
+Esth.3.13	25	שְׁנֵים		־		8147	HAcmda			172u6
+Esth.3.13	26	עָשָׂ֖ר		 		6240	HAcmsa			17CGY
+Esth.3.13	27	הוּא		־		1931	HPp3ms			17cy3
+Esth.3.13	28	חֹ֣דֶשׁ		 		2320	HNcmsc			175EE
+Esth.3.13	29	אֲדָ֑ר		 		143	HNp			177yo
+Esth.3.13	30	וּשְׁלָלָ֖ם		 		c/7998	HC/Ncmsc/Sp3mp	וּ/שְׁלָלָ֖/ם		176ot
+Esth.3.13	31	לָבֽוֹז		׃ 		l/962	HR/Vqc	לָ/בֽוֹז		172Sx
+Esth.3.14	1	פַּתְשֶׁ֣גֶן		 		6572 b	HNcmsc			174mo
+Esth.3.14	2	הַכְּתָ֗ב		 		d/3791	HTd/Ncmsa	הַ/כְּתָ֗ב		17RqC
+Esth.3.14	3	לְהִנָּ֤תֵֽן		 		l/5414	HR/VNc	לְ/הִנָּ֤תֵֽן		17ESM
+Esth.3.14	4	דָּת֙		 		1881	HNcfsa			17mCp
+Esth.3.14	5	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17DCR
+Esth.3.14	6	מְדִינָ֣ה		 		4082	HNcfsa			179jq
+Esth.3.14	7	וּמְדִינָ֔ה		 		c/4082	HC/Ncfsa	וּ/מְדִינָ֔ה		17uFy
+Esth.3.14	8	גָּל֖וּי		 		1540	HVqsmsa			17rnW
+Esth.3.14	9	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		17to2
+Esth.3.14	10	הָֽעַמִּ֑ים		 		d/5971 a	HTd/Ncmpa	הָֽ/עַמִּ֑ים		17XrY
+Esth.3.14	11	לִהְי֥וֹת		 		l/1961	HR/Vqc	לִ/הְי֥וֹת		174De
+Esth.3.14	12	עֲתִדִ֖ים		 		6264	HAampa			17dPn
+Esth.3.14	13	לַיּ֥וֹם		 		l/3117	HRd/Ncmsa	לַ/יּ֥וֹם		17Qve
+Esth.3.14	14	הַזֶּֽה		׃ 		d/2088	HTd/Pdxms	הַ/זֶּֽה		173dz
+Esth.3.15	1	הָֽרָצִ֞ים		 		d/7323	HTd/Vqrmpa	הָֽ/רָצִ֞ים		17vcq
+Esth.3.15	2	יָצְא֤וּ		 		3318	HVqp3cp			174Ed
+Esth.3.15	3	דְחוּפִים֙		 		1765	HVqsmpa			17kfR
+Esth.3.15	4	בִּדְבַ֣ר		 		b/1697	HR/Ncmsc	בִּ/דְבַ֣ר		17FUa
+Esth.3.15	5	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17RZP
+Esth.3.15	6	וְהַדָּ֥ת		 		c/d/1881	HC/Td/Ncfsa	וְ/הַ/דָּ֥ת		17qLo
+Esth.3.15	7	נִתְּנָ֖ה		 		5414	HVNp3fs			17UwQ
+Esth.3.15	8	בְּשׁוּשַׁ֣ן		 		b/7800	HR/Np	בְּ/שׁוּשַׁ֣ן		17EG9
+Esth.3.15	9	הַבִּירָ֑ה		 		d/1002	HTd/Ncfsa	הַ/בִּירָ֑ה		17fSj
+Esth.3.15	10	וְהַמֶּ֤לֶךְ		 		c/d/4428	HC/Td/Ncmsa	וְ/הַ/מֶּ֤לֶךְ		17LGP
+Esth.3.15	11	וְהָמָן֙		 		c/2001	HC/Np	וְ/הָמָן֙		17oYa
+Esth.3.15	12	יָשְׁב֣וּ		 		3427	HVqp3cp			17L3V
+Esth.3.15	13	לִשְׁתּ֔וֹת		 		l/8354	HR/Vqc	לִ/שְׁתּ֔וֹת		17Nkc
+Esth.3.15	14	וְהָעִ֥יר		 		c/d/5892 b	HC/Td/Ncfsa	וְ/הָ/עִ֥יר		178qm
+Esth.3.15	15	שׁוּשָׁ֖ן		 		7800	HNp			17XRb
+Esth.3.15	16	נָבֽוֹכָה		׃ פ 		943	HVNp3fs			17AkY
+Esth.4.1	1	וּמָרְדֳּכַ֗י		 	1	c/4782	HC/Np	וּ/מָרְדֳּכַ֗י		17e5T
+Esth.4.1	2	יָדַע֙		 		3045	HVqp3ms			17MGG
+Esth.4.1	3	אֶת		־		853	HTo			176q3
+Esth.4.1	4	כָּל		־		3605	HNcmsa			17MDa
+Esth.4.1	5	אֲשֶׁ֣ר		 		834 a	HTr			17WBd
+Esth.4.1	6	נַעֲשָׂ֔ה		 		6213 a	HVNp3ms			17jGt
+Esth.4.1	7	וַיִּקְרַ֤ע		 		c/7167	HC/Vqw3ms	וַ/יִּקְרַ֤ע		17tyS
+Esth.4.1	8	מָרְדֳּכַי֙		 		4782	HNp			17k6N
+Esth.4.1	9	אֶת		־		853	HTo			17mY8
+Esth.4.1	10	בְּגָדָ֔יו		 		899 b	HNcmpc/Sp3ms	בְּגָדָ֔י/ו		17Hod
+Esth.4.1	11	וַיִּלְבַּ֥שׁ		 		c/3847	HC/Vqw3ms	וַ/יִּלְבַּ֥שׁ		17LbG
+Esth.4.1	12	שַׂ֖ק		 		8242	HNcmsa			17jJf
+Esth.4.1	13	וָאֵ֑פֶר		 		c/665	HC/Ncmsa	וָ/אֵ֑פֶר		17zJw
+Esth.4.1	14	וַיֵּצֵא֙		 		c/3318	HC/Vqw3ms	וַ/יֵּצֵא֙		17Sho
+Esth.4.1	15	בְּת֣וֹךְ		 		b/8432	HR/Ncmsc	בְּ/ת֣וֹךְ		178zu
+Esth.4.1	16	הָעִ֔יר		 		d/5892 b	HTd/Ncfsa	הָ/עִ֔יר		176TZ
+Esth.4.1	17	וַיִּזְעַ֛ק		 		c/2199	HC/Vqw3ms	וַ/יִּזְעַ֛ק		17mQU
+Esth.4.1	18	זְעָקָ֥ה		 		2201	HNcfsa			175oN
+Esth.4.1	19	גְדֹלָ֖ה		 		1419 a	HAafsa			17HQC
+Esth.4.1	20	וּמָרָֽה		׃ 		c/4751	HC/Aafsa	וּ/מָרָֽה		17tFU
+Esth.4.2	1	וַיָּב֕וֹא		 		c/935	HC/Vqw3ms	וַ/יָּב֕וֹא		17QHV
+Esth.4.2	2	עַ֖ד		 		5704	HR			17ot3
+Esth.4.2	3	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		17HBY
+Esth.4.2	4	שַֽׁעַר		־		8179	HNcmsc			175H9
+Esth.4.2	5	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17eWk
+Esth.4.2	6	כִּ֣י		 		3588 a	HC			17UNQ
+Esth.4.2	7	אֵ֥ין		 		369	HTn			17GX8
+Esth.4.2	8	לָב֛וֹא		 		l/935	HR/Vqc	לָ/ב֛וֹא		17pky
+Esth.4.2	9	אֶל		־		413	HR			173N5
+Esth.4.2	10	שַׁ֥עַר		 		8179	HNcmsc			17gv9
+Esth.4.2	11	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		1728H
+Esth.4.2	12	בִּלְב֥וּשׁ		 		b/3830	HR/Ncmsc	בִּ/לְב֥וּשׁ		17cog
+Esth.4.2	13	שָֽׂק		׃ 		8242	HNcmsa			17dVq
+Esth.4.3	1	וּבְכָל		־		c/b/3605	HC/R/Ncmsc	וּ/בְ/כָל		17SmU
+Esth.4.3	2	מְדִינָ֣ה		 		4082	HNcfsa			17xRR
+Esth.4.3	3	וּמְדִינָ֗ה		 		c/4082	HC/Ncfsa	וּ/מְדִינָ֗ה		17NYp
+Esth.4.3	4	מְקוֹם֙		 		4725	HNcmsc			17Gjw
+Esth.4.3	5	אֲשֶׁ֨ר		 		834 a	HTr			179Na
+Esth.4.3	6	דְּבַר		־		1697	HNcmsc			17xjb
+Esth.4.3	7	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		1778y
+Esth.4.3	8	וְדָתוֹ֙		 		c/1881	HC/Ncfsc/Sp3ms	וְ/דָת/וֹ֙		17Vgg
+Esth.4.3	9	מַגִּ֔יעַ		 		5060	HVhrmsa			17F1H
+Esth.4.3	10	אֵ֤בֶל		 		60	HNcmsa			17j2J
+Esth.4.3	11	גָּדוֹל֙		 		1419 a	HAamsa			17ch4
+Esth.4.3	12	לַיְּהוּדִ֔ים		 		l/3064	HRd/Ngmpa	לַ/יְּהוּדִ֔ים		17etU
+Esth.4.3	13	וְצ֥וֹם		 		c/6685	HC/Ncmsa	וְ/צ֥וֹם		17ean
+Esth.4.3	14	וּבְכִ֖י		 		c/1065	HC/Ncmsa	וּ/בְכִ֖י		17aJG
+Esth.4.3	15	וּמִסְפֵּ֑ד		 		c/4553	HC/Ncmsa	וּ/מִסְפֵּ֑ד		17nF8
+Esth.4.3	16	שַׂ֣ק		 		8242	HNcmsa			17wEW
+Esth.4.3	17	וָאֵ֔פֶר		 		c/665	HC/Ncmsa	וָ/אֵ֔פֶר		17fJd
+Esth.4.3	18	יֻצַּ֖ע		 		3331	HVHi3ms			17eEh
+Esth.4.3	19	לָֽרַבִּֽים		׃ 		l/7227 a	HRd/Aampa	לָֽ/רַבִּֽים		17K1s
+Esth.4.4	1	וַ֠תָּבוֹאינָה		 		c/935	HC/Vqw3fp	וַ֠/תָּבוֹאינָה		1776o
+Esth.4.4	2	נַעֲר֨וֹת		 		5291	HNcfpc			17omx
+Esth.4.4	3	אֶסְתֵּ֤ר		 		635	HNp			17XBe
+Esth.4.4	4	וְסָרִיסֶ֨יהָ֙		 		c/5631	HC/Ncmpc/Sp3fs	וְ/סָרִיסֶ֨י/הָ֙		178A2
+Esth.4.4	5	וַיַּגִּ֣ידוּ		 		c/5046	HC/Vhw3mp	וַ/יַּגִּ֣ידוּ		173Qm
+Esth.4.4	6	לָ֔הּ		 		l	HR/Sp3fs	לָ֔/הּ		17yeG
+Esth.4.4	7	וַתִּתְחַלְחַ֥ל		 		c/2342 a	HC/Vfw3fs	וַ/תִּתְחַלְחַ֥ל		171NW
+Esth.4.4	8	הַמַּלְכָּ֖ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֖ה		17f13
+Esth.4.4	9	מְאֹ֑ד		 		3966	HD			175on
+Esth.4.4	10	וַתִּשְׁלַ֨ח		 		c/7971	HC/Vqw3fs	וַ/תִּשְׁלַ֨ח		17b2J
+Esth.4.4	11	בְּגָדִ֜ים		 		899 b	HNcmpa			17MnD
+Esth.4.4	12	לְהַלְבִּ֣ישׁ		 		l/3847	HR/Vhc	לְ/הַלְבִּ֣ישׁ		172B3
+Esth.4.4	13	אֶֽת		־		853	HTo			17eAA
+Esth.4.4	14	מָרְדֳּכַ֗י		 		4782	HNp			17usA
+Esth.4.4	15	וּלְהָסִ֥יר		 		c/l/5493	HC/R/Vhc	וּ/לְ/הָסִ֥יר		17bmL
+Esth.4.4	16	שַׂקּ֛וֹ		 		8242	HNcmsc/Sp3ms	שַׂקּ֛/וֹ		17DK9
+Esth.4.4	17	מֵעָלָ֖יו		 		m/5921 a	HR/R/Sp3ms	מֵ/עָלָ֖י/ו		177vQ
+Esth.4.4	18	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		17JoL
+Esth.4.4	19	קִבֵּֽל		׃ 		6901	HVpp3ms			17Zzg
+Esth.4.5	1	וַתִּקְרָא֩		 		c/7121	HC/Vqw3fs	וַ/תִּקְרָא֩		17k3m
+Esth.4.5	2	אֶסְתֵּ֨ר		 		635	HNp			17Q2N
+Esth.4.5	3	לַהֲתָ֜ךְ		 		l/2047	HR/Np	לַ/הֲתָ֜ךְ		17Ggr
+Esth.4.5	4	מִסָּרִיסֵ֤י		 		m/5631	HR/Ncmpc	מִ/סָּרִיסֵ֤י		17hnA
+Esth.4.5	5	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		177tY
+Esth.4.5	6	אֲשֶׁ֣ר		 		834 a	HTr			172Dp
+Esth.4.5	7	הֶעֱמִ֣יד		 		5975	HVhp3ms			17BQa
+Esth.4.5	8	לְפָנֶ֔יהָ		 		l/6440	HR/Ncbpc/Sp3fs	לְ/פָנֶ֔י/הָ		17qNm
+Esth.4.5	9	וַתְּצַוֵּ֖הוּ		 		c/6680	HC/Vpw3fs/Sp3ms	וַ/תְּצַוֵּ֖/הוּ		174xx
+Esth.4.5	10	עַֽל		־		5921 a	HR			17E57
+Esth.4.5	11	מָרְדֳּכָ֑י		 		4782	HNp			17zfG
+Esth.4.5	12	לָדַ֥עַת		 		l/3045	HR/Vqc	לָ/דַ֥עַת		17y3Z
+Esth.4.5	13	מַה		־		4100	HTi			17vtM
+Esth.4.5	14	זֶּ֖ה		 		2088	HPdxms			17BNu
+Esth.4.5	15	וְעַל		־		c/5921 a	HC/R	וְ/עַל		17QTj
+Esth.4.5	16	מַה		־		4100	HTi			17Tgd
+Esth.4.5	17	זֶּֽה		׃ 		2088	HPdxms			17hAp
+Esth.4.6	1	וַיֵּצֵ֥א		 		c/3318	HC/Vqw3ms	וַ/יֵּצֵ֥א		17KNK
+Esth.4.6	2	הֲתָ֖ךְ		 		2047	HNp			17nk3
+Esth.4.6	3	אֶֽל		־		413	HR			17wj3
+Esth.4.6	4	מָרְדֳּכָ֑י		 		4782	HNp			17vFK
+Esth.4.6	5	אֶל		־		413	HR			17QNk
+Esth.4.6	6	רְח֣וֹב		 		7339	HNcfsc			17h1i
+Esth.4.6	7	הָעִ֔יר		 		d/5892 b	HTd/Ncfsa	הָ/עִ֔יר		17c5a
+Esth.4.6	8	אֲשֶׁ֖ר		 		834 a	HTr			17MZK
+Esth.4.6	9	לִפְנֵ֥י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֥י		17Hx4
+Esth.4.6	10	שַֽׁעַר		־		8179	HNcmsc			17f6t
+Esth.4.6	11	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17BzF
+Esth.4.7	1	וַיַּגֶּד		־		c/5046	HC/Vhw3ms	וַ/יַּגֶּד		17mrv
+Esth.4.7	2	ל֣וֹ		 		l	HR/Sp3ms	ל֣/וֹ		17TVv
+Esth.4.7	3	מָרְדֳּכַ֔י		 		4782	HNp			17ZUH
+Esth.4.7	4	אֵ֖ת		 		853	HTo			17HWF
+Esth.4.7	5	כָּל		־		3605	HNcmsa			17rhu
+Esth.4.7	6	אֲשֶׁ֣ר		 		834 a	HTr			177YX
+Esth.4.7	7	קָרָ֑הוּ		 		7136 a	HVqp3ms/Sp3ms	קָרָ֑/הוּ		17caE
+Esth.4.7	8	וְאֵ֣ת		 ׀ 		c/853	HC/To	וְ/אֵ֣ת		17w2r
+Esth.4.7	9	פָּרָשַׁ֣ת		 		6575	HNcfsc			17j2a
+Esth.4.7	10	הַכֶּ֗סֶף		 		d/3701	HTd/Ncmsa	הַ/כֶּ֗סֶף		174ei
+Esth.4.7	11	אֲשֶׁ֨ר		 		834 a	HTr			17iQS
+Esth.4.7	12	אָמַ֤ר		 		559	HVqp3ms			17pu1
+Esth.4.7	13	הָמָן֙		 		2001	HNp			179Gr
+Esth.4.7	14	לִ֠שְׁקוֹל		 		l/8254	HR/Vqc	לִ֠/שְׁקוֹל		17jGA
+Esth.4.7	15	עַל		־		5921 a	HR			17Q9B
+Esth.4.7	16	גִּנְזֵ֥י		 		1595	HNcmpc			178LK
+Esth.4.7	17	הַמֶּ֛לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֛לֶךְ		17aWe
+Esth.4.7	18	ביהודיים		 		b/3064	HRd/Ngmpa	ב/יהודיים	בַּיְּהוּדִ֖ים	17JRh
+Esth.4.7	19	לְאַבְּדָֽם		׃ 		l/6	HR/Vpc/Sp3mp	לְ/אַבְּדָֽ/ם		174ze
+Esth.4.8	1	וְאֶת		־		c/853	HC/To	וְ/אֶת		17Eur
+Esth.4.8	2	פַּתְשֶׁ֣גֶן		 		6572 b	HNcmsc			17e9g
+Esth.4.8	3	כְּתָֽב		־		3791	HNcmsc			17hHu
+Esth.4.8	4	הַ֠דָּת		 		d/1881	HTd/Ncfsa	הַ֠/דָּת		17C47
+Esth.4.8	5	אֲשֶׁר		־		834 a	HTr			17TWu
+Esth.4.8	6	נִתַּ֨ן		 		5414	HVNp3ms			17EWV
+Esth.4.8	7	בְּשׁוּשָׁ֤ן		 		b/7800	HR/Np	בְּ/שׁוּשָׁ֤ן		17nDr
+Esth.4.8	8	לְהַשְׁמִידָם֙		 		l/8045	HR/Vhc/Sp3mp	לְ/הַשְׁמִידָ/ם֙		17NH6
+Esth.4.8	9	נָ֣תַן		 		5414	HVqp3ms			17PP2
+Esth.4.8	10	ל֔וֹ		 		l	HR/Sp3ms	ל֔/וֹ		17sgH
+Esth.4.8	11	לְהַרְא֥וֹת		 		l/7200	HR/Vhc	לְ/הַרְא֥וֹת		177YZ
+Esth.4.8	12	אֶת		־		853	HTo			17DLP
+Esth.4.8	13	אֶסְתֵּ֖ר		 		635	HNp			17Wgd
+Esth.4.8	14	וּלְהַגִּ֣יד		 		c/l/5046	HC/R/Vhc	וּ/לְ/הַגִּ֣יד		17tA5
+Esth.4.8	15	לָ֑הּ		 		l	HR/Sp3fs	לָ֑/הּ		17FQu
+Esth.4.8	16	וּלְצַוּ֣וֹת		 		c/l/6680	HC/R/Vpc	וּ/לְ/צַוּ֣וֹת		17rxc
+Esth.4.8	17	עָלֶ֗יהָ		 		5921 a	HR/Sp3fs	עָלֶ֗י/הָ		17185
+Esth.4.8	18	לָב֨וֹא		 		l/935	HR/Vqc	לָ/ב֨וֹא		17ssA
+Esth.4.8	19	אֶל		־		413	HR			17un2
+Esth.4.8	20	הַמֶּ֧לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֧לֶךְ		174Ei
+Esth.4.8	21	לְהִֽתְחַנֶּן		־		l/2603 a	HR/Vtc	לְ/הִֽתְחַנֶּן		17wp8
+Esth.4.8	22	ל֛וֹ		 		l	HR/Sp3ms	ל֛/וֹ		17fZr
+Esth.4.8	23	וּלְבַקֵּ֥שׁ		 		c/l/1245	HC/R/Vpc	וּ/לְ/בַקֵּ֥שׁ		17qsm
+Esth.4.8	24	מִלְּפָנָ֖יו		 		m/l/6440	HR/R/Ncbpc/Sp3ms	מִ/לְּ/פָנָ֖י/ו		17Yvd
+Esth.4.8	25	עַל		־		5921 a	HR			17qo8
+Esth.4.8	26	עַמָּֽהּ		׃ 		5971 a	HNcmsc/Sp3fs	עַמָּֽ/הּ		17Rvz
+Esth.4.9	1	וַיָּב֖וֹא		 		c/935	HC/Vqw3ms	וַ/יָּב֖וֹא		17UiP
+Esth.4.9	2	הֲתָ֑ךְ		 		2047	HNp			17zc2
+Esth.4.9	3	וַיַּגֵּ֣ד		 		c/5046	HC/Vhw3ms	וַ/יַּגֵּ֣ד		17jWU
+Esth.4.9	4	לְאֶסְתֵּ֔ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֔ר		17WRL
+Esth.4.9	5	אֵ֖ת		 		853	HTo			17MEe
+Esth.4.9	6	דִּבְרֵ֥י		 		1697	HNcmpc			17Lz7
+Esth.4.9	7	מָרְדֳּכָֽי		׃ 		4782	HNp			17C5b
+Esth.4.10	1	וַתֹּ֤אמֶר		 		c/559	HC/Vqw3fs	וַ/תֹּ֤אמֶר		17KGK
+Esth.4.10	2	אֶסְתֵּר֙		 		635	HNp			17V8j
+Esth.4.10	3	לַהֲתָ֔ךְ		 		l/2047	HR/Np	לַ/הֲתָ֔ךְ		17PaR
+Esth.4.10	4	וַתְּצַוֵּ֖הוּ		 		c/6680	HC/Vpw3fs/Sp3ms	וַ/תְּצַוֵּ֖/הוּ		17Env
+Esth.4.10	5	אֶֽל		־		413	HR			178Dt
+Esth.4.10	6	מָרְדֳּכָֽי		׃ 		4782	HNp			17iSw
+Esth.4.11	1	כָּל		־		3605	HNcmsc			17cX6
+Esth.4.11	2	עַבְדֵ֣י		 		5650	HNcmpc			17nM3
+Esth.4.11	3	הַמֶּ֡לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֡לֶךְ		177Xe
+Esth.4.11	4	וְעַם		־		c/5971 a	HC/Ncmsc	וְ/עַם		17noN
+Esth.4.11	5	מְדִינ֨וֹת		 		4082	HNcfpc			17hHR
+Esth.4.11	6	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17CoS
+Esth.4.11	7	יֽוֹדְעִ֗ים		 		3045	HVqrmpa			17KXg
+Esth.4.11	8	אֲשֶׁ֣ר		 		834 a	HTr			17Gq2
+Esth.4.11	9	כָּל		־		3605	HNcmsc			17sk8
+Esth.4.11	10	אִ֣ישׁ		 		376	HNcmsa			17Vfr
+Esth.4.11	11	וְאִשָּׁ֡ה		 		c/802	HC/Ncfsa	וְ/אִשָּׁ֡ה		17tkY
+Esth.4.11	12	אֲשֶׁ֣ר		 		834 a	HTr			17r5i
+Esth.4.11	13	יָבֽוֹא		־		935	HVqi3ms			172bH
+Esth.4.11	14	אֶל		־		413	HR			17wCy
+Esth.4.11	15	הַמֶּלֶךְ֩		 		d/4428	HTd/Ncmsa	הַ/מֶּלֶךְ֩		172ee
+Esth.4.11	16	אֶל		־		413	HR			17b7E
+Esth.4.11	17	הֶחָצֵ֨ר		 		d/2691 a	HTd/Ncbsa	הֶ/חָצֵ֨ר		1745a
+Esth.4.11	18	הַפְּנִימִ֜ית		 		d/6442	HTd/Aafsa	הַ/פְּנִימִ֜ית		17Gby
+Esth.4.11	19	אֲשֶׁ֣ר		 		834 a	HTr			17t6e
+Esth.4.11	20	לֹֽא		־		3808	HTn			174wi
+Esth.4.11	21	יִקָּרֵ֗א		 		7121	HVNi3ms			17LNA
+Esth.4.11	22	אַחַ֤ת		 		259	HAcfsa			17bU4
+Esth.4.11	23	דָּתוֹ֙		 		1881	HNcfsc/Sp3ms	דָּת/וֹ֙		17R6Q
+Esth.4.11	24	לְהָמִ֔ית		 		l/4191	HR/Vhc	לְ/הָמִ֔ית		17LiE
+Esth.4.11	25	לְ֠בַד		 		l/905	HR/Ncmsa	לְ֠/בַד		17uCS
+Esth.4.11	26	מֵאֲשֶׁ֨ר		 		m/834 c	HR/Tr	מֵ/אֲשֶׁ֨ר		17taS
+Esth.4.11	27	יֽוֹשִׁיט		־		3447	HVhi3ms			17Erp
+Esth.4.11	28	ל֥וֹ		 		l	HR/Sp3ms	ל֥/וֹ		17azc
+Esth.4.11	29	הַמֶּ֛לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֛לֶךְ		17HpH
+Esth.4.11	30	אֶת		־		853	HTo			17wcd
+Esth.4.11	31	שַׁרְבִ֥יט		 		8275	HNcmsc			17DR2
+Esth.4.11	32	הַזָּהָ֖ב		 		d/2091	HTd/Ncmsa	הַ/זָּהָ֖ב		178MF
+Esth.4.11	33	וְחָיָ֑ה		 		c/2421	HC/Vqq3ms	וְ/חָיָ֑ה		175wJ
+Esth.4.11	34	וַאֲנִ֗י		 		c/589	HC/Pp1cs	וַ/אֲנִ֗י		17AuA
+Esth.4.11	35	לֹ֤א		 		3808	HTn			17pa7
+Esth.4.11	36	נִקְרֵ֨אתי֙		 		7121	HVNp1cs			171Q7
+Esth.4.11	37	לָב֣וֹא		 		l/935	HR/Vqc	לָ/ב֣וֹא		17147
+Esth.4.11	38	אֶל		־		413	HR			17qpX
+Esth.4.11	39	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17eEg
+Esth.4.11	40	זֶ֖ה		 		2088	HPdxms			17FHa
+Esth.4.11	41	שְׁלוֹשִׁ֥ים		 		7970	HAcbpa			17ExS
+Esth.4.11	42	יֽוֹם		׃ 		3117	HNcmsa			1716M
+Esth.4.12	1	וַיַּגִּ֣ידוּ		 		c/5046	HC/Vhw3mp	וַ/יַּגִּ֣ידוּ		17nj6
+Esth.4.12	2	לְמָרְדֳּכָ֔י		 		l/4782	HR/Np	לְ/מָרְדֳּכָ֔י		177hm
+Esth.4.12	3	אֵ֖ת		 		853	HTo			17yrZ
+Esth.4.12	4	דִּבְרֵ֥י		 		1697	HNcmpc			17cpd
+Esth.4.12	5	אֶסְתֵּֽר		׃ פ 		635	HNp			17QR7
+Esth.4.13	1	וַיֹּ֥אמֶר		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֥אמֶר		17388
+Esth.4.13	2	מָרְדֳּכַ֖י		 		4782	HNp			17D9B
+Esth.4.13	3	לְהָשִׁ֣יב		 		l/7725	HR/Vhc	לְ/הָשִׁ֣יב		17KQr
+Esth.4.13	4	אֶל		־		413	HR			17bRM
+Esth.4.13	5	אֶסְתֵּ֑ר		 		635	HNp			17TPs
+Esth.4.13	6	אַל		־		408	HTn			17Mef
+Esth.4.13	7	תְּדַמִּ֣י		 		1819	HVpj2fs			17UeD
+Esth.4.13	8	בְנַפְשֵׁ֔ךְ		 		b/5315	HR/Ncbsc/Sp2fs	בְ/נַפְשֵׁ֔/ךְ		17Ddz
+Esth.4.13	9	לְהִמָּלֵ֥ט		 		l/4422	HR/VNc	לְ/הִמָּלֵ֥ט		17VYG
+Esth.4.13	10	בֵּית		־		1004 b	HNcmsc			17zd1
+Esth.4.13	11	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17mw6
+Esth.4.13	12	מִכָּל		־		m/3605	HR/Ncmsc	מִ/כָּל		174AV
+Esth.4.13	13	הַיְּהוּדִֽים		׃ 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִֽים		17RJM
+Esth.4.14	1	כִּ֣י		 		3588 b	HC			17ZPm
+Esth.4.14	2	אִם		־		518 b	HC			17aZX
+Esth.4.14	3	הַחֲרֵ֣שׁ		 		2790 b	HVha			17QJg
+Esth.4.14	4	תַּחֲרִישִׁי֮		 		2790 b	HVhi2fs			17P5E
+Esth.4.14	5	בָּעֵ֣ת		 		b/6256	HRd/Ncbsa	בָּ/עֵ֣ת		17yrH
+Esth.4.14	6	הַזֹּאת֒		 		d/2063	HTd/Pdxfs	הַ/זֹּאת֒		17sud
+Esth.4.14	7	רֶ֣וַח		 		7305	HNcmsa			17id4
+Esth.4.14	8	וְהַצָּלָ֞ה		 		c/2020	HC/Ncfsa	וְ/הַצָּלָ֞ה		17rbK
+Esth.4.14	9	יַעֲמ֤וֹד		 		5975	HVqi3ms			17fQG
+Esth.4.14	10	לַיְּהוּדִים֙		 		l/3064	HRd/Ngmpa	לַ/יְּהוּדִים֙		17HAz
+Esth.4.14	11	מִמָּק֣וֹם		 		m/4725	HR/Ncmsa	מִ/מָּק֣וֹם		17J4B
+Esth.4.14	12	אַחֵ֔ר		 		312	HAamsa			17cc4
+Esth.4.14	13	וְאַ֥תְּ		 		c/859 c	HC/Pp2fs	וְ/אַ֥תְּ		17oRq
+Esth.4.14	14	וּבֵית		־		c/1004 b	HC/Ncmsc	וּ/בֵית		17cUw
+Esth.4.14	15	אָבִ֖יךְ		 		1	HNcmsc/Sp2fs	אָבִ֖י/ךְ		17MVU
+Esth.4.14	16	תֹּאבֵ֑דוּ		 		6	HVqi2mp			17CE4
+Esth.4.14	17	וּמִ֣י		 		c/4310	HC/Ti	וּ/מִ֣י		17Li4
+Esth.4.14	18	יוֹדֵ֔עַ		 		3045	HVqrmsa			17L6s
+Esth.4.14	19	אִם		־		518 a	HC			17g5n
+Esth.4.14	20	לְעֵ֣ת		 		l/6256	HR/Ncbsa	לְ/עֵ֣ת		17jmB
+Esth.4.14	21	כָּזֹ֔את		 		k/2063	HR/Pdxfs	כָּ/זֹ֔את		17kmE
+Esth.4.14	22	הִגַּ֖עַתְּ		 		5060	HVhp2fs			17hyH
+Esth.4.14	23	לַמַּלְכֽוּת		׃ 		l/4438	HRd/Ncfsa	לַ/מַּלְכֽוּת		17DMx
+Esth.4.15	1	וַתֹּ֥אמֶר		 		c/559	HC/Vqw3fs	וַ/תֹּ֥אמֶר		17D1c
+Esth.4.15	2	אֶסְתֵּ֖ר		 		635	HNp			17sgn
+Esth.4.15	3	לְהָשִׁ֥יב		 		l/7725	HR/Vhc	לְ/הָשִׁ֥יב		17cLA
+Esth.4.15	4	אֶֽל		־		413	HR			17Jrt
+Esth.4.15	5	מָרְדֳּכָֽי		׃ 		4782	HNp			17jwP
+Esth.4.16	1	לֵךְ֩		 		3212	HVqv2ms			17XZe
+Esth.4.16	2	כְּנ֨וֹס		 		3664	HVqv2ms			17dip
+Esth.4.16	3	אֶת		־		853	HTo			17f7v
+Esth.4.16	4	כָּל		־		3605	HNcmsc			175hr
+Esth.4.16	5	הַיְּהוּדִ֜ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֜ים		17RDs
+Esth.4.16	6	הַֽנִּמְצְאִ֣ים		 		d/4672	HTd/VNrmpa	הַֽ/נִּמְצְאִ֣ים		17Tvm
+Esth.4.16	7	בְּשׁוּשָׁ֗ן		 		b/7800	HR/Np	בְּ/שׁוּשָׁ֗ן		171vy
+Esth.4.16	8	וְצ֣וּמוּ		 		c/6684	HC/Vqv2mp	וְ/צ֣וּמוּ		17JzC
+Esth.4.16	9	עָ֠לַי		 		5921 a	HR/Sp1cs	עָ֠לַ/י		17Pv9
+Esth.4.16	10	וְאַל		־		c/408	HC/Tn	וְ/אַל		17u6Y
+Esth.4.16	11	תֹּאכְל֨וּ		 		398	HVqj2mp			17iTM
+Esth.4.16	12	וְאַל		־		c/408	HC/Tn	וְ/אַל		17jDe
+Esth.4.16	13	תִּשְׁתּ֜וּ		 		8354	HVqj2mp			17uHz
+Esth.4.16	14	שְׁלֹ֤שֶׁת		 		7969	HAcmsc			172iJ
+Esth.4.16	15	יָמִים֙		 		3117	HNcmpa			17evD
+Esth.4.16	16	לַ֣יְלָה		 		3915	HNcmsa			17vKo
+Esth.4.16	17	וָי֔וֹם		 		c/3117	HC/Ncmsa	וָ/י֔וֹם		17mvJ
+Esth.4.16	18	גַּם		־		1571	HTa			17pDQ
+Esth.4.16	19	אֲנִ֥י		 		589	HPp1cs			17deG
+Esth.4.16	20	וְנַעֲרֹתַ֖י		 		c/5291	HC/Ncfpc/Sp1cs	וְ/נַעֲרֹתַ֖/י		17Nvj
+Esth.4.16	21	אָצ֣וּם		 		6684	HVqi1cs			17Gye
+Esth.4.16	22	כֵּ֑ן		 		3651 c	HTm			17qCo
+Esth.4.16	23	וּבְכֵ֞ן		 		c/b/3651 c	HC/R/D	וּ/בְ/כֵ֞ן		17h3K
+Esth.4.16	24	אָב֤וֹא		 		935	HVqi1cs			17USJ
+Esth.4.16	25	אֶל		־		413	HR			17rMp
+Esth.4.16	26	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17sd2
+Esth.4.16	27	אֲשֶׁ֣ר		 		834 a	HTr			17Ssu
+Esth.4.16	28	לֹֽא		־		3808	HTn			17x1x
+Esth.4.16	29	כַדָּ֔ת		 		k/1881	HRd/Ncfsa	כַ/דָּ֔ת		17w5T
+Esth.4.16	30	וְכַאֲשֶׁ֥ר		 		c/k/834 d	HC/R/Tr	וְ/כַ/אֲשֶׁ֥ר		17FrL
+Esth.4.16	31	אָבַ֖דְתִּי		 		6	HVqp1cs			17q3X
+Esth.4.16	32	אָבָֽדְתִּי		׃ 		6	HVqp1cs			17YjW
+Esth.4.17	1	וַֽיַּעֲבֹ֖ר		 		c/5674 a	HC/Vqw3ms	וַֽ/יַּעֲבֹ֖ר		174i9
+Esth.4.17	2	מָרְדֳּכָ֑י		 		4782	HNp			17Afw
+Esth.4.17	3	וַיַּ֕עַשׂ		 		c/6213 a	HC/Vqw3ms	וַ/יַּ֕עַשׂ		17Vcq
+Esth.4.17	4	כְּכֹ֛ל		 		k/3605	HR/Ncmsa	כְּ/כֹ֛ל		17eF7
+Esth.4.17	5	אֲשֶׁר		־		834 a	HTr			17wPX
+Esth.4.17	6	צִוְּתָ֥ה		 		6680	HVpp3fs			17tUi
+Esth.4.17	7	עָלָ֖יו		 		5921 a	HR/Sp3ms	עָלָ֖י/ו		17S6i
+Esth.4.17	8	אֶסְתֵּֽר		׃ ס 		635	HNp			17KNH
+Esth.5.1	1	וַיְהִ֣י		 ׀ 	1	c/1961	HC/Vqw3ms	וַ/יְהִ֣י		17XUc
+Esth.5.1	2	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		17KGa
+Esth.5.1	3	הַשְּׁלִישִׁ֗י		 		d/7992	HTd/Aomsa	הַ/שְּׁלִישִׁ֗י		17jzU
+Esth.5.1	4	וַתִּלְבַּ֤שׁ		 		c/3847	HC/Vqw3fs	וַ/תִּלְבַּ֤שׁ		173ws
+Esth.5.1	5	אֶסְתֵּר֙		 		635	HNp			17nkE
+Esth.5.1	6	מַלְכ֔וּת		 		4438	HNcfsa			17UeK
+Esth.5.1	7	וַֽתַּעֲמֹ֞ד		 		c/5975	HC/Vqw3fs	וַֽ/תַּעֲמֹ֞ד		17CYD
+Esth.5.1	8	בַּחֲצַ֤ר		 		b/2691 a	HR/Ncbsc	בַּ/חֲצַ֤ר		179gs
+Esth.5.1	9	בֵּית		־		1004 b	HNcmsc			17GTQ
+Esth.5.1	10	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17gKo
+Esth.5.1	11	הַפְּנִימִ֔ית		 		d/6442	HTd/Aafsa	הַ/פְּנִימִ֔ית		17oZb
+Esth.5.1	12	נֹ֖כַח		 		5227	HR			17KCy
+Esth.5.1	13	בֵּ֣ית		 		1004 b	HNcmsc			17juz
+Esth.5.1	14	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17DH2
+Esth.5.1	15	וְ֠הַמֶּלֶךְ		 		c/d/4428	HC/Td/Ncmsa	וְ֠/הַ/מֶּלֶךְ		174VF
+Esth.5.1	16	יוֹשֵׁ֞ב		 		3427	HVqrmsa			1772H
+Esth.5.1	17	עַל		־		5921 a	HR			1725j
+Esth.5.1	18	כִּסֵּ֤א		 		3678	HNcmsc			17Vo3
+Esth.5.1	19	מַלְכוּתוֹ֙		 		4438	HNcfsc/Sp3ms	מַלְכוּת/וֹ֙		17dhD
+Esth.5.1	20	בְּבֵ֣ית		 		b/1004 b	HR/Ncmsc	בְּ/בֵ֣ית		176uw
+Esth.5.1	21	הַמַּלְכ֔וּת		 		d/4438	HTd/Ncfsa	הַ/מַּלְכ֔וּת		17zjv
+Esth.5.1	22	נֹ֖כַח		 		5227	HR			171Mn
+Esth.5.1	23	פֶּ֥תַח		 		6607	HNcmsc			176qW
+Esth.5.1	24	הַבָּֽיִת		׃ 		d/1004 b	HTd/Ncmsa	הַ/בָּֽיִת		17Zjx
+Esth.5.2	1	וַיְהִי֩		 		c/1961	HC/Vqw3ms	וַ/יְהִי֩		17aoZ
+Esth.5.2	2	כִרְא֨וֹת		 		k/7200	HR/Vqc	כִ/רְא֨וֹת		17EJP
+Esth.5.2	3	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		174HM
+Esth.5.2	4	אֶת		־		853	HTo			17EjA
+Esth.5.2	5	אֶסְתֵּ֣ר		 		635	HNp			17E1f
+Esth.5.2	6	הַמַּלְכָּ֗ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֗ה		17Hwq
+Esth.5.2	7	עֹמֶ֨דֶת֙		 		5975	HVqrfsa			17MWU
+Esth.5.2	8	בֶּֽחָצֵ֔ר		 		b/2691 a	HRd/Ncbsa	בֶּֽ/חָצֵ֔ר		17vD2
+Esth.5.2	9	נָשְׂאָ֥ה		 		5375	HVqp3fs			17ygZ
+Esth.5.2	10	חֵ֖ן		 		2580	HNcmsa			176YP
+Esth.5.2	11	בְּעֵינָ֑יו		 		b/5869 a	HR/Ncbdc/Sp3ms	בְּ/עֵינָ֑י/ו		17UhH
+Esth.5.2	12	וַיּ֨וֹשֶׁט		 		c/3447	HC/Vhw3ms	וַ/יּ֨וֹשֶׁט		17MSM
+Esth.5.2	13	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17TYN
+Esth.5.2	14	לְאֶסְתֵּ֗ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֗ר		17cMr
+Esth.5.2	15	אֶת		־		853	HTo			174Up
+Esth.5.2	16	שַׁרְבִ֤יט		 		8275	HNcmsc			17pa1
+Esth.5.2	17	הַזָּהָב֙		 		d/2091	HTd/Ncmsa	הַ/זָּהָב֙		17GDg
+Esth.5.2	18	אֲשֶׁ֣ר		 		834 a	HTr			17ZxK
+Esth.5.2	19	בְּיָד֔וֹ		 		b/3027	HR/Ncbsc/Sp3ms	בְּ/יָד֔/וֹ		17KpZ
+Esth.5.2	20	וַתִּקְרַ֣ב		 		c/7126	HC/Vqw3fs	וַ/תִּקְרַ֣ב		17nwq
+Esth.5.2	21	אֶסְתֵּ֔ר		 		635	HNp			17Lgy
+Esth.5.2	22	וַתִּגַּ֖ע		 		c/5060	HC/Vqw3fs	וַ/תִּגַּ֖ע		175AY
+Esth.5.2	23	בְּרֹ֥אשׁ		 		b/7218 a	HR/Ncmsc	בְּ/רֹ֥אשׁ		17HUX
+Esth.5.2	24	הַשַּׁרְבִֽיט		׃ ס 		d/8275	HTd/Ncmsa	הַ/שַּׁרְבִֽיט		17RYU
+Esth.5.3	1	וַיֹּ֤אמֶר		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֤אמֶר		173Q1
+Esth.5.3	2	לָהּ֙		 		l	HR/Sp3fs	לָ/הּ֙		17ikx
+Esth.5.3	3	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		175Xt
+Esth.5.3	4	מַה		־		4100	HTi			178jj
+Esth.5.3	5	לָּ֖ךְ		 		l	HR/Sp2fs	לָּ֖/ךְ		173v4
+Esth.5.3	6	אֶסְתֵּ֣ר		 		635	HNp			17hFh
+Esth.5.3	7	הַמַּלְכָּ֑ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֑ה		173it
+Esth.5.3	8	וּמַה		־		c/4100	HC/Ti	וּ/מַה		17pf7
+Esth.5.3	9	בַּקָּשָׁתֵ֛ךְ		 		1246	HNcfsc/Sp2fs	בַּקָּשָׁתֵ֛/ךְ		17Dne
+Esth.5.3	10	עַד		־		5704	HR			17fqZ
+Esth.5.3	11	חֲצִ֥י		 		2677	HNcmsc			177ev
+Esth.5.3	12	הַמַּלְכ֖וּת		 		d/4438	HTd/Ncfsa	הַ/מַּלְכ֖וּת		17eWV
+Esth.5.3	13	וְיִנָּ֥תֵֽן		 		c/5414	HC/VNj3ms	וְ/יִנָּ֥תֵֽן		17DUZ
+Esth.5.3	14	לָֽךְ		׃ 		l	HR/Sp2fs	לָֽ/ךְ		17abv
+Esth.5.4	1	וַתֹּ֣אמֶר		 		c/559	HC/Vqw3fs	וַ/תֹּ֣אמֶר		179XH
+Esth.5.4	2	אֶסְתֵּ֔ר		 		635	HNp			17tui
+Esth.5.4	3	אִם		־		518 a	HC			175mW
+Esth.5.4	4	עַל		־		5921 a	HR			179p4
+Esth.5.4	5	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		171AP
+Esth.5.4	6	ט֑וֹב		 		2895	HAamsa			17Dh6
+Esth.5.4	7	יָב֨וֹא		 		935	HVqi3ms			17q22
+Esth.5.4	8	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17Z1p
+Esth.5.4	9	וְהָמָן֙		 		c/2001	HC/Np	וְ/הָמָן֙		174mF
+Esth.5.4	10	הַיּ֔וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֔וֹם		17PJU
+Esth.5.4	11	אֶל		־		413	HR			17eKG
+Esth.5.4	12	הַמִּשְׁתֶּ֖ה		 		d/4960	HTd/Ncmsa	הַ/מִּשְׁתֶּ֖ה		17Anx
+Esth.5.4	13	אֲשֶׁר		־		834 a	HTr			17kWB
+Esth.5.4	14	עָשִׂ֥יתִי		 		6213 a	HVqp1cs			1726j
+Esth.5.4	15	לֽוֹ		׃ 		l	HR/Sp3ms	לֽ/וֹ		17ZiN
+Esth.5.5	1	וַיֹּ֣אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֣אמֶר		17NAb
+Esth.5.5	2	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17NJS
+Esth.5.5	3	מַהֲרוּ֙		 		4116 a	HVpv2mp			17S4e
+Esth.5.5	4	אֶת		־		853	HTo			17cZG
+Esth.5.5	5	הָמָ֔ן		 		2001	HNp			17Nqf
+Esth.5.5	6	לַעֲשׂ֖וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֖וֹת		17tKV
+Esth.5.5	7	אֶת		־		853	HTo			17hpd
+Esth.5.5	8	דְּבַ֣ר		 		1697	HNcmsc			17CAC
+Esth.5.5	9	אֶסְתֵּ֑ר		 		635	HNp			17MBs
+Esth.5.5	10	וַיָּבֹ֤א		 		c/935	HC/Vqw3ms	וַ/יָּבֹ֤א		17uCk
+Esth.5.5	11	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17KHf
+Esth.5.5	12	וְהָמָ֔ן		 		c/2001	HC/Np	וְ/הָמָ֔ן		17bcM
+Esth.5.5	13	אֶל		־		413	HR			17mry
+Esth.5.5	14	הַמִּשְׁתֶּ֖ה		 		d/4960	HTd/Ncmsa	הַ/מִּשְׁתֶּ֖ה		17e4r
+Esth.5.5	15	אֲשֶׁר		־		834 a	HTr			17rFe
+Esth.5.5	16	עָשְׂתָ֥ה		 		6213 a	HVqp3fs			17bu5
+Esth.5.5	17	אֶסְתֵּֽר		׃ 		635	HNp			17nfi
+Esth.5.6	1	וַיֹּ֨אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֨אמֶר		17kkD
+Esth.5.6	2	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17EPr
+Esth.5.6	3	לְאֶסְתֵּר֙		 		l/635	HR/Np	לְ/אֶסְתֵּר֙		17KoZ
+Esth.5.6	4	בְּמִשְׁתֵּ֣ה		 		b/4960	HR/Ncmsc	בְּ/מִשְׁתֵּ֣ה		17A4n
+Esth.5.6	5	הַיַּ֔יִן		 		d/3196	HTd/Ncmsa	הַ/יַּ֔יִן		17Eq3
+Esth.5.6	6	מַה		־		4100	HTi			174c8
+Esth.5.6	7	שְּׁאֵלָתֵ֖ךְ		 		7596	HNcfsc/Sp2fs	שְּׁאֵלָתֵ֖/ךְ		17Npb
+Esth.5.6	8	וְיִנָּ֣תֵֽן		 		c/5414	HC/VNj3ms	וְ/יִנָּ֣תֵֽן		17ETF
+Esth.5.6	9	לָ֑ךְ		 		l	HR/Sp2fs	לָ֑/ךְ		17TmV
+Esth.5.6	10	וּמַה		־		c/4100	HC/Ti	וּ/מַה		17tBT
+Esth.5.6	11	בַּקָּשָׁתֵ֛ךְ		 		1246	HNcfsc/Sp2fs	בַּקָּשָׁתֵ֛/ךְ		17BBm
+Esth.5.6	12	עַד		־		5704	HR			17qKL
+Esth.5.6	13	חֲצִ֥י		 		2677	HNcmsc			17qip
+Esth.5.6	14	הַמַּלְכ֖וּת		 		d/4438	HTd/Ncfsa	הַ/מַּלְכ֖וּת		17p4D
+Esth.5.6	15	וְתֵעָֽשׂ		׃ 		c/6213 a	HC/VNj3fs	וְ/תֵעָֽשׂ		17G5R
+Esth.5.7	1	וַתַּ֥עַן		 		c/6030 b	HC/Vqw3fs	וַ/תַּ֥עַן		17GXr
+Esth.5.7	2	אֶסְתֵּ֖ר		 		635	HNp			17XSa
+Esth.5.7	3	וַתֹּאמַ֑ר		 		c/559	HC/Vqw3fs	וַ/תֹּאמַ֑ר		17bsA
+Esth.5.7	4	שְׁאֵלָתִ֖י		 		7596	HNcfsc/Sp1cs	שְׁאֵלָתִ֖/י		17nnJ
+Esth.5.7	5	וּבַקָּשָׁתִֽי		׃ 		c/1246	HC/Ncfsc/Sp1cs	וּ/בַקָּשָׁתִֽ/י		17b2r
+Esth.5.8	1	אִם		־		518 a	HC			17Tzx
+Esth.5.8	2	מָצָ֨אתִי		 		4672	HVqp1cs			17fTQ
+Esth.5.8	3	חֵ֜ן		 		2580	HNcmsa			17nCu
+Esth.5.8	4	בְּעֵינֵ֣י		 		b/5869 a	HR/Ncbdc	בְּ/עֵינֵ֣י		17Gds
+Esth.5.8	5	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		179cC
+Esth.5.8	6	וְאִם		־		c/518 a	HC/C	וְ/אִם		17Y4b
+Esth.5.8	7	עַל		־		5921 a	HR			17RWu
+Esth.5.8	8	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17MLc
+Esth.5.8	9	ט֔וֹב		 		2895	HAamsa			17DKB
+Esth.5.8	10	לָתֵת֙		 		l/5414	HR/Vqc	לָ/תֵת֙		17h2V
+Esth.5.8	11	אֶת		־		853	HTo			17Z2k
+Esth.5.8	12	שְׁאֵ֣לָתִ֔י		 		7596	HNcfsc/Sp1cs	שְׁאֵ֣לָתִ֔/י		175VT
+Esth.5.8	13	וְלַעֲשׂ֖וֹת		 		c/l/6213 a	HC/R/Vqc	וְ/לַ/עֲשׂ֖וֹת		178JC
+Esth.5.8	14	אֶת		־		853	HTo			17Lqq
+Esth.5.8	15	בַּקָּשָׁתִ֑י		 		1246	HNcfsc/Sp1cs	בַּקָּשָׁתִ֑/י		17qDM
+Esth.5.8	16	יָב֧וֹא		 		935	HVqi3ms			17qqx
+Esth.5.8	17	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17Q3F
+Esth.5.8	18	וְהָמָ֗ן		 		c/2001	HC/Np	וְ/הָמָ֗ן		172Kw
+Esth.5.8	19	אֶל		־		413	HR			17jCk
+Esth.5.8	20	הַמִּשְׁתֶּה֙		 		d/4960	HTd/Ncmsa	הַ/מִּשְׁתֶּה֙		17jJB
+Esth.5.8	21	אֲשֶׁ֣ר		 		834 a	HTr			172Ur
+Esth.5.8	22	אֶֽעֱשֶׂ֣ה		 		6213 a	HVqi1cs			17bTz
+Esth.5.8	23	לָהֶ֔ם		 		l	HR/Sp3mp	לָ/הֶ֔ם		17CfS
+Esth.5.8	24	וּמָחָ֥ר		 		c/4279	HC/Ncmsa	וּ/מָחָ֥ר		17RZe
+Esth.5.8	25	אֶֽעֱשֶׂ֖ה		 		6213 a	HVqi1cs			17jDT
+Esth.5.8	26	כִּדְבַ֥ר		 		k/1697	HR/Ncmsc	כִּ/דְבַ֥ר		17euw
+Esth.5.8	27	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17WXb
+Esth.5.9	1	וַיֵּצֵ֤א		 		c/3318	HC/Vqw3ms	וַ/יֵּצֵ֤א		17KPQ
+Esth.5.9	2	הָמָן֙		 		2001	HNp			17wNE
+Esth.5.9	3	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		17rtc
+Esth.5.9	4	הַה֔וּא		 		d/1931	HTd/Pp3ms	הַ/ה֔וּא		17xpP
+Esth.5.9	5	שָׂמֵ֖חַ		 		8056	HAamsa			17yvH
+Esth.5.9	6	וְט֣וֹב		 		c/2896 a	HC/Aamsc	וְ/ט֣וֹב		17456
+Esth.5.9	7	לֵ֑ב		 		3820 a	HNcmsa			17neV
+Esth.5.9	8	וְכִרְאוֹת֩		 		c/k/7200	HC/R/Vqc	וְ/כִ/רְאוֹת֩		17bEv
+Esth.5.9	9	הָמָ֨ן		 		2001	HNp			17yWa
+Esth.5.9	10	אֶֽת		־		853	HTo			17PL3
+Esth.5.9	11	מָרְדֳּכַ֜י		 		4782	HNp			171SP
+Esth.5.9	12	בְּשַׁ֣עַר		 		b/8179	HR/Ncmsc	בְּ/שַׁ֣עַר		17TZB
+Esth.5.9	13	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17fd5
+Esth.5.9	14	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		17GYA
+Esth.5.9	15	קָם֙		 		6965 b	HVqp3ms			17K5D
+Esth.5.9	16	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		177rm
+Esth.5.9	17	זָ֣ע		 		2111	HVqp3ms			17aFY
+Esth.5.9	18	מִמֶּ֔נּוּ		 		4480 a	HR/Sp1cp	מִמֶּ֔/נּוּ		17F4N
+Esth.5.9	19	וַיִּמָּלֵ֥א		 		c/4390	HC/VNw3ms	וַ/יִּמָּלֵ֥א		17Q12
+Esth.5.9	20	הָמָ֛ן		 		2001	HNp			17EF4
+Esth.5.9	21	עַֽל		־		5921 a	HR			17pmF
+Esth.5.9	22	מָרְדֳּכַ֖י		 		4782	HNp			17124
+Esth.5.9	23	חֵמָֽה		׃ 		2534	HNcfsa			17rtz
+Esth.5.10	1	וַיִּתְאַפַּ֣ק		 		c/662	HC/Vtw3ms	וַ/יִּתְאַפַּ֣ק		17H8n
+Esth.5.10	2	הָמָ֔ן		 		2001	HNp			17dV3
+Esth.5.10	3	וַיָּב֖וֹא		 		c/935	HC/Vqw3ms	וַ/יָּב֖וֹא		17QKM
+Esth.5.10	4	אֶל		־		413	HR			177pu
+Esth.5.10	5	בֵּית֑וֹ		 		1004 b	HNcmsc/Sp3ms	בֵּית֑/וֹ		17dwS
+Esth.5.10	6	וַיִּשְׁלַ֛ח		 		c/7971	HC/Vqw3ms	וַ/יִּשְׁלַ֛ח		17A8T
+Esth.5.10	7	וַיָּבֵ֥א		 		c/935	HC/Vhw3ms	וַ/יָּבֵ֥א		17eKy
+Esth.5.10	8	אֶת		־		853	HTo			1799H
+Esth.5.10	9	אֹהֲבָ֖יו		 		157	HVqrmpc/Sp3ms	אֹהֲבָ֖י/ו		17Eat
+Esth.5.10	10	וְאֶת		־		c/853	HC/To	וְ/אֶת		17GJt
+Esth.5.10	11	זֶ֥רֶשׁ		 		2238	HNp			17aUT
+Esth.5.10	12	אִשְׁתּֽוֹ		׃ 		802	HNcfsc/Sp3ms	אִשְׁתּֽ/וֹ		17thm
+Esth.5.11	1	וַיְסַפֵּ֨ר		 		c/5608 a	HC/Vpw3ms	וַ/יְסַפֵּ֨ר		17o4f
+Esth.5.11	2	לָהֶ֥ם		 		l	HR/Sp3mp	לָ/הֶ֥ם		17iaj
+Esth.5.11	3	הָמָ֛ן		 		2001	HNp			17BKq
+Esth.5.11	4	אֶת		־		853	HTo			17zK3
+Esth.5.11	5	כְּב֥וֹד		 		3519	HNcbsc			17rJJ
+Esth.5.11	6	עָשְׁר֖וֹ		 		6239	HNcmsc/Sp3ms	עָשְׁר֖/וֹ		17uEK
+Esth.5.11	7	וְרֹ֣ב		 		c/7230	HC/Ncbsc	וְ/רֹ֣ב		1731Q
+Esth.5.11	8	בָּנָ֑יו		 		1121 a	HNcmpc/Sp3ms	בָּנָ֑י/ו		178XT
+Esth.5.11	9	וְאֵת֩		 		c/853	HC/To	וְ/אֵת֩		17KRB
+Esth.5.11	10	כָּל		־		3605	HNcmsc			17Vir
+Esth.5.11	11	אֲשֶׁ֨ר		 		834 a	HTr			17Bi2
+Esth.5.11	12	גִּדְּל֤וֹ		 		1431	HVpp3ms/Sp3ms	גִּדְּל֤/וֹ		17DdX
+Esth.5.11	13	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17FaQ
+Esth.5.11	14	וְאֵ֣ת		 		c/853	HC/To	וְ/אֵ֣ת		17MTx
+Esth.5.11	15	אֲשֶׁ֣ר		 		834 a	HTr			17eeu
+Esth.5.11	16	נִשְּׂא֔וֹ		 		5375	HVpp3ms/Sp3ms	נִשְּׂא֔/וֹ		17u2K
+Esth.5.11	17	עַל		־		5921 a	HR			17Ji5
+Esth.5.11	18	הַשָּׂרִ֖ים		 		d/8269	HTd/Ncmpa	הַ/שָּׂרִ֖ים		17sRx
+Esth.5.11	19	וְעַבְדֵ֥י		 		c/5650	HC/Ncmpc	וְ/עַבְדֵ֥י		17oGS
+Esth.5.11	20	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17ojQ
+Esth.5.12	1	וַיֹּאמֶר֮		 		c/559	HC/Vqw3ms	וַ/יֹּאמֶר֮		178eL
+Esth.5.12	2	הָמָן֒		 		2001	HNp			17JUj
+Esth.5.12	3	אַ֣ף		 		637	HTa			17Gmx
+Esth.5.12	4	לֹא		־		3808	HTn			17zqp
+Esth.5.12	5	הֵבִיאָה֩		 		935	HVhp3fs			17Z4n
+Esth.5.12	6	אֶסְתֵּ֨ר		 		635	HNp			17EBC
+Esth.5.12	7	הַמַּלְכָּ֧ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֧ה		17Qrj
+Esth.5.12	8	עִם		־		5973 a	HR			17zcn
+Esth.5.12	9	הַמֶּ֛לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֛לֶךְ		17htk
+Esth.5.12	10	אֶל		־		413	HR			17mPM
+Esth.5.12	11	הַמִּשְׁתֶּ֥ה		 		d/4960	HTd/Ncmsa	הַ/מִּשְׁתֶּ֥ה		17rNM
+Esth.5.12	12	אֲשֶׁר		־		834 a	HTr			17mxT
+Esth.5.12	13	עָשָׂ֖תָה		 		6213 a	HVqp3fs			17JFY
+Esth.5.12	14	כִּ֣י		 		3588 b	HC			17tNW
+Esth.5.12	15	אִם		־		518 b	HC			17vVg
+Esth.5.12	16	אוֹתִ֑י		 		853	HTo/Sp1cs	אוֹתִ֑/י		17GsN
+Esth.5.12	17	וְגַם		־		c/1571	HC/Ta	וְ/גַם		17ESe
+Esth.5.12	18	לְמָחָ֛ר		 		l/4279	HR/Ncmsa	לְ/מָחָ֛ר		172xq
+Esth.5.12	19	אֲנִ֥י		 		589	HPp1cs			17Gta
+Esth.5.12	20	קָֽרוּא		־		7121	HVqsmsa			17NA7
+Esth.5.12	21	לָ֖הּ		 		l	HR/Sp3fs	לָ֖/הּ		179KR
+Esth.5.12	22	עִם		־		5973 a	HR			17R5N
+Esth.5.12	23	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17Rom
+Esth.5.13	1	וְכָל		־		c/3605	HC/Ncmsc	וְ/כָל		17L7X
+Esth.5.13	2	זֶ֕ה		 		2088	HPdxms			17ZEr
+Esth.5.13	3	אֵינֶ֥נּוּ		 		369	HTn/Sp3ms	אֵינֶ֥/נּוּ		17G6B
+Esth.5.13	4	שֹׁוֶ֖ה		 		7737 a	HVqrmsa			17a5r
+Esth.5.13	5	לִ֑י		 		l	HR/Sp1cs	לִ֑/י		17CBu
+Esth.5.13	6	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17h7x
+Esth.5.13	7	עֵ֗ת		 		6256	HNcbsa			17vJb
+Esth.5.13	8	אֲשֶׁ֨ר		 		834 a	HTr			17aNN
+Esth.5.13	9	אֲנִ֤י		 		589	HPp1cs			17kZd
+Esth.5.13	10	רֹאֶה֙		 		7200	HVqrmsa			17p5b
+Esth.5.13	11	אֶת		־		853	HTo			17X2y
+Esth.5.13	12	מָרְדֳּכַ֣י		 		4782	HNp			17PMj
+Esth.5.13	13	הַיְּהוּדִ֔י		 		d/3064	HTd/Aamsa	הַ/יְּהוּדִ֔י		17ZCR
+Esth.5.13	14	יוֹשֵׁ֖ב		 		3427	HVqrmsa			17m4e
+Esth.5.13	15	בְּשַׁ֥עַר		 		b/8179	HR/Ncmsc	בְּ/שַׁ֥עַר		17PRD
+Esth.5.13	16	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17kKo
+Esth.5.14	1	וַתֹּ֣אמֶר		 		c/559	HC/Vqw3fs	וַ/תֹּ֣אמֶר		172fb
+Esth.5.14	2	לוֹ֩		 		l	HR/Sp3ms	ל/וֹ֩		17NeN
+Esth.5.14	3	זֶ֨רֶשׁ		 		2238	HNp			175Jm
+Esth.5.14	4	אִשְׁתּ֜וֹ		 		802	HNcfsc/Sp3ms	אִשְׁתּ֜/וֹ		17GUj
+Esth.5.14	5	וְכָל		־		c/3605	HC/Ncmsc	וְ/כָל		17aUh
+Esth.5.14	6	אֹֽהֲבָ֗יו		 		157	HVqrmpc/Sp3ms	אֹֽהֲבָ֗י/ו		17ik6
+Esth.5.14	7	יַֽעֲשׂוּ		־		6213 a	HVqj3mp			17R15
+Esth.5.14	8	עֵץ֮		 		6086	HNcmsa			17fmL
+Esth.5.14	9	גָּבֹ֣הַּ		 		1364	HAamsa			17Vez
+Esth.5.14	10	חֲמִשִּׁ֣ים		 		2572	HAcbpa			175sh
+Esth.5.14	11	אַמָּה֒		 		520 a	HNcfsa			17Dmo
+Esth.5.14	12	וּבַבֹּ֣קֶר		 ׀ 		c/b/1242	HC/Rd/Ncmsa	וּ/בַ/בֹּ֣קֶר		17S76
+Esth.5.14	13	אֱמֹ֣ר		 		559	HVqv2ms			173U9
+Esth.5.14	14	לַמֶּ֗לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֗לֶךְ		173iN
+Esth.5.14	15	וְיִתְל֤וּ		 		c/8518	HC/Vqj3mp	וְ/יִתְל֤וּ		175vj
+Esth.5.14	16	אֶֽת		־		853	HTo			17iTL
+Esth.5.14	17	מָרְדֳּכַי֙		 		4782	HNp			17Vwr
+Esth.5.14	18	עָלָ֔יו		 		5921 a	HR/Sp3ms	עָלָ֔י/ו		17Qra
+Esth.5.14	19	וּבֹֽא		־		c/935	HC/Vqv2ms	וּ/בֹֽא		17aLf
+Esth.5.14	20	עִם		־		5973 a	HR			17B4a
+Esth.5.14	21	הַמֶּ֥לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֥לֶךְ		17KJD
+Esth.5.14	22	אֶל		 		413	HR			17wfG
+Esth.5.14	23	הַמִּשְׁתֶּ֖ה		 		d/4960	HTd/Ncmsa	הַ/מִּשְׁתֶּ֖ה		17QVj
+Esth.5.14	24	שָׂמֵ֑חַ		 		8056	HAamsa			17tLr
+Esth.5.14	25	וַיִּיטַ֧ב		 		c/3190	HC/Vqw3ms	וַ/יִּיטַ֧ב		17xhW
+Esth.5.14	26	הַדָּבָ֛ר		 		d/1697	HTd/Ncmsa	הַ/דָּבָ֛ר		17UrB
+Esth.5.14	27	לִפְנֵ֥י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֥י		17NGV
+Esth.5.14	28	הָמָ֖ן		 		2001	HNp			17GWv
+Esth.5.14	29	וַיַּ֥עַשׂ		 		c/6213 a	HC/Vqw3ms	וַ/יַּ֥עַשׂ		17Eei
+Esth.5.14	30	הָעֵֽץ		׃ פ 		d/6086	HTd/Ncmsa	הָ/עֵֽץ		17L97
+Esth.6.1	1	בַּלַּ֣יְלָה		 	1	b/3915	HRd/Ncmsa	בַּ/לַּ֣יְלָה		17uSP
+Esth.6.1	2	הַה֔וּא		 		d/1931	HTd/Pp3ms	הַ/ה֔וּא		17vkL
+Esth.6.1	3	נָדְדָ֖ה		 		5074	HVqp3fs			1764X
+Esth.6.1	4	שְׁנַ֣ת		 		8142	HNcfsc			17UXX
+Esth.6.1	5	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17mec
+Esth.6.1	6	וַיֹּ֗אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֗אמֶר		17oQV
+Esth.6.1	7	לְהָבִ֞יא		 		l/935	HR/Vhc	לְ/הָבִ֞יא		17NrV
+Esth.6.1	8	אֶת		־		853	HTo			17am3
+Esth.6.1	9	סֵ֤פֶר		 		5612 a	HNcmsc			17pwA
+Esth.6.1	10	הַזִּכְרֹנוֹת֙		 		d/2146	HTd/Ncmpa	הַ/זִּכְרֹנוֹת֙		17tJ1
+Esth.6.1	11	דִּבְרֵ֣י		 		1697	HNcmpc			17wT4
+Esth.6.1	12	הַיָּמִ֔ים		 		d/3117	HTd/Ncmpa	הַ/יָּמִ֔ים		174QP
+Esth.6.1	13	וַיִּהְי֥וּ		 		c/1961	HC/Vqw3mp	וַ/יִּהְי֥וּ		17esN
+Esth.6.1	14	נִקְרָאִ֖ים		 		7121	HVNsmpa			17tos
+Esth.6.1	15	לִפְנֵ֥י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֥י		17YNQ
+Esth.6.1	16	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17H41
+Esth.6.2	1	וַיִּמָּצֵ֣א		 		c/4672	HC/VNw3ms	וַ/יִּמָּצֵ֣א		17uyq
+Esth.6.2	2	כָת֗וּב		 		3789	HVqsmsa			17i8S
+Esth.6.2	3	אֲשֶׁר֩		 		834 a	HTr			176z9
+Esth.6.2	4	הִגִּ֨יד		 		5046	HVhp3ms			175Py
+Esth.6.2	5	מָרְדֳּכַ֜י		 		4782	HNp			17AHL
+Esth.6.2	6	עַל		־		5921 a	HR			17xF2
+Esth.6.2	7	בִּגְתָ֣נָא		 		904	HNp			17rbR
+Esth.6.2	8	וָתֶ֗רֶשׁ		 		c/8657	HC/Np	וָ/תֶ֗רֶשׁ		17deN
+Esth.6.2	9	שְׁנֵי֙		 		8147	HAcmdc			17m4c
+Esth.6.2	10	סָרִיסֵ֣י		 		5631	HNcmpc			17Lrp
+Esth.6.2	11	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17c4q
+Esth.6.2	12	מִשֹּׁמְרֵ֖י		 		m/8104	HR/Vqrmpc	מִ/שֹּׁמְרֵ֖י		17xqq
+Esth.6.2	13	הַסַּ֑ף		 		d/5592 b	HTd/Ncmsa	הַ/סַּ֑ף		17XdH
+Esth.6.2	14	אֲשֶׁ֤ר		 		834 a	HTr			17NvG
+Esth.6.2	15	בִּקְשׁוּ֙		 		1245	HVpp3cp			17vnB
+Esth.6.2	16	לִשְׁלֹ֣חַ		 		l/7971	HR/Vqc	לִ/שְׁלֹ֣חַ		17U2p
+Esth.6.2	17	יָ֔ד		 		3027	HNcbsa			17SG8
+Esth.6.2	18	בַּמֶּ֖לֶךְ		 		b/4428	HRd/Ncmsa	בַּ/מֶּ֖לֶךְ		17kbN
+Esth.6.2	19	אֲחַשְׁוֵרֽוֹשׁ		׃ 		325	HNp			176mC
+Esth.6.3	1	וַיֹּ֣אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֣אמֶר		17jug
+Esth.6.3	2	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17Vkq
+Esth.6.3	3	מַֽה		־		4100	HTi			17kRy
+Esth.6.3	4	נַּעֲשָׂ֞ה		 		6213 a	HVNp3ms			174Jr
+Esth.6.3	5	יְקָ֧ר		 		3366	HNcmsa			17AJD
+Esth.6.3	6	וּגְדוּלָּ֛ה		 		c/1420	HC/Ncfsa	וּ/גְדוּלָּ֛ה		17w7S
+Esth.6.3	7	לְמָרְדֳּכַ֖י		 		l/4782	HR/Np	לְ/מָרְדֳּכַ֖י		17bwc
+Esth.6.3	8	עַל		־		5921 a	HR			17tSL
+Esth.6.3	9	זֶ֑ה		 		2088	HPdxms			17HZZ
+Esth.6.3	10	וַיֹּ֨אמְר֜וּ		 		c/559	HC/Vqw3mp	וַ/יֹּ֨אמְר֜וּ		17Bo3
+Esth.6.3	11	נַעֲרֵ֤י		 		5288	HNcmpc			17Mos
+Esth.6.3	12	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17JJB
+Esth.6.3	13	מְשָׁ֣רְתָ֔יו		 		8334	HVprmpc/Sp3ms	מְשָׁ֣רְתָ֔י/ו		17yAj
+Esth.6.3	14	לֹא		־		3808	HTn			17Gon
+Esth.6.3	15	נַעֲשָׂ֥ה		 		6213 a	HVNp3ms			17Fu4
+Esth.6.3	16	עִמּ֖וֹ		 		5973 a	HR/Sp3ms	עִמּ֖/וֹ		17UxF
+Esth.6.3	17	דָּבָֽר		׃ 		1697	HNcmsa			17u5M
+Esth.6.4	1	וַיֹּ֥אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֥אמֶר		17jQ2
+Esth.6.4	2	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		1726m
+Esth.6.4	3	מִ֣י		 		4310	HTi			17pu5
+Esth.6.4	4	בֶחָצֵ֑ר		 		b/2691 a	HRd/Ncbsa	בֶ/חָצֵ֑ר		17eof
+Esth.6.4	5	וְהָמָ֣ן		 		c/2001	HC/Np	וְ/הָמָ֣ן		174Th
+Esth.6.4	6	בָּ֗א		 		935	HVqp3ms			17x6W
+Esth.6.4	7	לַחֲצַ֤ר		 		l/2691 a	HR/Ncbsc	לַ/חֲצַ֤ר		17Dux
+Esth.6.4	8	בֵּית		־		1004 b	HNcmsc			17txJ
+Esth.6.4	9	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17pBm
+Esth.6.4	10	הַחִ֣יצוֹנָ֔ה		 		d/2435	HTd/Aafsa	הַ/חִ֣יצוֹנָ֔ה		17HLf
+Esth.6.4	11	לֵאמֹ֣ר		 		l/559	HR/Vqc	לֵ/אמֹ֣ר		17gJx
+Esth.6.4	12	לַמֶּ֔לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֔לֶךְ		17rPn
+Esth.6.4	13	לִתְלוֹת֙		 		l/8518	HR/Vqc	לִ/תְלוֹת֙		17BPG
+Esth.6.4	14	אֶֽת		־		853	HTo			17jZJ
+Esth.6.4	15	מָרְדֳּכַ֔י		 		4782	HNp			17xoW
+Esth.6.4	16	עַל		־		5921 a	HR			17ZXZ
+Esth.6.4	17	הָעֵ֖ץ		 		d/6086	HTd/Ncmsa	הָ/עֵ֖ץ		17ybM
+Esth.6.4	18	אֲשֶׁר		־		834 a	HTr			17JT8
+Esth.6.4	19	הֵכִ֥ין		 		3559 a	HVhp3ms			17T2X
+Esth.6.4	20	לֽוֹ		׃ 		l	HR/Sp3ms	לֽ/וֹ		172GL
+Esth.6.5	1	וַיֹּ֨אמְר֜וּ		 		c/559	HC/Vqw3mp	וַ/יֹּ֨אמְר֜וּ		17e2V
+Esth.6.5	2	נַעֲרֵ֤י		 		5288	HNcmpc			17dGs
+Esth.6.5	3	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		172Mh
+Esth.6.5	4	אֵלָ֔יו		 		413	HR/Sp3ms	אֵלָ֔י/ו		17J1i
+Esth.6.5	5	הִנֵּ֥ה		 		2009	HTm			17xua
+Esth.6.5	6	הָמָ֖ן		 		2001	HNp			177BX
+Esth.6.5	7	עֹמֵ֣ד		 		5975	HVqrmsa			17mim
+Esth.6.5	8	בֶּחָצֵ֑ר		 		b/2691 a	HRd/Ncbsa	בֶּ/חָצֵ֑ר		17Hbd
+Esth.6.5	9	וַיֹּ֥אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֥אמֶר		17SSi
+Esth.6.5	10	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17iS2
+Esth.6.5	11	יָבֽוֹא		׃ 		935	HVqi3ms			17Ua3
+Esth.6.6	1	וַיָּבוֹא֮		 		c/935	HC/Vqw3ms	וַ/יָּבוֹא֮		17X8d
+Esth.6.6	2	הָמָן֒		 		2001	HNp			17ASF
+Esth.6.6	3	וַיֹּ֤אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֤אמֶר		17qNw
+Esth.6.6	4	לוֹ֙		 		l	HR/Sp3ms	ל/וֹ֙		173PW
+Esth.6.6	5	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17ZDB
+Esth.6.6	6	מַה		־		4100	HTi			17Fr5
+Esth.6.6	7	לַעֲשׂ֕וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֕וֹת		1731V
+Esth.6.6	8	בָּאִ֕ישׁ		 		b/376	HRd/Ncmsa	בָּ/אִ֕ישׁ		17iWv
+Esth.6.6	9	אֲשֶׁ֥ר		 		834 a	HTr			17vzh
+Esth.6.6	10	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17G27
+Esth.6.6	11	חָפֵ֣ץ		 		2654 a	HVqp3ms			17Jbv
+Esth.6.6	12	בִּיקָר֑וֹ		 		b/3366	HR/Ncmsc/Sp3ms	בִּ/יקָר֑/וֹ		17oWA
+Esth.6.6	13	וַיֹּ֤אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֤אמֶר		17ZK9
+Esth.6.6	14	הָמָן֙		 		2001	HNp			17yjm
+Esth.6.6	15	בְּלִבּ֔וֹ		 		b/3820 a	HR/Ncmsc/Sp3ms	בְּ/לִבּ֔/וֹ		17yxA
+Esth.6.6	16	לְמִ֞י		 		l/4310	HR/Ti	לְ/מִ֞י		177ug
+Esth.6.6	17	יַחְפֹּ֥ץ		 		2654 a	HVqi3ms			17PGz
+Esth.6.6	18	הַמֶּ֛לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֛לֶךְ		17wpp
+Esth.6.6	19	לַעֲשׂ֥וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֥וֹת		17PeV
+Esth.6.6	20	יְקָ֖ר		 		3366	HNcmsa			17zGh
+Esth.6.6	21	יוֹתֵ֥ר		 		3148	HNcmsa			178sY
+Esth.6.6	22	מִמֶּֽנִּי		׃ 		4480 a	HR/Sp1cs	מִמֶּֽ/נִּי		17Jdo
+Esth.6.7	1	וַיֹּ֥אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֥אמֶר		176E3
+Esth.6.7	2	הָמָ֖ן		 		2001	HNp			176P5
+Esth.6.7	3	אֶל		־		413	HR			17apQ
+Esth.6.7	4	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17BqY
+Esth.6.7	5	אִ֕ישׁ		 		376	HNcmsa			1749o
+Esth.6.7	6	אֲשֶׁ֥ר		 		834 a	HTr			17fF6
+Esth.6.7	7	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		1792K
+Esth.6.7	8	חָפֵ֥ץ		 		2654 a	HVqp3ms			17tGz
+Esth.6.7	9	בִּיקָרֽוֹ		׃ 		b/3366	HR/Ncmsc/Sp3ms	בִּ/יקָרֽ/וֹ		17YrC
+Esth.6.8	1	יָבִ֨יאוּ֙		 		935	HVhi3mp			17VrZ
+Esth.6.8	2	לְב֣וּשׁ		 		3830	HNcmsc			17C6S
+Esth.6.8	3	מַלְכ֔וּת		 		4438	HNcfsa			17vxb
+Esth.6.8	4	אֲשֶׁ֥ר		 		834 a	HTr			17kjb
+Esth.6.8	5	לָֽבַשׁ		־		3847	HVqp3ms			172Vu
+Esth.6.8	6	בּ֖וֹ		 		b	HR/Sp3ms	בּ֖/וֹ		17L3Q
+Esth.6.8	7	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17HGZ
+Esth.6.8	8	וְס֗וּס		 		c/5483 b	HC/Ncmsa	וְ/ס֗וּס		1764C
+Esth.6.8	9	אֲשֶׁ֨ר		 		834 a	HTr			176RY
+Esth.6.8	10	רָכַ֤ב		 		7392	HVqp3ms			17fA1
+Esth.6.8	11	עָלָיו֙		 		5921 a	HR/Sp3ms	עָלָי/ו֙		17pXr
+Esth.6.8	12	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17WEX
+Esth.6.8	13	וַאֲשֶׁ֥ר		 		c/834 a	HC/Tr	וַ/אֲשֶׁ֥ר		17e9D
+Esth.6.8	14	נִתַּ֛ן		 		5414	HVNp3ms			17peZ
+Esth.6.8	15	כֶּ֥תֶר		 		3804	HNcmsc			17CNe
+Esth.6.8	16	מַלְכ֖וּת		 		4438	HNcfsa			17nm5
+Esth.6.8	17	בְּרֹאשֽׁוֹ		׃ 		b/7218 a	HR/Ncmsc/Sp3ms	בְּ/רֹאשֽׁ/וֹ		17orh
+Esth.6.9	1	וְנָת֨וֹן		 		c/5414	HC/Vqa	וְ/נָת֨וֹן		17Acg
+Esth.6.9	2	הַלְּב֜וּשׁ		 		d/3830	HTd/Ncmsa	הַ/לְּב֜וּשׁ		17D85
+Esth.6.9	3	וְהַסּ֗וּס		 		c/d/5483 b	HC/Td/Ncmsa	וְ/הַ/סּ֗וּס		17BUn
+Esth.6.9	4	עַל		־		5921 a	HR			17UF1
+Esth.6.9	5	יַד		־		3027	HNcbsc			17zco
+Esth.6.9	6	אִ֞ישׁ		 		376	HNcmsa			17GBT
+Esth.6.9	7	מִשָּׂרֵ֤י		 		m/8269	HR/Ncmpc	מִ/שָּׂרֵ֤י		17h66
+Esth.6.9	8	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		176Dk
+Esth.6.9	9	הַֽפַּרְתְּמִ֔ים		 		d/6579	HTd/Ncmpa	הַֽ/פַּרְתְּמִ֔ים		17r7r
+Esth.6.9	10	וְהִלְבִּ֨ישׁוּ֙		 		c/3847	HC/Vhq3cp	וְ/הִלְבִּ֨ישׁוּ֙		17oJg
+Esth.6.9	11	אֶת		־		853	HTo			17me1
+Esth.6.9	12	הָאִ֔ישׁ		 		d/376	HTd/Ncmsa	הָ/אִ֔ישׁ		17oxa
+Esth.6.9	13	אֲשֶׁ֥ר		 		834 a	HTr			17YiJ
+Esth.6.9	14	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17Ypk
+Esth.6.9	15	חָפֵ֣ץ		 		2654 a	HVqp3ms			17C33
+Esth.6.9	16	בִּֽיקָר֑וֹ		 		b/3366	HR/Ncmsc/Sp3ms	בִּֽ/יקָר֑/וֹ		17W8V
+Esth.6.9	17	וְהִרְכִּיבֻ֤הוּ		 		c/7392	HC/Vhq3cp/Sp3ms	וְ/הִרְכִּיבֻ֤/הוּ		172Z4
+Esth.6.9	18	עַל		־		5921 a	HR			17uX2
+Esth.6.9	19	הַסּוּס֙		 		d/5483 b	HTd/Ncmsa	הַ/סּוּס֙		17TPk
+Esth.6.9	20	בִּרְח֣וֹב		 		b/7339	HR/Ncfsc	בִּ/רְח֣וֹב		17hdw
+Esth.6.9	21	הָעִ֔יר		 		d/5892 b	HTd/Ncfsa	הָ/עִ֔יר		17LaJ
+Esth.6.9	22	וְקָרְא֣וּ		 		c/7121	HC/Vqq3cp	וְ/קָרְא֣וּ		17ZkJ
+Esth.6.9	23	לְפָנָ֔יו		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָ֔י/ו		17rrP
+Esth.6.9	24	כָּ֚כָה		 		3602	HD			17fqW
+Esth.6.9	25	יֵעָשֶׂ֣ה		 		6213 a	HVNi3ms			17sNS
+Esth.6.9	26	לָאִ֔ישׁ		 		l/376	HRd/Ncmsa	לָ/אִ֔ישׁ		17Rij
+Esth.6.9	27	אֲשֶׁ֥ר		 		834 a	HTr			17rq9
+Esth.6.9	28	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		172pQ
+Esth.6.9	29	חָפֵ֥ץ		 		2654 a	HVqp3ms			17hDH
+Esth.6.9	30	בִּיקָרֽוֹ		׃ 		b/3366	HR/Ncmsc/Sp3ms	בִּ/יקָרֽ/וֹ		17zCX
+Esth.6.10	1	וַיֹּ֨אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֨אמֶר		17BTq
+Esth.6.10	2	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17qmD
+Esth.6.10	3	לְהָמָ֗ן		 		l/2001	HR/Np	לְ/הָמָ֗ן		17T54
+Esth.6.10	4	מַ֠הֵר		 		4116 a	HVpv2ms			17KK7
+Esth.6.10	5	קַ֣ח		 		3947	HVqv2ms			17xrB
+Esth.6.10	6	אֶת		־		853	HTo			172tb
+Esth.6.10	7	הַלְּב֤וּשׁ		 		d/3830	HTd/Ncmsa	הַ/לְּב֤וּשׁ		17AAU
+Esth.6.10	8	וְאֶת		־		c/853	HC/To	וְ/אֶת		17fKo
+Esth.6.10	9	הַסּוּס֙		 		d/5483 b	HTd/Ncmsa	הַ/סּוּס֙		17hrP
+Esth.6.10	10	כַּאֲשֶׁ֣ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֣ר		17NXB
+Esth.6.10	11	דִּבַּ֔רְתָּ		 		1696	HVpp2ms			17cv9
+Esth.6.10	12	וַֽעֲשֵׂה		־		c/6213 a	HC/Vqv2ms	וַֽ/עֲשֵׂה		178HL
+Esth.6.10	13	כֵן֙		 		3651 c	HD			17sDr
+Esth.6.10	14	לְמָרְדֳּכַ֣י		 		l/4782	HR/Np	לְ/מָרְדֳּכַ֣י		17Xyc
+Esth.6.10	15	הַיְּהוּדִ֔י		 		d/3064	HTd/Ngmsa	הַ/יְּהוּדִ֔י		17nYo
+Esth.6.10	16	הַיּוֹשֵׁ֖ב		 		d/3427	HTd/Vqrmsa	הַ/יּוֹשֵׁ֖ב		17pow
+Esth.6.10	17	בְּשַׁ֣עַר		 		b/8179	HR/Ncmsc	בְּ/שַׁ֣עַר		17j9W
+Esth.6.10	18	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17c3J
+Esth.6.10	19	אַל		־		408	HTn			17a5b
+Esth.6.10	20	תַּפֵּ֣ל		 		5307	HVhj2ms			17wEY
+Esth.6.10	21	דָּבָ֔ר		 		1697	HNcmsa			17EQ4
+Esth.6.10	22	מִכֹּ֖ל		 		m/3605	HR/Ncmsa	מִ/כֹּ֖ל		17avL
+Esth.6.10	23	אֲשֶׁ֥ר		 		834 a	HTr			177ej
+Esth.6.10	24	דִּבַּֽרְתָּ		׃ 		1696	HVpp2ms			17amD
+Esth.6.11	1	וַיִּקַּ֤ח		 		c/3947	HC/Vqw3ms	וַ/יִּקַּ֤ח		17VUr
+Esth.6.11	2	הָמָן֙		 		2001	HNp			17yB6
+Esth.6.11	3	אֶת		־		853	HTo			17c5N
+Esth.6.11	4	הַלְּב֣וּשׁ		 		d/3830	HTd/Ncmsa	הַ/לְּב֣וּשׁ		17T55
+Esth.6.11	5	וְאֶת		־		c/853	HC/To	וְ/אֶת		17peT
+Esth.6.11	6	הַסּ֔וּס		 		d/5483 b	HTd/Ncmsa	הַ/סּ֔וּס		17Ksj
+Esth.6.11	7	וַיַּלְבֵּ֖שׁ		 		c/3847	HC/Vhw3ms	וַ/יַּלְבֵּ֖שׁ		17Z3e
+Esth.6.11	8	אֶֽת		־		853	HTo			17Kzf
+Esth.6.11	9	מָרְדֳּכָ֑י		 		4782	HNp			17orc
+Esth.6.11	10	וַיַּרְכִּיבֵ֨הוּ֙		 		c/7392	HC/Vhw3ms/Sp3ms	וַ/יַּרְכִּיבֵ֨/הוּ֙		1762Y
+Esth.6.11	11	בִּרְח֣וֹב		 		b/7339	HR/Ncfsc	בִּ/רְח֣וֹב		17k5t
+Esth.6.11	12	הָעִ֔יר		 		d/5892 b	HTd/Ncfsa	הָ/עִ֔יר		17KZM
+Esth.6.11	13	וַיִּקְרָ֣א		 		c/7121	HC/Vqw3ms	וַ/יִּקְרָ֣א		17rez
+Esth.6.11	14	לְפָנָ֔יו		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָ֔י/ו		17HUJ
+Esth.6.11	15	כָּ֚כָה		 		3602	HD			17psq
+Esth.6.11	16	יֵעָשֶׂ֣ה		 		6213 a	HVNi3ms			17WRG
+Esth.6.11	17	לָאִ֔ישׁ		 		l/376	HRd/Ncmsa	לָ/אִ֔ישׁ		17wbu
+Esth.6.11	18	אֲשֶׁ֥ר		 		834 a	HTr			17Bav
+Esth.6.11	19	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17GVi
+Esth.6.11	20	חָפֵ֥ץ		 		2654 a	HVqp3ms			17Csn
+Esth.6.11	21	בִּיקָרֽוֹ		׃ 		b/3366	HR/Ncmsc/Sp3ms	בִּ/יקָרֽ/וֹ		17R9z
+Esth.6.12	1	וַיָּ֥שָׁב		 		c/7725	HC/Vqw3ms	וַ/יָּ֥שָׁב		17tn3
+Esth.6.12	2	מָרְדֳּכַ֖י		 		4782	HNp			17uiF
+Esth.6.12	3	אֶל		־		413	HR			17hmQ
+Esth.6.12	4	שַׁ֣עַר		 		8179	HNcmsc			17pj9
+Esth.6.12	5	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17gza
+Esth.6.12	6	וְהָמָן֙		 		c/2001	HC/Np	וְ/הָמָן֙		17nh4
+Esth.6.12	7	נִדְחַ֣ף		 		1765	HVNp3ms			17yip
+Esth.6.12	8	אֶל		־		413	HR			17yhX
+Esth.6.12	9	בֵּית֔וֹ		 		1004 b	HNcmsc/Sp3ms	בֵּית֔/וֹ		17Rr8
+Esth.6.12	10	אָבֵ֖ל		 		57	HAamsa			17q3q
+Esth.6.12	11	וַחֲפ֥וּי		 		c/2645	HC/Vqsmsc	וַ/חֲפ֥וּי		17zBj
+Esth.6.12	12	רֹֽאשׁ		׃ 		7218 a	HNcmsa			17mM8
+Esth.6.13	1	וַיְסַפֵּ֨ר		 		c/5608 a	HC/Vpw3ms	וַ/יְסַפֵּ֨ר		17Boi
+Esth.6.13	2	הָמָ֜ן		 		2001	HNp			179tu
+Esth.6.13	3	לְזֶ֤רֶשׁ		 		l/2238	HR/Np	לְ/זֶ֤רֶשׁ		17cJ2
+Esth.6.13	4	אִשְׁתּוֹ֙		 		802	HNcfsc/Sp3ms	אִשְׁתּ/וֹ֙		17qwa
+Esth.6.13	5	וּלְכָל		־		c/l/3605	HC/R/Ncmsc	וּ/לְ/כָל		17U6p
+Esth.6.13	6	אֹ֣הֲבָ֔יו		 		157	HVqrmpc/Sp3ms	אֹ֣הֲבָ֔י/ו		17gi1
+Esth.6.13	7	אֵ֖ת		 		853	HTo			17zuP
+Esth.6.13	8	כָּל		־		3605	HNcmsc			17RH3
+Esth.6.13	9	אֲשֶׁ֣ר		 		834 a	HTr			17tap
+Esth.6.13	10	קָרָ֑הוּ		 		7136 a	HVqp3ms/Sp3ms	קָרָ֑/הוּ		17dpu
+Esth.6.13	11	וַיֹּ֩אמְרוּ֩		 		c/559	HC/Vqw3mp	וַ/יֹּ֩אמְרוּ֩		17bEm
+Esth.6.13	12	ל֨וֹ		 		l	HR/Sp3ms	ל֨/וֹ		17jsC
+Esth.6.13	13	חֲכָמָ֜יו		 		2450	HAampc/Sp3ms	חֲכָמָ֜י/ו		17VLV
+Esth.6.13	14	וְזֶ֣רֶשׁ		 		c/2238	HC/Np	וְ/זֶ֣רֶשׁ		17RYi
+Esth.6.13	15	אִשְׁתּ֗וֹ		 		802	HNcfsc/Sp3ms	אִשְׁתּ֗/וֹ		17VMS
+Esth.6.13	16	אִ֣ם		 		518 a	HC			17WwP
+Esth.6.13	17	מִזֶּ֣רַע		 		m/2233	HR/Ncmsc	מִ/זֶּ֣רַע		179hJ
+Esth.6.13	18	הַיְּהוּדִ֡ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֡ים		17wDc
+Esth.6.13	19	מָרְדֳּכַ֞י		 		4782	HNp			171ME
+Esth.6.13	20	אֲשֶׁר֩		 		834 a	HTr			17bxs
+Esth.6.13	21	הַחִלּ֨וֹתָ		 		2490 c	HVhp2ms			17Eya
+Esth.6.13	22	לִנְפֹּ֤ל		 		l/5307	HR/Vqc	לִ/נְפֹּ֤ל		17bTU
+Esth.6.13	23	לְפָנָיו֙		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָי/ו֙		17Wzj
+Esth.6.13	24	לֹא		־		3808	HTn			17xVG
+Esth.6.13	25	תוּכַ֣ל		 		3201	HVqi2ms			17Ehm
+Esth.6.13	26	ל֔וֹ		 		l	HR/Sp3ms	ל֔/וֹ		17CAK
+Esth.6.13	27	כִּֽי		־		3588 a	HC			17o3f
+Esth.6.13	28	נָפ֥וֹל		 		5307	HVqa			17e88
+Esth.6.13	29	תִּפּ֖וֹל		 		5307	HVqi2ms			17f25
+Esth.6.13	30	לְפָנָֽיו		׃ 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָֽי/ו		17Hww
+Esth.6.14	1	עוֹדָם֙		 		5750	HD/Sp3mp	עוֹדָ/ם֙		17TVz
+Esth.6.14	2	מְדַבְּרִ֣ים		 		1696	HVprmpa			17LRb
+Esth.6.14	3	עִמּ֔וֹ		 		5973 a	HR/Sp3ms	עִמּ֔/וֹ		17HAt
+Esth.6.14	4	וְסָרִיסֵ֥י		 		c/5631	HC/Ncmpc	וְ/סָרִיסֵ֥י		17nGv
+Esth.6.14	5	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17iiv
+Esth.6.14	6	הִגִּ֑יעוּ		 		5060	HVhp3cp			17CVL
+Esth.6.14	7	וַיַּבְהִ֨לוּ֙		 		c/926	HC/Vhw3mp	וַ/יַּבְהִ֨לוּ֙		179vz
+Esth.6.14	8	לְהָבִ֣יא		 		l/935	HR/Vhc	לְ/הָבִ֣יא		17NTb
+Esth.6.14	9	אֶת		־		853	HTo			17cvb
+Esth.6.14	10	הָמָ֔ן		 		2001	HNp			17B7J
+Esth.6.14	11	אֶל		־		413	HR			17XBu
+Esth.6.14	12	הַמִּשְׁתֶּ֖ה		 		d/4960	HTd/Ncmsa	הַ/מִּשְׁתֶּ֖ה		17uMM
+Esth.6.14	13	אֲשֶׁר		־		834 a	HTr			17XBy
+Esth.6.14	14	עָשְׂתָ֥ה		 		6213 a	HVqp3fs			17Gch
+Esth.6.14	15	אֶסְתֵּֽר		׃ 		635	HNp			17tZs
+Esth.7.1	1	וַיָּבֹ֤א		 		c/935	HC/Vqw3ms	וַ/יָּבֹ֤א		17Sx5
+Esth.7.1	2	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17mYa
+Esth.7.1	3	וְהָמָ֔ן		 		c/2001	HC/Np	וְ/הָמָ֔ן		17Fc9
+Esth.7.1	4	לִשְׁתּ֖וֹת		 		l/8354	HR/Vqc	לִ/שְׁתּ֖וֹת		1763V
+Esth.7.1	5	עִם		־		5973 a	HR			17xVx
+Esth.7.1	6	אֶסְתֵּ֥ר		 		635	HNp			17ZMa
+Esth.7.1	7	הַמַּלְכָּֽה		׃ 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּֽה		17K9n
+Esth.7.2	1	וַיֹּאמֶר֩		 		c/559	HC/Vqw3ms	וַ/יֹּאמֶר֩		17rsj
+Esth.7.2	2	הַמֶּ֨לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ		17QzN
+Esth.7.2	3	לְאֶסְתֵּ֜ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֜ר		17zQg
+Esth.7.2	4	גַּ֣ם		 		1571	HTa			17s54
+Esth.7.2	5	בַּיּ֤וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֤וֹם		17ZxQ
+Esth.7.2	6	הַשֵּׁנִי֙		 		d/8145	HTd/Aomsa	הַ/שֵּׁנִי֙		17mBQ
+Esth.7.2	7	בְּמִשְׁתֵּ֣ה		 		b/4960	HR/Ncmsc	בְּ/מִשְׁתֵּ֣ה		17kmu
+Esth.7.2	8	הַיַּ֔יִן		 		d/3196	HTd/Ncmsa	הַ/יַּ֔יִן		17Rpd
+Esth.7.2	9	מַה		־		4100	HTi			172xG
+Esth.7.2	10	שְּׁאֵלָתֵ֛ךְ		 		7596	HNcfsc/Sp2fs	שְּׁאֵלָתֵ֛/ךְ		17ex2
+Esth.7.2	11	אֶסְתֵּ֥ר		 		635	HNp			173VA
+Esth.7.2	12	הַמַּלְכָּ֖ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֖ה		17XVR
+Esth.7.2	13	וְתִנָּ֣תֵֽן		 		c/5414	HC/VNi3fs	וְ/תִנָּ֣תֵֽן		17Lx1
+Esth.7.2	14	לָ֑ךְ		 		l	HR/Sp2fs	לָ֑/ךְ		177zA
+Esth.7.2	15	וּמַה		־		c/4100	HC/Ti	וּ/מַה		17bE4
+Esth.7.2	16	בַּקָּשָׁתֵ֛ךְ		 		1246	HNcfsc/Sp2fs	בַּקָּשָׁתֵ֛/ךְ		17qcU
+Esth.7.2	17	עַד		־		5704	HR			178e9
+Esth.7.2	18	חֲצִ֥י		 		2677	HNcmsc			17iuc
+Esth.7.2	19	הַמַּלְכ֖וּת		 		d/4438	HTd/Ncfsa	הַ/מַּלְכ֖וּת		174pW
+Esth.7.2	20	וְתֵעָֽשׂ		׃ 		c/6213 a	HC/VNj3fs	וְ/תֵעָֽשׂ		17tDy
+Esth.7.3	1	וַתַּ֨עַן		 		c/6030 b	HC/Vqw3fs	וַ/תַּ֨עַן		17NLe
+Esth.7.3	2	אֶסְתֵּ֤ר		 		635	HNp			17GtD
+Esth.7.3	3	הַמַּלְכָּה֙		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּה֙		17mwz
+Esth.7.3	4	וַתֹּאמַ֔ר		 		c/559	HC/Vqw3fs	וַ/תֹּאמַ֔ר		17v4c
+Esth.7.3	5	אִם		־		518 a	HC			17SkK
+Esth.7.3	6	מָצָ֨אתִי		 		4672	HVqp1cs			175xn
+Esth.7.3	7	חֵ֤ן		 		2580	HNcmsa			17U8y
+Esth.7.3	8	בְּעֵינֶ֨יךָ֙		 		b/5869 a	HR/Ncbdc/Sp2ms	בְּ/עֵינֶ֨י/ךָ֙		17G3b
+Esth.7.3	9	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17i4K
+Esth.7.3	10	וְאִם		־		c/518 a	HC/C	וְ/אִם		17Vhq
+Esth.7.3	11	עַל		־		5921 a	HR			178w5
+Esth.7.3	12	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17XKu
+Esth.7.3	13	ט֑וֹב		 		2895	HAamsa			17N3Z
+Esth.7.3	14	תִּנָּֽתֶן		־		5414	HVNi3fs			1772P
+Esth.7.3	15	לִ֤י		 		l	HR/Sp1cs	לִ֤/י		17u1j
+Esth.7.3	16	נַפְשִׁי֙		 		5315	HNcbsc/Sp1cs	נַפְשִׁ/י֙		17DBw
+Esth.7.3	17	בִּשְׁאֵ֣לָתִ֔י		 		b/7596	HR/Ncfsc/Sp1cs	בִּ/שְׁאֵ֣לָתִ֔/י		17KyH
+Esth.7.3	18	וְעַמִּ֖י		 		c/5971 a	HC/Ncmsc/Sp1cs	וְ/עַמִּ֖/י		17sK9
+Esth.7.3	19	בְּבַקָּשָׁתִֽי		׃ 		b/1246	HR/Ncfsc/Sp1cs	בְּ/בַקָּשָׁתִֽ/י		17soG
+Esth.7.4	1	כִּ֤י		 		3588 a	HC			17Ggv
+Esth.7.4	2	נִמְכַּ֨רְנוּ֙		 		4376	HVNp1cp			17NRv
+Esth.7.4	3	אֲנִ֣י		 		589	HPp1cs			17fdT
+Esth.7.4	4	וְעַמִּ֔י		 		c/5971 a	HC/Ncmsc/Sp1cs	וְ/עַמִּ֔/י		17qex
+Esth.7.4	5	לְהַשְׁמִ֖יד		 		l/8045	HR/Vhc	לְ/הַשְׁמִ֖יד		17GE5
+Esth.7.4	6	לַהֲר֣וֹג		 		l/2026	HR/Vqc	לַ/הֲר֣וֹג		174oz
+Esth.7.4	7	וּלְאַבֵּ֑ד		 		c/l/6	HC/R/Vpc	וּ/לְ/אַבֵּ֑ד		176kG
+Esth.7.4	8	וְ֠אִלּוּ		 		c/432	HC/C	וְ֠/אִלּוּ		17Wuj
+Esth.7.4	9	לַעֲבָדִ֨ים		 		l/5650	HR/Ncmpa	לַ/עֲבָדִ֨ים		176jv
+Esth.7.4	10	וְלִשְׁפָח֤וֹת		 		c/l/8198	HC/R/Ncfpa	וְ/לִ/שְׁפָח֤וֹת		17WSR
+Esth.7.4	11	נִמְכַּ֨רְנוּ֙		 		4376	HVNp1cp			17xRq
+Esth.7.4	12	הֶחֱרַ֔שְׁתִּי		 		2790 b	HVhp1cs			17xiv
+Esth.7.4	13	כִּ֣י		 		3588 a	HC			17Vhb
+Esth.7.4	14	אֵ֥ין		 		369	HTn			17Kra
+Esth.7.4	15	הַצָּ֛ר		 		d/6862 c	HTd/Ncmsa	הַ/צָּ֛ר		17FB9
+Esth.7.4	16	שֹׁוֶ֖ה		 		7737 a	HVqrmsa			17WPN
+Esth.7.4	17	בְּנֵ֥זֶק		 		b/5143	HR/Ncmsc	בְּ/נֵ֥זֶק		17zbb
+Esth.7.4	18	הַמֶּֽלֶךְ		׃ ס 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17W6k
+Esth.7.5	1	וַיֹּ֨אמֶר֙		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֨אמֶר֙		17dcc
+Esth.7.5	2	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		173fz
+Esth.7.5	3	אֲחַשְׁוֵר֔וֹשׁ		 		325	HNp			17pV4
+Esth.7.5	4	וַיֹּ֖אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֖אמֶר		17K76
+Esth.7.5	5	לְאֶסְתֵּ֣ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֣ר		17Xvh
+Esth.7.5	6	הַמַּלְכָּ֑ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֑ה		17F23
+Esth.7.5	7	מִ֣י		 		4310	HTi			17t9z
+Esth.7.5	8	ה֥וּא		 		1931	HPp3ms			17whu
+Esth.7.5	9	זֶה֙		 		2088	HPdxms			17ose
+Esth.7.5	10	וְאֵֽי		־		c/335	HC/Ti	וְ/אֵֽי		17min
+Esth.7.5	11	זֶ֣ה		 		2088	HPdxms			17iic
+Esth.7.5	12	ה֔וּא		 		1931	HPp3ms			17uQX
+Esth.7.5	13	אֲשֶׁר		־		834 a	HTr			17fqr
+Esth.7.5	14	מְלָא֥וֹ		 		4390	HVqp3ms/Sp3ms	מְלָא֥/וֹ		17gRQ
+Esth.7.5	15	לִבּ֖וֹ		 		3820 a	HNcmsc/Sp3ms	לִבּ֖/וֹ		17oC6
+Esth.7.5	16	לַעֲשׂ֥וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֥וֹת		17AB9
+Esth.7.5	17	כֵּֽן		׃ 		3651 c	HTm			176Bi
+Esth.7.6	1	וַתֹּ֣אמֶר		־		c/559	HC/Vqw3fs	וַ/תֹּ֣אמֶר		17TKQ
+Esth.7.6	2	אֶסְתֵּ֔ר		 		635	HNp			17sX9
+Esth.7.6	3	אִ֚ישׁ		 		376	HNcmsa			17CNX
+Esth.7.6	4	צַ֣ר		 		6862 c	HNcmsa			175Jx
+Esth.7.6	5	וְאוֹיֵ֔ב		 		c/341	HC/Vqrmsa	וְ/אוֹיֵ֔ב		17K8B
+Esth.7.6	6	הָמָ֥ן		 		2001	HNp			17qTM
+Esth.7.6	7	הָרָ֖ע		 		d/7451 a	HTd/Aamsa	הָ/רָ֖ע		17kST
+Esth.7.6	8	הַזֶּ֑ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֑ה		179ok
+Esth.7.6	9	וְהָמָ֣ן		 		c/2001	HC/Np	וְ/הָמָ֣ן		17G8f
+Esth.7.6	10	נִבְעַ֔ת		 		1204	HVNp3ms			17bjL
+Esth.7.6	11	מִלִּפְנֵ֥י		 		m/l/6440	HR/R/Ncbpc	מִ/לִּ/פְנֵ֥י		17ant
+Esth.7.6	12	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		174aq
+Esth.7.6	13	וְהַמַּלְכָּֽה		׃ 		c/d/4436	HC/Td/Ncfsa	וְ/הַ/מַּלְכָּֽה		17xLT
+Esth.7.7	1	וְהַמֶּ֜לֶךְ		 		c/d/4428	HC/Td/Ncmsa	וְ/הַ/מֶּ֜לֶךְ		17fns
+Esth.7.7	2	קָ֤ם		 		6965 b	HVqp3ms			17p9L
+Esth.7.7	3	בַּחֲמָתוֹ֙		 		b/2534	HR/Ncfsc/Sp3ms	בַּ/חֲמָת/וֹ֙		17ZUC
+Esth.7.7	4	מִמִּשְׁתֵּ֣ה		 		m/4960	HR/Ncmsc	מִ/מִּשְׁתֵּ֣ה		17JCj
+Esth.7.7	5	הַיַּ֔יִן		 		d/3196	HTd/Ncmsa	הַ/יַּ֔יִן		17cTb
+Esth.7.7	6	אֶל		־		413	HR			17EZX
+Esth.7.7	7	גִּנַּ֖ת		 		1594	HNcfsc			17Y8E
+Esth.7.7	8	הַבִּיתָ֑ן		 		d/1055	HTd/Ncmsa	הַ/בִּיתָ֑ן		17WfP
+Esth.7.7	9	וְהָמָ֣ן		 		c/2001	HC/Np	וְ/הָמָ֣ן		17EHX
+Esth.7.7	10	עָמַ֗ד		 		5975	HVqp3ms			17htV
+Esth.7.7	11	לְבַקֵּ֤שׁ		 		l/1245	HR/Vpc	לְ/בַקֵּ֤שׁ		17dnq
+Esth.7.7	12	עַל		־		5921 a	HR			17Bfr
+Esth.7.7	13	נַפְשׁוֹ֙		 		5315	HNcbsc/Sp3ms	נַפְשׁ/וֹ֙		17n3U
+Esth.7.7	14	מֵֽאֶסְתֵּ֣ר		 		m/635	HR/Np	מֵֽ/אֶסְתֵּ֣ר		17UYs
+Esth.7.7	15	הַמַּלְכָּ֔ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֔ה		17T4t
+Esth.7.7	16	כִּ֣י		 		3588 a	HC			17CXn
+Esth.7.7	17	רָאָ֔ה		 		7200	HVqp3ms			17eoV
+Esth.7.7	18	כִּֽי		־		3588 a	HC			17z2s
+Esth.7.7	19	כָלְתָ֥ה		 		3615	HVqp3fs			17eW4
+Esth.7.7	20	אֵלָ֛יו		 		413	HR/Sp3ms	אֵלָ֛י/ו		17Kox
+Esth.7.7	21	הָרָעָ֖ה		 		d/7451 c	HTd/Ncfsa	הָ/רָעָ֖ה		17RGB
+Esth.7.7	22	מֵאֵ֥ת		 		m/854	HR/R	מֵ/אֵ֥ת		17Upn
+Esth.7.7	23	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17dXz
+Esth.7.8	1	וְהַמֶּ֡לֶךְ		 		c/d/4428	HC/Td/Ncmsa	וְ/הַ/מֶּ֡לֶךְ		17Bbn
+Esth.7.8	2	שָׁב֩		 		7725	HVqp3ms			171Zv
+Esth.7.8	3	מִגִּנַּ֨ת		 		m/1594	HR/Ncfsc	מִ/גִּנַּ֨ת		17TB4
+Esth.7.8	4	הַבִּיתָ֜ן		 		d/1055	HTd/Ncmsa	הַ/בִּיתָ֜ן		17oG9
+Esth.7.8	5	אֶל		־		413	HR			17prm
+Esth.7.8	6	בֵּ֣ית		 ׀ 		1004 b	HNcmsc			17rwi
+Esth.7.8	7	מִשְׁתֵּ֣ה		 		4960	HNcmsc			17EAA
+Esth.7.8	8	הַיַּ֗יִן		 		d/3196	HTd/Ncmsa	הַ/יַּ֗יִן		17LxY
+Esth.7.8	9	וְהָמָן֙		 		c/2001	HC/Np	וְ/הָמָן֙		17Frb
+Esth.7.8	10	נֹפֵ֔ל		 		5307	HVqrmsa			17HJn
+Esth.7.8	11	עַל		־		5921 a	HR			17LuD
+Esth.7.8	12	הַמִּטָּה֙		 		d/4296	HTd/Ncfsa	הַ/מִּטָּה֙		17XnL
+Esth.7.8	13	אֲשֶׁ֣ר		 		834 a	HTr			17sUy
+Esth.7.8	14	אֶסְתֵּ֣ר		 		635	HNp			177nT
+Esth.7.8	15	עָלֶ֔יהָ		 		5921 a	HR/Sp3fs	עָלֶ֔י/הָ		17yyf
+Esth.7.8	16	וַיֹּ֣אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֣אמֶר		174Zw
+Esth.7.8	17	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17JqE
+Esth.7.8	18	הֲ֠גַם		 		i/1571	HTi/D	הֲ֠/גַם		17rnt
+Esth.7.8	19	לִכְבּ֧וֹשׁ		 		l/3533	HR/Vqc	לִ/כְבּ֧וֹשׁ		17DiF
+Esth.7.8	20	אֶת		־		853	HTo			17eUy
+Esth.7.8	21	הַמַּלְכָּ֛ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֛ה		17Vak
+Esth.7.8	22	עִמִּ֖י		 		5973 a	HR/Sp1cs	עִמִּ֖/י		17oiN
+Esth.7.8	23	בַּבָּ֑יִת		 		b/1004 b	HRd/Ncmsa	בַּ/בָּ֑יִת		17vnQ
+Esth.7.8	24	הַדָּבָ֗ר		 		d/1697	HTd/Ncmsa	הַ/דָּבָ֗ר		17gEr
+Esth.7.8	25	יָצָא֙		 		3318	HVqp3ms			17WLF
+Esth.7.8	26	מִפִּ֣י		 		m/6310	HR/Ncmsc	מִ/פִּ֣י		17wGZ
+Esth.7.8	27	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17HVd
+Esth.7.8	28	וּפְנֵ֥י		 		c/6440	HC/Ncbpc	וּ/פְנֵ֥י		17Fze
+Esth.7.8	29	הָמָ֖ן		 		2001	HNp			17ZHY
+Esth.7.8	30	חָפֽוּ		׃ ס 		2645	HVqp3cp			171sU
+Esth.7.9	1	וַיֹּ֣אמֶר		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֣אמֶר		17CGv
+Esth.7.9	2	חַ֠רְבוֹנָה		 		2726	HNp			17xTA
+Esth.7.9	3	אֶחָ֨ד		 		259	HAcmsa			17isH
+Esth.7.9	4	מִן		־		4480 a	HR			17nJS
+Esth.7.9	5	הַסָּרִיסִ֜ים		 		d/5631	HTd/Ncmpa	הַ/סָּרִיסִ֜ים		17cUx
+Esth.7.9	6	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		17a6i
+Esth.7.9	7	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17Jfc
+Esth.7.9	8	גַּ֣ם		 		1571	HTa			17hEY
+Esth.7.9	9	הִנֵּה		־		2009	HTm			17ijZ
+Esth.7.9	10	הָעֵ֣ץ		 		d/6086	HTd/Ncmsa	הָ/עֵ֣ץ		17u83
+Esth.7.9	11	אֲשֶׁר		־		834 a	HTr			17NzX
+Esth.7.9	12	עָשָׂ֪ה		 		6213 a	HVqp3ms			1717r
+Esth.7.9	13	הָמָ֟ן		 		2001	HNp			17ZU1
+Esth.7.9	14	לְֽמָרְדֳּכַ֞י		 		l/4782	HR/Np	לְֽ/מָרְדֳּכַ֞י		17otL
+Esth.7.9	15	אֲשֶׁ֧ר		 		834 a	HTr			17um7
+Esth.7.9	16	דִּבֶּר		־		1696	HVpp3ms			17KjJ
+Esth.7.9	17	ט֣וֹב		 		2896 a	HAamsa			17fiM
+Esth.7.9	18	עַל		־		5921 a	HR			17dcf
+Esth.7.9	19	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17KEb
+Esth.7.9	20	עֹמֵד֙		 		5975	HVqrmsa			17hC2
+Esth.7.9	21	בְּבֵ֣ית		 		b/1004 b	HR/Ncmsc	בְּ/בֵ֣ית		174fq
+Esth.7.9	22	הָמָ֔ן		 		2001	HNp			17sEG
+Esth.7.9	23	גָּבֹ֖הַּ		 		1364	HAamsa			17HuD
+Esth.7.9	24	חֲמִשִּׁ֣ים		 		2572	HAcbpa			173KB
+Esth.7.9	25	אַמָּ֑ה		 		520 a	HNcfsa			17q7m
+Esth.7.9	26	וַיֹּ֥אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֥אמֶר		17bTg
+Esth.7.9	27	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17Aw1
+Esth.7.9	28	תְּלֻ֥הוּ		 		8518	HVqv2mp/Sp3ms	תְּלֻ֥/הוּ		17AqN
+Esth.7.9	29	עָלָֽיו		׃ 		5921 a	HR/Sp3ms	עָלָֽי/ו		1776m
+Esth.7.10	1	וַיִּתְלוּ֙		 		c/8518	HC/Vqw3mp	וַ/יִּתְלוּ֙		176a2
+Esth.7.10	2	אֶת		־		853	HTo			17g5k
+Esth.7.10	3	הָמָ֔ן		 		2001	HNp			17wJN
+Esth.7.10	4	עַל		־		5921 a	HR			17bGZ
+Esth.7.10	5	הָעֵ֖ץ		 		d/6086	HTd/Ncmsa	הָ/עֵ֖ץ		17pX4
+Esth.7.10	6	אֲשֶׁר		־		834 a	HTr			17J7k
+Esth.7.10	7	הֵכִ֣ין		 		3559 a	HVhp3ms			17AuP
+Esth.7.10	8	לְמָרְדֳּכָ֑י		 		l/4782	HR/Np	לְ/מָרְדֳּכָ֑י		17syM
+Esth.7.10	9	וַחֲמַ֥ת		 		c/2534	HC/Ncfsc	וַ/חֲמַ֥ת		17ayp
+Esth.7.10	10	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17zG9
+Esth.7.10	11	שָׁכָֽכָה		׃ פ 		7918	HVqp3fs			17DUx
+Esth.8.1	1	בַּיּ֣וֹם		 	1	b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		17G26
+Esth.8.1	2	הַה֗וּא		 		d/1931	HTd/Pp3ms	הַ/ה֗וּא		17r7o
+Esth.8.1	3	נָתַ֞ן		 		5414	HVqp3ms			17kDi
+Esth.8.1	4	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17VnV
+Esth.8.1	5	אֲחַשְׁוֵרוֹשׁ֙		 		325	HNp			17J24
+Esth.8.1	6	לְאֶסְתֵּ֣ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֣ר		17s9A
+Esth.8.1	7	הַמַּלְכָּ֔ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֔ה		17vhV
+Esth.8.1	8	אֶת		־		853	HTo			17kFL
+Esth.8.1	9	בֵּ֥ית		 		1004 b	HNcmsc			17xfx
+Esth.8.1	10	הָמָ֖ן		 		2001	HNp			17aHo
+Esth.8.1	11	צֹרֵ֣ר		 		6887 d	HVqrmsc			17pSV
+Esth.8.1	12	היהודיים		 		d/3064	HTd/Ngmpa	ה/יהודיים	הַיְּהוּדִ֑ים	17LrK
+Esth.8.1	13	וּמָרְדֳּכַ֗י		 		c/4782	HC/Np	וּ/מָרְדֳּכַ֗י		17vzR
+Esth.8.1	14	בָּ֚א		 		935	HVqp3ms			17ZCZ
+Esth.8.1	15	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		17SJf
+Esth.8.1	16	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17wVm
+Esth.8.1	17	כִּֽי		־		3588 a	HC			17Qmg
+Esth.8.1	18	הִגִּ֥ידָה		 		5046	HVhp3fs			17n9A
+Esth.8.1	19	אֶסְתֵּ֖ר		 		635	HNp			17dXa
+Esth.8.1	20	מַ֥ה		 		4100	HTi			179Nr
+Esth.8.1	21	הוּא		־		1931	HPp3ms			17FSa
+Esth.8.1	22	לָֽהּ		׃ 		l	HR/Sp3fs	לָֽ/הּ		171UN
+Esth.8.2	1	וַיָּ֨סַר		 		c/5493	HC/Vhw3ms	וַ/יָּ֨סַר		17cin
+Esth.8.2	2	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17bE5
+Esth.8.2	3	אֶת		־		853	HTo			17qW4
+Esth.8.2	4	טַבַּעְתּ֗וֹ		 		2885	HNcfsc/Sp3ms	טַבַּעְתּ֗/וֹ		17S49
+Esth.8.2	5	אֲשֶׁ֤ר		 		834 a	HTr			17TSp
+Esth.8.2	6	הֶֽעֱבִיר֙		 		5674 a	HVhp3ms			17Vea
+Esth.8.2	7	מֵֽהָמָ֔ן		 		m/2001	HR/Np	מֵֽ/הָמָ֔ן		17Ca6
+Esth.8.2	8	וַֽיִּתְּנָ֖הּ		 		c/5414	HC/Vqw3ms/Sp3fs	וַֽ/יִּתְּנָ֖/הּ		17tEM
+Esth.8.2	9	לְמָרְדֳּכָ֑י		 		l/4782	HR/Np	לְ/מָרְדֳּכָ֑י		17qkk
+Esth.8.2	10	וַתָּ֧שֶׂם		 		c/7760 a	HC/Vqw3fs	וַ/תָּ֧שֶׂם		17CTn
+Esth.8.2	11	אֶסְתֵּ֛ר		 		635	HNp			17EJ6
+Esth.8.2	12	אֶֽת		־		853	HTo			17bDE
+Esth.8.2	13	מָרְדֳּכַ֖י		 		4782	HNp			17Q8d
+Esth.8.2	14	עַל		־		5921 a	HR			17vNa
+Esth.8.2	15	בֵּ֥ית		 		1004 b	HNcmsc			173VZ
+Esth.8.2	16	הָמָֽן		׃ פ 		2001	HNp			17WTF
+Esth.8.3	1	וַתּ֣וֹסֶף		 	1	c/3254	HC/Vhw3fs	וַ/תּ֣וֹסֶף		17Cbt
+Esth.8.3	2	אֶסְתֵּ֗ר		 		635	HNp			17cnB
+Esth.8.3	3	וַתְּדַבֵּר֙		 		c/1696	HC/Vpw3fs	וַ/תְּדַבֵּר֙		17dS2
+Esth.8.3	4	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		17ckH
+Esth.8.3	5	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17rGf
+Esth.8.3	6	וַתִּפֹּ֖ל		 		c/5307	HC/Vqw3fs	וַ/תִּפֹּ֖ל		17NLP
+Esth.8.3	7	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		17aVA
+Esth.8.3	8	רַגְלָ֑יו		 		7272	HNcfdc/Sp3ms	רַגְלָ֑י/ו		17FZ7
+Esth.8.3	9	וַתֵּ֣בְךְּ		 		c/1058	HC/Vqw3fs	וַ/תֵּ֣בְךְּ		17ML5
+Esth.8.3	10	וַתִּתְחַנֶּן		־		c/2603 a	HC/Vtw3fs	וַ/תִּתְחַנֶּן		17vua
+Esth.8.3	11	ל֗וֹ		 		l	HR/Sp3ms	ל֗/וֹ		17v3n
+Esth.8.3	12	לְהַֽעֲבִיר֙		 		l/5674 a	HR/Vhc	לְ/הַֽעֲבִיר֙		17zNk
+Esth.8.3	13	אֶת		־		853	HTo			17W9D
+Esth.8.3	14	רָעַת֙		 		7451 c	HNcfsc			17yYE
+Esth.8.3	15	הָמָ֣ן		 		2001	HNp			17Aok
+Esth.8.3	16	הָֽאֲגָגִ֔י		 		d/91	HTd/Ngmsa	הָֽ/אֲגָגִ֔י		17uxn
+Esth.8.3	17	וְאֵת֙		 		c/853	HC/To	וְ/אֵת֙		177cw
+Esth.8.3	18	מַֽחֲשַׁבְתּ֔וֹ		 		4284	HNcfsc/Sp3ms	מַֽחֲשַׁבְתּ֔/וֹ		17JhN
+Esth.8.3	19	אֲשֶׁ֥ר		 		834 a	HTr			172Xh
+Esth.8.3	20	חָשַׁ֖ב		 		2803	HVqp3ms			17oMP
+Esth.8.3	21	עַל		־		5921 a	HR			17fMQ
+Esth.8.3	22	הַיְּהוּדִֽים		׃ 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִֽים		17ngx
+Esth.8.4	1	וַיּ֤וֹשֶׁט		 		c/3447	HC/Vhw3ms	וַ/יּ֤וֹשֶׁט		179eB
+Esth.8.4	2	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		17cbT
+Esth.8.4	3	לְאֶסְתֵּ֔ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֔ר		17u2m
+Esth.8.4	4	אֵ֖ת		 		853	HTo			17mwg
+Esth.8.4	5	שַׁרְבִ֣ט		 		8275	HNcmsc			17YcV
+Esth.8.4	6	הַזָּהָ֑ב		 		d/2091	HTd/Ncmsa	הַ/זָּהָ֑ב		17Yny
+Esth.8.4	7	וַתָּ֣קָם		 		c/6965 b	HC/Vqw3fs	וַ/תָּ֣קָם		17orY
+Esth.8.4	8	אֶסְתֵּ֔ר		 		635	HNp			172jV
+Esth.8.4	9	וַֽתַּעֲמֹ֖ד		 		c/5975	HC/Vqw3fs	וַֽ/תַּעֲמֹ֖ד		17w3o
+Esth.8.4	10	לִפְנֵ֥י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֥י		17qch
+Esth.8.4	11	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17VmY
+Esth.8.5	1	וַ֠תֹּאמֶר		 		c/559	HC/Vqw3fs	וַ֠/תֹּאמֶר		17uLw
+Esth.8.5	2	אִם		־		518 a	HC			17eWY
+Esth.8.5	3	עַל		־		5921 a	HR			17BaQ
+Esth.8.5	4	הַמֶּ֨לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ		1798x
+Esth.8.5	5	ט֜וֹב		 		2896 a	HAamsa			17jFf
+Esth.8.5	6	וְאִם		־		c/518 a	HC/C	וְ/אִם		17GR3
+Esth.8.5	7	מָצָ֧אתִי		 		4672	HVqp1cs			17qQN
+Esth.8.5	8	חֵ֣ן		 		2580	HNcmsa			17aee
+Esth.8.5	9	לְפָנָ֗יו		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָ֗י/ו		17CqB
+Esth.8.5	10	וְכָשֵׁ֤ר		 		c/3787	HC/Vqp3ms	וְ/כָשֵׁ֤ר		17UWF
+Esth.8.5	11	הַדָּבָר֙		 		d/1697	HTd/Ncmsa	הַ/דָּבָר֙		172Ha
+Esth.8.5	12	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		17EnP
+Esth.8.5	13	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17nb6
+Esth.8.5	14	וְטוֹבָ֥ה		 		c/2896 a	HC/Aafsa	וְ/טוֹבָ֥ה		17YMF
+Esth.8.5	15	אֲנִ֖י		 		589	HPp1cs			17BAm
+Esth.8.5	16	בְּעֵינָ֑יו		 		b/5869 a	HR/Ncbdc/Sp3ms	בְּ/עֵינָ֑י/ו		17xLv
+Esth.8.5	17	יִכָּתֵ֞ב		 		3789	HVNj3ms			17ENs
+Esth.8.5	18	לְהָשִׁ֣יב		 		l/7725	HR/Vhc	לְ/הָשִׁ֣יב		17f29
+Esth.8.5	19	אֶת		־		853	HTo			17nbb
+Esth.8.5	20	הַסְּפָרִ֗ים		 		d/5612 a	HTd/Ncmpa	הַ/סְּפָרִ֗ים		173zy
+Esth.8.5	21	מַחֲשֶׁ֜בֶת		 		4284	HNcfsc			17UBC
+Esth.8.5	22	הָמָ֤ן		 		2001	HNp			172Bp
+Esth.8.5	23	בֶּֽן		־		1121 a	HNcmsc			17YVx
+Esth.8.5	24	הַמְּדָ֨תָא֙		 		4099	HNp			172iX
+Esth.8.5	25	הָאֲגָגִ֔י		 		d/91	HTd/Ngmsa	הָ/אֲגָגִ֔י		17kav
+Esth.8.5	26	אֲשֶׁ֣ר		 		834 a	HTr			17enN
+Esth.8.5	27	כָּתַ֗ב		 		3789	HVqp3ms			17vBq
+Esth.8.5	28	לְאַבֵּד֙		 		l/6	HR/Vpc	לְ/אַבֵּד֙		17xhr
+Esth.8.5	29	אֶת		־		853	HTo			1792H
+Esth.8.5	30	הַיְּהוּדִ֔ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֔ים		17xhx
+Esth.8.5	31	אֲשֶׁ֖ר		 		834 a	HTr			17TLE
+Esth.8.5	32	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		176mu
+Esth.8.5	33	מְדִינ֥וֹת		 		4082	HNcfpc			17zyy
+Esth.8.5	34	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17KhN
+Esth.8.6	1	כִּ֠י		 		3588 a	HC			17zbv
+Esth.8.6	2	אֵיכָכָ֤ה		 		349 c	HTi			17nXx
+Esth.8.6	3	אוּכַל֙		 		3201	HVqi1cs			17RhB
+Esth.8.6	4	וְֽרָאִ֔יתִי		 		c/7200	HC/Vqq1cs	וְֽ/רָאִ֔יתִי		17HmR
+Esth.8.6	5	בָּרָעָ֖ה		 		b/7451 c	HRd/Ncfsa	בָּ/רָעָ֖ה		17XWV
+Esth.8.6	6	אֲשֶׁר		־		834 a	HTr			17jR8
+Esth.8.6	7	יִמְצָ֣א		 		4672	HVqi3ms			177jg
+Esth.8.6	8	אֶת		־		853	HTo			17m9m
+Esth.8.6	9	עַמִּ֑י		 		5971 a	HNcmsc/Sp1cs	עַמִּ֑/י		17aDj
+Esth.8.6	10	וְאֵֽיכָכָ֤ה		 		c/349 c	HC/Ti	וְ/אֵֽיכָכָ֤ה		17oib
+Esth.8.6	11	אוּכַל֙		 		3201	HVqi1cs			17sBE
+Esth.8.6	12	וְֽרָאִ֔יתִי		 		c/7200	HC/Vqq1cs	וְֽ/רָאִ֔יתִי		174BE
+Esth.8.6	13	בְּאָבְדַ֖ן		 		b/13	HR/Ncmsc	בְּ/אָבְדַ֖ן		17t8g
+Esth.8.6	14	מוֹלַדְתִּֽי		׃ ס 		4138	HNcfsc/Sp1cs	מוֹלַדְתִּֽ/י		17gsX
+Esth.8.7	1	וַיֹּ֨אמֶר		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֨אמֶר		17yBx
+Esth.8.7	2	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17vE1
+Esth.8.7	3	אֲחַשְׁוֵרֹשׁ֙		 		325	HNp			17896
+Esth.8.7	4	לְאֶסְתֵּ֣ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֣ר		17Xy3
+Esth.8.7	5	הַמַּלְכָּ֔ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֔ה		17TH8
+Esth.8.7	6	וּֽלְמָרְדֳּכַ֖י		 		c/l/4782	HC/R/Np	וּֽ/לְ/מָרְדֳּכַ֖י		175Ve
+Esth.8.7	7	הַיְּהוּדִ֑י		 		d/3064	HTd/Ngmsa	הַ/יְּהוּדִ֑י		17t5T
+Esth.8.7	8	הִנֵּ֨ה		 		2009	HTm			17ssX
+Esth.8.7	9	בֵית		־		1004 b	HNcmsc			177TK
+Esth.8.7	10	הָמָ֜ן		 		2001	HNp			17wiu
+Esth.8.7	11	נָתַ֣תִּי		 		5414	HVqp1cs			17gBQ
+Esth.8.7	12	לְאֶסְתֵּ֗ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֗ר		17gVx
+Esth.8.7	13	וְאֹתוֹ֙		 		c/853	HC/To/Sp3ms	וְ/אֹת/וֹ֙		17Q1t
+Esth.8.7	14	תָּל֣וּ		 		8518	HVqp3cp			17pZm
+Esth.8.7	15	עַל		־		5921 a	HR			17qGV
+Esth.8.7	16	הָעֵ֔ץ		 		d/6086	HTd/Ncmsa	הָ/עֵ֔ץ		17TBs
+Esth.8.7	17	עַ֛ל		 		5921 a	HR			17sYk
+Esth.8.7	18	אֲשֶׁר		־		834 a	HTr			17yZ9
+Esth.8.7	19	שָׁלַ֥ח		 		7971	HVqp3ms			17Ee6
+Esth.8.7	20	יָד֖וֹ		 		3027	HNcbsc/Sp3ms	יָד֖/וֹ		17LvK
+Esth.8.7	21	ביהודיים		׃ 		b/3064	HRd/Ngmpa	ב/יהודיים	בַּיְּהוּדִֽים	17NsV
+Esth.8.8	1	וְ֠אַתֶּם		 		c/859 d	HC/Pp2mp	וְ֠/אַתֶּם		17QM1
+Esth.8.8	2	כִּתְב֨וּ		 		3789	HVqv2mp			17WMi
+Esth.8.8	3	עַל		־		5921 a	HR			17p5C
+Esth.8.8	4	הַיְּהוּדִ֜ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֜ים		17pLh
+Esth.8.8	5	כַּטּ֤וֹב		 		k/2896 a	HRd/Aamsa	כַּ/טּ֤וֹב		175n2
+Esth.8.8	6	בְּעֵֽינֵיכֶם֙		 		b/5869 a	HR/Ncbdc/Sp2mp	בְּ/עֵֽינֵי/כֶם֙		17WG2
+Esth.8.8	7	בְּשֵׁ֣ם		 		b/8034	HR/Ncmsc	בְּ/שֵׁ֣ם		17ddN
+Esth.8.8	8	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17oga
+Esth.8.8	9	וְחִתְמ֖וּ		 		c/2856	HC/Vqv2mp	וְ/חִתְמ֖וּ		17yLm
+Esth.8.8	10	בְּטַבַּ֣עַת		 		b/2885	HR/Ncfsc	בְּ/טַבַּ֣עַת		17mAF
+Esth.8.8	11	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		1793w
+Esth.8.8	12	כִּֽי		־		3588 a	HC			17XGn
+Esth.8.8	13	כְתָ֞ב		 		3791	HNcmsa			17gnt
+Esth.8.8	14	אֲשֶׁר		־		834 a	HTr			17Ycp
+Esth.8.8	15	נִכְתָּ֣ב		 		3789	HVNsmsa			17kGw
+Esth.8.8	16	בְּשֵׁם		־		b/8034	HR/Ncmsc	בְּ/שֵׁם		178xG
+Esth.8.8	17	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17X9f
+Esth.8.8	18	וְנַחְתּ֛וֹם		 		c/2856	HC/VNa	וְ/נַחְתּ֛וֹם		17gBY
+Esth.8.8	19	בְּטַבַּ֥עַת		 		b/2885	HR/Ncfsc	בְּ/טַבַּ֥עַת		17JSS
+Esth.8.8	20	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17hzi
+Esth.8.8	21	אֵ֥ין		 		369	HTn			17xKZ
+Esth.8.8	22	לְהָשִֽׁיב		׃ 		l/7725	HR/Vhc	לְ/הָשִֽׁיב		17GD6
+Esth.8.9	1	וַיִּקָּרְא֣וּ		 		c/7121	HC/VNw3mp	וַ/יִּקָּרְא֣וּ		17e1w
+Esth.8.9	2	סֹפְרֵֽי		־		5608 b	HNcmpc			17fK1
+Esth.8.9	3	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17UV1
+Esth.8.9	4	בָּֽעֵת		־		b/6256	HRd/Ncbsa	בָּֽ/עֵת		17pJ8
+Esth.8.9	5	הַ֠הִיא		 		d/1931	HTd/Pp3fs	הַ֠/הִיא		17d2D
+Esth.8.9	6	בַּחֹ֨דֶשׁ		 		b/2320	HRd/Ncmsa	בַּ/חֹ֨דֶשׁ		17pY9
+Esth.8.9	7	הַשְּׁלִישִׁ֜י		 		d/7992	HTd/Aomsa	הַ/שְּׁלִישִׁ֜י		17GAq
+Esth.8.9	8	הוּא		־		1931	HPp3ms			17ViK
+Esth.8.9	9	חֹ֣דֶשׁ		 		2320	HNcmsc			17bs2
+Esth.8.9	10	סִיוָ֗ן		 		5510	HNp			1765v
+Esth.8.9	11	בִּשְׁלוֹשָׁ֣ה		 		b/7969	HR/Acmsa	בִּ/שְׁלוֹשָׁ֣ה		17ULQ
+Esth.8.9	12	וְעֶשְׂרִים֮		 		c/6242	HC/Acbpa	וְ/עֶשְׂרִים֮		17B9j
+Esth.8.9	13	בּוֹ֒		 		b	HR/Sp3ms	בּ/וֹ֒		17bWi
+Esth.8.9	14	וַיִּכָּתֵ֣ב		 		c/3789	HC/VNw3ms	וַ/יִּכָּתֵ֣ב		17xoF
+Esth.8.9	15	כְּֽכָל		־		k/3605	HR/Ncmsc	כְּֽ/כָל		17hCv
+Esth.8.9	16	אֲשֶׁר		־		834 a	HTr			17Mci
+Esth.8.9	17	צִוָּ֣ה		 		6680	HVpp3ms			17f9n
+Esth.8.9	18	מָרְדֳּכַ֣י		 		4782	HNp			174Rf
+Esth.8.9	19	אֶל		־		413	HR			17Qyd
+Esth.8.9	20	הַיְּהוּדִ֡ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֡ים		17C76
+Esth.8.9	21	וְאֶ֣ל		 		c/413	HC/R	וְ/אֶ֣ל		17CYo
+Esth.8.9	22	הָאֲחַשְׁדַּרְפְּנִֽים		־		d/323	HTd/Ncmpa	הָ/אֲחַשְׁדַּרְפְּנִֽים		17Bra
+Esth.8.9	23	וְהַפַּחוֹת֩		 		c/d/6346	HC/Td/Ncmpa	וְ/הַ/פַּחוֹת֩		1759X
+Esth.8.9	24	וְשָׂרֵ֨י		 		c/8269	HC/Ncmpc	וְ/שָׂרֵ֨י		17j6b
+Esth.8.9	25	הַמְּדִינ֜וֹת		 		d/4082	HTd/Ncfpa	הַ/מְּדִינ֜וֹת		17KgL
+Esth.8.9	26	אֲשֶׁ֣ר		 ׀ 		834 a	HTr			17BFU
+Esth.8.9	27	מֵהֹ֣דּוּ		 		m/1912	HR/Np	מֵ/הֹ֣דּוּ		17Js9
+Esth.8.9	28	וְעַד		־		c/5704	HC/R	וְ/עַד		178Do
+Esth.8.9	29	כּ֗וּשׁ		 		3568 a	HNp			17m6D
+Esth.8.9	30	שֶׁ֣בַע		 		7651	HAcfsa			17agh
+Esth.8.9	31	וְעֶשְׂרִ֤ים		 		c/6242	HC/Acbpa	וְ/עֶשְׂרִ֤ים		17xGb
+Esth.8.9	32	וּמֵאָה֙		 		c/3967	HC/Acbsa	וּ/מֵאָה֙		17Vmg
+Esth.8.9	33	מְדִינָ֔ה		 		4082	HNcfsa			17GWL
+Esth.8.9	34	מְדִינָ֤ה		 		4082	HNcfsa			17adp
+Esth.8.9	35	וּמְדִינָה֙		 		c/4082	HC/Ncfsa	וּ/מְדִינָה֙		17mEM
+Esth.8.9	36	כִּכְתָבָ֔הּ		 		k/3791	HR/Ncmsc/Sp3fs	כִּ/כְתָבָ֔/הּ		17t5b
+Esth.8.9	37	וְעַ֥ם		 		c/5971 a	HC/Ncmsa	וְ/עַ֥ם		17MmC
+Esth.8.9	38	וָעָ֖ם		 		c/5971 a	HC/Ncmsa	וָ/עָ֖ם		17VtE
+Esth.8.9	39	כִּלְשֹׁנ֑וֹ		 		k/3956	HR/Ncbsc/Sp3ms	כִּ/לְשֹׁנ֑/וֹ		178yT
+Esth.8.9	40	וְאֶ֨ל		־		c/413	HC/R	וְ/אֶ֨ל		17YE4
+Esth.8.9	41	הַיְּהוּדִ֔ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֔ים		17gwY
+Esth.8.9	42	כִּכְתָבָ֖ם		 		k/3789	HR/Ncmsc/Sp3mp	כִּ/כְתָבָ֖/ם		17um2
+Esth.8.9	43	וְכִלְשׁוֹנָֽם		׃ 		c/k/3956	HC/R/Ncbsc/Sp3mp	וְ/כִ/לְשׁוֹנָֽ/ם		17WPk
+Esth.8.10	1	וַיִּכְתֹּ֗ב		 		c/3789	HC/Vqw3ms	וַ/יִּכְתֹּ֗ב		17J9S
+Esth.8.10	2	בְּשֵׁם֙		 		b/8034	HR/Ncmsc	בְּ/שֵׁם֙		17Uh6
+Esth.8.10	3	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17kWu
+Esth.8.10	4	אֲחַשְׁוֵרֹ֔שׁ		 		325	HNp			17r5S
+Esth.8.10	5	וַיַּחְתֹּ֖ם		 		c/2856	HC/Vqw3ms	וַ/יַּחְתֹּ֖ם		17q8B
+Esth.8.10	6	בְּטַבַּ֣עַת		 		b/2885	HR/Ncfsc	בְּ/טַבַּ֣עַת		17HNg
+Esth.8.10	7	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17hZZ
+Esth.8.10	8	וַיִּשְׁלַ֣ח		 		c/7971	HC/Vqw3ms	וַ/יִּשְׁלַ֣ח		17n3Z
+Esth.8.10	9	סְפָרִ֡ים		 		5612 a	HNcmpa			17nVk
+Esth.8.10	10	בְּיַד֩		 		b/3027	HR/Ncbsc	בְּ/יַד֩		17cwR
+Esth.8.10	11	הָרָצִ֨ים		 		d/7323	HTd/Vqrmpa	הָ/רָצִ֨ים		17JQf
+Esth.8.10	12	בַּסּוּסִ֜ים		 		b/5483 b	HRd/Ncmpa	בַּ/סּוּסִ֜ים		17aoK
+Esth.8.10	13	רֹכְבֵ֤י		 		7392	HVqrmpc			17HF8
+Esth.8.10	14	הָרֶ֨כֶשׁ֙		 		d/7409	HTd/Ncmsa	הָ/רֶ֨כֶשׁ֙		17WMt
+Esth.8.10	15	הָֽאֲחַשְׁתְּרָנִ֔ים		 		d/327	HTd/Aampa	הָֽ/אֲחַשְׁתְּרָנִ֔ים		17tCm
+Esth.8.10	16	בְּנֵ֖י		 		1121 a	HNcmpc			17ibj
+Esth.8.10	17	הָֽרַמָּכִֽים		׃ 		d/7424	HTd/Ncmpa	הָֽ/רַמָּכִֽים		17KiT
+Esth.8.11	1	אֲשֶׁר֩		 		834 a	HTr			17ovU
+Esth.8.11	2	נָתַ֨ן		 		5414	HVqp3ms			17H8i
+Esth.8.11	3	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17kBK
+Esth.8.11	4	לַיְּהוּדִ֣ים		 ׀ 		l/3064	HRd/Ngmpa	לַ/יְּהוּדִ֣ים		178p9
+Esth.8.11	5	אֲשֶׁ֣ר		 		834 a	HTr			17Vib
+Esth.8.11	6	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17FXw
+Esth.8.11	7	עִיר		־		5892 b	HNcfsa			17ZWD
+Esth.8.11	8	וָעִ֗יר		 		c/5892 b	HC/Ncfsa	וָ/עִ֗יר		17roj
+Esth.8.11	9	לְהִקָּהֵל֮		 		l/6950	HR/VNc	לְ/הִקָּהֵל֮		17dta
+Esth.8.11	10	וְלַעֲמֹ֣ד		 		c/l/5975	HC/R/Vqc	וְ/לַ/עֲמֹ֣ד		17vv9
+Esth.8.11	11	עַל		־		5921 a	HR			17bPu
+Esth.8.11	12	נַפְשָׁם֒		 		5315	HNcbsc/Sp3mp	נַפְשָׁ/ם֒		17t52
+Esth.8.11	13	לְהַשְׁמִיד֩		 		l/8045	HR/Vhc	לְ/הַשְׁמִיד֩		172qG
+Esth.8.11	14	וְלַהֲרֹ֨ג		 		c/l/2026	HC/R/Vqc	וְ/לַ/הֲרֹ֨ג		17naz
+Esth.8.11	15	וּלְאַבֵּ֜ד		 		c/l/6	HC/R/Vpc	וּ/לְ/אַבֵּ֜ד		17QW6
+Esth.8.11	16	אֶת		־		853	HTo			17vQm
+Esth.8.11	17	כָּל		־		3605	HNcmsc			17gSo
+Esth.8.11	18	חֵ֨יל		 		2428	HNcmsc			17ToF
+Esth.8.11	19	עַ֧ם		 		5971 a	HNcmsa			17R76
+Esth.8.11	20	וּמְדִינָ֛ה		 		c/4082	HC/Ncfsa	וּ/מְדִינָ֛ה		175TM
+Esth.8.11	21	הַצָּרִ֥ים		 		d/6696 b	HTd/Vqrmpa	הַ/צָּרִ֥ים		17cH4
+Esth.8.11	22	אֹתָ֖ם		 		853	HTo/Sp3mp	אֹתָ֖/ם		17ygk
+Esth.8.11	23	טַ֣ף		 		2945	HNcmsa			1772b
+Esth.8.11	24	וְנָשִׁ֑ים		 		c/802	HC/Ncfpa	וְ/נָשִׁ֑ים		17Qs2
+Esth.8.11	25	וּשְׁלָלָ֖ם		 		c/7998	HC/Ncmsc/Sp3mp	וּ/שְׁלָלָ֖/ם		17X1j
+Esth.8.11	26	לָבֽוֹז		׃ 		l/962	HR/Vqc	לָ/בֽוֹז		17pMk
+Esth.8.12	1	בְּי֣וֹם		 		b/3117	HR/Ncmsa	בְּ/י֣וֹם		17E9Z
+Esth.8.12	2	אֶחָ֔ד		 		259	HAcmsa			17DJR
+Esth.8.12	3	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17ov1
+Esth.8.12	4	מְדִינ֖וֹת		 		4082	HNcfpc			17wXN
+Esth.8.12	5	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17Nnf
+Esth.8.12	6	אֲחַשְׁוֵר֑וֹשׁ		 		325	HNp			17eJu
+Esth.8.12	7	בִּשְׁלוֹשָׁ֥ה		 		b/7969	HR/Acmsa	בִּ/שְׁלוֹשָׁ֥ה		17uoD
+Esth.8.12	8	עָשָׂ֛ר		 		6240	HAcmsa			17vu4
+Esth.8.12	9	לְחֹ֥דֶשׁ		 		l/2320	HR/Ncmsa	לְ/חֹ֥דֶשׁ		17YQo
+Esth.8.12	10	שְׁנֵים		־		8147	HAcmda			17f8m
+Esth.8.12	11	עָשָׂ֖ר		 		6240	HAcmsa			17BZr
+Esth.8.12	12	הוּא		־		1931	HPp3ms			17k2R
+Esth.8.12	13	חֹ֥דֶשׁ		 		2320	HNcmsc			17cC4
+Esth.8.12	14	אֲדָֽר		׃ 		143	HNp			17f6y
+Esth.8.13	1	פַּתְשֶׁ֣גֶן		 		6572 b	HNcmsc			17Gy9
+Esth.8.13	2	הַכְּתָ֗ב		 		d/3791	HTd/Ncmsa	הַ/כְּתָ֗ב		17etw
+Esth.8.13	3	לְהִנָּ֤תֵֽן		 		l/5414	HR/VNc	לְ/הִנָּ֤תֵֽן		17GQd
+Esth.8.13	4	דָּת֙		 		1881	HNcfsa			17tAQ
+Esth.8.13	5	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17Yrt
+Esth.8.13	6	מְדִינָ֣ה		 		4082	HNcfsa			17SbN
+Esth.8.13	7	וּמְדִינָ֔ה		 		c/4082	HC/Ncfsa	וּ/מְדִינָ֔ה		17B2y
+Esth.8.13	8	גָּל֖וּי		 		1540	HVqsmsa			17PYY
+Esth.8.13	9	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		17bZi
+Esth.8.13	10	הָעַמִּ֑ים		 		d/5971 a	HTd/Ncmpa	הָ/עַמִּ֑ים		17fXs
+Esth.8.13	11	וְלִהְי֨וֹת		 		c/l/1961	HC/R/Vqc	וְ/לִ/הְי֨וֹת		17dHg
+Esth.8.13	12	היהודיים		 		d/3064	HTd/Ngmpa	ה/יהודיים	הַיְּהוּדִ֤ים	17Cdu
+Esth.8.13	13	עתודים		 		6259	HAampa		עֲתִידִים֙	17Bxx
+Esth.8.13	14	לַיּ֣וֹם		 		l/3117	HRd/Ncmsa	לַ/יּ֣וֹם		17YXi
+Esth.8.13	15	הַזֶּ֔ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֔ה		176gk
+Esth.8.13	16	לְהִנָּקֵ֖ם		 		l/5358	HR/VNc	לְ/הִנָּקֵ֖ם		17YsR
+Esth.8.13	17	מֵאֹיְבֵיהֶֽם		׃ 		m/341	HR/Vqrmpc/Sp3mp	מֵ/אֹיְבֵי/הֶֽם		17YJ7
+Esth.8.14	1	הָרָצִ֞ים		 		d/7323	HTd/Vqrmpa	הָ/רָצִ֞ים		17xNg
+Esth.8.14	2	רֹכְבֵ֤י		 		7392	HVqrmpc			17SPi
+Esth.8.14	3	הָרֶ֨כֶשׁ֙		 		d/7409	HTd/Ncmsa	הָ/רֶ֨כֶשׁ֙		17dr4
+Esth.8.14	4	הָֽאֲחַשְׁתְּרָנִ֔ים		 		d/327	HTd/Aampa	הָֽ/אֲחַשְׁתְּרָנִ֔ים		17ynz
+Esth.8.14	5	יָֽצְא֛וּ		 		3318	HVqp3cp			17oiU
+Esth.8.14	6	מְבֹהָלִ֥ים		 		926	HVPsmpa			17uRP
+Esth.8.14	7	וּדְחוּפִ֖ים		 		c/1765	HC/Vqsmpa	וּ/דְחוּפִ֖ים		17bJx
+Esth.8.14	8	בִּדְבַ֣ר		 		b/1697	HR/Ncmsc	בִּ/דְבַ֣ר		17etm
+Esth.8.14	9	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		174jW
+Esth.8.14	10	וְהַדָּ֥ת		 		c/d/1881	HC/Td/Ncfsa	וְ/הַ/דָּ֥ת		17M3G
+Esth.8.14	11	נִתְּנָ֖ה		 		5414	HVNp3fs			17FQm
+Esth.8.14	12	בְּשׁוּשַׁ֥ן		 		b/7800	HR/Np	בְּ/שׁוּשַׁ֥ן		17DYw
+Esth.8.14	13	הַבִּירָֽה		׃ פ 		d/1002	HTd/Ncfsa	הַ/בִּירָֽה		17oAy
+Esth.8.15	1	וּמָרְדֳּכַ֞י		 	1	c/4782	HC/Np	וּ/מָרְדֳּכַ֞י		173Rx
+Esth.8.15	2	יָצָ֣א		 ׀ 		3318	HVqp3ms			17rH2
+Esth.8.15	3	מִלִּפְנֵ֣י		 		m/l/6440	HR/R/Ncbpc	מִ/לִּ/פְנֵ֣י		172rT
+Esth.8.15	4	הַמֶּ֗לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֗לֶךְ		17jsw
+Esth.8.15	5	בִּלְב֤וּשׁ		 		b/3830	HR/Ncmsc	בִּ/לְב֤וּשׁ		17VR2
+Esth.8.15	6	מַלְכוּת֙		 		4438	HNcfsc			17MrQ
+Esth.8.15	7	תְּכֵ֣לֶת		 		8504	HNcfsa			17Fu8
+Esth.8.15	8	וָח֔וּר		 		c/2353	HC/Ncmsa	וָ/ח֔וּר		17QCB
+Esth.8.15	9	וַעֲטֶ֤רֶת		 		c/5850	HC/Ncfsc	וַ/עֲטֶ֤רֶת		17VcL
+Esth.8.15	10	זָהָב֙		 		2091	HNcmsa			17YS7
+Esth.8.15	11	גְּדוֹלָ֔ה		 		1419 a	HAafsa			17ST2
+Esth.8.15	12	וְתַכְרִ֥יךְ		 		c/8509	HC/Ncmsc	וְ/תַכְרִ֥יךְ		17FHd
+Esth.8.15	13	בּ֖וּץ		 		948	HNcmsa			17WGC
+Esth.8.15	14	וְאַרְגָּמָ֑ן		 		c/713	HC/Ncmsa	וְ/אַרְגָּמָ֑ן		178Jt
+Esth.8.15	15	וְהָעִ֣יר		 		c/d/5892 b	HC/Td/Ncfsa	וְ/הָ/עִ֣יר		17s3S
+Esth.8.15	16	שׁוּשָׁ֔ן		 		7800	HNp			17QE7
+Esth.8.15	17	צָהֲלָ֖ה		 		6670 a	HVqp3fs			17JPF
+Esth.8.15	18	וְשָׂמֵֽחָה		׃ 		c/8055	HC/Vqp3fs	וְ/שָׂמֵֽחָה		17t2f
+Esth.8.16	1	לַיְּהוּדִ֕ים		 		l/3064	HRd/Ngmpa	לַ/יְּהוּדִ֕ים		17AAs
+Esth.8.16	2	הָֽיְתָ֥ה		 		1961	HVqp3fs			17yit
+Esth.8.16	3	אוֹרָ֖ה		 		219 a	HNcfsa			17wBS
+Esth.8.16	4	וְשִׂמְחָ֑ה		 		c/8057	HC/Ncfsa	וְ/שִׂמְחָ֑ה		172sV
+Esth.8.16	5	וְשָׂשֹׂ֖ן		 		c/8342	HC/Ncmsa	וְ/שָׂשֹׂ֖ן		17FwG
+Esth.8.16	6	וִיקָֽר		׃ 		c/3366	HC/Ncmsa	וִ/יקָֽר		17dCM
+Esth.8.17	1	וּבְכָל		־		c/b/3605	HC/R/Ncmsc	וּ/בְ/כָל		17H1T
+Esth.8.17	2	מְדִינָ֨ה		 		4082	HNcfsa			17P6r
+Esth.8.17	3	וּמְדִינָ֜ה		 		c/4082	HC/Ncfsa	וּ/מְדִינָ֜ה		17tD1
+Esth.8.17	4	וּבְכָל		־		c/b/3605	HC/R/Ncmsc	וּ/בְ/כָל		176AA
+Esth.8.17	5	עִ֣יר		 		5892 b	HNcfsa			17RNc
+Esth.8.17	6	וָעִ֗יר		 		c/5892 b	HC/Ncfsa	וָ/עִ֗יר		17veg
+Esth.8.17	7	מְקוֹם֙		 		4725	HNcmsc			177W8
+Esth.8.17	8	אֲשֶׁ֨ר		 		834 a	HTr			17zSa
+Esth.8.17	9	דְּבַר		־		1697	HNcmsc			17BQz
+Esth.8.17	10	הַמֶּ֤לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֤לֶךְ		17GKS
+Esth.8.17	11	וְדָתוֹ֙		 		c/1881	HC/Ncfsc/Sp3ms	וְ/דָת/וֹ֙		17Mwc
+Esth.8.17	12	מַגִּ֔יעַ		 		5060	HVhrmsa			17kPm
+Esth.8.17	13	שִׂמְחָ֤ה		 		8057	HNcfsa			17Gtv
+Esth.8.17	14	וְשָׂשׂוֹן֙		 		c/8342	HC/Ncmsa	וְ/שָׂשׂוֹן֙		17wvJ
+Esth.8.17	15	לַיְּהוּדִ֔ים		 		l/3064	HRd/Ngmpa	לַ/יְּהוּדִ֔ים		17HWW
+Esth.8.17	16	מִשְׁתֶּ֖ה		 		4960	HNcmsa			17fR1
+Esth.8.17	17	וְי֣וֹם		 		c/3117	HC/Ncmsa	וְ/י֣וֹם		17Z4q
+Esth.8.17	18	ט֑וֹב		 		2896 a	HAamsa			17qyW
+Esth.8.17	19	וְרַבִּ֞ים		 		c/7227 a	HC/Aampa	וְ/רַבִּ֞ים		171vK
+Esth.8.17	20	מֵֽעַמֵּ֤י		 		m/5971 a	HR/Ncmpc	מֵֽ/עַמֵּ֤י		17vcs
+Esth.8.17	21	הָאָ֨רֶץ֙		 		d/776	HTd/Ncbsa	הָ/אָ֨רֶץ֙		17jVW
+Esth.8.17	22	מִֽתְיַהֲדִ֔ים		 		3054	HVtrmpa			17q6h
+Esth.8.17	23	כִּֽי		־		3588 a	HC			17TXT
+Esth.8.17	24	נָפַ֥ל		 		5307	HVqp3ms			17i5i
+Esth.8.17	25	פַּֽחַד		־		6343	HNcmsc			17n6o
+Esth.8.17	26	הַיְּהוּדִ֖ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֖ים		17V2Z
+Esth.8.17	27	עֲלֵיהֶֽם		׃ 		5921 a	HR/Sp3mp	עֲלֵי/הֶֽם		17vB3
+Esth.9.1	1	וּבִשְׁנֵים֩		 		c/b/8147	HC/R/Acmda	וּ/בִ/שְׁנֵים֩		17h8U
+Esth.9.1	2	עָשָׂ֨ר		 		6240	HAcmsa			17HP6
+Esth.9.1	3	חֹ֜דֶשׁ		 		2320	HNcmsa			17qeA
+Esth.9.1	4	הוּא		־		1931	HPp3ms			173Hf
+Esth.9.1	5	חֹ֣דֶשׁ		 		2320	HNcmsc			177G6
+Esth.9.1	6	אֲדָ֗ר		 		143	HNp			172aw
+Esth.9.1	7	בִּשְׁלוֹשָׁ֨ה		 		b/7969	HR/Acmsa	בִּ/שְׁלוֹשָׁ֨ה		17G9q
+Esth.9.1	8	עָשָׂ֥ר		 		6240	HAcmsa			17TE9
+Esth.9.1	9	יוֹם֙		 		3117	HNcmsa			175ne
+Esth.9.1	10	בּ֔וֹ		 		b	HR/Sp3ms	בּ֔/וֹ		17Pq7
+Esth.9.1	11	אֲשֶׁ֨ר		 		834 a	HTr			172XE
+Esth.9.1	12	הִגִּ֧יעַ		 		5060	HVhp3ms			17k2P
+Esth.9.1	13	דְּבַר		־		1697	HNcmsc			17bQB
+Esth.9.1	14	הַמֶּ֛לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֛לֶךְ		17hLv
+Esth.9.1	15	וְדָת֖וֹ		 		c/1881	HC/Ncfsc/Sp3ms	וְ/דָת֖/וֹ		17FwW
+Esth.9.1	16	לְהֵעָשׂ֑וֹת		 		l/6213 a	HR/VNc	לְ/הֵעָשׂ֑וֹת		17ZCU
+Esth.9.1	17	בַּיּ֗וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֗וֹם		17f6s
+Esth.9.1	18	אֲשֶׁ֨ר		 		834 a	HTr			1762L
+Esth.9.1	19	שִׂבְּר֜וּ		 		7663 b	HVpp3cp			17apE
+Esth.9.1	20	אֹיְבֵ֤י		 		341	HVqrmpc			177uo
+Esth.9.1	21	הַיְּהוּדִים֙		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִים֙		17io8
+Esth.9.1	22	לִשְׁל֣וֹט		 		l/7980	HR/Vqc	לִ/שְׁל֣וֹט		17wub
+Esth.9.1	23	בָּהֶ֔ם		 		b	HR/Sp3mp	בָּ/הֶ֔ם		177qB
+Esth.9.1	24	וְנַהֲפ֣וֹךְ		 		c/2015	HC/VNa	וְ/נַהֲפ֣וֹךְ		17BM6
+Esth.9.1	25	ה֔וּא		 		1931	HPp3ms			179ci
+Esth.9.1	26	אֲשֶׁ֨ר		 		834 a	HTr			17wpi
+Esth.9.1	27	יִשְׁלְט֧וּ		 		7980	HVqi3mp			17JEg
+Esth.9.1	28	הַיְּהוּדִ֛ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֛ים		17pMT
+Esth.9.1	29	הֵ֖מָּה		 		1992	HPp3mp			17kMd
+Esth.9.1	30	בְּשֹׂנְאֵיהֶֽם		׃ 		b/8130	HR/Vqrmpc/Sp3mp	בְּ/שֹׂנְאֵי/הֶֽם		17Bqk
+Esth.9.2	1	נִקְהֲל֨וּ		 		6950	HVNp3cp			17hjj
+Esth.9.2	2	הַיְּהוּדִ֜ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֜ים		17QL7
+Esth.9.2	3	בְּעָרֵיהֶ֗ם		 		b/5892 b	HR/Ncfpc/Sp3mp	בְּ/עָרֵי/הֶ֗ם		17cRW
+Esth.9.2	4	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17iWB
+Esth.9.2	5	מְדִינוֹת֙		 		4082	HNcfpc			17u7g
+Esth.9.2	6	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17F46
+Esth.9.2	7	אֳחַשְׁוֵר֔וֹשׁ		 		325	HNp			17AFT
+Esth.9.2	8	לִשְׁלֹ֣חַ		 		l/7971	HR/Vqc	לִ/שְׁלֹ֣חַ		17c3h
+Esth.9.2	9	יָ֔ד		 		3027	HNcbsa			17L9o
+Esth.9.2	10	בִּמְבַקְשֵׁ֖י		 		b/1245	HR/Vprmpc	בִּ/מְבַקְשֵׁ֖י		17JVQ
+Esth.9.2	11	רָֽעָתָ֑ם		 		7451 c	HNcfsc/Sp3mp	רָֽעָתָ֑/ם		17xdb
+Esth.9.2	12	וְאִישׁ֙		 		c/376	HC/Ncmsa	וְ/אִישׁ֙		17Moi
+Esth.9.2	13	לֹא		־		3808	HTn			17eqW
+Esth.9.2	14	עָמַ֣ד		 		5975	HVqp3ms			17x8B
+Esth.9.2	15	לִפְנֵיהֶ֔ם		 		l/6440	HR/Ncbpc/Sp3mp	לִ/פְנֵי/הֶ֔ם		17WgT
+Esth.9.2	16	כִּֽי		־		3588 a	HC			17e9Z
+Esth.9.2	17	נָפַ֥ל		 		5307	HVqp3ms			17fc3
+Esth.9.2	18	פַּחְדָּ֖ם		 		6343	HNcmsc/Sp3mp	פַּחְדָּ֖/ם		17Ucu
+Esth.9.2	19	עַל		־		5921 a	HR			178Vy
+Esth.9.2	20	כָּל		־		3605	HNcmsc			17rKw
+Esth.9.2	21	הָעַמִּֽים		׃ 		d/5971 a	HTd/Ncmpa	הָ/עַמִּֽים		17S1Z
+Esth.9.3	1	וְכָל		־		c/3605	HC/Ncmsc	וְ/כָל		17mBn
+Esth.9.3	2	שָׂרֵ֨י		 		8269	HNcmpc			17Ney
+Esth.9.3	3	הַמְּדִינ֜וֹת		 		d/4082	HTd/Ncfpa	הַ/מְּדִינ֜וֹת		172Bq
+Esth.9.3	4	וְהָאֲחַשְׁדַּרְפְּנִ֣ים		 		c/d/323	HC/Td/Ncmpa	וְ/הָ/אֲחַשְׁדַּרְפְּנִ֣ים		17nKy
+Esth.9.3	5	וְהַפַּח֗וֹת		 		c/d/6346	HC/Td/Ncmpa	וְ/הַ/פַּח֗וֹת		17aC7
+Esth.9.3	6	וְעֹשֵׂ֤י		 		c/6213 a	HC/Vqrmpc	וְ/עֹשֵׂ֤י		17Sxm
+Esth.9.3	7	הַמְּלָאכָה֙		 		d/4399	HTd/Ncfsa	הַ/מְּלָאכָה֙		173Cx
+Esth.9.3	8	אֲשֶׁ֣ר		 		834 a	HTr			1753W
+Esth.9.3	9	לַמֶּ֔לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֔לֶךְ		17nTK
+Esth.9.3	10	מְנַשְּׂאִ֖ים		 		5375	HVprmpa			17sBD
+Esth.9.3	11	אֶת		־		853	HTo			17ztw
+Esth.9.3	12	הַיְּהוּדִ֑ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֑ים		17jaw
+Esth.9.3	13	כִּֽי		־		3588 a	HC			17zfC
+Esth.9.3	14	נָפַ֥ל		 		5307	HVqp3ms			17y6N
+Esth.9.3	15	פַּֽחַד		־		6343	HNcmsc			17cUK
+Esth.9.3	16	מָרְדֳּכַ֖י		 		4782	HNp			17F7R
+Esth.9.3	17	עֲלֵיהֶֽם		׃ 		5921 a	HR/Sp3mp	עֲלֵי/הֶֽם		17YQ7
+Esth.9.4	1	כִּֽי		־		3588 a	HC			175UP
+Esth.9.4	2	גָ֤דוֹל		 		1419 a	HAamsa			17cDe
+Esth.9.4	3	מָרְדֳּכַי֙		 		4782	HNp			17BtX
+Esth.9.4	4	בְּבֵ֣ית		 		b/1004 b	HR/Ncmsc	בְּ/בֵ֣ית		178bP
+Esth.9.4	5	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		17rbM
+Esth.9.4	6	וְשָׁמְע֖וֹ		 		c/8089	HC/Ncmsc/Sp3ms	וְ/שָׁמְע֖/וֹ		17gcX
+Esth.9.4	7	הוֹלֵ֣ךְ		 		1980	HVqrmsa			17VzD
+Esth.9.4	8	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17Lnv
+Esth.9.4	9	הַמְּדִינ֑וֹת		 		d/4082	HTd/Ncfpa	הַ/מְּדִינ֑וֹת		17FN2
+Esth.9.4	10	כִּֽי		־		3588 a	HC			17kTA
+Esth.9.4	11	הָאִ֥ישׁ		 		d/376	HTd/Ncmsa	הָ/אִ֥ישׁ		17bQM
+Esth.9.4	12	מָרְדֳּכַ֖י		 		4782	HNp			17rRy
+Esth.9.4	13	הוֹלֵ֥ךְ		 		1980	HVqrmsa			17HcR
+Esth.9.4	14	וְגָדֽוֹל		׃ פ 		c/1419 a	HC/Aamsa	וְ/גָדֽוֹל		179vS
+Esth.9.5	1	וַיַּכּ֤וּ		 	1	c/5221	HC/Vhw3mp	וַ/יַּכּ֤וּ		17mbL
+Esth.9.5	2	הַיְּהוּדִים֙		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִים֙		174U9
+Esth.9.5	3	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17Vvg
+Esth.9.5	4	אֹ֣יְבֵיהֶ֔ם		 		341	HVqrmpc/Sp3mp	אֹ֣יְבֵי/הֶ֔ם		17oYz
+Esth.9.5	5	מַכַּת		־		4347	HNcfsc			17dD2
+Esth.9.5	6	חֶ֥רֶב		 		2719	HNcfsa			172t9
+Esth.9.5	7	וְהֶ֖רֶג		 		c/2027	HC/Ncmsa	וְ/הֶ֖רֶג		17fou
+Esth.9.5	8	וְאַבְדָ֑ן		 		c/12	HC/Ncmsa	וְ/אַבְדָ֑ן		17DL4
+Esth.9.5	9	וַיַּֽעֲשׂ֥וּ		 		c/6213 a	HC/Vqw3mp	וַ/יַּֽעֲשׂ֥וּ		17vkx
+Esth.9.5	10	בְשֹׂנְאֵיהֶ֖ם		 		b/8130	HR/Vqrmpc/Sp3mp	בְ/שֹׂנְאֵי/הֶ֖ם		17SdW
+Esth.9.5	11	כִּרְצוֹנָֽם		׃ 		k/7522	HR/Ncmsc/Sp3mp	כִּ/רְצוֹנָֽ/ם		179jg
+Esth.9.6	1	וּבְשׁוּשַׁ֣ן		 		c/b/7800	HC/R/Np	וּ/בְ/שׁוּשַׁ֣ן		17mAC
+Esth.9.6	2	הַבִּירָ֗ה		 		d/1002	HTd/Ncfsa	הַ/בִּירָ֗ה		17LKt
+Esth.9.6	3	הָרְג֤וּ		 		2026	HVqp3cp			17Q5x
+Esth.9.6	4	הַיְּהוּדִים֙		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִים֙		17TaA
+Esth.9.6	5	וְאַבֵּ֔ד		 		c/6	HC/Vpa	וְ/אַבֵּ֔ד		174d7
+Esth.9.6	6	חֲמֵ֥שׁ		 		2568	HAcfsa			17jMY
+Esth.9.6	7	מֵא֖וֹת		 		3967	HAcbpa			17eip
+Esth.9.6	8	אִֽישׁ		׃ 		376	HNcmsa			17jhu
+Esth.9.7	1	וְאֵ֧ת		 ׀ 		c/853	HC/To	וְ/אֵ֧ת		172fr
+Esth.9.7	2	פַּרְשַׁנְדָּ֛תָא		 		6577	HNp			175Aa
+Esth.9.7	3	וְאֵ֥ת		 ׀ 		c/853	HC/To	וְ/אֵ֥ת		17zuz
+Esth.9.7	4	דַּֽלְפ֖וֹן		 		1813	HNp			17BTS
+Esth.9.7	5	וְאֵ֥ת		 ׀ 		c/853	HC/To	וְ/אֵ֥ת		17Hdk
+Esth.9.7	6	אַסְפָּֽתָא		׃ 		630	HNp			17tbG
+Esth.9.8	1	וְאֵ֧ת		 ׀ 		c/853	HC/To	וְ/אֵ֧ת		178hT
+Esth.9.8	2	פּוֹרָ֛תָא		 		6334	HNp			171EK
+Esth.9.8	3	וְאֵ֥ת		 ׀ 		c/853	HC/To	וְ/אֵ֥ת		17UYd
+Esth.9.8	4	אֲדַלְיָ֖א		 		118	HNp			17w2J
+Esth.9.8	5	וְאֵ֥ת		 ׀ 		c/853	HC/To	וְ/אֵ֥ת		17UcZ
+Esth.9.8	6	אֲרִידָֽתָא		׃ 		743	HNp			17SZA
+Esth.9.9	1	וְאֵ֤ת		 ׀ 		c/853	HC/To	וְ/אֵ֤ת		17WeX
+Esth.9.9	2	פַּרְמַ֨שְׁתָּא֙		 		6534	HNp			17FoN
+Esth.9.9	3	וְאֵ֣ת		 ׀ 		c/853	HC/To	וְ/אֵ֣ת		17BK2
+Esth.9.9	4	אֲרִיסַ֔י		 		747	HNp			17qoQ
+Esth.9.9	5	וְאֵ֥ת		 ׀ 		c/853	HC/To	וְ/אֵ֥ת		17DV4
+Esth.9.9	6	אֲרִדַ֖י		 		742	HNp			17iex
+Esth.9.9	7	וְאֵ֥ת		 ׀ 		c/853	HC/To	וְ/אֵ֥ת		17LMe
+Esth.9.9	8	וַיְזָֽתָא		׃ 		2055	HNp			17zuk
+Esth.9.10	1	עֲ֠שֶׂרֶת		 		6235	HAcmsc			175hm
+Esth.9.10	2	בְּנֵ֨י		 		1121 a	HNcmpc			17a8a
+Esth.9.10	3	הָמָ֧ן		 		2001	HNp			17Avd
+Esth.9.10	4	בֶּֽן		־		1121 a	HNcmsc			176nG
+Esth.9.10	5	הַמְּדָ֛תָא		 		4099	HNp			17p6C
+Esth.9.10	6	צֹרֵ֥ר		 		6887 d	HVqrmsc			17Dn5
+Esth.9.10	7	הַיְּהוּדִ֖ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֖ים		177mc
+Esth.9.10	8	הָרָ֑גוּ		 		2026	HVqp3cp			17icW
+Esth.9.10	9	וּבַ֨בִּזָּ֔ה		 		c/b/961	HC/Rd/Ncfsa	וּ/בַ֨/בִּזָּ֔ה		17WQu
+Esth.9.10	10	לֹ֥א		 		3808	HTn			17rMa
+Esth.9.10	11	שָׁלְח֖וּ		 		7971	HVqp3cp			17H5x
+Esth.9.10	12	אֶת		־		853	HTo			17Lft
+Esth.9.10	13	יָדָֽם		׃ 		3027	HNcbsc/Sp3mp	יָדָֽ/ם		17bTD
+Esth.9.11	1	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		17W19
+Esth.9.11	2	הַה֗וּא		 		d/1931	HTd/Pp3ms	הַ/ה֗וּא		17CUd
+Esth.9.11	3	בָּ֣א		 		935	HVqp3ms			17dBb
+Esth.9.11	4	מִסְפַּ֧ר		 		4557	HNcmsc			17oQH
+Esth.9.11	5	הַֽהֲרוּגִ֛ים		 		d/2026	HTd/Vqsmpa	הַֽ/הֲרוּגִ֛ים		17FgV
+Esth.9.11	6	בְּשׁוּשַׁ֥ן		 		b/7800	HR/Np	בְּ/שׁוּשַׁ֥ן		17sAH
+Esth.9.11	7	הַבִּירָ֖ה		 		d/1002	HTd/Ncfsa	הַ/בִּירָ֖ה		17fPE
+Esth.9.11	8	לִפְנֵ֥י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֥י		17kFY
+Esth.9.11	9	הַמֶּֽלֶךְ		׃ ס 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		17oVM
+Esth.9.12	1	וַיֹּ֨אמֶר		 	1	c/559	HC/Vqw3ms	וַ/יֹּ֨אמֶר		17DD6
+Esth.9.12	2	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17T6s
+Esth.9.12	3	לְאֶסְתֵּ֣ר		 		l/635	HR/Np	לְ/אֶסְתֵּ֣ר		17UTG
+Esth.9.12	4	הַמַּלְכָּ֗ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֗ה		17TjC
+Esth.9.12	5	בְּשׁוּשַׁ֣ן		 		b/7800	HR/Np	בְּ/שׁוּשַׁ֣ן		17B7W
+Esth.9.12	6	הַבִּירָ֡ה		 		d/1002	HTd/Ncfsa	הַ/בִּירָ֡ה		17ggZ
+Esth.9.12	7	הָרְגוּ֩		 		2026	HVqp3cp			17sDo
+Esth.9.12	8	הַיְּהוּדִ֨ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֨ים		17hQe
+Esth.9.12	9	וְאַבֵּ֜ד		 		c/6	HC/Vpa	וְ/אַבֵּ֜ד		17Fmq
+Esth.9.12	10	חֲמֵ֧שׁ		 		2568	HAcfsa			174ga
+Esth.9.12	11	מֵא֣וֹת		 		3967	HAcbpa			17qZF
+Esth.9.12	12	אִ֗ישׁ		 		376	HNcmsa			17o7p
+Esth.9.12	13	וְאֵת֙		 		c/853	HC/To	וְ/אֵת֙		17BQB
+Esth.9.12	14	עֲשֶׂ֣רֶת		 		6235	HAcmsc			17dbJ
+Esth.9.12	15	בְּנֵֽי		־		1121 a	HNcmpc			175tL
+Esth.9.12	16	הָמָ֔ן		 		2001	HNp			17Pj9
+Esth.9.12	17	בִּשְׁאָ֛ר		 		b/7605	HR/Ncmsc	בִּ/שְׁאָ֛ר		17YJJ
+Esth.9.12	18	מְדִינ֥וֹת		 		4082	HNcfpc			173Kp
+Esth.9.12	19	הַמֶּ֖לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֖לֶךְ		17YWx
+Esth.9.12	20	מֶ֣ה		 		4100	HTi			17d4u
+Esth.9.12	21	עָשׂ֑וּ		 		6213 a	HVqp3cp			176vh
+Esth.9.12	22	וּמַה		־		c/4100	HC/Ti	וּ/מַה		17rLV
+Esth.9.12	23	שְּׁאֵֽלָתֵךְ֙		 		7596	HNcfsc/Sp2fs	שְּׁאֵֽלָתֵ/ךְ֙		17PfL
+Esth.9.12	24	וְיִנָּ֣תֵֽן		 		c/5414	HC/VNi3ms	וְ/יִנָּ֣תֵֽן		17YQQ
+Esth.9.12	25	לָ֔ךְ		 		l	HR/Sp2fs	לָ֔/ךְ		17Dr2
+Esth.9.12	26	וּמַה		־		c/4100	HC/Ti	וּ/מַה		17AAN
+Esth.9.12	27	בַּקָּשָׁתֵ֥ךְ		 		1246	HNcfsc/Sp2fs	בַּקָּשָׁתֵ֥/ךְ		17FAQ
+Esth.9.12	28	ע֖וֹד		 		5750	HD			17bz3
+Esth.9.12	29	וְתֵעָֽשׂ		׃ 		c/6213 a	HC/VNj3fs	וְ/תֵעָֽשׂ		17VeC
+Esth.9.13	1	וַתֹּ֤אמֶר		 		c/559	HC/Vqw3fs	וַ/תֹּ֤אמֶר		17gEf
+Esth.9.13	2	אֶסְתֵּר֙		 		635	HNp			171Vr
+Esth.9.13	3	אִם		־		518 a	HC			17gUg
+Esth.9.13	4	עַל		־		5921 a	HR			17xr5
+Esth.9.13	5	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17G11
+Esth.9.13	6	ט֔וֹב		 		2896 a	HAamsa			17D9v
+Esth.9.13	7	יִנָּתֵ֣ן		 		5414	HVNj3ms			17ZoM
+Esth.9.13	8	גַּם		־		1571	HTa			17bCV
+Esth.9.13	9	מָחָ֗ר		 		4279	HNcmsa			17fVR
+Esth.9.13	10	לַיְּהוּדִים֙		 		l/3064	HRd/Aampa	לַ/יְּהוּדִים֙		17aDa
+Esth.9.13	11	אֲשֶׁ֣ר		 		834 a	HTr			17ZXK
+Esth.9.13	12	בְּשׁוּשָׁ֔ן		 		b/7800	HR/Np	בְּ/שׁוּשָׁ֔ן		17frz
+Esth.9.13	13	לַעֲשׂ֖וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֖וֹת		17EPL
+Esth.9.13	14	כְּדָ֣ת		 		k/1881	HR/Ncfsc	כְּ/דָ֣ת		17zXD
+Esth.9.13	15	הַיּ֑וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֑וֹם		174tD
+Esth.9.13	16	וְאֵ֛ת		 		c/853	HC/To	וְ/אֵ֛ת		1764m
+Esth.9.13	17	עֲשֶׂ֥רֶת		 		6235	HAcmsc			17juf
+Esth.9.13	18	בְּנֵֽי		־		1121 a	HNcmpc			171Wx
+Esth.9.13	19	הָמָ֖ן		 		2001	HNp			17FjT
+Esth.9.13	20	יִתְל֥וּ		 		8518	HVqj3mp			17fFL
+Esth.9.13	21	עַל		־		5921 a	HR			17iyy
+Esth.9.13	22	הָעֵֽץ		׃ 		d/6086	HTd/Ncmsa	הָ/עֵֽץ		17fXN
+Esth.9.14	1	וַיֹּ֤אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֤אמֶר		17L79
+Esth.9.14	2	הַמֶּ֨לֶךְ֙		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ֙		172g9
+Esth.9.14	3	לְהֵֽעָשׂ֣וֹת		 		l/6213 a	HR/VNc	לְ/הֵֽעָשׂ֣וֹת		17PUa
+Esth.9.14	4	כֵּ֔ן		 		3651 c	HTm			17r3q
+Esth.9.14	5	וַתִּנָּתֵ֥ן		 		c/5414	HC/VNw3fs	וַ/תִּנָּתֵ֥ן		17i7e
+Esth.9.14	6	דָּ֖ת		 		1881	HNcfsa			17Mem
+Esth.9.14	7	בְּשׁוּשָׁ֑ן		 		b/7800	HR/Np	בְּ/שׁוּשָׁ֑ן		17wNK
+Esth.9.14	8	וְאֵ֛ת		 		c/853	HC/To	וְ/אֵ֛ת		17bwY
+Esth.9.14	9	עֲשֶׂ֥רֶת		 		6235	HAcmsc			175e6
+Esth.9.14	10	בְּנֵֽי		־		1121 a	HNcmpc			17yr6
+Esth.9.14	11	הָמָ֖ן		 		2001	HNp			17ckn
+Esth.9.14	12	תָּלֽוּ		׃ 		8518	HVqp3cp			17vA4
+Esth.9.15	1	וַיִּֽקָּהֲל֞וּ		 		c/6950	HC/VNw3mp	וַ/יִּֽקָּהֲל֞וּ		17KEn
+Esth.9.15	2	היהודיים		 		d/3064	HTd/Ngmpa	ה/יהודיים	הַיְּהוּדִ֣ים	17cPC
+Esth.9.15	3	אֲשֶׁר		־		834 a	HTr			17Pdv
+Esth.9.15	4	בְּשׁוּשָׁ֗ן		 		b/7800	HR/Np	בְּ/שׁוּשָׁ֗ן		17S7t
+Esth.9.15	5	גַּ֠ם		 		1571	HTa			178F2
+Esth.9.15	6	בְּי֣וֹם		 		b/3117	HR/Ncmsc	בְּ/י֣וֹם		17T2K
+Esth.9.15	7	אַרְבָּעָ֤ה		 		702	HAcmsa			17ouG
+Esth.9.15	8	עָשָׂר֙		 		6240	HAcmsa			17xxG
+Esth.9.15	9	לְחֹ֣דֶשׁ		 		l/2320	HR/Ncmsc	לְ/חֹ֣דֶשׁ		17vin
+Esth.9.15	10	אֲדָ֔ר		 		143	HNp			17KSD
+Esth.9.15	11	וַיַּֽהַרְג֣וּ		 		c/2026	HC/Vqw3mp	וַ/יַּֽהַרְג֣וּ		17Eiv
+Esth.9.15	12	בְשׁוּשָׁ֔ן		 		b/7800	HR/Np	בְ/שׁוּשָׁ֔ן		17xpK
+Esth.9.15	13	שְׁלֹ֥שׁ		 		7969	HAcfsa			17Nix
+Esth.9.15	14	מֵא֖וֹת		 		3967	HAcbpa			17q1J
+Esth.9.15	15	אִ֑ישׁ		 		376	HNcmsa			17Vg9
+Esth.9.15	16	וּבַ֨בִּזָּ֔ה		 		c/b/961	HC/Rd/Ncfsa	וּ/בַ֨/בִּזָּ֔ה		17642
+Esth.9.15	17	לֹ֥א		 		3808	HTn			17sWs
+Esth.9.15	18	שָׁלְח֖וּ		 		7971	HVqp3cp			17mUy
+Esth.9.15	19	אֶת		־		853	HTo			17v3c
+Esth.9.15	20	יָדָֽם		׃ 		3027	HNcbsc/Sp3mp	יָדָֽ/ם		17m6p
+Esth.9.16	1	וּשְׁאָ֣ר		 		c/7605	HC/Ncmsc	וּ/שְׁאָ֣ר		17BZu
+Esth.9.16	2	הַיְּהוּדִ֡ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֡ים		17bwe
+Esth.9.16	3	אֲשֶׁר֩		 		834 a	HTr			17AWj
+Esth.9.16	4	בִּמְדִינ֨וֹת		 		b/4082	HR/Ncfpc	בִּ/מְדִינ֨וֹת		17z96
+Esth.9.16	5	הַמֶּ֜לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֜לֶךְ		17ufK
+Esth.9.16	6	נִקְהֲל֣וּ		 ׀ 		6950	HVNp3cp			173CT
+Esth.9.16	7	וְעָמֹ֣ד		 		c/5975	HC/Vqa	וְ/עָמֹ֣ד		17Uhd
+Esth.9.16	8	עַל		־		5921 a	HR			171i2
+Esth.9.16	9	נַפְשָׁ֗ם		 		5315	HNcbsc/Sp3mp	נַפְשָׁ֗/ם		17Lzv
+Esth.9.16	10	וְנ֨וֹחַ֙		 		c/5118	HC/Vqa	וְ/נ֨וֹחַ֙		17Lun
+Esth.9.16	11	מֵאֹ֣יְבֵיהֶ֔ם		 		m/341	HR/Vqrmpc/Sp3mp	מֵ/אֹ֣יְבֵי/הֶ֔ם		17PbF
+Esth.9.16	12	וְהָרֹג֙		 		c/2026	HC/Vqa	וְ/הָרֹג֙		17suR
+Esth.9.16	13	בְּשֹׂ֣נְאֵיהֶ֔ם		 		b/8130	HR/Vqrmpc/Sp3mp	בְּ/שֹׂ֣נְאֵי/הֶ֔ם		17LXw
+Esth.9.16	14	חֲמִשָּׁ֥ה		 		2568	HAcmsa			17una
+Esth.9.16	15	וְשִׁבְעִ֖ים		 		c/7657	HC/Acbpa	וְ/שִׁבְעִ֖ים		17em6
+Esth.9.16	16	אָ֑לֶף		 		505	HAcbsa			17157
+Esth.9.16	17	וּבַ֨בִּזָּ֔ה		 		c/b/961	HC/Rd/Ncfsa	וּ/בַ֨/בִּזָּ֔ה		17quT
+Esth.9.16	18	לֹ֥א		 		3808	HTn			176Vo
+Esth.9.16	19	שָֽׁלְח֖וּ		 		7971	HVqp3cp			17E91
+Esth.9.16	20	אֶת		־		853	HTo			173Cf
+Esth.9.16	21	יָדָֽם		׃ 		3027	HNcbsc/Sp3mp	יָדָֽ/ם		17bsi
+Esth.9.17	1	בְּיוֹם		־		b/3117	HR/Ncmsc	בְּ/יוֹם		17MWq
+Esth.9.17	2	שְׁלֹשָׁ֥ה		 		7969	HAcmsa			1734f
+Esth.9.17	3	עָשָׂ֖ר		 		6240	HAcmsa			17aVY
+Esth.9.17	4	לְחֹ֣דֶשׁ		 		l/2320	HR/Ncmsc	לְ/חֹ֣דֶשׁ		17hNg
+Esth.9.17	5	אֲדָ֑ר		 		143	HNp			17G8o
+Esth.9.17	6	וְנ֗וֹחַ		 		c/5117	HC/Vqa	וְ/נ֗וֹחַ		173Gd
+Esth.9.17	7	בְּאַרְבָּעָ֤ה		 		b/702	HR/Acmsa	בְּ/אַרְבָּעָ֤ה		17iWk
+Esth.9.17	8	עָשָׂר֙		 		6240	HAcmsa			17mCg
+Esth.9.17	9	בּ֔וֹ		 		b	HR/Sp3ms	בּ֔/וֹ		17tq2
+Esth.9.17	10	וְעָשֹׂ֣ה		 		c/6213 a	HC/Vqa	וְ/עָשֹׂ֣ה		17V3N
+Esth.9.17	11	אֹת֔וֹ		 		853	HTo/Sp3ms	אֹת֔/וֹ		17hKH
+Esth.9.17	12	י֖וֹם		 		3117	HNcmsc			17NHj
+Esth.9.17	13	מִשְׁתֶּ֥ה		 		4960	HNcmsa			17Pym
+Esth.9.17	14	וְשִׂמְחָֽה		׃ 		c/8057	HC/Ncfsa	וְ/שִׂמְחָֽה		17D5E
+Esth.9.18	1	והיהודיים		 		c/d/3064	HC/Td/Ncmpa	ו/ה/יהודיים	וְהַיְּהוּדִ֣ים	17rsU
+Esth.9.18	2	אֲשֶׁר		־		834 a	HTr			17hgT
+Esth.9.18	3	בְּשׁוּשָׁ֗ן		 		b/7800	HR/Np	בְּ/שׁוּשָׁ֗ן		17ycN
+Esth.9.18	4	נִקְהֲלוּ֙		 		6950	HVNp3cp			178Zr
+Esth.9.18	5	בִּשְׁלֹשָׁ֤ה		 		b/7969	HR/Acmsa	בִּ/שְׁלֹשָׁ֤ה		17Lrg
+Esth.9.18	6	עָשָׂר֙		 		6240	HAcmsa			171L6
+Esth.9.18	7	בּ֔וֹ		 		b	HR/Sp3ms	בּ֔/וֹ		17159
+Esth.9.18	8	וּבְאַרְבָּעָ֥ה		 		c/b/702	HC/R/Acmsa	וּ/בְ/אַרְבָּעָ֥ה		17yeC
+Esth.9.18	9	עָשָׂ֖ר		 		6240	HAcmsa			17Wj8
+Esth.9.18	10	בּ֑וֹ		 		b	HR/Sp3ms	בּ֑/וֹ		17reX
+Esth.9.18	11	וְנ֗וֹחַ		 		c/5117	HC/Ncmsa	וְ/נ֗וֹחַ		17Lng
+Esth.9.18	12	בַּחֲמִשָּׁ֤ה		 		b/2568	HR/Acmsa	בַּ/חֲמִשָּׁ֤ה		17CzS
+Esth.9.18	13	עָשָׂר֙		 		6240	HAcmsa			17RCv
+Esth.9.18	14	בּ֔וֹ		 		b	HR/Sp3ms	בּ֔/וֹ		17x1h
+Esth.9.18	15	וְעָשֹׂ֣ה		 		c/6213 a	HC/Vqa	וְ/עָשֹׂ֣ה		17YBK
+Esth.9.18	16	אֹת֔וֹ		 		853	HTo/Sp3ms	אֹת֔/וֹ		17GL3
+Esth.9.18	17	י֖וֹם		 		3117	HNcmsc			17r2t
+Esth.9.18	18	מִשְׁתֶּ֥ה		 		4960	HNcmsa			17rWe
+Esth.9.18	19	וְשִׂמְחָֽה		׃ 		c/8057	HC/Ncfsa	וְ/שִׂמְחָֽה		17zto
+Esth.9.19	1	עַל		־		5921 a	HR			17pCR
+Esth.9.19	2	כֵּ֞ן		 		3651 c	HTm			177YV
+Esth.9.19	3	הַיְּהוּדִ֣ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֣ים		17K4a
+Esth.9.19	4	הפרוזים		 		d/6521	HTd/Ncmpa	ה/פרוזים	הַפְּרָזִ֗ים	17N17
+Esth.9.19	5	הַיֹּשְׁבִים֮		 		d/3427	HTd/Vqrmpa	הַ/יֹּשְׁבִים֮		17AES
+Esth.9.19	6	בְּעָרֵ֣י		 		b/5892 b	HR/Ncfpc	בְּ/עָרֵ֣י		17hh3
+Esth.9.19	7	הַפְּרָזוֹת֒		 		d/6519	HTd/Ncfpa	הַ/פְּרָזוֹת֒		178xp
+Esth.9.19	8	עֹשִׂ֗ים		 		6213 a	HVqrmpa			17wfD
+Esth.9.19	9	אֵ֠ת		 		853	HTo			17Lka
+Esth.9.19	10	י֣וֹם		 		3117	HNcmsc			17irT
+Esth.9.19	11	אַרְבָּעָ֤ה		 		702	HAcmsa			1722j
+Esth.9.19	12	עָשָׂר֙		 		6240	HAcmsa			172eE
+Esth.9.19	13	לְחֹ֣דֶשׁ		 		l/2320	HR/Ncmsc	לְ/חֹ֣דֶשׁ		17sGR
+Esth.9.19	14	אֲדָ֔ר		 		143	HNp			17FKm
+Esth.9.19	15	שִׂמְחָ֥ה		 		8057	HNcfsa			17eb4
+Esth.9.19	16	וּמִשְׁתֶּ֖ה		 		c/4960	HC/Ncmsa	וּ/מִשְׁתֶּ֖ה		17fqb
+Esth.9.19	17	וְי֣וֹם		 		c/3117	HC/Ncmsa	וְ/י֣וֹם		17DUs
+Esth.9.19	18	ט֑וֹב		 		2896 a	HAamsa			17NwS
+Esth.9.19	19	וּמִשְׁל֥וֹחַ		 		c/4916 b	HC/Ncmsc	וּ/מִשְׁל֥וֹחַ		17SdY
+Esth.9.19	20	מָנ֖וֹת		 		4490	HNcfpa			171bU
+Esth.9.19	21	אִ֥ישׁ		 		376	HNcmsa			17jno
+Esth.9.19	22	לְרֵעֵֽהוּ		׃ פ 		l/7453	HR/Ncmsc/Sp3ms	לְ/רֵעֵֽ/הוּ		17E7d
+Esth.9.20	1	וַיִּכְתֹּ֣ב		 	1	c/3789	HC/Vqw3ms	וַ/יִּכְתֹּ֣ב		17z2B
+Esth.9.20	2	מָרְדֳּכַ֔י		 		4782	HNp			17WGp
+Esth.9.20	3	אֶת		־		853	HTo			17CRu
+Esth.9.20	4	הַדְּבָרִ֖ים		 		d/1697	HTd/Ncmpa	הַ/דְּבָרִ֖ים		17fwL
+Esth.9.20	5	הָאֵ֑לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֑לֶּה		17FAr
+Esth.9.20	6	וַיִּשְׁלַ֨ח		 		c/7971	HC/Vqw3ms	וַ/יִּשְׁלַ֨ח		17TtK
+Esth.9.20	7	סְפָרִ֜ים		 		5612 a	HNcmpa			17Bqs
+Esth.9.20	8	אֶל		־		413	HR			17UA1
+Esth.9.20	9	כָּל		־		3605	HNcmsc			17gLR
+Esth.9.20	10	הַיְּהוּדִ֗ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֗ים		17T3A
+Esth.9.20	11	אֲשֶׁר֙		 		834 a	HTr			17tvs
+Esth.9.20	12	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17gbJ
+Esth.9.20	13	מְדִינוֹת֙		 		4082	HNcfpc			17pr6
+Esth.9.20	14	הַמֶּ֣לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֣לֶךְ		17T9M
+Esth.9.20	15	אֲחַשְׁוֵר֔וֹשׁ		 		325	HNp			17P1q
+Esth.9.20	16	הַקְּרוֹבִ֖ים		 		d/7138	HTd/Aampa	הַ/קְּרוֹבִ֖ים		17LYS
+Esth.9.20	17	וְהָרְחוֹקִֽים		׃ 		c/d/7350	HC/Td/Aampa	וְ/הָ/רְחוֹקִֽים		17SKN
+Esth.9.21	1	לְקַיֵּם֮		 		l/6965 b	HR/Vpc	לְ/קַיֵּם֮		17BbD
+Esth.9.21	2	עֲלֵיהֶם֒		 		5921 a	HR/Sp3mp	עֲלֵי/הֶם֒		17VEJ
+Esth.9.21	3	לִהְי֣וֹת		 		l/1961	HR/Vqc	לִ/הְי֣וֹת		17yhg
+Esth.9.21	4	עֹשִׂ֗ים		 		6213 a	HVqrmpa			17T7C
+Esth.9.21	5	אֵ֠ת		 		853	HTo			17smW
+Esth.9.21	6	י֣וֹם		 		3117	HNcmsc			17DB1
+Esth.9.21	7	אַרְבָּעָ֤ה		 		702	HAcmsa			17Uz3
+Esth.9.21	8	עָשָׂר֙		 		6240	HAcmsa			177xd
+Esth.9.21	9	לְחֹ֣דֶשׁ		 		l/2320	HR/Ncmsc	לְ/חֹ֣דֶשׁ		17We7
+Esth.9.21	10	אֲדָ֔ר		 		143	HNp			17ab8
+Esth.9.21	11	וְאֵ֛ת		 		c/853	HC/To	וְ/אֵ֛ת		17umg
+Esth.9.21	12	יוֹם		־		3117	HNcmsc			17DQn
+Esth.9.21	13	חֲמִשָּׁ֥ה		 		2568	HAcmsa			17Pv1
+Esth.9.21	14	עָשָׂ֖ר		 		6240	HAcmsa			17qti
+Esth.9.21	15	בּ֑וֹ		 		b	HR/Sp3ms	בּ֑/וֹ		17y7b
+Esth.9.21	16	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17mPV
+Esth.9.21	17	שָׁנָ֖ה		 		8141	HNcfsa			17X7Q
+Esth.9.21	18	וְשָׁנָֽה		׃ 		c/8141	HC/Ncfsa	וְ/שָׁנָֽה		17Ls7
+Esth.9.22	1	כַּיָּמִ֗ים		 		k/3117	HRd/Ncmpa	כַּ/יָּמִ֗ים		17pbK
+Esth.9.22	2	אֲשֶׁר		־		834 a	HTr			17bd9
+Esth.9.22	3	נָ֨חוּ		 		5117	HVqp3cp			1766B
+Esth.9.22	4	בָהֶ֤ם		 		b	HR/Sp3mp	בָ/הֶ֤ם		17UxB
+Esth.9.22	5	הַיְּהוּדִים֙		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִים֙		17EQ6
+Esth.9.22	6	מֵא֣וֹיְבֵיהֶ֔ם		 		m/341	HR/Vqrmpc/Sp3mp	מֵ/א֣וֹיְבֵי/הֶ֔ם		17Hsg
+Esth.9.22	7	וְהַחֹ֗דֶשׁ		 		c/d/2320	HC/Td/Ncmsa	וְ/הַ/חֹ֗דֶשׁ		17CV5
+Esth.9.22	8	אֲשֶׁר֩		 		834 a	HTr			17KuH
+Esth.9.22	9	נֶהְפַּ֨ךְ		 		2015	HVNp3ms			17174
+Esth.9.22	10	לָהֶ֤ם		 		l	HR/Sp3mp	לָ/הֶ֤ם		17Nyn
+Esth.9.22	11	מִיָּגוֹן֙		 		m/3015	HR/Ncmsa	מִ/יָּגוֹן֙		17L6v
+Esth.9.22	12	לְשִׂמְחָ֔ה		 		l/8057	HR/Ncfsa	לְ/שִׂמְחָ֔ה		17mn4
+Esth.9.22	13	וּמֵאֵ֖בֶל		 		c/m/60	HC/R/Ncmsa	וּ/מֵ/אֵ֖בֶל		17Sga
+Esth.9.22	14	לְי֣וֹם		 		l/3117	HR/Ncmsa	לְ/י֣וֹם		17zPm
+Esth.9.22	15	ט֑וֹב		 		2896 a	HAamsa			17dP1
+Esth.9.22	16	לַעֲשׂ֣וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֣וֹת		17G4w
+Esth.9.22	17	אוֹתָ֗ם		 		853	HTo/Sp3mp	אוֹתָ֗/ם		17bsJ
+Esth.9.22	18	יְמֵי֙		 		3117	HNcmpc			17WFx
+Esth.9.22	19	מִשְׁתֶּ֣ה		 		4960	HNcmsa			17fnp
+Esth.9.22	20	וְשִׂמְחָ֔ה		 		c/8057	HC/Ncfsa	וְ/שִׂמְחָ֔ה		1731T
+Esth.9.22	21	וּמִשְׁל֤וֹחַ		 		c/4916 b	HC/Ncmsc	וּ/מִשְׁל֤וֹחַ		17CPt
+Esth.9.22	22	מָנוֹת֙		 		4490	HNcfpa			17beX
+Esth.9.22	23	אִ֣ישׁ		 		376	HNcmsa			17RAc
+Esth.9.22	24	לְרֵעֵ֔הוּ		 		l/7453	HR/Ncmsc/Sp3ms	לְ/רֵעֵ֔/הוּ		171AV
+Esth.9.22	25	וּמַתָּנ֖וֹת		 		c/4979	HC/Ncfpa	וּ/מַתָּנ֖וֹת		174TA
+Esth.9.22	26	לָֽאֶבְיוֹנִֽים		׃ 		l/34	HRd/Aampa	לָֽ/אֶבְיוֹנִֽים		17Dxr
+Esth.9.23	1	וְקִבֵּל֙		 		c/6901	HC/Vpp3ms	וְ/קִבֵּל֙		17Xre
+Esth.9.23	2	הַיְּהוּדִ֔ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֔ים		179xv
+Esth.9.23	3	אֵ֥ת		 		853	HTo			17wci
+Esth.9.23	4	אֲשֶׁר		־		834 a	HTr			17MpA
+Esth.9.23	5	הֵחֵ֖לּוּ		 		2490 c	HVhp3cp			17Una
+Esth.9.23	6	לַעֲשׂ֑וֹת		 		l/6213 a	HR/Vqc	לַ/עֲשׂ֑וֹת		17jgC
+Esth.9.23	7	וְאֵ֛ת		 		c/853	HC/To	וְ/אֵ֛ת		17EC9
+Esth.9.23	8	אֲשֶׁר		־		834 a	HTr			17Ati
+Esth.9.23	9	כָּתַ֥ב		 		3789	HVqp3ms			17BDF
+Esth.9.23	10	מָרְדֳּכַ֖י		 		4782	HNp			17cw6
+Esth.9.23	11	אֲלֵיהֶֽם		׃ 		413	HR/Sp3mp	אֲלֵי/הֶֽם		17xcg
+Esth.9.24	1	כִּי֩		 		3588 a	HC			173hZ
+Esth.9.24	2	הָמָ֨ן		 		2001	HNp			17Gh2
+Esth.9.24	3	בֶּֽן		־		1121 a	HNcmsc			17tTX
+Esth.9.24	4	הַמְּדָ֜תָא		 		4099	HNp			17Khz
+Esth.9.24	5	הָֽאֲגָגִ֗י		 		d/91	HTd/Ngmsa	הָֽ/אֲגָגִ֗י		17A9P
+Esth.9.24	6	צֹרֵר֙		 		6887 d	HVqrmsc			17kHE
+Esth.9.24	7	כָּל		־		3605	HNcmsc			173yK
+Esth.9.24	8	הַיְּהוּדִ֔ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֔ים		178ib
+Esth.9.24	9	חָשַׁ֥ב		 		2803	HVqp3ms			17cZW
+Esth.9.24	10	עַל		־		5921 a	HR			17qur
+Esth.9.24	11	הַיְּהוּדִ֖ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֖ים		17kHk
+Esth.9.24	12	לְאַבְּדָ֑ם		 		l/6	HR/Vpc/Sp3mp	לְ/אַבְּדָ֑/ם		176Dh
+Esth.9.24	13	וְהִפִּ֥יל		 		c/5307	HC/Vhp3ms	וְ/הִפִּ֥יל		17oAs
+Esth.9.24	14	פּוּר֙		 		6332	HNcmsa			179eG
+Esth.9.24	15	ה֣וּא		 		1931	HPp3ms			17PZV
+Esth.9.24	16	הַגּוֹרָ֔ל		 		d/1486	HTd/Ncmsa	הַ/גּוֹרָ֔ל		17GDR
+Esth.9.24	17	לְהֻמָּ֖ם		 		l/2000	HR/Vqc/Sp3mp	לְ/הֻמָּ֖/ם		1783x
+Esth.9.24	18	וּֽלְאַבְּדָֽם		׃ 		c/l/6	HC/R/Vpc/Sp3mp	וּֽ/לְ/אַבְּדָֽ/ם		17JGH
+Esth.9.25	1	וּבְבֹאָהּ֮		 		c/b/935	HC/R/Vqc/Sp3fs	וּ/בְ/בֹאָ/הּ֮		17XV5
+Esth.9.25	2	לִפְנֵ֣י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֣י		179Xx
+Esth.9.25	3	הַמֶּלֶךְ֒		 		d/4428	HTd/Ncmsa	הַ/מֶּלֶךְ֒		17hrb
+Esth.9.25	4	אָמַ֣ר		 		559	HVqp3ms			171hG
+Esth.9.25	5	עִם		־		5973 a	HR			17qmG
+Esth.9.25	6	הַסֵּ֔פֶר		 		d/5612 a	HTd/Ncmsa	הַ/סֵּ֔פֶר		17VX8
+Esth.9.25	7	יָשׁ֞וּב		 		7725	HVqi3ms			179yf
+Esth.9.25	8	מַחֲשַׁבְתּ֧וֹ		 		4284	HNcfsc/Sp3ms	מַחֲשַׁבְתּ֧/וֹ		174wk
+Esth.9.25	9	הָרָעָ֛ה		 		d/7451 a	HTd/Aafsa	הָ/רָעָ֛ה		17wip
+Esth.9.25	10	אֲשֶׁר		־		834 a	HTr			17cyY
+Esth.9.25	11	חָשַׁ֥ב		 		2803	HVqp3ms			17vHx
+Esth.9.25	12	עַל		־		5921 a	HR			17FX1
+Esth.9.25	13	הַיְּהוּדִ֖ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֖ים		17eb2
+Esth.9.25	14	עַל		־		5921 a	HR			17c6H
+Esth.9.25	15	רֹאשׁ֑וֹ		 		7218 a	HNcmsc/Sp3ms	רֹאשׁ֑/וֹ		17aZW
+Esth.9.25	16	וְתָל֥וּ		 		c/8518	HC/Vqq3cp	וְ/תָל֥וּ		175aX
+Esth.9.25	17	אֹת֛וֹ		 		853	HTo/Sp3ms	אֹת֛/וֹ		17U87
+Esth.9.25	18	וְאֶת		־		c/853	HC/To	וְ/אֶת		17NqP
+Esth.9.25	19	בָּנָ֖יו		 		1121 a	HNcmpc/Sp3ms	בָּנָ֖י/ו		17mnj
+Esth.9.25	20	עַל		־		5921 a	HR			173KS
+Esth.9.25	21	הָעֵֽץ		׃ 		d/6086	HTd/Ncmsa	הָ/עֵֽץ		17MZD
+Esth.9.26	1	עַל		־		5921 a	HR			178qW
+Esth.9.26	2	כֵּ֡ן		 		3651 c	HTm			17FvR
+Esth.9.26	3	קָֽרְאוּ֩		 		7121	HVqp3cp			17G9D
+Esth.9.26	4	לַיָּמִ֨ים		 		l/3117	HRd/Ncmpa	לַ/יָּמִ֨ים		17VL7
+Esth.9.26	5	הָאֵ֤לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֤לֶּה		176Zy
+Esth.9.26	6	פוּרִים֙		 		6332	HNp			17S9D
+Esth.9.26	7	עַל		־		5921 a	HR			17PJd
+Esth.9.26	8	שֵׁ֣ם		 		8034	HNcmsc			17nWN
+Esth.9.26	9	הַפּ֔וּר		 		d/6332	HTd/Ncmsa	הַ/פּ֔וּר		17Jus
+Esth.9.26	10	עַל		־		5921 a	HR			17WyJ
+Esth.9.26	11	כֵּ֕ן		 		3651 c	HTm			17AS9
+Esth.9.26	12	עַל		־		5921 a	HR			17Kp3
+Esth.9.26	13	כָּל		־		3605	HNcmsc			179db
+Esth.9.26	14	דִּבְרֵ֖י		 		1697	HNcmpc			17o7X
+Esth.9.26	15	הָאִגֶּ֣רֶת		 		d/107	HTd/Ncfsa	הָ/אִגֶּ֣רֶת		17WoY
+Esth.9.26	16	הַזֹּ֑את		 		d/2063	HTd/Pdxfs	הַ/זֹּ֑את		171bu
+Esth.9.26	17	וּמָֽה		־		c/4100	HC/Ti	וּ/מָֽה		17cWZ
+Esth.9.26	18	רָא֣וּ		 		7200	HVqp3cp			17c5u
+Esth.9.26	19	עַל		־		5921 a	HR			17LeR
+Esth.9.26	20	כָּ֔כָה		 		3602	HD			17vkF
+Esth.9.26	21	וּמָ֥ה		 		c/4100	HC/Ti	וּ/מָ֥ה		17skP
+Esth.9.26	22	הִגִּ֖יעַ		 		5060	HVhp3ms			17MnR
+Esth.9.26	23	אֲלֵיהֶֽם		׃ 		413	HR/Sp3mp	אֲלֵי/הֶֽם		176Ze
+Esth.9.27	1	קִיְּמ֣וּ		 		6965 b	HVpp3cp			17oeq
+Esth.9.27	2	וקבל		 		c/6901	HC/Vpp3ms	ו/קבל	וְקִבְּל֣וּ	17XJ4
+Esth.9.27	3	הַיְּהוּדִים֩		 ׀ 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִים֩		17RRT
+Esth.9.27	4	עֲלֵיהֶ֨ם		 ׀ 		5921 a	HR/Sp3mp	עֲלֵי/הֶ֨ם		171WQ
+Esth.9.27	5	וְעַל		־		c/5921 a	HC/R	וְ/עַל		17GpM
+Esth.9.27	6	זַרְעָ֜ם		 		2233	HNcmsc/Sp3mp	זַרְעָ֜/ם		17sbU
+Esth.9.27	7	וְעַ֨ל		 		c/5921 a	HC/R	וְ/עַ֨ל		17WbS
+Esth.9.27	8	כָּל		־		3605	HNcmsc			17JSM
+Esth.9.27	9	הַנִּלְוִ֤ים		 		d/3867 a	HTd/VNrmpa	הַ/נִּלְוִ֤ים		17LLT
+Esth.9.27	10	עֲלֵיהֶם֙		 		5921 a	HR/Sp3mp	עֲלֵי/הֶם֙		179QD
+Esth.9.27	11	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		17Wuu
+Esth.9.27	12	יַעֲב֔וֹר		 		5674 a	HVqi3ms			17Pyy
+Esth.9.27	13	לִהְי֣וֹת		 		l/1961	HR/Vqc	לִ/הְי֣וֹת		17pqj
+Esth.9.27	14	עֹשִׂ֗ים		 		6213 a	HVqrmpa			172yD
+Esth.9.27	15	אֵ֣ת		 		853	HTo			17ydy
+Esth.9.27	16	שְׁנֵ֤י		 		8147	HAcmdc			17Au7
+Esth.9.27	17	הַיָּמִים֙		 		d/3117	HTd/Ncmpa	הַ/יָּמִים֙		17GwZ
+Esth.9.27	18	הָאֵ֔לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֔לֶּה		17dXD
+Esth.9.27	19	כִּכְתָבָ֖ם		 		k/3791	HR/Ncmsc/Sp3mp	כִּ/כְתָבָ֖/ם		173Wn
+Esth.9.27	20	וְכִזְמַנָּ֑ם		 		c/k/2165	HC/R/Ncmsc/Sp3mp	וְ/כִ/זְמַנָּ֑/ם		176dK
+Esth.9.27	21	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17sKp
+Esth.9.27	22	שָׁנָ֖ה		 		8141	HNcfsa			17icY
+Esth.9.27	23	וְשָׁנָֽה		׃ 		c/8141	HC/Ncfsa	וְ/שָׁנָֽה		17bVT
+Esth.9.28	1	וְהַיָּמִ֣ים		 		c/d/3117	HC/Td/Ncmpa	וְ/הַ/יָּמִ֣ים		17Vdb
+Esth.9.28	2	הָ֠אֵלֶּה		 		d/428	HTd/Pdxcp	הָ֠/אֵלֶּה		17GEn
+Esth.9.28	3	נִזְכָּרִ֨ים		 		2142	HVNsmpa			17JcF
+Esth.9.28	4	וְנַעֲשִׂ֜ים		 		c/6213 a	HC/VNsmpa	וְ/נַעֲשִׂ֜ים		17GWd
+Esth.9.28	5	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		17S7b
+Esth.9.28	6	דּ֣וֹר		 		1755	HNcmsa			17FMA
+Esth.9.28	7	וָד֗וֹר		 		c/1755	HC/Ncmsa	וָ/ד֗וֹר		177jb
+Esth.9.28	8	מִשְׁפָּחָה֙		 		4940	HNcfsa			17acY
+Esth.9.28	9	וּמִשְׁפָּחָ֔ה		 		c/4940	HC/Ncfsa	וּ/מִשְׁפָּחָ֔ה		17kuq
+Esth.9.28	10	מְדִינָ֥ה		 		4082	HNcfsa			1776D
+Esth.9.28	11	וּמְדִינָ֖ה		 		c/4082	HC/Ncfsa	וּ/מְדִינָ֖ה		17sYV
+Esth.9.28	12	וְעִ֣יר		 		c/5892 b	HC/Ncfsa	וְ/עִ֣יר		17fgo
+Esth.9.28	13	וָעִ֑יר		 		c/5892 b	HC/Ncfsa	וָ/עִ֑יר		17C3i
+Esth.9.28	14	וִימֵ֞י		 		c/3117	HC/Ncmpc	וִ/ימֵ֞י		17K31
+Esth.9.28	15	הַפּוּרִ֣ים		 		d/6332	HTd/Np	הַ/פּוּרִ֣ים		17Mxg
+Esth.9.28	16	הָאֵ֗לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֗לֶּה		17UVY
+Esth.9.28	17	לֹ֤א		 		3808	HTn			17ive
+Esth.9.28	18	יַֽעַבְרוּ֙		 		5674 a	HVqi3mp			17m9N
+Esth.9.28	19	מִתּ֣וֹךְ		 		m/8432	HR/Ncmsc	מִ/תּ֣וֹךְ		17Gyf
+Esth.9.28	20	הַיְּהוּדִ֔ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֔ים		17j6U
+Esth.9.28	21	וְזִכְרָ֖ם		 		c/2143	HC/Ncmsc/Sp3mp	וְ/זִכְרָ֖/ם		17T8G
+Esth.9.28	22	לֹא		־		3808	HTn			17h69
+Esth.9.28	23	יָס֥וּף		 		5486	HVqi3ms			17Hpm
+Esth.9.28	24	מִזַּרְעָֽם		׃ ס 		m/2233	HR/Ncmsc/Sp3mp	מִ/זַּרְעָֽ/ם		17U2e
+Esth.9.29	1	וַ֠תִּכְתֹּב		 	1	c/3789	HC/Vqw3fs	וַ֠/תִּכְתֹּב		17UaK
+Esth.9.29	2	אֶסְתֵּ֨ר		 		635	HNp			17FLe
+Esth.9.29	3	הַמַּלְכָּ֧ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֧ה		17TjF
+Esth.9.29	4	בַת		־		1323	HNcfsc			17tFS
+Esth.9.29	5	אֲבִיחַ֛יִל		 		32	HNp			17wv4
+Esth.9.29	6	וּמָרְדֳּכַ֥י		 		c/4782	HC/Np	וּ/מָרְדֳּכַ֥י		171QE
+Esth.9.29	7	הַיְּהוּדִ֖י		 		d/3064	HTd/Ngmsa	הַ/יְּהוּדִ֖י		17HFk
+Esth.9.29	8	אֶת		־		854	HR			17bMt
+Esth.9.29	9	כָּל		־		3605	HNcmsc			17fjp
+Esth.9.29	10	תֹּ֑קֶף		 		8633	HNcmsa			17hSe
+Esth.9.29	11	לְקַיֵּ֗ם		 		l/6965 b	HR/Vpc	לְ/קַיֵּ֗ם		17JDi
+Esth.9.29	12	אֵ֣ת		 		853	HTo			17pLR
+Esth.9.29	13	אִגֶּ֧רֶת		 		107	HNcfsc			17UUk
+Esth.9.29	14	הַפּוּרִ֛ים		 		d/6332	HTd/Np	הַ/פּוּרִ֛ים		17FGD
+Esth.9.29	15	הַזֹּ֖את		 		d/2063	HTd/Pdxfs	הַ/זֹּ֖את		17cjX
+Esth.9.29	16	הַשֵּׁנִֽית		׃ 		d/8145	HTd/Aofsa	הַ/שֵּׁנִֽית		17BD2
+Esth.9.30	1	וַיִּשְׁלַ֨ח		 		c/7971	HC/Vqw3ms	וַ/יִּשְׁלַ֨ח		17fQf
+Esth.9.30	2	סְפָרִ֜ים		 		5612 a	HNcmpa			17cFY
+Esth.9.30	3	אֶל		־		413	HR			17czF
+Esth.9.30	4	כָּל		־		3605	HNcmsc			17BK6
+Esth.9.30	5	הַיְּהוּדִ֗ים		 		d/3064	HTd/Ngmpa	הַ/יְּהוּדִ֗ים		17drG
+Esth.9.30	6	אֶל		־		413	HR			17tUv
+Esth.9.30	7	שֶׁ֨בַע		 		7651	HAcfsa			17VQ4
+Esth.9.30	8	וְעֶשְׂרִ֤ים		 		c/6242	HC/Acbpa	וְ/עֶשְׂרִ֤ים		17S5J
+Esth.9.30	9	וּמֵאָה֙		 		c/3967	HC/Acbsa	וּ/מֵאָה֙		17bwb
+Esth.9.30	10	מְדִינָ֔ה		 		4082	HNcfsa			17gNm
+Esth.9.30	11	מַלְכ֖וּת		 		4438	HNcfsc			17ZtA
+Esth.9.30	12	אֲחַשְׁוֵר֑וֹשׁ		 		325	HNp			17u1F
+Esth.9.30	13	דִּבְרֵ֥י		 		1697	HNcmpc			17agt
+Esth.9.30	14	שָׁל֖וֹם		 		7965	HNcmsa			17csz
+Esth.9.30	15	וֶאֱמֶֽת		׃ 		c/571	HC/Ncfsa	וֶ/אֱמֶֽת		17wNM
+Esth.9.31	1	לְקַיֵּ֡ם		 		l/6965 b	HR/Vpc	לְ/קַיֵּ֡ם		17rRN
+Esth.9.31	2	אֵת		־		853	HTo			17Ade
+Esth.9.31	3	יְמֵי֩		 		3117	HNcmpc			17KH4
+Esth.9.31	4	הַפֻּרִ֨ים		 		d/6332	HTd/Np	הַ/פֻּרִ֨ים		17kAt
+Esth.9.31	5	הָאֵ֜לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֜לֶּה		17JGi
+Esth.9.31	6	בִּזְמַנֵּיהֶ֗ם		 		b/2165	HR/Ncmpc/Sp3mp	בִּ/זְמַנֵּי/הֶ֗ם		17KWf
+Esth.9.31	7	כַּאֲשֶׁר֩		 		k/834 d	HR/Tr	כַּ/אֲשֶׁר֩		17mD6
+Esth.9.31	8	קִיַּ֨ם		 		6965 b	HVpp3ms			17xhB
+Esth.9.31	9	עֲלֵיהֶ֜ם		 		5921 a	HR/Sp3mp	עֲלֵי/הֶ֜ם		1775Z
+Esth.9.31	10	מָרְדֳּכַ֤י		 		4782	HNp			17vHP
+Esth.9.31	11	הַיְּהוּדִי֙		 		d/3064	HTd/Ngmsa	הַ/יְּהוּדִי֙		17CmX
+Esth.9.31	12	וְאֶסְתֵּ֣ר		 		c/635	HC/Np	וְ/אֶסְתֵּ֣ר		17rpF
+Esth.9.31	13	הַמַּלְכָּ֔ה		 		d/4436	HTd/Ncfsa	הַ/מַּלְכָּ֔ה		1717V
+Esth.9.31	14	וְכַאֲשֶׁ֛ר		 		c/k/834 d	HC/R/Tr	וְ/כַ/אֲשֶׁ֛ר		17qbi
+Esth.9.31	15	קִיְּמ֥וּ		 		6965 b	HVpp3cp			17WH5
+Esth.9.31	16	עַל		־		5921 a	HR			17Wu9
+Esth.9.31	17	נַפְשָׁ֖ם		 		5315	HNcbsc/Sp3mp	נַפְשָׁ֖/ם		17Wfj
+Esth.9.31	18	וְעַל		־		c/5921 a	HC/R	וְ/עַל		17MRr
+Esth.9.31	19	זַרְעָ֑ם		 		2233	HNcmsc/Sp3mp	זַרְעָ֑/ם		17d46
+Esth.9.31	20	דִּבְרֵ֥י		 		1697	HNcmpc			17vGY
+Esth.9.31	21	הַצֹּמ֖וֹת		 		d/6685	HTd/Ncmpa	הַ/צֹּמ֖וֹת		17MDm
+Esth.9.31	22	וְזַעֲקָתָֽם		׃ 		c/2201	HC/Ncfsc/Sp3mp	וְ/זַעֲקָתָֽ/ם		17dCq
+Esth.9.32	1	וּמַאֲמַ֣ר		 		c/3982	HC/Ncmsc	וּ/מַאֲמַ֣ר		17cAA
+Esth.9.32	2	אֶסְתֵּ֔ר		 		635	HNp			17UYM
+Esth.9.32	3	קִיַּ֕ם		 		6965 b	HVpp3ms			17NZQ
+Esth.9.32	4	דִּבְרֵ֥י		 		1697	HNcmpc			17afe
+Esth.9.32	5	הַפֻּרִ֖ים		 		d/6332	HTd/Np	הַ/פֻּרִ֖ים		17jFT
+Esth.9.32	6	הָאֵ֑לֶּה		 		d/428	HTd/Pdxcp	הָ/אֵ֑לֶּה		17VEv
+Esth.9.32	7	וְנִכְתָּ֖ב		 		c/3789	HC/VNsmsa	וְ/נִכְתָּ֖ב		17dWK
+Esth.9.32	8	בַּסֵּֽפֶר		׃ פ 		b/5612 a	HRd/Ncmsa	בַּ/סֵּֽפֶר		17MeB
+Esth.10.1	1	וַיָּשֶׂם֩		 	1	c/7760 a	HC/Vqw3ms	וַ/יָּשֶׂם֩		17kAx
+Esth.10.1	2	הַמֶּ֨לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֨לֶךְ		17cC6
+Esth.10.1	3	אחשרש		 ׀ 		325	HNp		אֲחַשְׁוֵר֧וֹשׁ	17AoQ
+Esth.10.1	4	מַ֛ס		 		4522	HNcmsa			17pM2
+Esth.10.1	5	עַל		־		5921 a	HR			17fTE
+Esth.10.1	6	הָאָ֖רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֖רֶץ		17BxX
+Esth.10.1	7	וְאִיֵּ֥י		 		c/339	HC/Ncmpc	וְ/אִיֵּ֥י		173b7
+Esth.10.1	8	הַיָּֽם		׃ 		d/3220	HTd/Ncmsa	הַ/יָּֽם		1762B
+Esth.10.2	1	וְכָל		־		c/3605	HC/Ncmsc	וְ/כָל		17MnE
+Esth.10.2	2	מַעֲשֵׂ֤ה		 		4639	HNcmsc			175dP
+Esth.10.2	3	תָקְפּוֹ֙		 		8633	HNcmsc/Sp3ms	תָקְפּ/וֹ֙		17sJH
+Esth.10.2	4	וּגְב֣וּרָת֔וֹ		 		c/1369	HC/Ncfsc/Sp3ms	וּ/גְב֣וּרָת֔/וֹ		17Wke
+Esth.10.2	5	וּפָרָשַׁת֙		 		c/6575	HC/Ncfsc	וּ/פָרָשַׁת֙		178Vg
+Esth.10.2	6	גְּדֻלַּ֣ת		 		1420	HNcfsc			17NwX
+Esth.10.2	7	מָרְדֳּכַ֔י		 		4782	HNp			17VVb
+Esth.10.2	8	אֲשֶׁ֥ר		 		834 a	HTr			17BJi
+Esth.10.2	9	גִּדְּל֖וֹ		 		1431	HVpp3ms/Sp3ms	גִּדְּל֖/וֹ		17dp9
+Esth.10.2	10	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		17ERi
+Esth.10.2	11	הֲלוֹא		־		i/3808	HTi/Tn	הֲ/לוֹא		17riL
+Esth.10.2	12	הֵ֣ם		 		1992	HPp3mp			17qeW
+Esth.10.2	13	כְּתוּבִ֗ים		 		3789	HVqsmpa			172Cm
+Esth.10.2	14	עַל		־		5921 a	HR			17juK
+Esth.10.2	15	סֵ֨פֶר֙		 		5612 a	HNcmsc			17CyD
+Esth.10.2	16	דִּבְרֵ֣י		 		1697	HNcmpc			17CuU
+Esth.10.2	17	הַיָּמִ֔ים		 		d/3117	HTd/Ncmpa	הַ/יָּמִ֔ים		17fge
+Esth.10.2	18	לְמַלְכֵ֖י		 		l/4428	HR/Ncmpc	לְ/מַלְכֵ֖י		176Q1
+Esth.10.2	19	מָדַ֥י		 		4074	HNp			17zHR
+Esth.10.2	20	וּפָרָֽס		׃ 		c/6539	HC/Np	וּ/פָרָֽס		17tip
+Esth.10.3	1	כִּ֣י		 ׀ 		3588 a	HC			17KkZ
+Esth.10.3	2	מָרְדֳּכַ֣י		 		4782	HNp			17hTx
+Esth.10.3	3	הַיְּהוּדִ֗י		 		d/3064	HTd/Ngmsa	הַ/יְּהוּדִ֗י		17ZqW
+Esth.10.3	4	מִשְׁנֶה֙		 		4932	HNcmsa			17kWc
+Esth.10.3	5	לַמֶּ֣לֶךְ		 		l/4428	HRd/Ncmsa	לַ/מֶּ֣לֶךְ		17gXQ
+Esth.10.3	6	אֲחַשְׁוֵר֔וֹשׁ		 		325	HNp			17qr9
+Esth.10.3	7	וְגָדוֹל֙		 		c/1419 a	HC/Aamsa	וְ/גָדוֹל֙		17TFW
+Esth.10.3	8	לַיְּהוּדִ֔ים		 		l/3064	HRd/Ngmpa	לַ/יְּהוּדִ֔ים		172cg
+Esth.10.3	9	וְרָצ֖וּי		 		c/7521	HC/Vqsmsa	וְ/רָצ֖וּי		17G6q
+Esth.10.3	10	לְרֹ֣ב		 		l/7230	HR/Ncbsc	לְ/רֹ֣ב		17E2j
+Esth.10.3	11	אֶחָ֑יו		 		251	HNcmpc/Sp3ms	אֶחָ֑י/ו		17tXV
+Esth.10.3	12	דֹּרֵ֥שׁ		 		1875	HVqrmsa			177Ee
+Esth.10.3	13	טוֹב֙		 		2896 b	HAamsa			174LF
+Esth.10.3	14	לְעַמּ֔וֹ		 		l/5971 a	HR/Ncmsc/Sp3ms	לְ/עַמּ֔/וֹ		178Ur
+Esth.10.3	15	וְדֹבֵ֥ר		 		c/1696	HC/Vqrmsa	וְ/דֹבֵ֥ר		17UB3
+Esth.10.3	16	שָׁל֖וֹם		 		7965	HNcmsa			175iK
+Esth.10.3	17	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		17Der
+Esth.10.3	18	זַרְעֽוֹ		׃ 		2233	HNcmsc/Sp3ms	זַרְעֽ/וֹ		17e1m

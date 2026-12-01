@@ -1,0 +1,27 @@
+id = "kjv"
+type = "bible"
+format = "usfm"
+title = "King James Version"
+abbreviation = "KJV"
+language = "en"
+canon = "bible"
+versification = "english"
+license = "public-domain"
+copyright = "Public domain in the United States. In the United Kingdom the KJV is under Crown letters patent held by Cambridge University Press."
+attribution = "King James Version (1769 Blayney edition), public domain."
+version = "1.0.0"
+review_status = "source"
+notes = """
+Text from eBible.org's KJV (1769 Blayney edition), as converted to OSIS by Haiola and
+published in seven1m/open-bibles. Converted here to USFM; the 15 Apocrypha books in the
+source file are not included. Words the translators supplied (printed in italics in
+traditional editions) are marked \\add ... \\add*.
+"""
+
+[source]
+name = "seven1m/open-bibles, eng-kjv.osis.xml (from eBible.org)"
+url = "https://github.com/seven1m/open-bibles/blob/master/eng-kjv.osis.xml"
+repository = "https://github.com/seven1m/open-bibles"
+commit = "3c3298f0e12b14f279c3080851e07745d8403d0a"
+sha256 = "eeeae647fc28360ce47f9c0d5cc3b397b7fdd9913fe53dc9f44eb6deee50e253"
+retrieved = 2026-12-01

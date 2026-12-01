@@ -1,0 +1,601 @@
+ref	pos	text	before	after	para	lemma	morph	segs	qere	wid
+Hag.1.1	1	בִּשְׁנַ֤ת		 	1	b/8141	HR/Ncfsc	בִּ/שְׁנַ֤ת		37xeN
+Hag.1.1	2	שְׁתַּ֨יִם֙		 		8147	HAcfda			37Nvk
+Hag.1.1	3	לְדָרְיָ֣וֶשׁ		 		l/1867	HR/Np	לְ/דָרְיָ֣וֶשׁ		37TyA
+Hag.1.1	4	הַמֶּ֔לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֔לֶךְ		37vuQ
+Hag.1.1	5	בַּחֹ֨דֶשׁ֙		 		b/2320	HRd/Ncmsa	בַּ/חֹ֨דֶשׁ֙		37TSc
+Hag.1.1	6	הַשִּׁשִּׁ֔י		 		d/8345	HTd/Aomsa	הַ/שִּׁשִּׁ֔י		37k5P
+Hag.1.1	7	בְּי֥וֹם		 		b/3117	HR/Ncmsa	בְּ/י֥וֹם		37nPh
+Hag.1.1	8	אֶחָ֖ד		 		259	HAcmsa			37LN3
+Hag.1.1	9	לַחֹ֑דֶשׁ		 		l/2320	HRd/Ncmsa	לַ/חֹ֑דֶשׁ		37Qzf
+Hag.1.1	10	הָיָ֨ה		 		1961	HVqp3ms			37aPd
+Hag.1.1	11	דְבַר		־		1697	HNcmsc			37eYX
+Hag.1.1	12	יְהוָ֜ה		 		3068	HNp			37C5U
+Hag.1.1	13	בְּיַד		־		b/3027	HR/Ncbsc	בְּ/יַד		37qNN
+Hag.1.1	14	חַגַּ֣י		 		2292 a	HNp			37EVS
+Hag.1.1	15	הַנָּבִ֗יא		 		d/5030	HTd/Ncmsa	הַ/נָּבִ֗יא		37PB6
+Hag.1.1	16	אֶל		־		413	HR			3737c
+Hag.1.1	17	זְרֻבָּבֶ֤ל		 		2216	HNp			37x9c
+Hag.1.1	18	בֶּן		־		1121 a	HNcmsc			37yNB
+Hag.1.1	19	שְׁאַלְתִּיאֵל֙		 		7597 a	HNp			3729t
+Hag.1.1	20	פַּחַ֣ת		 		6346	HNcmsc			37KZG
+Hag.1.1	21	יְהוּדָ֔ה		 		3063	HNp			37TZE
+Hag.1.1	22	וְאֶל		־		c/413	HC/R	וְ/אֶל		37thY
+Hag.1.1	23	יְהוֹשֻׁ֧עַ		 		3091	HNp			37JM7
+Hag.1.1	24	בֶּן		־		1121 a	HNcmsc			37fpo
+Hag.1.1	25	יְהוֹצָדָ֛ק		 		3087	HNp			37W26
+Hag.1.1	26	הַכֹּהֵ֥ן		 		d/3548	HTd/Ncmsa	הַ/כֹּהֵ֥ן		37yw4
+Hag.1.1	27	הַגָּד֖וֹל		 		d/1419 a	HTd/Aamsa	הַ/גָּד֖וֹל		37jbg
+Hag.1.1	28	לֵאמֹֽר		׃ 		l/559	HR/Vqc	לֵ/אמֹֽר		37USR
+Hag.1.2	1	כֹּ֥ה		 		3541	HD			37v6U
+Hag.1.2	2	אָמַ֛ר		 		559	HVqp3ms			375SS
+Hag.1.2	3	יְהוָ֥ה		 		3068	HNp			37GzE
+Hag.1.2	4	צְבָא֖וֹת		 		6635 b	HNcbpa			37qCU
+Hag.1.2	5	לֵאמֹ֑ר		 		l/559	HR/Vqc	לֵ/אמֹ֑ר		37g2y
+Hag.1.2	6	הָעָ֤ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֤ם		37jQb
+Hag.1.2	7	הַזֶּה֙		 		d/2088	HTd/Pdxms	הַ/זֶּה֙		37794
+Hag.1.2	8	אָֽמְר֔וּ		 		559	HVqp3cp			37CsU
+Hag.1.2	9	לֹ֥א		 		3808	HTn			37XR4
+Hag.1.2	10	עֶת		־		6256	HNcbsc			37KvS
+Hag.1.2	11	בֹּ֛א		 		935	HVqc			37dBc
+Hag.1.2	12	עֶת		־		6256	HNcbsc			37nAB
+Hag.1.2	13	בֵּ֥ית		 		1004 b	HNcmsc			37kfX
+Hag.1.2	14	יְהוָ֖ה		 		3068	HNp			37Wkf
+Hag.1.2	15	לְהִבָּנֽוֹת		׃ פ 		l/1129	HR/VNc	לְ/הִבָּנֽוֹת		37wrL
+Hag.1.3	1	וַֽיְהִי֙		 	1	c/1961	HC/Vqw3ms	וַֽ/יְהִי֙		373TL
+Hag.1.3	2	דְּבַר		־		1697	HNcmsc			37LeN
+Hag.1.3	3	יְהוָ֔ה		 		3068	HNp			37sMn
+Hag.1.3	4	בְּיַד		־		b/3027	HR/Ncbsc	בְּ/יַד		37Y3z
+Hag.1.3	5	חַגַּ֥י		 		2292 a	HNp			37NQN
+Hag.1.3	6	הַנָּבִ֖יא		 		d/5030	HTd/Ncmsa	הַ/נָּבִ֖יא		37uLf
+Hag.1.3	7	לֵאמֹֽר		׃ 		l/559	HR/Vqc	לֵ/אמֹֽר		37kA7
+Hag.1.4	1	הַעֵ֤ת		 		i/6256	HTi/Ncbsa	הַ/עֵ֤ת		373TS
+Hag.1.4	2	לָכֶם֙		 		l	HR/Sp2mp	לָ/כֶם֙		37NFp
+Hag.1.4	3	אַתֶּ֔ם		 		859 d	HPp2mp			377am
+Hag.1.4	4	לָשֶׁ֖בֶת		 		l/3427	HR/Vqc	לָ/שֶׁ֖בֶת		37hh7
+Hag.1.4	5	בְּבָתֵּיכֶ֣ם		 		b/1004 b	HR/Ncmpc/Sp2mp	בְּ/בָתֵּי/כֶ֣ם		37BsK
+Hag.1.4	6	סְפוּנִ֑ים		 		5603	HVqsmpa			37fsu
+Hag.1.4	7	וְהַבַּ֥יִת		 		c/d/1004 b	HC/Td/Ncmsa	וְ/הַ/בַּ֥יִת		378M6
+Hag.1.4	8	הַזֶּ֖ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֖ה		37wM5
+Hag.1.4	9	חָרֵֽב		׃ 		2720 b	HAamsa			37qty
+Hag.1.5	1	וְעַתָּ֕ה		 		c/6258	HC/D	וְ/עַתָּ֕ה		375gQ
+Hag.1.5	2	כֹּ֥ה		 		3541	HD			37Xw6
+Hag.1.5	3	אָמַ֖ר		 		559	HVqp3ms			37eHJ
+Hag.1.5	4	יְהוָ֣ה		 		3068	HNp			37H6L
+Hag.1.5	5	צְבָא֑וֹת		 		6635 b	HNcbpa			37bmv
+Hag.1.5	6	שִׂ֥ימוּ		 		7760 a	HVqv2mp			37FV9
+Hag.1.5	7	לְבַבְכֶ֖ם		 		3824	HNcmsc/Sp2mp	לְבַבְ/כֶ֖ם		37Xm1
+Hag.1.5	8	עַל		־		5921 a	HR			37UE6
+Hag.1.5	9	דַּרְכֵיכֶֽם		׃ 		1870	HNcbpc/Sp2mp	דַּרְכֵי/כֶֽם		37goK
+Hag.1.6	1	זְרַעְתֶּ֨ם		 		2232	HVqp2mp			37CyH
+Hag.1.6	2	הַרְבֵּ֜ה		 		7235 a	HVha			37A4a
+Hag.1.6	3	וְהָבֵ֣א		 		c/935	HC/Vha	וְ/הָבֵ֣א		375Pr
+Hag.1.6	4	מְעָ֗ט		 		4592	HAamsa			37L4k
+Hag.1.6	5	אָכ֤וֹל		 		398	HVqa			37Mnv
+Hag.1.6	6	וְאֵין		־		c/369	HC/Tn	וְ/אֵין		37mwU
+Hag.1.6	7	לְשָׂבְעָה֙		 		l/7654	HR/Ncfsa	לְ/שָׂבְעָה֙		37tKT
+Hag.1.6	8	שָׁת֣וֹ		 		8354	HVqa			37NRT
+Hag.1.6	9	וְאֵין		־		c/369	HC/Tn	וְ/אֵין		37sRU
+Hag.1.6	10	לְשָׁכְרָ֔ה		 		l/7937	HR/Vqc	לְ/שָׁכְרָ֔ה		37Wxq
+Hag.1.6	11	לָב֖וֹשׁ		 		3847	HVqa			379qY
+Hag.1.6	12	וְאֵין		־		c/369	HC/Tn	וְ/אֵין		37n5f
+Hag.1.6	13	לְחֹ֣ם		 		l/2527	HR/Vqc	לְ/חֹ֣ם		37YUq
+Hag.1.6	14	ל֑וֹ		 		l	HR/Sp3ms	ל֑/וֹ		37fQr
+Hag.1.6	15	וְהַ֨מִּשְׂתַּכֵּ֔ר		 		c/d/7936 b	HC/Td/Vtrmsa	וְ/הַ֨/מִּשְׂתַּכֵּ֔ר		37L7t
+Hag.1.6	16	מִשְׂתַּכֵּ֖ר		 		7936 b	HVtrmsa			37A74
+Hag.1.6	17	אֶל		־		413	HR			37dNE
+Hag.1.6	18	צְר֥וֹר		 		6872 a	HNcmsa			37xdF
+Hag.1.6	19	נָקֽוּב		׃ פ 		5344 a	HVqsmsa			37AYg
+Hag.1.7	1	כֹּ֥ה		 	1	3541	HD			37Ls9
+Hag.1.7	2	אָמַ֖ר		 		559	HVqp3ms			37Snp
+Hag.1.7	3	יְהוָ֣ה		 		3068	HNp			3787B
+Hag.1.7	4	צְבָא֑וֹת		 		6635 b	HNcbpa			37nLp
+Hag.1.7	5	שִׂ֥ימוּ		 		7760 a	HVqv2mp			37PzC
+Hag.1.7	6	לְבַבְכֶ֖ם		 		3824	HNcmsc/Sp2mp	לְבַבְ/כֶ֖ם		37NPq
+Hag.1.7	7	עַל		־		5921 a	HR			37d5m
+Hag.1.7	8	דַּרְכֵיכֶֽם		׃ 		1870	HNcbpc/Sp2mp	דַּרְכֵי/כֶֽם		37BYa
+Hag.1.8	1	עֲל֥וּ		 		5927	HVqv2mp			37LJh
+Hag.1.8	2	הָהָ֛ר		 		d/2022	HTd/Ncmsa	הָ/הָ֛ר		37tRR
+Hag.1.8	3	וַהֲבֵאתֶ֥ם		 		c/935	HC/Vhq2mp	וַ/הֲבֵאתֶ֥ם		37Q7E
+Hag.1.8	4	עֵ֖ץ		 		6086	HNcmsa			37dv1
+Hag.1.8	5	וּבְנ֣וּ		 		c/1129	HC/Vqv2mp	וּ/בְנ֣וּ		37QwM
+Hag.1.8	6	הַבָּ֑יִת		 		d/1004 b	HTd/Ncmsa	הַ/בָּ֑יִת		37a62
+Hag.1.8	7	וְאֶרְצֶה		־		c/7521	HC/Vqi1cs	וְ/אֶרְצֶה		37KvD
+Hag.1.8	8	בּ֥וֹ		 		b	HR/Sp3ms	בּ֥/וֹ		37GLz
+Hag.1.8	9	ואכבד		 		c/3513	HC/VNi1cs	ו/אכבד	וְאֶכָּבְדָ֖ה	37BU7
+Hag.1.8	10	אָמַ֥ר		 		559	HVqp3ms			37zQ2
+Hag.1.8	11	יְהוָֽה		׃ 		3068	HNp			37Wxx
+Hag.1.9	1	פָּנֹ֤ה		 		6437	HVqa			37jQ8
+Hag.1.9	2	אֶל		־		413	HR			37Haa
+Hag.1.9	3	הַרְבֵּה֙		 		7235 a	HVha			37fJN
+Hag.1.9	4	וְהִנֵּ֣ה		 		c/2009	HC/Tm	וְ/הִנֵּ֣ה		379KV
+Hag.1.9	5	לִמְעָ֔ט		 		l/4592	HR/Aamsa	לִ/מְעָ֔ט		37F1s
+Hag.1.9	6	וַהֲבֵאתֶ֥ם		 		c/935	HC/Vhp2mp	וַ/הֲבֵאתֶ֥ם		37dns
+Hag.1.9	7	הַבַּ֖יִת		 		d/1004 b	HTd/Ncmsa	הַ/בַּ֖יִת		37GK3
+Hag.1.9	8	וְנָפַ֣חְתִּי		 		c/5301	HC/Vqp1cs	וְ/נָפַ֣חְתִּי		37nRZ
+Hag.1.9	9	ב֑וֹ		 		b	HR/Sp3ms	ב֑/וֹ		37cpb
+Hag.1.9	10	יַ֣עַן		 		3282	HC			37zio
+Hag.1.9	11	מֶ֗ה		 		4100	HTi			37Qsh
+Hag.1.9	12	נְאֻם֙		 		5002	HNcmsc			37zTj
+Hag.1.9	13	יְהוָ֣ה		 		3068	HNp			37fPi
+Hag.1.9	14	צְבָא֔וֹת		 		6635 b	HNcbpa			37GYe
+Hag.1.9	15	יַ֗עַן		 		3282	HC			37Bbz
+Hag.1.9	16	בֵּיתִי֙		 		1004 b	HNcmsc/Sp1cs	בֵּיתִ/י֙		37VA9
+Hag.1.9	17	אֲשֶׁר		־		834 a	HTr			37fV3
+Hag.1.9	18	ה֣וּא		 		1931	HPp3ms			37Sov
+Hag.1.9	19	חָרֵ֔ב		 		2720 b	HAamsa			37V27
+Hag.1.9	20	וְאַתֶּ֥ם		 		c/859 d	HC/Pp2mp	וְ/אַתֶּ֥ם		37ifp
+Hag.1.9	21	רָצִ֖ים		 		7323	HVqrmpa			377ZG
+Hag.1.9	22	אִ֥ישׁ		 		376	HNcmsa			37B2d
+Hag.1.9	23	לְבֵיתֽוֹ		׃ 		l/1004 b	HR/Ncmsc/Sp3ms	לְ/בֵיתֽ/וֹ		37ewe
+Hag.1.10	1	עַל		־		5921 a	HR			37SV6
+Hag.1.10	2	כֵּ֣ן		 		3651 c	HTm			37G83
+Hag.1.10	3	עֲלֵיכֶ֔ם		 		5921 a	HR/Sp2mp	עֲלֵי/כֶ֔ם		37vzS
+Hag.1.10	4	כָּלְא֥וּ		 		3607	HVqp3cp			37Gq9
+Hag.1.10	5	שָמַ֖יִם		 		8064	HNcmpa			373y8
+Hag.1.10	6	מִטָּ֑ל		 		m/2919	HR/Ncmsa	מִ/טָּ֑ל		37TXw
+Hag.1.10	7	וְהָאָ֖רֶץ		 		c/d/776	HC/Td/Ncbsa	וְ/הָ/אָ֖רֶץ		37Y4K
+Hag.1.10	8	כָּלְאָ֥ה		 		3607	HVqp3fs			37C32
+Hag.1.10	9	יְבוּלָֽהּ		׃ 		2981	HNcmsc/Sp3fs	יְבוּלָֽ/הּ		37aMT
+Hag.1.11	1	וָאֶקְרָ֨א		 		c/7121	HC/Vqw1cs	וָ/אֶקְרָ֨א		37Cof
+Hag.1.11	2	חֹ֜רֶב		 		2721 a	HNcmsa			37YWU
+Hag.1.11	3	עַל		־		5921 a	HR			37rAQ
+Hag.1.11	4	הָאָ֣רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֣רֶץ		37fLi
+Hag.1.11	5	וְעַל		־		c/5921 a	HC/R	וְ/עַל		37Ptj
+Hag.1.11	6	הֶהָרִ֗ים		 		d/2022	HTd/Ncmpa	הֶ/הָרִ֗ים		37AJj
+Hag.1.11	7	וְעַל		־		c/5921 a	HC/R	וְ/עַל		379Hv
+Hag.1.11	8	הַדָּגָן֙		 		d/1715	HTd/Ncmsa	הַ/דָּגָן֙		37j1i
+Hag.1.11	9	וְעַל		־		c/5921 a	HC/R	וְ/עַל		37J9J
+Hag.1.11	10	הַתִּיר֣וֹשׁ		 		d/8492	HTd/Ncmsa	הַ/תִּיר֣וֹשׁ		37U4n
+Hag.1.11	11	וְעַל		־		c/5921 a	HC/R	וְ/עַל		372Kt
+Hag.1.11	12	הַיִּצְהָ֔ר		 		d/3323	HTd/Ncmsa	הַ/יִּצְהָ֔ר		37RmH
+Hag.1.11	13	וְעַ֛ל		 		c/5921 a	HC/R	וְ/עַ֛ל		37SWL
+Hag.1.11	14	אֲשֶׁ֥ר		 		834 a	HTr			3775P
+Hag.1.11	15	תּוֹצִ֖יא		 		3318	HVhi3fs			373Lj
+Hag.1.11	16	הָאֲדָמָ֑ה		 		d/127	HTd/Ncfsa	הָ/אֲדָמָ֑ה		37Qa3
+Hag.1.11	17	וְעַל		־		c/5921 a	HC/R	וְ/עַל		37WTe
+Hag.1.11	18	הָֽאָדָם֙		 		d/120	HTd/Ncmsa	הָֽ/אָדָם֙		376VM
+Hag.1.11	19	וְעַל		־		c/5921 a	HC/R	וְ/עַל		37sKn
+Hag.1.11	20	הַבְּהֵמָ֔ה		 		d/929	HTd/Ncfsa	הַ/בְּהֵמָ֔ה		37oAj
+Hag.1.11	21	וְעַ֖ל		 		c/5921 a	HC/R	וְ/עַ֖ל		37AxB
+Hag.1.11	22	כָּל		־		3605	HNcmsc			37Ap3
+Hag.1.11	23	יְגִ֥יעַ		 		3018	HNcmsc			37CEu
+Hag.1.11	24	כַּפָּֽיִם		׃ ס 		3709	HNcfda			37zpy
+Hag.1.12	1	וַיִּשְׁמַ֣ע		 	1	c/8085	HC/Vqw3ms	וַ/יִּשְׁמַ֣ע		37FiN
+Hag.1.12	2	זְרֻבָּבֶ֣ל		 ׀ 		2216	HNp			37cLk
+Hag.1.12	3	בֶּֽן		־		1121 a	HNcmsc			3792v
+Hag.1.12	4	שַׁלְתִּיאֵ֡ל		 		7597 b	HNp			37j63
+Hag.1.12	5	וִיהוֹשֻׁ֣עַ		 		c/3091	HC/Np	וִ/יהוֹשֻׁ֣עַ		37LFW
+Hag.1.12	6	בֶּן		־		1121 a	HNcmsc			37FbT
+Hag.1.12	7	יְהוֹצָדָק֩		 		3087	HNp			37Bx7
+Hag.1.12	8	הַכֹּהֵ֨ן		 		d/3548	HTd/Ncmsa	הַ/כֹּהֵ֨ן		37btu
+Hag.1.12	9	הַגָּד֜וֹל		 		d/1419 a	HTd/Aamsa	הַ/גָּד֜וֹל		37rTK
+Hag.1.12	10	וְכֹ֣ל		 ׀ 		c/3605	HC/Ncmsc	וְ/כֹ֣ל		37SHw
+Hag.1.12	11	שְׁאֵרִ֣ית		 		7611	HNcfsc			37VuH
+Hag.1.12	12	הָעָ֗ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֗ם		37Axb
+Hag.1.12	13	בְּקוֹל֙		 		b/6963 a	HR/Ncmsc	בְּ/קוֹל֙		37xva
+Hag.1.12	14	יְהוָ֣ה		 		3068	HNp			37NrT
+Hag.1.12	15	אֱלֹֽהֵיהֶ֔ם		 		430	HNcmpc/Sp3mp	אֱלֹֽהֵי/הֶ֔ם		37iAD
+Hag.1.12	16	וְעַל		־		c/5921 a	HC/R	וְ/עַל		37372
+Hag.1.12	17	דִּבְרֵי֙		 		1697	HNcmpc			37FMU
+Hag.1.12	18	חַגַּ֣י		 		2292 a	HNp			37SaV
+Hag.1.12	19	הַנָּבִ֔יא		 		d/5030	HTd/Ncmsa	הַ/נָּבִ֔יא		374W9
+Hag.1.12	20	כַּאֲשֶׁ֥ר		 		k/834 d	HR/Tr	כַּ/אֲשֶׁ֥ר		37MmM
+Hag.1.12	21	שְׁלָח֖וֹ		 		7971	HVqp3ms/Sp3ms	שְׁלָח֖/וֹ		37wJn
+Hag.1.12	22	יְהוָ֣ה		 		3068	HNp			37CQo
+Hag.1.12	23	אֱלֹהֵיהֶ֑ם		 		430	HNcmpc/Sp3mp	אֱלֹהֵי/הֶ֑ם		37XyU
+Hag.1.12	24	וַיִּֽירְא֥וּ		 		c/3372	HC/Vqw3mp	וַ/יִּֽירְא֥וּ		37BG4
+Hag.1.12	25	הָעָ֖ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֖ם		37YHH
+Hag.1.12	26	מִפְּנֵ֥י		 		m/6440	HR/Ncbpc	מִ/פְּנֵ֥י		37sHf
+Hag.1.12	27	יְהוָֽה		׃ 		3068	HNp			37iee
+Hag.1.13	1	וַ֠יֹּאמֶר		 		c/559	HC/Vqw3ms	וַ֠/יֹּאמֶר		373eS
+Hag.1.13	2	חַגַּ֞י		 		2292 a	HNp			37ddd
+Hag.1.13	3	מַלְאַ֧ךְ		 		4397	HNcmsc			37hxo
+Hag.1.13	4	יְהוָ֛ה		 		3068	HNp			37TW6
+Hag.1.13	5	בְּמַלְאֲכ֥וּת		 		b/4400	HR/Ncfsc	בְּ/מַלְאֲכ֥וּת		37PVx
+Hag.1.13	6	יְהוָ֖ה		 		3068	HNp			37PGK
+Hag.1.13	7	לָעָ֣ם		 		l/5971 a	HRd/Ncmsa	לָ/עָ֣ם		37U4a
+Hag.1.13	8	לֵאמֹ֑ר		 		l/559	HR/Vqc	לֵ/אמֹ֑ר		37dSQ
+Hag.1.13	9	אֲנִ֥י		 		589	HPp1cs			37Qbs
+Hag.1.13	10	אִתְּכֶ֖ם		 		854	HR/Sp2mp	אִתְּ/כֶ֖ם		37ndZ
+Hag.1.13	11	נְאֻם		־		5002	HNcmsc			37Xa1
+Hag.1.13	12	יְהוָֽה		׃ 		3068	HNp			373yJ
+Hag.1.14	1	וַיָּ֣עַר		 		c/5782	HC/Vhw3ms	וַ/יָּ֣עַר		37B6c
+Hag.1.14	2	יְהוָ֡ה		 		3068	HNp			37bju
+Hag.1.14	3	אֶת		־		853	HTo			37cn3
+Hag.1.14	4	רוּחַ֩		 		7307	HNcbsc			377mS
+Hag.1.14	5	זְרֻבָּבֶ֨ל		 		2216	HNp			37dJe
+Hag.1.14	6	בֶּן		־		1121 a	HNcmsc			37WvG
+Hag.1.14	7	שַׁלְתִּיאֵ֜ל		 		7597 b	HNp			37RXg
+Hag.1.14	8	פַּחַ֣ת		 		6346	HNcmsc			37pqY
+Hag.1.14	9	יְהוּדָ֗ה		 		3063	HNp			37n9v
+Hag.1.14	10	וְאֶת		־		c/853	HC/To	וְ/אֶת		37gYe
+Hag.1.14	11	ר֨וּחַ֙		 		7307	HNcbsc			37eXj
+Hag.1.14	12	יְהוֹשֻׁ֤עַ		 		3091	HNp			378ro
+Hag.1.14	13	בֶּן		־		1121 a	HNcmsc			37v5z
+Hag.1.14	14	יְהוֹצָדָק֙		 		3087	HNp			37bCC
+Hag.1.14	15	הַכֹּהֵ֣ן		 		d/3548	HTd/Ncmsa	הַ/כֹּהֵ֣ן		376By
+Hag.1.14	16	הַגָּד֔וֹל		 		d/1419 a	HTd/Aamsa	הַ/גָּד֔וֹל		37CZB
+Hag.1.14	17	וְֽאֶת		־		c/853	HC/To	וְֽ/אֶת		37VTb
+Hag.1.14	18	ר֔וּחַ		 		7307	HNcbsc			376qf
+Hag.1.14	19	כֹּ֖ל		 		3605	HNcmsc			37efz
+Hag.1.14	20	שְׁאֵרִ֣ית		 		7611	HNcfsc			37QG5
+Hag.1.14	21	הָעָ֑ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֑ם		373k3
+Hag.1.14	22	וַיָּבֹ֨אוּ֙		 		c/935	HC/Vqw3mp	וַ/יָּבֹ֨אוּ֙		371rL
+Hag.1.14	23	וַיַּעֲשׂ֣וּ		 		c/6213 a	HC/Vqw3mp	וַ/יַּעֲשׂ֣וּ		37W2c
+Hag.1.14	24	מְלָאכָ֔ה		 		4399	HNcfsa			37mL3
+Hag.1.14	25	בְּבֵית		־		b/1004 b	HR/Ncmsc	בְּ/בֵית		37zfc
+Hag.1.14	26	יְהוָ֥ה		 		3068	HNp			37sYp
+Hag.1.14	27	צְבָא֖וֹת		 		6635 b	HNcbpa			37GvF
+Hag.1.14	28	אֱלֹהֵיהֶֽם		׃ פ 		430	HNcmpc/Sp3mp	אֱלֹהֵי/הֶֽם		37dAC
+Hag.1.15	1	בְּי֨וֹם		 	1	b/3117	HR/Ncmsc	בְּ/י֨וֹם		37i4W
+Hag.1.15	2	עֶשְׂרִ֧ים		 		6242	HAcbpa			37chR
+Hag.1.15	3	וְאַרְבָּעָ֛ה		 		c/702	HC/Acmsa	וְ/אַרְבָּעָ֛ה		37Ddq
+Hag.1.15	4	לַחֹ֖דֶשׁ		 		l/2320	HRd/Ncmsa	לַ/חֹ֖דֶשׁ		37dSp
+Hag.1.15	5	בַּשִּׁשִּׁ֑י		 		b/8345	HRd/Aomsa	בַּ/שִּׁשִּׁ֑י		37ecS
+Hag.1.15	6	בִּשְׁנַ֥ת		 		b/8141	HR/Ncfsc	בִּ/שְׁנַ֥ת		372tG
+Hag.1.15	7	שְׁתַּ֖יִם		 		8147	HAcfda			37Xzm
+Hag.1.15	8	לְדָרְיָ֥וֶשׁ		 		l/1867	HR/Np	לְ/דָרְיָ֥וֶשׁ		37CCj
+Hag.1.15	9	הַמֶּֽלֶךְ		׃ 		d/4428	HTd/Ncmsa	הַ/מֶּֽלֶךְ		37gV8
+Hag.2.1	1	בַּשְּׁבִיעִ֕י		 		b/7637	HRd/Aomsa	בַּ/שְּׁבִיעִ֕י		37Czz
+Hag.2.1	2	בְּעֶשְׂרִ֥ים		 		b/6242	HR/Acbpa	בְּ/עֶשְׂרִ֥ים		37uXX
+Hag.2.1	3	וְאֶחָ֖ד		 		c/259	HC/Acmsa	וְ/אֶחָ֖ד		37xCL
+Hag.2.1	4	לַחֹ֑דֶשׁ		 		l/2320	HRd/Ncmsa	לַ/חֹ֑דֶשׁ		37Qnr
+Hag.2.1	5	הָיָה֙		 		1961	HVqp3ms			376kU
+Hag.2.1	6	דְּבַר		־		1697	HNcmsc			37qry
+Hag.2.1	7	יְהוָ֔ה		 		3068	HNp			37bvP
+Hag.2.1	8	בְּיַד		־		b/3027	HR/Ncbsc	בְּ/יַד		37wjj
+Hag.2.1	9	חַגַּ֥י		 		2292 a	HNp			37Tn7
+Hag.2.1	10	הַנָּבִ֖יא		 		d/5030	HTd/Ncmsa	הַ/נָּבִ֖יא		37hEs
+Hag.2.1	11	לֵאמֹֽר		׃ 		l/559	HR/Vqc	לֵ/אמֹֽר		37xAF
+Hag.2.2	1	אֱמָר		־		559	HVqv2ms			37qg1
+Hag.2.2	2	נָ֗א		 		4994	HTe			376w9
+Hag.2.2	3	אֶל		־		413	HR			37wA4
+Hag.2.2	4	זְרֻבָּבֶ֤ל		 		2216	HNp			37ibe
+Hag.2.2	5	בֶּן		־		1121 a	HNcmsc			37v8V
+Hag.2.2	6	שַׁלְתִּיאֵל֙		 		7597 b	HNp			37T2S
+Hag.2.2	7	פַּחַ֣ת		 		6346	HNcmsc			37tkJ
+Hag.2.2	8	יְהוּדָ֔ה		 		3063	HNp			37EXL
+Hag.2.2	9	וְאֶל		־		c/413	HC/R	וְ/אֶל		37ZPN
+Hag.2.2	10	יְהוֹשֻׁ֥עַ		 		3091	HNp			37q1G
+Hag.2.2	11	בֶּן		־		1121 a	HNcmsc			37bYD
+Hag.2.2	12	יְהוֹצָדָ֖ק		 		3087	HNp			37v2F
+Hag.2.2	13	הַכֹּהֵ֣ן		 		d/3548	HTd/Ncmsa	הַ/כֹּהֵ֣ן		377vt
+Hag.2.2	14	הַגָּד֑וֹל		 		d/1419 a	HTd/Aamsa	הַ/גָּד֑וֹל		37kDm
+Hag.2.2	15	וְאֶל		־		c/413	HC/R	וְ/אֶל		37doW
+Hag.2.2	16	שְׁאֵרִ֥ית		 		7611	HNcfsc			37eRa
+Hag.2.2	17	הָעָ֖ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֖ם		37kDf
+Hag.2.2	18	לֵאמֹֽר		׃ 		l/559	HR/Vqc	לֵ/אמֹֽר		3763G
+Hag.2.3	1	מִ֤י		 		4310	HTi			37WPn
+Hag.2.3	2	בָכֶם֙		 		b	HR/Sp2mp	בָ/כֶם֙		371jv
+Hag.2.3	3	הַנִּשְׁאָ֔ר		 		d/7604	HTd/VNrmsa	הַ/נִּשְׁאָ֔ר		37cK8
+Hag.2.3	4	אֲשֶׁ֤ר		 		834 a	HTr			37DDb
+Hag.2.3	5	רָאָה֙		 		7200	HVqp3ms			37RCg
+Hag.2.3	6	אֶת		־		853	HTo			375KE
+Hag.2.3	7	הַבַּ֣יִת		 		d/1004 b	HTd/Ncmsa	הַ/בַּ֣יִת		37qVd
+Hag.2.3	8	הַזֶּ֔ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֔ה		37koG
+Hag.2.3	9	בִּכְבוֹד֖וֹ		 		b/3519	HR/Ncbsc/Sp3ms	בִּ/כְבוֹד֖/וֹ		37e6B
+Hag.2.3	10	הָרִאשׁ֑וֹן		 		d/7223	HTd/Aomsa	הָ/רִאשׁ֑וֹן		378GY
+Hag.2.3	11	וּמָ֨ה		 		c/4100	HC/Ti	וּ/מָ֨ה		37GpK
+Hag.2.3	12	אַתֶּ֜ם		 		859 d	HPp2mp			3768C
+Hag.2.3	13	רֹאִ֤ים		 		7200	HVqrmpa			37CMz
+Hag.2.3	14	אֹתוֹ֙		 		853	HTo/Sp3ms	אֹת/וֹ֙		37D4c
+Hag.2.3	15	עַ֔תָּה		 		6258	HD			37ta1
+Hag.2.3	16	הֲל֥וֹא		 		i/3808	HTi/Tn	הֲ/ל֥וֹא		37JnD
+Hag.2.3	17	כָמֹ֛הוּ		 		3644	HR/Sp3ms	כָמֹ֛/הוּ		37jfz
+Hag.2.3	18	כְּאַ֖יִן		 		k/369	HR/Tn	כְּ/אַ֖יִן		37ErQ
+Hag.2.3	19	בְּעֵינֵיכֶֽם		׃ 		b/5869 a	HR/Ncbdc/Sp2mp	בְּ/עֵינֵי/כֶֽם		374fv
+Hag.2.4	1	וְעַתָּ֣ה		 		c/6258	HC/D	וְ/עַתָּ֣ה		37yDv
+Hag.2.4	2	חֲזַ֣ק		 		2388	HVqv2ms			37jyT
+Hag.2.4	3	זְרֻבָּבֶ֣ל		 ׀ 		2216	HNp			37Unh
+Hag.2.4	4	נְאֻם		־		5002	HNcmsc			37QH2
+Hag.2.4	5	יְהוָ֡ה		 		3068	HNp			37xxn
+Hag.2.4	6	וַחֲזַ֣ק		 		c/2388	HC/Vqv2ms	וַ/חֲזַ֣ק		37ou4
+Hag.2.4	7	יְהוֹשֻׁ֣עַ		 		3091	HNp			373KZ
+Hag.2.4	8	בֶּן		־		1121 a	HNcmsc			37jNE
+Hag.2.4	9	יְהוֹצָדָק֩		 		3087	HNp			37hj3
+Hag.2.4	10	הַכֹּהֵ֨ן		 		d/3548	HTd/Ncmsa	הַ/כֹּהֵ֨ן		37iDs
+Hag.2.4	11	הַגָּד֜וֹל		 		d/1419 a	HTd/Aamsa	הַ/גָּד֜וֹל		376Lo
+Hag.2.4	12	וַחֲזַ֨ק		 		c/2388	HC/Vqv2ms	וַ/חֲזַ֨ק		37JZq
+Hag.2.4	13	כָּל		־		3605	HNcmsc			37ZpQ
+Hag.2.4	14	עַ֥ם		 		5971 a	HNcmsc			379gS
+Hag.2.4	15	הָאָ֛רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֛רֶץ		37LAe
+Hag.2.4	16	נְאֻם		־		5002	HNcmsc			37qK3
+Hag.2.4	17	יְהוָ֖ה		 		3068	HNp			371Cv
+Hag.2.4	18	וַֽעֲשׂ֑וּ		 		c/6213 a	HC/Vqv2mp	וַֽ/עֲשׂ֑וּ		37PBQ
+Hag.2.4	19	כִּֽי		־		3588 a	HC			37mr5
+Hag.2.4	20	אֲנִ֣י		 		589	HPp1cs			37QDu
+Hag.2.4	21	אִתְּכֶ֔ם		 		854	HR/Sp2mp	אִתְּ/כֶ֔ם		37PbY
+Hag.2.4	22	נְאֻ֖ם		 		5002	HNcmsc			37Ew6
+Hag.2.4	23	יְהוָ֥ה		 		3068	HNp			3774R
+Hag.2.4	24	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			376zt
+Hag.2.5	1	אֶֽת		־		853	HTo			37zEm
+Hag.2.5	2	הַדָּבָ֞ר		 		d/1697	HTd/Ncmsa	הַ/דָּבָ֞ר		372dm
+Hag.2.5	3	אֲשֶׁר		־		834 a	HTr			37uYh
+Hag.2.5	4	כָּרַ֤תִּי		 		3772	HVqp1cs			37YxK
+Hag.2.5	5	אִתְּכֶם֙		 		854	HR/Sp2mp	אִתְּ/כֶם֙		37aSJ
+Hag.2.5	6	בְּצֵאתְכֶ֣ם		 		b/3318	HR/Vqc/Sp2mp	בְּ/צֵאתְ/כֶ֣ם		37Kz2
+Hag.2.5	7	מִמִּצְרַ֔יִם		 		m/4714	HR/Np	מִ/מִּצְרַ֔יִם		37YhQ
+Hag.2.5	8	וְרוּחִ֖י		 		c/7307	HC/Ncbsc/Sp1cs	וְ/רוּחִ֖/י		37azZ
+Hag.2.5	9	עֹמֶ֣דֶת		 		5975	HVqrfsa			37oiy
+Hag.2.5	10	בְּתוֹכְכֶ֑ם		 		b/8432	HR/Ncmsc/Sp2mp	בְּ/תוֹכְ/כֶ֑ם		37gPX
+Hag.2.5	11	אַל		־		408	HTn			37gtq
+Hag.2.5	12	תִּירָֽאוּ		׃ ס 		3372	HVqj2mp			37HSQ
+Hag.2.6	1	כִּ֣י		 	1	3588 a	HC			37fbB
+Hag.2.6	2	כֹ֤ה		 		3541	HD			37k1L
+Hag.2.6	3	אָמַר֙		 		559	HVqp3ms			372tS
+Hag.2.6	4	יְהוָ֣ה		 		3068	HNp			37EVu
+Hag.2.6	5	צְבָא֔וֹת		 		6635 b	HNcbpa			37ygU
+Hag.2.6	6	ע֥וֹד		 		5750	HD			37swV
+Hag.2.6	7	אַחַ֖ת		 		259	HAcfsa			37HjU
+Hag.2.6	8	מְעַ֣ט		 		4592	HNcmsa			37d3U
+Hag.2.6	9	הִ֑יא		 		1931	HPp3fs			37NtK
+Hag.2.6	10	וַאֲנִ֗י		 		c/589	HC/Pp1cs	וַ/אֲנִ֗י		37U94
+Hag.2.6	11	מַרְעִישׁ֙		 		7493	HVhrmsa			37zqr
+Hag.2.6	12	אֶת		־		853	HTo			376JA
+Hag.2.6	13	הַשָּׁמַ֣יִם		 		d/8064	HTd/Ncmpa	הַ/שָּׁמַ֣יִם		37JyD
+Hag.2.6	14	וְאֶת		־		c/853	HC/To	וְ/אֶת		37jjy
+Hag.2.6	15	הָאָ֔רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֔רֶץ		3779E
+Hag.2.6	16	וְאֶת		־		c/853	HC/To	וְ/אֶת		37Zuo
+Hag.2.6	17	הַיָּ֖ם		 		d/3220	HTd/Ncmsa	הַ/יָּ֖ם		37LXS
+Hag.2.6	18	וְאֶת		־		c/853	HC/To	וְ/אֶת		37mR4
+Hag.2.6	19	הֶחָרָבָֽה		׃ 		d/2724	HR/Ncfsa	הֶ/חָרָבָֽה		37MC8
+Hag.2.7	1	וְהִרְעַשְׁתִּי֙		 		c/7493	HC/Vhp1cs	וְ/הִרְעַשְׁתִּי֙		37BnR
+Hag.2.7	2	אֶת		־		853	HTo			37PUg
+Hag.2.7	3	כָּל		־		3605	HNcmsc			37pUN
+Hag.2.7	4	הַגּוֹיִ֔ם		 		d/1471 a	HTd/Ncmpa	הַ/גּוֹיִ֔ם		37gc8
+Hag.2.7	5	וּבָ֖אוּ		 		c/935	HC/Vqp3cp	וּ/בָ֖אוּ		37Lsp
+Hag.2.7	6	חֶמְדַּ֣ת		 		2532 a	HNcfsc			37SAE
+Hag.2.7	7	כָּל		־		3605	HNcmsc			373gY
+Hag.2.7	8	הַגּוֹיִ֑ם		 		d/1471 a	HTd/Ncmpa	הַ/גּוֹיִ֑ם		37RuM
+Hag.2.7	9	וּמִלֵּאתִ֞י		 		c/4390	HC/Vpp1cs	וּ/מִלֵּאתִ֞י		37WFU
+Hag.2.7	10	אֶת		־		853	HTo			37BJv
+Hag.2.7	11	הַבַּ֤יִת		 		d/1004 b	HTd/Ncmsa	הַ/בַּ֤יִת		37ExP
+Hag.2.7	12	הַזֶּה֙		 		d/2088	HTd/Pdxms	הַ/זֶּה֙		37ypu
+Hag.2.7	13	כָּב֔וֹד		 		3519	HNcbsa			37mP3
+Hag.2.7	14	אָמַ֖ר		 		559	HVqp3ms			37V8b
+Hag.2.7	15	יְהוָ֥ה		 		3068	HNp			37suQ
+Hag.2.7	16	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			371Su
+Hag.2.8	1	לִ֥י		 		l	HR/Sp1cs	לִ֥/י		37MEz
+Hag.2.8	2	הַכֶּ֖סֶף		 		d/3701	HTd/Ncmsa	הַ/כֶּ֖סֶף		37Q2u
+Hag.2.8	3	וְלִ֣י		 		c/l	HC/R/Sp1cs	וְ/לִ֣/י		37yT5
+Hag.2.8	4	הַזָּהָ֑ב		 		d/2091	HTd/Ncmsa	הַ/זָּהָ֑ב		37b5Q
+Hag.2.8	5	נְאֻ֖ם		 		5002	HNcmsc			37F88
+Hag.2.8	6	יְהוָ֥ה		 		3068	HNp			37AXb
+Hag.2.8	7	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			37Wjz
+Hag.2.9	1	גָּד֣וֹל		 		1419 a	HAamsa			37bPJ
+Hag.2.9	2	יִֽהְיֶ֡ה		 		1961	HVqi3ms			37hS1
+Hag.2.9	3	כְּבוֹד֩		 		3519	HNcbsc			37h53
+Hag.2.9	4	הַבַּ֨יִת		 		d/1004 b	HTd/Ncmsa	הַ/בַּ֨יִת		37vpK
+Hag.2.9	5	הַזֶּ֤ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֤ה		37G6E
+Hag.2.9	6	הָאַֽחֲרוֹן֙		 		d/314	HTd/Aamsa	הָ/אַֽחֲרוֹן֙		374vX
+Hag.2.9	7	מִן		־		4480 a	HR			37X1R
+Hag.2.9	8	הָ֣רִאשׁ֔וֹן		 		d/7223	HTd/Aomsa	הָ֣/רִאשׁ֔וֹן		37bsu
+Hag.2.9	9	אָמַ֖ר		 		559	HVqp3ms			37Ygn
+Hag.2.9	10	יְהוָ֣ה		 		3068	HNp			372gM
+Hag.2.9	11	צְבָא֑וֹת		 		6635 b	HNcbpa			37pAw
+Hag.2.9	12	וּבַמָּק֤וֹם		 		c/b/4725	HC/Rd/Ncmsa	וּ/בַ/מָּק֤וֹם		37mVV
+Hag.2.9	13	הַזֶּה֙		 		d/2088	HTd/Pdxms	הַ/זֶּה֙		37FMa
+Hag.2.9	14	אֶתֵּ֣ן		 		5414	HVqi1cs			37KPU
+Hag.2.9	15	שָׁל֔וֹם		 		7965	HNcmsa			37ki2
+Hag.2.9	16	נְאֻ֖ם		 		5002	HNcmsc			375pZ
+Hag.2.9	17	יְהוָ֥ה		 		3068	HNp			37HWo
+Hag.2.9	18	צְבָאֽוֹת		׃ פ 		6635 b	HNcbpa			37zkA
+Hag.2.10	1	בְּעֶשְׂרִ֤ים		 	1	b/6242	HR/Acbpa	בְּ/עֶשְׂרִ֤ים		37JMT
+Hag.2.10	2	וְאַרְבָּעָה֙		 		c/702	HC/Acmsa	וְ/אַרְבָּעָה֙		37jEX
+Hag.2.10	3	לַתְּשִׁיעִ֔י		 		l/8671	HRd/Aomsa	לַ/תְּשִׁיעִ֔י		37uUA
+Hag.2.10	4	בִּשְׁנַ֥ת		 		b/8141	HR/Ncfsc	בִּ/שְׁנַ֥ת		37tKf
+Hag.2.10	5	שְׁתַּ֖יִם		 		8147	HAcfda			37awE
+Hag.2.10	6	לְדָרְיָ֑וֶשׁ		 		l/1867	HR/Np	לְ/דָרְיָ֑וֶשׁ		37yNT
+Hag.2.10	7	הָיָה֙		 		1961	HVqp3ms			37Azu
+Hag.2.10	8	דְּבַר		־		1697	HNcmsc			37884
+Hag.2.10	9	יְהוָ֔ה		 		3068	HNp			37XMu
+Hag.2.10	10	אֶל		־		413	HR			37mrn
+Hag.2.10	11	חַגַּ֥י		 		2292 a	HNp			37Xh9
+Hag.2.10	12	הַנָּבִ֖יא		 		d/5030	HTd/Ncmsa	הַ/נָּבִ֖יא		37D3a
+Hag.2.10	13	לֵאמֹֽר		׃ 		l/559	HR/Vqc	לֵ/אמֹֽר		37wEr
+Hag.2.11	1	כֹּ֥ה		 		3541	HD			37Rvc
+Hag.2.11	2	אָמַ֖ר		 		559	HVqp3ms			37c6V
+Hag.2.11	3	יְהוָ֣ה		 		3068	HNp			378eM
+Hag.2.11	4	צְבָא֑וֹת		 		6635 b	HNcbpa			37xkK
+Hag.2.11	5	שְׁאַל		־		7592	HVqv2ms			37rGa
+Hag.2.11	6	נָ֧א		 		4994	HTe			37fp1
+Hag.2.11	7	אֶת		־		853	HTo			37Y9g
+Hag.2.11	8	הַכֹּהֲנִ֛ים		 		d/3548	HTd/Ncmpa	הַ/כֹּהֲנִ֛ים		37mGU
+Hag.2.11	9	תּוֹרָ֖ה		 		8451	HNcfsa			37gBW
+Hag.2.11	10	לֵאמֹֽר		׃ 		l/559	HR/Vqc	לֵ/אמֹֽר		37eLD
+Hag.2.12	1	הֵ֣ן		 ׀ 		2005	HTm			3793F
+Hag.2.12	2	יִשָּׂא		־		5375	HVqi3ms			37eyL
+Hag.2.12	3	אִ֨ישׁ		 		376	HNcmsa			37pm7
+Hag.2.12	4	בְּשַׂר		־		1320	HNcmsc			37teU
+Hag.2.12	5	קֹ֜דֶשׁ		 		6944	HNcmsa			37c58
+Hag.2.12	6	בִּכְנַ֣ף		 		b/3671	HR/Ncfsc	בִּ/כְנַ֣ף		37MRA
+Hag.2.12	7	בִּגְד֗וֹ		 		899 b	HNcmsc/Sp3ms	בִּגְד֗/וֹ		37xp4
+Hag.2.12	8	וְנָגַ֣ע		 		c/5060	HC/Vqp3ms	וְ/נָגַ֣ע		37Hki
+Hag.2.12	9	בִּ֠כְנָפוֹ		 		b/3671	HR/Ncfsc/Sp3ms	בִּ֠/כְנָפ/וֹ		37QvZ
+Hag.2.12	10	אֶל		־		413	HR			37S38
+Hag.2.12	11	הַלֶּ֨חֶם		 		d/3899	HTd/Ncbsa	הַ/לֶּ֨חֶם		37eN1
+Hag.2.12	12	וְאֶל		־		c/413	HC/R	וְ/אֶל		37HoD
+Hag.2.12	13	הַנָּזִ֜יד		 		d/5138	HTd/Ncmsa	הַ/נָּזִ֜יד		37P5s
+Hag.2.12	14	וְאֶל		־		c/413	HC/R	וְ/אֶל		375QX
+Hag.2.12	15	הַיַּ֧יִן		 		d/3196	HTd/Ncmsa	הַ/יַּ֧יִן		37Mxy
+Hag.2.12	16	וְאֶל		־		c/413	HC/R	וְ/אֶל		37w6u
+Hag.2.12	17	שֶׁ֛מֶן		 		8081	HNcmsa			37e3z
+Hag.2.12	18	וְאֶל		־		c/413	HC/R	וְ/אֶל		372c6
+Hag.2.12	19	כָּל		־		3605	HNcmsc			373RL
+Hag.2.12	20	מַאֲכָ֖ל		 		3978	HNcmsa			37JUf
+Hag.2.12	21	הֲיִקְדָּ֑שׁ		 		i/6942	HTi/Vqi3ms	הֲ/יִקְדָּ֑שׁ		37ce9
+Hag.2.12	22	וַיַּעֲנ֧וּ		 		c/6030 b	HC/Vqw3mp	וַ/יַּעֲנ֧וּ		37dPK
+Hag.2.12	23	הַכֹּהֲנִ֛ים		 		d/3548	HTd/Ncmpa	הַ/כֹּהֲנִ֛ים		37vLv
+Hag.2.12	24	וַיֹּאמְר֖וּ		 		c/559	HC/Vqw3mp	וַ/יֹּאמְר֖וּ		37UrG
+Hag.2.12	25	לֹֽא		׃ 		3808	HTn			37Sxc
+Hag.2.13	1	וַיֹּ֣אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֣אמֶר		37xwN
+Hag.2.13	2	חַגַּ֔י		 		2292 a	HNp			37GjY
+Hag.2.13	3	אִם		־		518 a	HC			37KNo
+Hag.2.13	4	יִגַּ֧ע		 		5060	HVqi3ms			37NLD
+Hag.2.13	5	טְמֵא		־		2931	HAamsc			37GUh
+Hag.2.13	6	נֶ֛פֶשׁ		 		5315	HNcbsa			375aF
+Hag.2.13	7	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		37taY
+Hag.2.13	8	אֵ֖לֶּה		 		428	HPdxcp			37EZz
+Hag.2.13	9	הֲיִטְמָ֑א		 		i/2930 a	HTi/Vqi3ms	הֲ/יִטְמָ֑א		37Hnw
+Hag.2.13	10	וַיַּעֲנ֧וּ		 		c/6030 b	HC/Vqw3mp	וַ/יַּעֲנ֧וּ		37pXi
+Hag.2.13	11	הַכֹּהֲנִ֛ים		 		d/3548	HTd/Ncmpa	הַ/כֹּהֲנִ֛ים		37Nq4
+Hag.2.13	12	וַיֹּאמְר֖וּ		 		c/559	HC/Vqw3mp	וַ/יֹּאמְר֖וּ		37rZH
+Hag.2.13	13	יִטְמָֽא		׃ 		2930 a	HVqi3ms			37GtT
+Hag.2.14	1	וַיַּ֨עַן		 		c/6030 b	HC/Vqw3ms	וַ/יַּ֨עַן		37kwz
+Hag.2.14	2	חַגַּ֜י		 		2292 a	HNp			37tc4
+Hag.2.14	3	וַיֹּ֗אמֶר		 		c/559	HC/Vqw3ms	וַ/יֹּ֗אמֶר		37CMD
+Hag.2.14	4	כֵּ֣ן		 		3651 c	HTm			375eq
+Hag.2.14	5	הָֽעָם		־		d/5971 a	HTd/Ncmsa	הָֽ/עָם		37Cj2
+Hag.2.14	6	הַ֠זֶּה		 		d/2088	HTd/Pdxms	הַ֠/זֶּה		37Ttm
+Hag.2.14	7	וְכֵן		־		c/3651 c	HC/Tm	וְ/כֵן		376Vi
+Hag.2.14	8	הַגּ֨וֹי		 		d/1471 a	HTd/Ncmsa	הַ/גּ֨וֹי		37V8W
+Hag.2.14	9	הַזֶּ֤ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֤ה		37zg2
+Hag.2.14	10	לְפָנַי֙		 		l/6440	HR/Ncbpc/Sp1cs	לְ/פָנַ/י֙		37gXh
+Hag.2.14	11	נְאֻם		־		5002	HNcmsc			373iR
+Hag.2.14	12	יְהוָ֔ה		 		3068	HNp			37RoG
+Hag.2.14	13	וְכֵ֖ן		 		c/3651 c	HC/Tm	וְ/כֵ֖ן		37jP7
+Hag.2.14	14	כָּל		־		3605	HNcmsc			37vCn
+Hag.2.14	15	מַעֲשֵׂ֣ה		 		4639	HNcmsc			37jv3
+Hag.2.14	16	יְדֵיהֶ֑ם		 		3027	HNcbdc/Sp3mp	יְדֵי/הֶ֑ם		37ggL
+Hag.2.14	17	וַאֲשֶׁ֥ר		 		c/834 a	HC/Tr	וַ/אֲשֶׁ֥ר		37MVq
+Hag.2.14	18	יַקְרִ֛יבוּ		 		7126	HVhi3mp			37g1y
+Hag.2.14	19	שָׁ֖ם		 		8033	HD			37CBH
+Hag.2.14	20	טָמֵ֥א		 		2931	HAamsa			373t6
+Hag.2.14	21	הֽוּא		׃ 		1931	HPp3ms			37g33
+Hag.2.15	1	וְעַתָּה֙		 		c/6258	HC/D	וְ/עַתָּה֙		37LDn
+Hag.2.15	2	שִֽׂימוּ		־		7760 a	HVqv2mp			373jG
+Hag.2.15	3	נָ֣א		 		4994	HTe			37WDP
+Hag.2.15	4	לְבַבְכֶ֔ם		 		3824	HNcmsc/Sp2mp	לְבַבְ/כֶ֔ם		37eeF
+Hag.2.15	5	מִן		־		4480 a	HR			37idA
+Hag.2.15	6	הַיּ֥וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֥וֹם		37Z4D
+Hag.2.15	7	הַזֶּ֖ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֖ה		37VMC
+Hag.2.15	8	וָמָ֑עְלָה		 		c/4605	HC/D/Sd	וָ/מָ֑עְלָ/ה		37K8W
+Hag.2.15	9	מִטֶּ֧רֶם		 		m/2962	HR/D	מִ/טֶּ֧רֶם		376RX
+Hag.2.15	10	שֽׂוּם		־		7760 a	HVqc			37bYm
+Hag.2.15	11	אֶ֛בֶן		 		68	HNcfsa			37M7H
+Hag.2.15	12	אֶל		־		413	HR			37gcK
+Hag.2.15	13	אֶ֖בֶן		 		68	HNcfsa			37p7s
+Hag.2.15	14	בְּהֵיכַ֥ל		 		b/1964	HR/Ncmsc	בְּ/הֵיכַ֥ל		37ZBR
+Hag.2.15	15	יְהוָֽה		׃ 		3068	HNp			37ACh
+Hag.2.16	1	מִֽהְיוֹתָ֥ם		 		m/1961	HR/Vqc/Sp3mp	מִֽ/הְיוֹתָ֥/ם		37mnL
+Hag.2.16	2	בָּא֙		 		935	HVqp3ms			3789r
+Hag.2.16	3	אֶל		־		413	HR			37GmF
+Hag.2.16	4	עֲרֵמַ֣ת		 		6194	HNcfsc			37fcv
+Hag.2.16	5	עֶשְׂרִ֔ים		 		6242	HAcbpa			37knb
+Hag.2.16	6	וְהָיְתָ֖ה		 		c/1961	HC/Vqp3fs	וְ/הָיְתָ֖ה		37Qpj
+Hag.2.16	7	עֲשָׂרָ֑ה		 		6235	HAcmsa			37MDS
+Hag.2.16	8	בָּ֣א		 		935	HVqp3ms			37YBx
+Hag.2.16	9	אֶל		־		413	HR			37kMZ
+Hag.2.16	10	הַיֶּ֗קֶב		 		d/3342	HTd/Ncmsa	הַ/יֶּ֗קֶב		37uqC
+Hag.2.16	11	לַחְשֹׂף֙		 		l/2834	HR/Vqc	לַ/חְשֹׂף֙		37VY5
+Hag.2.16	12	חֲמִשִּׁ֣ים		 		2572	HAcbpa			37WJY
+Hag.2.16	13	פּוּרָ֔ה		 		6333	HNcfsa			37brh
+Hag.2.16	14	וְהָיְתָ֖ה		 		c/1961	HC/Vqp3fs	וְ/הָיְתָ֖ה		37w1U
+Hag.2.16	15	עֶשְׂרִֽים		׃ 		6242	HAcbpa			37aqT
+Hag.2.17	1	הִכֵּ֨יתִי		 		5221	HVhp1cs			37zXi
+Hag.2.17	2	אֶתְכֶ֜ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֜ם		37H8a
+Hag.2.17	3	בַּשִּׁדָּפ֤וֹן		 		b/7711 b	HRd/Ncmsa	בַּ/שִּׁדָּפ֤וֹן		37Sjh
+Hag.2.17	4	וּבַיֵּֽרָקוֹן֙		 		c/b/3420	HC/Rd/Ncmsa	וּ/בַ/יֵּֽרָקוֹן֙		37oYp
+Hag.2.17	5	וּבַבָּרָ֔ד		 		c/b/1259	HC/Rd/Ncmsa	וּ/בַ/בָּרָ֔ד		37Pht
+Hag.2.17	6	אֵ֖ת		 		853	HTo			37idy
+Hag.2.17	7	כָּל		־		3605	HNcmsc			37PU6
+Hag.2.17	8	מַעֲשֵׂ֣ה		 		4639	HNcmsc			37FCP
+Hag.2.17	9	יְדֵיכֶ֑ם		 		3027	HNcbdc/Sp2mp	יְדֵי/כֶ֑ם		37YuY
+Hag.2.17	10	וְאֵין		־		c/369	HC/Tn	וְ/אֵין		378Js
+Hag.2.17	11	אֶתְכֶ֥ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֥ם		37FyK
+Hag.2.17	12	אֵלַ֖י		 		413	HR/Sp1cs	אֵלַ֖/י		37XjR
+Hag.2.17	13	נְאֻם		־		5002	HNcmsc			37jaD
+Hag.2.17	14	יְהוָֽה		׃ 		3068	HNp			37W7V
+Hag.2.18	1	שִׂימוּ		־		7760 a	HVqv2mp			37U2Y
+Hag.2.18	2	נָ֣א		 		4994	HTe			378na
+Hag.2.18	3	לְבַבְכֶ֔ם		 		3824	HNcmsc/Sp2mp	לְבַבְ/כֶ֔ם		37sgw
+Hag.2.18	4	מִן		־		4480 a	HR			37MDX
+Hag.2.18	5	הַיּ֥וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֥וֹם		37pPp
+Hag.2.18	6	הַזֶּ֖ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֖ה		37ieN
+Hag.2.18	7	וָמָ֑עְלָה		 		c/4605	HC/D/Sd	וָ/מָ֑עְלָ/ה		37Csj
+Hag.2.18	8	מִיּוֹם֩		 		m/3117	HR/Ncmsc	מִ/יּוֹם֩		37rHn
+Hag.2.18	9	עֶשְׂרִ֨ים		 		6242	HAcbpa			37ViB
+Hag.2.18	10	וְאַרְבָּעָ֜ה		 		c/702	HC/Acmsa	וְ/אַרְבָּעָ֜ה		37CFo
+Hag.2.18	11	לַתְּשִׁיעִ֗י		 		l/8671	HRd/Aomsa	לַ/תְּשִׁיעִ֗י		375Ja
+Hag.2.18	12	לְמִן		־		l/4480 a	HR/R	לְ/מִן		37UXS
+Hag.2.18	13	הַיּ֛וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֛וֹם		37YQ8
+Hag.2.18	14	אֲשֶׁר		־		834 a	HTr			37Abd
+Hag.2.18	15	יֻסַּ֥ד		 		3245	HVPp3ms			372UV
+Hag.2.18	16	הֵֽיכַל		־		1964	HNcmsc			37ZtS
+Hag.2.18	17	יְהוָ֖ה		 		3068	HNp			37gMU
+Hag.2.18	18	שִׂ֥ימוּ		 		7760 a	HVqv2mp			37nWb
+Hag.2.18	19	לְבַבְכֶֽם		׃ 		3824	HNcmsc/Sp2mp	לְבַבְ/כֶֽם		37GXk
+Hag.2.19	1	הַע֤וֹד		 		i/5750	HTi/D	הַ/ע֤וֹד		37TZa
+Hag.2.19	2	הַזֶּ֨רַע֙		 		d/2233	HTd/Ncmsa	הַ/זֶּ֨רַע֙		375qp
+Hag.2.19	3	בַּמְּגוּרָ֔ה		 		b/4035	HRd/Ncfsa	בַּ/מְּגוּרָ֔ה		37uHZ
+Hag.2.19	4	וְעַד		־		c/5704	HC/R	וְ/עַד		37pAL
+Hag.2.19	5	הַגֶּ֨פֶן		 		d/1612	HTd/Ncbsa	הַ/גֶּ֨פֶן		37hSr
+Hag.2.19	6	וְהַתְּאֵנָ֧ה		 		c/d/8384	HC/Td/Ncfsa	וְ/הַ/תְּאֵנָ֧ה		37ZMk
+Hag.2.19	7	וְהָרִמּ֛וֹן		 		c/d/7416	HC/Td/Ncmsa	וְ/הָ/רִמּ֛וֹן		37irW
+Hag.2.19	8	וְעֵ֥ץ		 		c/6086	HC/Ncmsc	וְ/עֵ֥ץ		37x72
+Hag.2.19	9	הַזַּ֖יִת		 		d/2132	HTd/Ncmsa	הַ/זַּ֖יִת		37FYV
+Hag.2.19	10	לֹ֣א		 		3808	HTn			37Uoo
+Hag.2.19	11	נָשָׂ֑א		 		5375	HVqp3ms			37sC3
+Hag.2.19	12	מִן		־		4480 a	HR			374CS
+Hag.2.19	13	הַיּ֥וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֥וֹם		376n2
+Hag.2.19	14	הַזֶּ֖ה		 		d/2088	HTd/Pdxms	הַ/זֶּ֖ה		37HqY
+Hag.2.19	15	אֲבָרֵֽךְ		׃ ס 		1288	HVpi1cs			37BFZ
+Hag.2.20	1	וַיְהִ֨י		 	1	c/1961	HC/Vqw3ms	וַ/יְהִ֨י		37shy
+Hag.2.20	2	דְבַר		־		1697	HNcmsc			37nzj
+Hag.2.20	3	יְהוָ֤ה		 ׀ 		3068	HNp			37vpT
+Hag.2.20	4	שֵׁנִית֙		 		8145	HAofsa			373Sx
+Hag.2.20	5	אֶל		־		413	HR			37qVv
+Hag.2.20	6	חַגַּ֔י		 		2292 a	HNp			37Kov
+Hag.2.20	7	בְּעֶשְׂרִ֧ים		 		b/6242	HR/Acbpa	בְּ/עֶשְׂרִ֧ים		37HNy
+Hag.2.20	8	וְאַרְבָּעָ֛ה		 		c/702	HC/Acmsa	וְ/אַרְבָּעָ֛ה		37Ta6
+Hag.2.20	9	לַחֹ֖דֶשׁ		 		l/2320	HRd/Ncmsa	לַ/חֹ֖דֶשׁ		37ER2
+Hag.2.20	10	לֵאמֹֽר		׃ 		l/559	HR/Vqc	לֵ/אמֹֽר		37yP1
+Hag.2.21	1	אֱמֹ֕ר		 		559	HVqv2ms			37w4T
+Hag.2.21	2	אֶל		־		413	HR			37Cyx
+Hag.2.21	3	זְרֻבָּבֶ֥ל		 		2216	HNp			37qTT
+Hag.2.21	4	פַּֽחַת		־		6346	HNcmsc			37m55
+Hag.2.21	5	יְהוּדָ֖ה		 		3063	HNp			37AF1
+Hag.2.21	6	לֵאמֹ֑ר		 		l/559	HR/Vqc	לֵ/אמֹ֑ר		375ED
+Hag.2.21	7	אֲנִ֣י		 		589	HPp1cs			37zCS
+Hag.2.21	8	מַרְעִ֔ישׁ		 		7493	HVhrmsa			37LsC
+Hag.2.21	9	אֶת		־		853	HTo			37B4x
+Hag.2.21	10	הַשָּׁמַ֖יִם		 		d/8064	HTd/Ncmpa	הַ/שָּׁמַ֖יִם		37JB6
+Hag.2.21	11	וְאֶת		־		c/853	HC/To	וְ/אֶת		37LzS
+Hag.2.21	12	הָאָֽרֶץ		׃ 		d/776	HTd/Ncbsa	הָ/אָֽרֶץ		3783E
+Hag.2.22	1	וְהָֽפַכְתִּי֙		 		c/2015	HC/Vqq1cs	וְ/הָֽפַכְתִּי֙		37hQD
+Hag.2.22	2	כִּסֵּ֣א		 		3678	HNcmsc			37LZD
+Hag.2.22	3	מַמְלָכ֔וֹת		 		4467	HNcfpa			376bH
+Hag.2.22	4	וְהִ֨שְׁמַדְתִּ֔י		 		c/8045	HC/Vhq1cs	וְ/הִ֨שְׁמַדְתִּ֔י		37Ekx
+Hag.2.22	5	חֹ֖זֶק		 		2392	HNcmsc			37PG7
+Hag.2.22	6	מַמְלְכ֣וֹת		 		4467	HNcfpc			37EL8
+Hag.2.22	7	הַגּוֹיִ֑ם		 		d/1471 a	HTd/Ncmpa	הַ/גּוֹיִ֑ם		37ufm
+Hag.2.22	8	וְהָפַכְתִּ֤י		 		c/2015	HC/Vqq1cs	וְ/הָפַכְתִּ֤י		37XSi
+Hag.2.22	9	מֶרְכָּבָה֙		 		4818	HNcfsa			37ELV
+Hag.2.22	10	וְרֹ֣כְבֶ֔יהָ		 		c/7392	HC/Vqrmpc/Sp3fs	וְ/רֹ֣כְבֶ֔י/הָ		37Y6w
+Hag.2.22	11	וְיָרְד֤וּ		 		c/3381	HC/Vqq3cp	וְ/יָרְד֤וּ		37qLR
+Hag.2.22	12	סוּסִים֙		 		5483 b	HNcmpa			37vfq
+Hag.2.22	13	וְרֹ֣כְבֵיהֶ֔ם		 		c/7392	HC/Vqrmpc/Sp3mp	וְ/רֹ֣כְבֵי/הֶ֔ם		37Qsx
+Hag.2.22	14	אִ֖ישׁ		 		376	HNcmsa			378KZ
+Hag.2.22	15	בְּחֶ֥רֶב		 		b/2719	HR/Ncfsc	בְּ/חֶ֥רֶב		37GXq
+Hag.2.22	16	אָחִֽיו		׃ 		251	HNcmsc/Sp3ms	אָחִֽי/ו		37iCi
+Hag.2.23	1	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		37vwH
+Hag.2.23	2	הַה֣וּא		 		d/1931	HTd/Pp3ms	הַ/ה֣וּא		37dbM
+Hag.2.23	3	נְאֻם		־		5002	HNcmsc			37Dqb
+Hag.2.23	4	יְהוָ֣ה		 		3068	HNp			37kCD
+Hag.2.23	5	צְבָא֡וֹת		 		6635 b	HNcbpa			37XgW
+Hag.2.23	6	אֶ֠קָּחֲךָ		 		3947	HVqi1cs/Sp2ms	אֶ֠קָּחֲ/ךָ		376PV
+Hag.2.23	7	זְרֻבָּבֶ֨ל		 		2216	HNp			37qGs
+Hag.2.23	8	בֶּן		־		1121 a	HNcmsc			37w7p
+Hag.2.23	9	שְׁאַלְתִּיאֵ֤ל		 		7597 a	HNp			37k7H
+Hag.2.23	10	עַבְדִּי֙		 		5650	HNcmsc/Sp1cs	עַבְדִּ/י֙		37r6F
+Hag.2.23	11	נְאֻם		־		5002	HNcmsc			37Ugz
+Hag.2.23	12	יְהוָ֔ה		 		3068	HNp			37Mjg
+Hag.2.23	13	וְשַׂמְתִּ֖יךָ		 		c/7760 a	HC/Vqp1cs/Sp2ms	וְ/שַׂמְתִּ֖י/ךָ		37mdR
+Hag.2.23	14	כַּֽחוֹתָ֑ם		 		k/2368	HRd/Ncmsa	כַּֽ/חוֹתָ֑ם		37eWA
+Hag.2.23	15	כִּֽי		־		3588 a	HC			37CqN
+Hag.2.23	16	בְךָ֣		 		b	HR/Sp2ms	בְ/ךָ֣		37Cpt
+Hag.2.23	17	בָחַ֔רְתִּי		 		977	HVqp1cs			37aSi
+Hag.2.23	18	נְאֻ֖ם		 		5002	HNcmsc			377VU
+Hag.2.23	19	יְהוָ֥ה		 		3068	HNp			37eK3
+Hag.2.23	20	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			37c63
