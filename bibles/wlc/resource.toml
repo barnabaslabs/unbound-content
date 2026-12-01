@@ -1,0 +1,28 @@
+id = "wlc"
+type = "bible"
+format = "words"
+title = "Westminster Leningrad Codex with OSHB morphology"
+abbreviation = "WLC"
+language = "hbo"
+direction = "rtl"
+canon = "ot"
+versification = "hebrew"
+license = "CC-BY-4.0"
+copyright = "The text of the Westminster Leningrad Codex is in the public domain. Lemma and morphology data © Open Scriptures Hebrew Bible Project, licensed CC BY 4.0."
+attribution = "Hebrew text: Westminster Leningrad Codex (public domain). Lemmas and morphology: Open Scriptures Hebrew Bible Project, CC BY 4.0."
+version = "1.0.0"
+review_status = "source"
+notes = """
+WLC 4.20 with OSHB lemmas (Strong's-based) and morphology. Hebrew versification is kept
+(for example Mal 3:19-24 = English Mal 4:1-6; Psalm titles are verse 1). Ketiv words carry
+their qere reading in the 'qere' column. The license covers the lemma and morphology
+columns; the Hebrew text itself is public domain.
+"""
+
+[source]
+name = "openscriptures/morphhb, wlc/*.xml"
+url = "https://github.com/openscriptures/morphhb"
+repository = "https://github.com/openscriptures/morphhb"
+commit = "db6c5c9b46b8f39346f10915ddb1a70dcd429901"
+version = "WLC 4.20"
+retrieved = 2026-12-01

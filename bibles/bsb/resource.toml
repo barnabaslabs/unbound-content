@@ -1,0 +1,28 @@
+id = "bsb"
+type = "bible"
+format = "usfm"
+title = "Berean Standard Bible"
+abbreviation = "BSB"
+language = "en"
+canon = "bible"
+versification = "english"
+license = "public-domain"
+copyright = "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain."
+attribution = "Berean Standard Bible (BSB), dedicated to the public domain."
+version = "1.0.0"
+review_status = "source"
+notes = """
+Dedicated to the public domain on 30 April 2023 (berean.bible/terms.htm). Attribution is
+appreciated but not required. The Berean name should be used only for the verbatim text,
+so this resource must not be edited: corrections go upstream to the BSB team.
+"""
+
+[source]
+name = "BSB-publishing/bsb2usfm, release 5.24 (BSB_usfm.zip)"
+url = "https://github.com/BSB-publishing/bsb2usfm/releases/latest"
+repository = "https://github.com/BSB-publishing/bsb2usfm"
+commit = "9fac8f3a0f4e6ac2a1ff9c4641fe761ab9bf3a86"
+version = "5.24"
+sha256 = "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+retrieved = 2026-12-01
+terms = "https://berean.bible/terms.htm"
