@@ -6,9 +6,11 @@
 bibles/<id>/resource.toml      the resource record
 bibles/<id>/usfm/<CODE>.usfm   Bible text in USFM, one file per book (BSB, KJV)
 bibles/<id>/words/<Book>.tsv   original-language word tables, one file per book (SBLGNT, WLC)
+notes/<id>/resource.toml       the resource record
+notes/<id>/notes/<Book>.md     study notes in Markdown, one file per book (Tyndale)
 ```
 
-Planned, same pattern: `notes/<id>/`, `dictionaries/<id>/`, `articles/<id>/`, `media/<id>/`, `plans/<id>/`, `commentary/<id>/`.
+Planned, same pattern: `dictionaries/<id>/`, `articles/<id>/`, `media/<id>/`, `plans/<id>/`, `commentary/<id>/`.
 
 ## References
 
@@ -52,6 +54,43 @@ Tab-separated, UTF-8, with a header row. One row per word:
 | `segs` | Hebrew word split into morphemes with `/` |
 | `qere` | The qere reading for a ketiv word |
 | `wid` | The source's permanent word id (OSHB) |
+
+## Study notes (`notes/*/notes/<Book>.md`)
+
+One file per book. A short header, then one section per note, headed by the
+OSIS reference it explains:
+
+```markdown
+---
+book: Gen
+status: source
+---
+
+## Gen.1.1-Gen.2.3
+
+These verses introduce the Pentateuch …
+
+## Gen.1.1 {revised}
+
+[[In the beginning God created the heavens and the earth]]: This statement
+summarizes the entire creation account ([1:3–2:3](Gen.1.3-Gen.2.3)). …
+```
+
+- **Heading:** `## ` and a verse (`Gen.1.1`), range (`Gen.1.3-Gen.1.13`) or chapter (`Ps.119`). Notes stay in reading order.
+- **Status:** the header's `status` is the whole book's (`source`, `revised`, `reviewed`). A note can override it with `{revised}` or `{reviewed}` after its reference.
+- **Inline markup**, kept small on purpose:
+
+| Write | For |
+| --- | --- |
+| `[[words]]` | Bible words the note comments on. Quote the BSB exactly. |
+| `*words*` | Italic: transliterations (*bara’*), titles |
+| `**words**` | Bold |
+| `[label](OSIS)` | A cross-reference: `[Prov 8:22-31](Prov.8.22-Prov.8.31)` |
+| `- item` | A list item; indent two spaces per level |
+| `\*`, `\[`, `\]` | A literal `*`, `[` or `]` |
+
+- The divine name and small capitals are written in capitals (`LORD`, `BC`), as the BSB prints them.
+- `validate` reports how many `[[quoted words]]` don't yet match the BSB text of the note's verses. That count is the re-keying still to do.
 
 ## Versification
 

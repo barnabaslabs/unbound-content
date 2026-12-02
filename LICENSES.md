@@ -15,6 +15,7 @@ Each resource's `resource.toml` is the authority for its license, copyright line
 | King James Version (1769) | Public domain in the US | In the UK the KJV is under Crown letters patent. |
 | SBL Greek New Testament | CC BY 4.0 | © 2010 Society of Biblical Literature and Logos Bible Software |
 | Westminster Leningrad Codex | Text public domain; OSHB lemmas and morphology CC BY 4.0 | Open Scriptures Hebrew Bible Project |
+| Tyndale Open Study Notes, adapted | CC BY-SA 4.0 | "Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com." Our changes stay CC BY-SA. |
 
 ## Allowed licenses
 
