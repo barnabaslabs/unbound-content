@@ -1,877 +1,877 @@
-ref	pos	text	before	after	para	lemma	morph	segs	qere	wid
-Mal.1.1	1	מַשָּׂ֥א		 	1	4853 b	HNcmsa			39xeN
-Mal.1.1	2	דְבַר		־		1697	HNcmsc			39Nvk
-Mal.1.1	3	יְהוָ֖ה		 		3068	HNp			39TyA
-Mal.1.1	4	אֶל		־		413	HR			39vuQ
-Mal.1.1	5	יִשְׂרָאֵ֑ל		 		3478	HNp			39TSc
-Mal.1.1	6	בְּיַ֖ד		 		b/3027	HR/Ncbsc	בְּ/יַ֖ד		39k5P
-Mal.1.1	7	מַלְאָכִֽי		׃ 		4401	HNp			39nPh
-Mal.1.2	1	אָהַ֤בְתִּי		 		157	HVqp1cs			39LN3
-Mal.1.2	2	אֶתְכֶם֙		 		853	HTo/Sp2mp	אֶתְ/כֶם֙		39Qzf
-Mal.1.2	3	אָמַ֣ר		 		559	HVqp3ms			39aPd
-Mal.1.2	4	יְהוָ֔ה		 		3068	HNp			39eYX
-Mal.1.2	5	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqp2mp	וַ/אֲמַרְתֶּ֖ם		39C5U
-Mal.1.2	6	בַּמָּ֣ה		 		b/4100	HR/Ti	בַּ/מָּ֣ה		39qNN
-Mal.1.2	7	אֲהַבְתָּ֑נוּ		 		157	HVqp2ms/Sp1cp	אֲהַבְתָּ֑/נוּ		39EVS
-Mal.1.2	8	הֲלוֹא		־		i/3808	HTi/Tn	הֲ/לוֹא		39PB6
-Mal.1.2	9	אָ֨ח		 		251	HNcmsa			3937c
-Mal.1.2	10	עֵשָׂ֤ו		 		6215	HNp			39x9c
-Mal.1.2	11	לְיַֽעֲקֹב֙		 		l/3290	HR/Np	לְ/יַֽעֲקֹב֙		39yNB
-Mal.1.2	12	נְאֻם		־		5002	HNcmsc			3929t
-Mal.1.2	13	יְהוָ֔ה		 		3068	HNp			39KZG
-Mal.1.2	14	וָאֹהַ֖ב		 		c/157	HC/Vqw1cs	וָ/אֹהַ֖ב		39TZE
-Mal.1.2	15	אֶֽת		־		853	HTo			39thY
-Mal.1.2	16	יַעֲקֹֽב		׃ 		3290	HNp			39JM7
-Mal.1.3	1	וְאֶת		־		c/853	HC/To	וְ/אֶת		39fpo
-Mal.1.3	2	עֵשָׂ֖ו		 		6215	HNp			39W26
-Mal.1.3	3	שָׂנֵ֑אתִי		 		8130	HVqp1cs			39yw4
-Mal.1.3	4	וָאָשִׂ֤ים		 		c/7760 a	HC/Vqw1cs	וָ/אָשִׂ֤ים		39jbg
-Mal.1.3	5	אֶת		־		853	HTo			39USR
-Mal.1.3	6	הָרָיו֙		 		2022	HNcmpc/Sp3ms	הָרָי/ו֙		39v6U
-Mal.1.3	7	שְׁמָמָ֔ה		 		8077 a	HNcfsa			395SS
-Mal.1.3	8	וְאֶת		־		c/853	HC/To	וְ/אֶת		39GzE
-Mal.1.3	9	נַחֲלָת֖וֹ		 		5159	HNcfsc/Sp3ms	נַחֲלָת֖/וֹ		39qCU
-Mal.1.3	10	לְתַנּ֥וֹת		 		l/8568	HR/Ncbpc	לְ/תַנּ֥וֹת		39g2y
-Mal.1.3	11	מִדְבָּֽר		׃ 		4057 b	HNcmsa			39jQb
-Mal.1.4	1	כִּֽי		־		3588 a	HC			39794
-Mal.1.4	2	תֹאמַ֨ר		 		559	HVqi3fs			39CsU
-Mal.1.4	3	אֱד֜וֹם		 		123	HNp			39XR4
-Mal.1.4	4	רֻשַּׁ֗שְׁנוּ		 		7567	HVPp1cp			39KvS
-Mal.1.4	5	וְנָשׁוּב֙		 		c/7725	HC/Vqi1cp	וְ/נָשׁוּב֙		39dBc
-Mal.1.4	6	וְנִבְנֶ֣ה		 		c/1129	HC/Vqi1cp	וְ/נִבְנֶ֣ה		39nAB
-Mal.1.4	7	חֳרָב֔וֹת		 		2723	HNcfpa			39kfX
-Mal.1.4	8	כֹּ֤ה		 		3541	HD			39Wkf
-Mal.1.4	9	אָמַר֙		 		559	HVqp3ms			39wrL
-Mal.1.4	10	יְהוָ֣ה		 		3068	HNp			393TL
-Mal.1.4	11	צְבָא֔וֹת		 		6635 b	HNcbpa			39LeN
-Mal.1.4	12	הֵ֥מָּה		 		1992	HPp3mp			39sMn
-Mal.1.4	13	יִבְנ֖וּ		 		1129	HVqi3mp			39Y3z
-Mal.1.4	14	וַאֲנִ֣י		 		c/589	HC/Pp1cs	וַ/אֲנִ֣י		39NQN
-Mal.1.4	15	אֶהֱר֑וֹס		 		2040	HVqi1cs			39uLf
-Mal.1.4	16	וְקָרְא֤וּ		 		c/7121	HC/Vqq3cp	וְ/קָרְא֤וּ		39kA7
-Mal.1.4	17	לָהֶם֙		 		l	HR/Sp3mp	לָ/הֶם֙		393TS
-Mal.1.4	18	גְּב֣וּל		 		1366	HNcmsc			39NFp
-Mal.1.4	19	רִשְׁעָ֔ה		 		7564	HNcfsa			397am
-Mal.1.4	20	וְהָעָ֛ם		 		c/d/5971 a	HC/Td/Ncmsa	וְ/הָ/עָ֛ם		39hh7
-Mal.1.4	21	אֲשֶׁר		־		834 a	HTr			39BsK
-Mal.1.4	22	זָעַ֥ם		 		2194	HVqp3ms			39fsu
-Mal.1.4	23	יְהוָ֖ה		 		3068	HNp			398M6
-Mal.1.4	24	עַד		־		5704	HR			39wM5
-Mal.1.4	25	עוֹלָֽם		׃ 		5769	HNcmsa			39qty
-Mal.1.5	1	וְעֵינֵיכֶ֖ם		 		c/5869 a	HC/Ncbdc/Sp2mp	וְ/עֵינֵי/כֶ֖ם		395gQ
-Mal.1.5	2	תִּרְאֶ֑ינָה		 		7200	HVqi3fp			39Xw6
-Mal.1.5	3	וְאַתֶּ֤ם		 		c/859 d	HC/Pp2mp	וְ/אַתֶּ֤ם		39eHJ
-Mal.1.5	4	תֹּֽאמְרוּ֙		 		559	HVqi2mp			39H6L
-Mal.1.5	5	יִגְדַּ֣ל		 		1431	HVqj3ms			39bmv
-Mal.1.5	6	יְהוָ֔ה		 		3068	HNp			39FV9
-Mal.1.5	7	מֵעַ֖ל		 		m/5921 a	HR/R	מֵ/עַ֖ל		39Xm1
-Mal.1.5	8	לִגְב֥וּל		 		l/1366	HR/Ncmsc	לִ/גְב֥וּל		39UE6
-Mal.1.5	9	יִשְׂרָאֵֽל		׃ 		3478	HNp			39goK
-Mal.1.6	1	בֵּ֛ן		 		1121 a	HNcmsa			39CyH
-Mal.1.6	2	יְכַבֵּ֥ד		 		3513	HVpi3ms			39A4a
-Mal.1.6	3	אָ֖ב		 		1	HNcmsa			395Pr
-Mal.1.6	4	וְעֶ֣בֶד		 		c/5650	HC/Ncmsa	וְ/עֶ֣בֶד		39L4k
-Mal.1.6	5	אֲדֹנָ֑יו		 		113	HNcmpc/Sp3ms	אֲדֹנָ֑י/ו		39Mnv
-Mal.1.6	6	וְאִם		־		c/518 a	HC/C	וְ/אִם		39mwU
-Mal.1.6	7	אָ֣ב		 		1	HNcmsa			39tKT
-Mal.1.6	8	אָ֣נִי		 		589	HPp1cs			39NRT
-Mal.1.6	9	אַיֵּ֣ה		 		346	HTi			39sRU
-Mal.1.6	10	כְבוֹדִ֡י		 		3519	HNcbsc/Sp1cs	כְבוֹדִ֡/י		39Wxq
-Mal.1.6	11	וְאִם		־		c/518 a	HC/C	וְ/אִם		399qY
-Mal.1.6	12	אֲדוֹנִ֣ים		 		113	HNcmpa			39n5f
-Mal.1.6	13	אָנִי֩		 		589	HPp1cs			39YUq
-Mal.1.6	14	אַיֵּ֨ה		 		346	HTi			39fQr
-Mal.1.6	15	מוֹרָאִ֜י		 		4172 a	HNcmsc/Sp1cs	מוֹרָאִ֜/י		39L7t
-Mal.1.6	16	אָמַ֣ר		 ׀ 		559	HVqp3ms			39A74
-Mal.1.6	17	יְהוָ֣ה		 		3068	HNp			39dNE
-Mal.1.6	18	צְבָא֗וֹת		 		6635 b	HNcbpa			39xdF
-Mal.1.6	19	לָכֶם֙		 		l	HR/Sp2mp	לָ/כֶם֙		39AYg
-Mal.1.6	20	הַכֹּֽהֲנִים֙		 		d/3548	HTd/Ncmpa	הַ/כֹּֽהֲנִים֙		39Ls9
-Mal.1.6	21	בּוֹזֵ֣י		 		959	HVqrmpc			39Snp
-Mal.1.6	22	שְׁמִ֔י		 		8034	HNcmsc/Sp1cs	שְׁמִ֔/י		3987B
-Mal.1.6	23	וַאֲמַרְתֶּ֕ם		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּ֕ם		39nLp
-Mal.1.6	24	בַּמֶּ֥ה		 		b/4100	HR/Ti	בַּ/מֶּ֥ה		39PzC
-Mal.1.6	25	בָזִ֖ינוּ		 		959	HVqp1cp			39NPq
-Mal.1.6	26	אֶת		־		853	HTo			39d5m
-Mal.1.6	27	שְׁמֶֽךָ		׃ 		8034	HNcmsc/Sp2ms	שְׁמֶֽ/ךָ		39BYa
-Mal.1.7	1	מַגִּישִׁ֤ים		 		5066	HVhrmpa			39LJh
-Mal.1.7	2	עַֽל		־		5921 a	HR			39tRR
-Mal.1.7	3	מִזְבְּחִי֙		 		4196	HNcmsc/Sp1cs	מִזְבְּחִ/י֙		39Q7E
-Mal.1.7	4	לֶ֣חֶם		 		3899	HNcbsa			39dv1
-Mal.1.7	5	מְגֹאָ֔ל		 		1351	HVPsmsa			39QwM
-Mal.1.7	6	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּ֖ם		39a62
-Mal.1.7	7	בַּמֶּ֣ה		 		b/4100	HR/Ti	בַּ/מֶּ֣ה		39KvD
-Mal.1.7	8	גֵֽאַלְנ֑וּךָ		 		1351	HVpp1cp/Sp2ms	גֵֽאַלְנ֑וּ/ךָ		39GLz
-Mal.1.7	9	בֶּאֱמָרְכֶ֕ם		 		b/559	HR/Vqc/Sp2mp	בֶּ/אֱמָרְ/כֶ֕ם		39BU7
-Mal.1.7	10	שֻׁלְחַ֥ן		 		7979	HNcmsc			39iy2
-Mal.1.7	11	יְהוָ֖ה		 		3068	HNp			39zQ2
-Mal.1.7	12	נִבְזֶ֥ה		 		959	HVNrmsa			39Wxx
-Mal.1.7	13	הֽוּא		׃ 		1931	HPp3ms			39jQ8
-Mal.1.8	1	וְכִֽי		־		c/3588 a	HC/C	וְ/כִֽי		39Haa
-Mal.1.8	2	תַגִּשׁ֨וּן		 		5066	HVhi2mp/Sn	תַגִּשׁ֨וּ/ן		39fJN
-Mal.1.8	3	עִוֵּ֤ר		 		5787	HAamsa			399KV
-Mal.1.8	4	לִזְבֹּ֨חַ֙		 		l/2076	HR/Vqc	לִ/זְבֹּ֨חַ֙		39F1s
-Mal.1.8	5	אֵ֣ין		 		369	HTn			39dns
-Mal.1.8	6	רָ֔ע		 		7451 a	HAamsa			39GK3
-Mal.1.8	7	וְכִ֥י		 		c/3588 a	HC/C	וְ/כִ֥י		39nRZ
-Mal.1.8	8	תַגִּ֛ישׁוּ		 		5066	HVhi2mp			39cpb
-Mal.1.8	9	פִּסֵּ֥חַ		 		6455	HAamsa			39zio
-Mal.1.8	10	וְחֹלֶ֖ה		 		c/2470 a	HC/Vqrmsa	וְ/חֹלֶ֖ה		39Qsh
-Mal.1.8	11	אֵ֣ין		 		369	HTn			39zTj
-Mal.1.8	12	רָ֑ע		 		7451 a	HAamsa			39fPi
-Mal.1.8	13	הַקְרִיבֵ֨הוּ		 		7126	HVhv2ms/Sp3ms	הַקְרִיבֵ֨/הוּ		39GYe
-Mal.1.8	14	נָ֜א		 		4994	HTe			39Bbz
-Mal.1.8	15	לְפֶחָתֶ֗ךָ		 		l/6346	HR/Ncmsc/Sp2ms	לְ/פֶחָתֶ֗/ךָ		39VA9
-Mal.1.8	16	הֲיִּרְצְךָ֙		 		i/7521	HTi/Vqi3ms/Sp2ms	הֲ/יִּרְצְ/ךָ֙		39fV3
-Mal.1.8	17	א֚וֹ		 		176 a	HC			39Sov
-Mal.1.8	18	הֲיִשָּׂ֣א		 		i/5375	HTi/Vqi3ms	הֲ/יִשָּׂ֣א		39V27
-Mal.1.8	19	פָנֶ֔יךָ		 		6440	HNcbpc/Sp2ms	פָנֶ֔י/ךָ		39ifp
-Mal.1.8	20	אָמַ֖ר		 		559	HVqp3ms			397ZG
-Mal.1.8	21	יְהוָ֥ה		 		3068	HNp			39B2d
-Mal.1.8	22	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39ewe
-Mal.1.9	1	וְעַתָּ֛ה		 		c/6258	HC/D	וְ/עַתָּ֛ה		39SV6
-Mal.1.9	2	חַלּוּ		־		2470 b	HVpv2mp			39G83
-Mal.1.9	3	נָ֥א		 		4994	HTe			39vzS
-Mal.1.9	4	פְנֵי		־		6440	HNcbpc			39Gq9
-Mal.1.9	5	אֵ֖ל		 		410	HNcmsa			393y8
-Mal.1.9	6	וִֽיחָנֵ֑נוּ		 		c/2603 a	HC/Vqj3ms/Sp1cp	וִֽ/יחָנֵ֑/נוּ		39TXw
-Mal.1.9	7	מִיֶּדְכֶם֙		 		m/3027	HR/Ncbsc/Sp2mp	מִ/יֶּדְ/כֶם֙		39Y4K
-Mal.1.9	8	הָ֣יְתָה		 		1961	HVqp3fs			39C32
-Mal.1.9	9	זֹּ֔את		 		2063	HPdxfs			39aMT
-Mal.1.9	10	הֲיִשָּׂ֤א		 		i/5375	HTi/Vqi3ms	הֲ/יִשָּׂ֤א		39Cof
-Mal.1.9	11	מִכֶּם֙		 		m/4480 a	HR/Sp2mp	מִ/כֶּם֙		39YWU
-Mal.1.9	12	פָּנִ֔ים		 		6440	HNcbpa			39rAQ
-Mal.1.9	13	אָמַ֖ר		 		559	HVqp3ms			39fLi
-Mal.1.9	14	יְהוָ֥ה		 		3068	HNp			39Ptj
-Mal.1.9	15	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39AJj
-Mal.1.10	1	מִ֤י		 		4310	HTi			399Hv
-Mal.1.10	2	גַם		־		1571	HD			39j1i
-Mal.1.10	3	בָּכֶם֙		 		b	HR/Sp2mp	בָּ/כֶם֙		39J9J
-Mal.1.10	4	וְיִסְגֹּ֣ר		 		c/5462	HC/Vqj3ms	וְ/יִסְגֹּ֣ר		39U4n
-Mal.1.10	5	דְּלָתַ֔יִם		 		1817 c	HNcfda			392Kt
-Mal.1.10	6	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		39RmH
-Mal.1.10	7	תָאִ֥ירוּ		 		215	HVhi2mp			39SWL
-Mal.1.10	8	מִזְבְּחִ֖י		 		4196	HNcmsc/Sp1cs	מִזְבְּחִ֖/י		3975P
-Mal.1.10	9	חִנָּ֑ם		 		2600	HD			393Lj
-Mal.1.10	10	אֵֽין		־		369	HTn			39Qa3
-Mal.1.10	11	לִ֨י		 		l	HR/Sp1cs	לִ֨/י		39WTe
-Mal.1.10	12	חֵ֜פֶץ		 		2656	HNcmsa			396VM
-Mal.1.10	13	בָּכֶ֗ם		 		b	HR/Sp2mp	בָּ/כֶ֗ם		39sKn
-Mal.1.10	14	אָמַר֙		 		559	HVqp3ms			39oAj
-Mal.1.10	15	יְהוָ֣ה		 		3068	HNp			39AxB
-Mal.1.10	16	צְבָא֔וֹת		 		6635 b	HNcbpa			39Ap3
-Mal.1.10	17	וּמִנְחָ֖ה		 		c/4503	HC/Ncfsa	וּ/מִנְחָ֖ה		39CEu
-Mal.1.10	18	לֹֽא		־		3808	HTn			39zpy
-Mal.1.10	19	אֶרְצֶ֥ה		 		7521	HVqi1cs			39FiN
-Mal.1.10	20	מִיֶּדְכֶֽם		׃ 		m/3027	HR/Ncbsc/Sp2mp	מִ/יֶּדְ/כֶֽם		39cLk
-Mal.1.11	1	כִּ֣י		 		3588 a	HC			3992v
-Mal.1.11	2	מִמִּזְרַח		־		m/4217	HR/Ncmsc	מִ/מִּזְרַח		39j63
-Mal.1.11	3	שֶׁ֜מֶשׁ		 		8121	HNcbsa			39LFW
-Mal.1.11	4	וְעַד		־		c/5704	HC/R	וְ/עַד		39FbT
-Mal.1.11	5	מְבוֹא֗וֹ		 		3996	HNcmsc/Sp3ms	מְבוֹא֗/וֹ		39Bx7
-Mal.1.11	6	גָּד֤וֹל		 		1419 a	HAamsa			39btu
-Mal.1.11	7	שְׁמִי֙		 		8034	HNcmsc/Sp1cs	שְׁמִ/י֙		39rTK
-Mal.1.11	8	בַּגּוֹיִ֔ם		 		b/1471 a	HRd/Ncmpa	בַּ/גּוֹיִ֔ם		39SHw
-Mal.1.11	9	וּבְכָל		־		c/b/3605	HC/R/Ncmsc	וּ/בְ/כָל		39VuH
-Mal.1.11	10	מָק֗וֹם		 		4725	HNcmsa			39Axb
-Mal.1.11	11	מֻקְטָ֥ר		 		6999 b	HVHsmsa			39xva
-Mal.1.11	12	מֻגָּ֛שׁ		 		5066	HVHsmsa			39NrT
-Mal.1.11	13	לִשְׁמִ֖י		 		l/8034	HR/Ncmsc/Sp1cs	לִ/שְׁמִ֖/י		39iAD
-Mal.1.11	14	וּמִנְחָ֣ה		 		c/4503	HC/Ncfsa	וּ/מִנְחָ֣ה		39372
-Mal.1.11	15	טְהוֹרָ֑ה		 		2889	HAafsa			39FMU
-Mal.1.11	16	כִּֽי		־		3588 a	HC			39SaV
-Mal.1.11	17	גָד֤וֹל		 		1419 a	HAamsa			394W9
-Mal.1.11	18	שְׁמִי֙		 		8034	HNcmsc/Sp1cs	שְׁמִ/י֙		39MmM
-Mal.1.11	19	בַּגּוֹיִ֔ם		 		b/1471 a	HRd/Ncmpa	בַּ/גּוֹיִ֔ם		39wJn
-Mal.1.11	20	אָמַ֖ר		 		559	HVqp3ms			39CQo
-Mal.1.11	21	יְהוָ֥ה		 		3068	HNp			39XyU
-Mal.1.11	22	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39BG4
-Mal.1.12	1	וְאַתֶּ֖ם		 		c/859 d	HC/Pp2mp	וְ/אַתֶּ֖ם		39YHH
-Mal.1.12	2	מְחַלְּלִ֣ים		 		2490 c	HVprmpa			39sHf
-Mal.1.12	3	אוֹת֑וֹ		 		853	HTo/Sp3ms	אוֹת֑/וֹ		39iee
-Mal.1.12	4	בֶּאֱמָרְכֶ֗ם		 		b/559	HR/Vqc/Sp2mp	בֶּ/אֱמָרְ/כֶ֗ם		393eS
-Mal.1.12	5	שֻׁלְחַ֤ן		 		7979	HNcmsc			39ddd
-Mal.1.12	6	אֲדֹנָי֙		 		136	HNcmpc/Sp1cs	אֲדֹנָ/י֙		39hxo
-Mal.1.12	7	מְגֹאָ֣ל		 		1351	HVPsmsa			39TW6
-Mal.1.12	8	ה֔וּא		 		1931	HPp3ms			39PVx
-Mal.1.12	9	וְנִיב֖וֹ		 		c/5108 b	HC/Ncmsc/Sp3ms	וְ/נִיב֖/וֹ		39PGK
-Mal.1.12	10	נִבְזֶ֥ה		 		959	HVNrmsa			39U4a
-Mal.1.12	11	אָכְלֽוֹ		׃ 		400	HNcmsc/Sp3ms	אָכְלֽ/וֹ		39dSQ
-Mal.1.13	1	וַאֲמַרְתֶּם֩		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּם֩		39Qbs
-Mal.1.13	2	הִנֵּ֨ה		 		2009	HTm			39ndZ
-Mal.1.13	3	מַתְּלָאָ֜ה		 		m/4972	HTi/Ncfsa	מַ/תְּלָאָ֜ה		39Xa1
-Mal.1.13	4	וְהִפַּחְתֶּ֣ם		 		c/5301	HC/Vhq2mp	וְ/הִפַּחְתֶּ֣ם		393yJ
-Mal.1.13	5	אוֹת֗וֹ		 		853	HTo/Sp3ms	אוֹת֗/וֹ		39B6c
-Mal.1.13	6	אָמַר֙		 		559	HVqp3ms			39bju
-Mal.1.13	7	יְהוָ֣ה		 		3068	HNp			39cn3
-Mal.1.13	8	צְבָא֔וֹת		 		6635 b	HNcbpa			397mS
-Mal.1.13	9	וַהֲבֵאתֶ֣ם		 		c/935	HC/Vhq2mp	וַ/הֲבֵאתֶ֣ם		39dJe
-Mal.1.13	10	גָּז֗וּל		 		1497	HVqsmsa			39WvG
-Mal.1.13	11	וְאֶת		־		c/853	HC/To	וְ/אֶת		39RXg
-Mal.1.13	12	הַפִּסֵּ֨חַ֙		 		d/6455	HTd/Aamsa	הַ/פִּסֵּ֨חַ֙		39pqY
-Mal.1.13	13	וְאֶת		־		c/853	HC/To	וְ/אֶת		39n9v
-Mal.1.13	14	הַ֣חוֹלֶ֔ה		 		d/2470 a	HTd/Vqrmsa	הַ֣/חוֹלֶ֔ה		39gYe
-Mal.1.13	15	וַהֲבֵאתֶ֖ם		 		c/935	HC/Vhq2mp	וַ/הֲבֵאתֶ֖ם		39eXj
-Mal.1.13	16	אֶת		־		853	HTo			398ro
-Mal.1.13	17	הַמִּנְחָ֑ה		 		d/4503	HTd/Ncfsa	הַ/מִּנְחָ֑ה		39v5z
-Mal.1.13	18	הַאֶרְצֶ֥ה		 		i/7521	HTi/Vqi1cs	הַ/אֶרְצֶ֥ה		39bCC
-Mal.1.13	19	אוֹתָ֛הּ		 		853	HTo/Sp3fs	אוֹתָ֛/הּ		396By
-Mal.1.13	20	מִיֶּדְכֶ֖ם		 		m/3027	HR/Ncbsc/Sp2mp	מִ/יֶּדְ/כֶ֖ם		39CZB
-Mal.1.13	21	אָמַ֥ר		 		559	HVqp3ms			39VTb
-Mal.1.13	22	יְהוָֽה		׃ ס 		3068	HNp			396qf
-Mal.1.14	1	וְאָר֣וּר		 	1	c/779	HC/Vqsmsa	וְ/אָר֣וּר		39efz
-Mal.1.14	2	נוֹכֵ֗ל		 		5230	HVqrmsa			39QG5
-Mal.1.14	3	וְיֵ֤שׁ		 		c/3426	HC/Tm	וְ/יֵ֤שׁ		393k3
-Mal.1.14	4	בְּעֶדְרוֹ֙		 		b/5739	HR/Ncmsc/Sp3ms	בְּ/עֶדְר/וֹ֙		391rL
-Mal.1.14	5	זָכָ֔ר		 		2145	HAamsa			39W2c
-Mal.1.14	6	וְנֹדֵ֛ר		 		c/5087	HC/Vqrmsa	וְ/נֹדֵ֛ר		39mL3
-Mal.1.14	7	וְזֹבֵ֥חַ		 		c/2076	HC/Vqrmsa	וְ/זֹבֵ֥חַ		39zfc
-Mal.1.14	8	מָשְׁחָ֖ת		 		7843	HVHsmsa			39sYp
-Mal.1.14	9	לַֽאדֹנָ֑י		 		l/136	HR/Ncmpc/Sp1cs	לַֽ/אדֹנָ֑/י		39GvF
-Mal.1.14	10	כִּי֩		 		3588 a	HC			39dAC
-Mal.1.14	11	מֶ֨לֶךְ		 		4428	HNcmsa			39i4W
-Mal.1.14	12	גָּד֜וֹל		 		1419 a	HAamsa			39chR
-Mal.1.14	13	אָ֗נִי		 		589	HPp1cs			39Ddq
-Mal.1.14	14	אָמַר֙		 		559	HVqp3ms			39dSp
-Mal.1.14	15	יְהוָ֣ה		 		3068	HNp			39ecS
-Mal.1.14	16	צְבָא֔וֹת		 		6635 b	HNcbpa			392tG
-Mal.1.14	17	וּשְׁמִ֖י		 		c/8034	HC/Ncmsc/Sp1cs	וּ/שְׁמִ֖/י		39Xzm
-Mal.1.14	18	נוֹרָ֥א		 		3372	HVNrmsa			39CCj
-Mal.1.14	19	בַגּוֹיִֽם		׃ 		b/1471 a	HRd/Ncmpa	בַ/גּוֹיִֽם		39gV8
-Mal.2.1	1	וְעַתָּ֗ה		 		c/6258	HC/D	וְ/עַתָּ֗ה		39Czz
-Mal.2.1	2	אֲלֵיכֶ֛ם		 		413	HR/Sp2mp	אֲלֵי/כֶ֛ם		39uXX
-Mal.2.1	3	הַמִּצְוָ֥ה		 		d/4687	HTd/Ncfsa	הַ/מִּצְוָ֥ה		39xCL
-Mal.2.1	4	הַזֹּ֖את		 		d/2063	HTd/Pdxfs	הַ/זֹּ֖את		39Qnr
-Mal.2.1	5	הַכֹּהֲנִֽים		׃ 		d/3548	HTd/Ncmpa	הַ/כֹּהֲנִֽים		396kU
-Mal.2.2	1	אִם		־		518 a	HC			39qry
-Mal.2.2	2	לֹ֣א		 		3808	HTn			39bvP
-Mal.2.2	3	תִשְׁמְע֡וּ		 		8085	HVqi2mp			39wjj
-Mal.2.2	4	וְאִם		־		c/518 a	HC/C	וְ/אִם		39Tn7
-Mal.2.2	5	לֹא֩		 		3808	HTn			39hEs
-Mal.2.2	6	תָשִׂ֨ימוּ		 		7760 a	HVqi2mp			39xAF
-Mal.2.2	7	עַל		־		5921 a	HR			39qg1
-Mal.2.2	8	לֵ֜ב		 		3820 a	HNcmsa			396w9
-Mal.2.2	9	לָתֵ֧ת		 		l/5414	HR/Vqc	לָ/תֵ֧ת		39wA4
-Mal.2.2	10	כָּב֣וֹד		 		3519	HNcbsa			39ibe
-Mal.2.2	11	לִשְׁמִ֗י		 		l/8034	HR/Ncmsc/Sp1cs	לִ/שְׁמִ֗/י		39v8V
-Mal.2.2	12	אָמַר֙		 		559	HVqp3ms			39T2S
-Mal.2.2	13	יְהוָ֣ה		 		3068	HNp			39tkJ
-Mal.2.2	14	צְבָא֔וֹת		 		6635 b	HNcbpa			39EXL
-Mal.2.2	15	וְשִׁלַּחְתִּ֤י		 		c/7971	HC/Vpq1cs	וְ/שִׁלַּחְתִּ֤י		39ZPN
-Mal.2.2	16	בָכֶם֙		 		b	HR/Sp2mp	בָ/כֶם֙		39q1G
-Mal.2.2	17	אֶת		־		853	HTo			39bYD
-Mal.2.2	18	הַמְּאֵרָ֔ה		 		d/3994	HTd/Ncfsa	הַ/מְּאֵרָ֔ה		39v2F
-Mal.2.2	19	וְאָרוֹתִ֖י		 		c/779	HC/Vqq1cs	וְ/אָרוֹתִ֖י		397vt
-Mal.2.2	20	אֶת		־		853	HTo			39kDm
-Mal.2.2	21	בִּרְכֽוֹתֵיכֶ֑ם		 		1293	HNcfpc/Sp2mp	בִּרְכֽוֹתֵי/כֶ֑ם		39doW
-Mal.2.2	22	וְגַם֙		 		c/1571	HC/Ta	וְ/גַם֙		39eRa
-Mal.2.2	23	אָרוֹתִ֔יהָ		 		779	HVqp1cs/Sp3fs	אָרוֹתִ֔י/הָ		39kDf
-Mal.2.2	24	כִּ֥י		 		3588 a	HC			3963G
-Mal.2.2	25	אֵינְכֶ֖ם		 		369	HTn/Sp2mp	אֵינְ/כֶ֖ם		39WPn
-Mal.2.2	26	שָׂמִ֥ים		 		7760 a	HVqrmpa			391jv
-Mal.2.2	27	עַל		־		5921 a	HR			39cK8
-Mal.2.2	28	לֵֽב		׃ 		3820 a	HNcmsa			39DDb
-Mal.2.3	1	הִנְנִ֨י		 		2005	HTm/Sp1cs	הִנְ/נִ֨י		39RCg
-Mal.2.3	2	גֹעֵ֤ר		 		1605	HVqrmsa			395KE
-Mal.2.3	3	לָכֶם֙		 		l	HR/Sp2mp	לָ/כֶם֙		39qVd
-Mal.2.3	4	אֶת		־		853	HTo			39koG
-Mal.2.3	5	הַזֶּ֔רַע		 		d/2233	HTd/Ncmsa	הַ/זֶּ֔רַע		39e6B
-Mal.2.3	6	וְזֵרִ֤יתִי		 		c/2219	HC/Vpq1cs	וְ/זֵרִ֤יתִי		398GY
-Mal.2.3	7	פֶ֨רֶשׁ֙		 		6569	HNcmsa			39GpK
-Mal.2.3	8	עַל		־		5921 a	HR			3968C
-Mal.2.3	9	פְּנֵיכֶ֔ם		 		6440	HNcbpc/Sp2mp	פְּנֵי/כֶ֔ם		39CMz
-Mal.2.3	10	פֶּ֖רֶשׁ		 		6569	HNcmsc			39D4c
-Mal.2.3	11	חַגֵּיכֶ֑ם		 		2282	HNcmpc/Sp2mp	חַגֵּי/כֶ֑ם		39ta1
-Mal.2.3	12	וְנָשָׂ֥א		 		c/5375	HC/Vqq3ms	וְ/נָשָׂ֥א		39JnD
-Mal.2.3	13	אֶתְכֶ֖ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֖ם		39jfz
-Mal.2.3	14	אֵלָֽיו		׃ 		413	HR/Sp3ms	אֵלָֽי/ו		39ErQ
-Mal.2.4	1	וִֽידַעְתֶּ֕ם		 		c/3045	HC/Vqq2mp	וִֽ/ידַעְתֶּ֕ם		394fv
-Mal.2.4	2	כִּ֚י		 		3588 a	HC			39yDv
-Mal.2.4	3	שִׁלַּ֣חְתִּי		 		7971	HVpp1cs			39jyT
-Mal.2.4	4	אֲלֵיכֶ֔ם		 		413	HR/Sp2mp	אֲלֵי/כֶ֔ם		39Unh
-Mal.2.4	5	אֵ֖ת		 		853	HTo			39QH2
-Mal.2.4	6	הַמִּצְוָ֣ה		 		d/4687	HTd/Ncfsa	הַ/מִּצְוָ֣ה		39xxn
-Mal.2.4	7	הַזֹּ֑את		 		d/2063	HTd/Pdxfs	הַ/זֹּ֑את		39ou4
-Mal.2.4	8	לִֽהְי֤וֹת		 		l/1961	HR/Vqc	לִֽ/הְי֤וֹת		393KZ
-Mal.2.4	9	בְּרִיתִי֙		 		1285	HNcfsc/Sp1cs	בְּרִיתִ/י֙		39jNE
-Mal.2.4	10	אֶת		־		854	HR			39hj3
-Mal.2.4	11	לֵוִ֔י		 		3878	HNp			39iDs
-Mal.2.4	12	אָמַ֖ר		 		559	HVqp3ms			396Lo
-Mal.2.4	13	יְהוָ֥ה		 		3068	HNp			39JZq
-Mal.2.4	14	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39ZpQ
-Mal.2.5	1	בְּרִיתִ֣י		 ׀ 		1285	HNcfsc/Sp1cs	בְּרִיתִ֣/י		399gS
-Mal.2.5	2	הָיְתָ֣ה		 		1961	HVqp3fs			39LAe
-Mal.2.5	3	אִתּ֗וֹ		 		854	HR/Sp3ms	אִתּ֗/וֹ		39qK3
-Mal.2.5	4	הַֽחַיִּים֙		 		d/2416 e	HTd/Ncmpa	הַֽ/חַיִּים֙		391Cv
-Mal.2.5	5	וְהַ֨שָּׁל֔וֹם		 		c/d/7965	HC/Td/Ncmsa	וְ/הַ֨/שָּׁל֔וֹם		39PBQ
-Mal.2.5	6	וָאֶתְּנֵֽם		־		c/5414	HC/Vqw1cs/Sp3mp	וָ/אֶתְּנֵֽ/ם		39mr5
-Mal.2.5	7	ל֥וֹ		 		l	HR/Sp3ms	ל֥/וֹ		39QDu
-Mal.2.5	8	מוֹרָ֖א		 		4172 a	HNcmsa			39PbY
-Mal.2.5	9	וַיִּֽירָאֵ֑נִי		 		c/3372	HC/Vqw3ms/Sp1cs	וַ/יִּֽירָאֵ֑/נִי		39Ew6
-Mal.2.5	10	וּמִפְּנֵ֥י		 		c/m/6440	HC/R/Ncbpc	וּ/מִ/פְּנֵ֥י		3974R
-Mal.2.5	11	שְׁמִ֖י		 		8034	HNcmsc/Sp1cs	שְׁמִ֖/י		396zt
-Mal.2.5	12	נִחַ֥ת		 		2865	HVNp3ms			39zEm
-Mal.2.5	13	הֽוּא		׃ 		1931	HPp3ms			392dm
-Mal.2.6	1	תּוֹרַ֤ת		 		8451	HNcfsc			39uYh
-Mal.2.6	2	אֱמֶת֙		 		571	HNcfsa			39YxK
-Mal.2.6	3	הָיְתָ֣ה		 		1961	HVqp3fs			39aSJ
-Mal.2.6	4	בְּפִ֔יהוּ		 		b/6310	HR/Ncmsc/Sp3ms	בְּ/פִ֔י/הוּ		39Kz2
-Mal.2.6	5	וְעַוְלָ֖ה		 		c/5766 b	HC/Ncbsa	וְ/עַוְלָ֖ה		39YhQ
-Mal.2.6	6	לֹא		־		3808	HTn			39azZ
-Mal.2.6	7	נִמְצָ֣א		 		4672	HVNp3ms			39oiy
-Mal.2.6	8	בִשְׂפָתָ֑יו		 		b/8193	HR/Ncfdc/Sp3ms	בִ/שְׂפָתָ֑י/ו		39gPX
-Mal.2.6	9	בְּשָׁל֤וֹם		 		b/7965	HR/Ncmsa	בְּ/שָׁל֤וֹם		39gtq
-Mal.2.6	10	וּבְמִישׁוֹר֙		 		c/b/4334	HC/R/Ncmsa	וּ/בְ/מִישׁוֹר֙		39HSQ
-Mal.2.6	11	הָלַ֣ךְ		 		1980	HVqp3ms			39fbB
-Mal.2.6	12	אִתִּ֔י		 		854	HR/Sp1cs	אִתִּ֔/י		39k1L
-Mal.2.6	13	וְרַבִּ֖ים		 		c/7227 a	HC/Aampa	וְ/רַבִּ֖ים		392tS
-Mal.2.6	14	הֵשִׁ֥יב		 		7725	HVhp3ms			39EVu
-Mal.2.6	15	מֵעָוֺֽן		׃ 		m/5771	HR/Ncbsa	מֵ/עָוֺֽן		39ygU
-Mal.2.7	1	כִּֽי		־		3588 a	HC			39swV
-Mal.2.7	2	שִׂפְתֵ֤י		 		8193	HNcfdc			39HjU
-Mal.2.7	3	כֹהֵן֙		 		3548	HNcmsa			39d3U
-Mal.2.7	4	יִשְׁמְרוּ		־		8104	HVqi3mp			39NtK
-Mal.2.7	5	דַ֔עַת		 		1847	HNcfsa			39U94
-Mal.2.7	6	וְתוֹרָ֖ה		 		c/8451	HC/Ncfsa	וְ/תוֹרָ֖ה		39zqr
-Mal.2.7	7	יְבַקְשׁ֣וּ		 		1245	HVpi3mp			396JA
-Mal.2.7	8	מִפִּ֑יהוּ		 		m/6310	HR/Ncmsc/Sp3ms	מִ/פִּ֑י/הוּ		39JyD
-Mal.2.7	9	כִּ֛י		 		3588 a	HC			39jjy
-Mal.2.7	10	מַלְאַ֥ךְ		 		4397	HNcmsc			3979E
-Mal.2.7	11	יְהוָֽה		־		3068	HNp			39Zuo
-Mal.2.7	12	צְבָא֖וֹת		 		6635 b	HNcbpa			39LXS
-Mal.2.7	13	הֽוּא		׃ 		1931	HPp3ms			39mR4
-Mal.2.8	1	וְאַתֶּם֙		 		c/859 d	HC/Pp2mp	וְ/אַתֶּם֙		39MC8
-Mal.2.8	2	סַרְתֶּ֣ם		 		5493	HVqp2mp			39BnR
-Mal.2.8	3	מִן		־		4480 a	HR			39PUg
-Mal.2.8	4	הַדֶּ֔רֶךְ		 		d/1870	HTd/Ncbsa	הַ/דֶּ֔רֶךְ		39pUN
-Mal.2.8	5	הִכְשַׁלְתֶּ֥ם		 		3782	HVhp2mp			39gc8
-Mal.2.8	6	רַבִּ֖ים		 		7227 a	HAampa			39Lsp
-Mal.2.8	7	בַּתּוֹרָ֑ה		 		b/8451	HRd/Ncfsa	בַּ/תּוֹרָ֑ה		39SAE
-Mal.2.8	8	שִֽׁחַתֶּם֙		 		7843	HVpp2mp			393gY
-Mal.2.8	9	בְּרִ֣ית		 		1285	HNcfsc			39RuM
-Mal.2.8	10	הַלֵּוִ֔י		 		d/3878	HTd/Np	הַ/לֵּוִ֔י		39WFU
-Mal.2.8	11	אָמַ֖ר		 		559	HVqp3ms			39BJv
-Mal.2.8	12	יְהוָ֥ה		 		3068	HNp			39ExP
-Mal.2.8	13	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39ypu
-Mal.2.9	1	וְגַם		־		c/1571	HC/Ta	וְ/גַם		39mP3
-Mal.2.9	2	אֲנִ֞י		 		589	HPp1cs			39V8b
-Mal.2.9	3	נָתַ֧תִּי		 		5414	HVqp1cs			39suQ
-Mal.2.9	4	אֶתְכֶ֛ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֛ם		391Su
-Mal.2.9	5	נִבְזִ֥ים		 		959	HVNsmpa			39MEz
-Mal.2.9	6	וּשְׁפָלִ֖ים		 		c/8217	HC/Aampa	וּ/שְׁפָלִ֖ים		39Q2u
-Mal.2.9	7	לְכָל		־		l/3605	HR/Ncmsc	לְ/כָל		39yT5
-Mal.2.9	8	הָעָ֑ם		 		d/5971 a	HTd/Ncmsa	הָ/עָ֑ם		39b5Q
-Mal.2.9	9	כְּפִ֗י		 		k/6310	HR/Ncmsc	כְּ/פִ֗י		39F88
-Mal.2.9	10	אֲשֶׁ֤ר		 		834 a	HTr			39AXb
-Mal.2.9	11	אֵֽינְכֶם֙		 		369	HTn/Sp2mp	אֵֽינְ/כֶם֙		39Wjz
-Mal.2.9	12	שֹׁמְרִ֣ים		 		8104	HVqrmpa			39bPJ
-Mal.2.9	13	אֶת		־		853	HTo			39hS1
-Mal.2.9	14	דְּרָכַ֔י		 		1870	HNcbpc/Sp1cs	דְּרָכַ֔/י		39h53
-Mal.2.9	15	וְנֹשְׂאִ֥ים		 		c/5375	HC/Vqrmpa	וְ/נֹשְׂאִ֥ים		39vpK
-Mal.2.9	16	פָּנִ֖ים		 		6440	HNcbpa			39G6E
-Mal.2.9	17	בַּתּוֹרָֽה		׃ פ 		b/8451	HRd/Ncfsa	בַּ/תּוֹרָֽה		394vX
-Mal.2.10	1	הֲל֨וֹא		 	1	i/3808	HTi/Tn	הֲ/ל֨וֹא		39X1R
-Mal.2.10	2	אָ֤ב		 		1	HNcmsa			39bsu
-Mal.2.10	3	אֶחָד֙		 		259	HAcmsa			39Ygn
-Mal.2.10	4	לְכֻלָּ֔נוּ		 		l/3605	HR/Ncmsc/Sp1cp	לְ/כֻלָּ֔/נוּ		392gM
-Mal.2.10	5	הֲל֛וֹא		 		i/3808	HTi/Tn	הֲ/ל֛וֹא		39pAw
-Mal.2.10	6	אֵ֥ל		 		410	HNcmsa			39mVV
-Mal.2.10	7	אֶֽחָ֖ד		 		259	HAcmsa			39FMa
-Mal.2.10	8	בְּרָאָ֑נוּ		 		1254 a	HVqp3ms/Sp1cp	בְּרָאָ֑/נוּ		39KPU
-Mal.2.10	9	מַדּ֗וּעַ		 		4069	HTi			39ki2
-Mal.2.10	10	נִבְגַּד֙		 		898	HVqi1cp			395pZ
-Mal.2.10	11	אִ֣ישׁ		 		376	HNcmsa			39HWo
-Mal.2.10	12	בְּאָחִ֔יו		 		b/251	HR/Ncmsc/Sp3ms	בְּ/אָחִ֔י/ו		39zkA
-Mal.2.10	13	לְחַלֵּ֖ל		 		l/2490 c	HR/Vpc	לְ/חַלֵּ֖ל		39JMT
-Mal.2.10	14	בְּרִ֥ית		 		1285	HNcfsc			39jEX
-Mal.2.10	15	אֲבֹתֵֽינוּ		׃ 		1	HNcmpc/Sp1cp	אֲבֹתֵֽי/נוּ		39uUA
-Mal.2.11	1	בָּגְדָ֣ה		 		898	HVqp3fs			39tKf
-Mal.2.11	2	יְהוּדָ֔ה		 		3063	HNp			39awE
-Mal.2.11	3	וְתוֹעֵבָ֛ה		 		c/8441	HC/Ncfsa	וְ/תוֹעֵבָ֛ה		39yNT
-Mal.2.11	4	נֶעֶשְׂתָ֥ה		 		6213 a	HVNp3fs			39Azu
-Mal.2.11	5	בְיִשְׂרָאֵ֖ל		 		b/3478	HR/Np	בְ/יִשְׂרָאֵ֖ל		39884
-Mal.2.11	6	וּבִירֽוּשָׁלִָ֑ם		 		c/b/3389	HC/R/Np	וּ/בִ/ירֽוּשָׁלִָ֑ם		39XMu
-Mal.2.11	7	כִּ֣י		 ׀ 		3588 a	HC			39mrn
-Mal.2.11	8	חִלֵּ֣ל		 		2490 c	HVpp3ms			39Xh9
-Mal.2.11	9	יְהוּדָ֗ה		 		3063	HNp			39D3a
-Mal.2.11	10	קֹ֤דֶשׁ		 		6944	HNcmsc			39wEr
-Mal.2.11	11	יְהוָה֙		 		3068	HNp			39Rvc
-Mal.2.11	12	אֲשֶׁ֣ר		 		834 a	HTr			39c6V
-Mal.2.11	13	אָהֵ֔ב		 		157	HVqp3ms			398eM
-Mal.2.11	14	וּבָעַ֖ל		 		c/1166	HC/Vqp3ms	וּ/בָעַ֖ל		39xkK
-Mal.2.11	15	בַּת		־		1323	HNcfsc			39rGa
-Mal.2.11	16	אֵ֥ל		 		410	HNcmsc			39fp1
-Mal.2.11	17	נֵכָֽר		׃ 		5236	HNcmsa			39Y9g
-Mal.2.12	1	יַכְרֵ֨ת		 		3772	HVhj3ms			39mGU
-Mal.2.12	2	יְהוָ֜ה		 		3068	HNp			39gBW
-Mal.2.12	3	לָאִ֨ישׁ		 		l/376	HRd/Ncmsa	לָ/אִ֨ישׁ		39eLD
-Mal.2.12	4	אֲשֶׁ֤ר		 		834 a	HTr			3993F
-Mal.2.12	5	יַעֲשֶׂ֨נָּה֙		 		6213 a	HVqi3ms/Sn	יַעֲשֶׂ֨/נָּה֙		39eyL
-Mal.2.12	6	עֵ֣ר		 		5782	HVqrmsa			39pm7
-Mal.2.12	7	וְעֹנֶ֔ה		 		c/6030 b	HC/Vqrmsa	וְ/עֹנֶ֔ה		39teU
-Mal.2.12	8	מֵאָהֳלֵ֖י		 		m/168	HR/Ncmpc	מֵ/אָהֳלֵ֖י		39c58
-Mal.2.12	9	יַֽעֲקֹ֑ב		 		3290	HNp			39MRA
-Mal.2.12	10	וּמַגִּ֣ישׁ		 		c/5066	HC/Vhrmsa	וּ/מַגִּ֣ישׁ		39xp4
-Mal.2.12	11	מִנְחָ֔ה		 		4503	HNcfsa			39Hki
-Mal.2.12	12	לַֽיהוָ֖ה		 		l/3068	HR/Np	לַֽ/יהוָ֖ה		39QvZ
-Mal.2.12	13	צְבָאֽוֹת		׃ פ 		6635 b	HNcbpa			39S38
-Mal.2.13	1	וְזֹאת֙		 	1	c/2063	HC/Pdxfs	וְ/זֹאת֙		39eN1
-Mal.2.13	2	שֵׁנִ֣ית		 		8145	HAofsa			39HoD
-Mal.2.13	3	תַּֽעֲשׂ֔וּ		 		6213 a	HVqi2mp			39P5s
-Mal.2.13	4	כַּסּ֤וֹת		 		3680	HVpc			395QX
-Mal.2.13	5	דִּמְעָה֙		 		1832	HNcfsa			39Mxy
-Mal.2.13	6	אֶת		־		853	HTo			39w6u
-Mal.2.13	7	מִזְבַּ֣ח		 		4196	HNcmsc			39e3z
-Mal.2.13	8	יְהוָ֔ה		 		3068	HNp			392c6
-Mal.2.13	9	בְּכִ֖י		 		1065	HNcmsa			393RL
-Mal.2.13	10	וַֽאֲנָקָ֑ה		 		c/603	HC/Ncfsa	וַֽ/אֲנָקָ֑ה		39JUf
-Mal.2.13	11	מֵאֵ֣ין		 		m/369	HR/Tn	מֵ/אֵ֣ין		39ce9
-Mal.2.13	12	ע֗וֹד		 		5750	HD			39dPK
-Mal.2.13	13	פְּנוֹת֙		 		6437	HVqc			39vLv
-Mal.2.13	14	אֶל		־		413	HR			39UrG
-Mal.2.13	15	הַמִּנְחָ֔ה		 		d/4503	HTd/Ncfsa	הַ/מִּנְחָ֔ה		39Sxc
-Mal.2.13	16	וְלָקַ֥חַת		 		c/l/3947	HC/R/Vqc	וְ/לָ/קַ֥חַת		39xwN
-Mal.2.13	17	רָצ֖וֹן		 		7522	HNcmsa			39GjY
-Mal.2.13	18	מִיֶּדְכֶֽם		׃ 		m/3027	HR/Ncbsc/Sp2mp	מִ/יֶּדְ/כֶֽם		39KNo
-Mal.2.14	1	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּ֖ם		39NLD
-Mal.2.14	2	עַל		־		5921 a	HR			39GUh
-Mal.2.14	3	מָ֑ה		 		4100	HTi			395aF
-Mal.2.14	4	עַ֡ל		 		5921 a	HR			39taY
-Mal.2.14	5	כִּי		־		3588 a	HC			39EZz
-Mal.2.14	6	יְהוָה֩		 		3068	HNp			39Hnw
-Mal.2.14	7	הֵעִ֨יד		 		5749 b	HVhp3ms			39pXi
-Mal.2.14	8	בֵּינְךָ֜		 		996	HR/Sp2ms	בֵּינְ/ךָ֜		39Nq4
-Mal.2.14	9	וּבֵ֣ין		 ׀ 		c/996	HC/R	וּ/בֵ֣ין		39rZH
-Mal.2.14	10	אֵ֣שֶׁת		 		802	HNcfsc			39GtT
-Mal.2.14	11	נְעוּרֶ֗יךָ		 		5271 a	HNcbpc/Sp2ms	נְעוּרֶ֗י/ךָ		39kwz
-Mal.2.14	12	אֲשֶׁ֤ר		 		834 a	HTr			39tc4
-Mal.2.14	13	אַתָּה֙		 		859 a	HPp2ms			39CMD
-Mal.2.14	14	בָּגַ֣דְתָּה		 		898	HVqp2ms			395eq
-Mal.2.14	15	בָּ֔הּ		 		b	HR/Sp3fs	בָּ֔/הּ		39Cj2
-Mal.2.14	16	וְהִ֥יא		 		c/1931	HC/Pp3fs	וְ/הִ֥יא		39Ttm
-Mal.2.14	17	חֲבֶרְתְּךָ֖		 		2278	HNcfsc/Sp2ms	חֲבֶרְתְּ/ךָ֖		396Vi
-Mal.2.14	18	וְאֵ֥שֶׁת		 		c/802	HC/Ncfsc	וְ/אֵ֥שֶׁת		39V8W
-Mal.2.14	19	בְּרִיתֶֽךָ		׃ 		1285	HNcfsc/Sp2ms	בְּרִיתֶֽ/ךָ		39zg2
-Mal.2.15	1	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		39gXh
-Mal.2.15	2	אֶחָ֣ד		 		259	HAcmsa			393iR
-Mal.2.15	3	עָשָׂ֗ה		 		6213 a	HVqp3ms			39RoG
-Mal.2.15	4	וּשְׁאָ֥ר		 		c/7605	HC/Ncmsc	וּ/שְׁאָ֥ר		39jP7
-Mal.2.15	5	ר֨וּחַ֙		 		7307	HNcbsa			39vCn
-Mal.2.15	6	ל֔וֹ		 		l	HR/Sp3ms	ל֔/וֹ		39jv3
-Mal.2.15	7	וּמָה֙		 		c/4100	HC/Ti	וּ/מָה֙		39ggL
-Mal.2.15	8	הָֽאֶחָ֔ד		 		d/259	HTd/Acmsa	הָֽ/אֶחָ֔ד		39MVq
-Mal.2.15	9	מְבַקֵּ֖שׁ		 		1245	HVprmsa			39g1y
-Mal.2.15	10	זֶ֣רַע		 		2233	HNcmsc			39CBH
-Mal.2.15	11	אֱלֹהִ֑ים		 		430	HNcmpa			393t6
-Mal.2.15	12	וְנִשְׁמַרְתֶּם֙		 		c/8104	HC/VNq2mp	וְ/נִשְׁמַרְתֶּם֙		39g33
-Mal.2.15	13	בְּר֣וּחֲכֶ֔ם		 		b/7307	HR/Ncbsc/Sp2mp	בְּ/ר֣וּחֲ/כֶ֔ם		39LDn
-Mal.2.15	14	וּבְאֵ֥שֶׁת		 		c/b/802	HC/R/Ncfsc	וּ/בְ/אֵ֥שֶׁת		393jG
-Mal.2.15	15	נְעוּרֶ֖יךָ		 		5271 a	HNcbpc/Sp2ms	נְעוּרֶ֖י/ךָ		39WDP
-Mal.2.15	16	אַל		־		408	HTn			39eeF
-Mal.2.15	17	יִבְגֹּֽד		׃ 		898	HVqj3ms			39idA
-Mal.2.16	1	כִּֽי		־		3588 a	HC			39Z4D
-Mal.2.16	2	שָׂנֵ֣א		 		8130	HVqp3ms			39VMC
-Mal.2.16	3	שַׁלַּ֗ח		 		7971	HVpc			39K8W
-Mal.2.16	4	אָמַ֤ר		 		559	HVqp3ms			396RX
-Mal.2.16	5	יְהוָה֙		 		3068	HNp			39bYm
-Mal.2.16	6	אֱלֹהֵ֣י		 		430	HNcmpc			39M7H
-Mal.2.16	7	יִשְׂרָאֵ֔ל		 		3478	HNp			39gcK
-Mal.2.16	8	וְכִסָּ֤ה		 		c/3680	HC/Vpq3ms	וְ/כִסָּ֤ה		39p7s
-Mal.2.16	9	חָמָס֙		 		2555	HNcmsa			39ZBR
-Mal.2.16	10	עַל		־		5921 a	HR			39ACh
-Mal.2.16	11	לְבוּשׁ֔וֹ		 		3830	HNcmsc/Sp3ms	לְבוּשׁ֔/וֹ		39mnL
-Mal.2.16	12	אָמַ֖ר		 		559	HVqp3ms			3989r
-Mal.2.16	13	יְהוָ֣ה		 		3068	HNp			39GmF
-Mal.2.16	14	צְבָא֑וֹת		 		6635 b	HNcbpa			39fcv
-Mal.2.16	15	וְנִשְׁמַרְתֶּ֥ם		 		c/8104	HC/VNq2mp	וְ/נִשְׁמַרְתֶּ֥ם		39knb
-Mal.2.16	16	בְּרוּחֲכֶ֖ם		 		b/7307	HR/Ncbsc/Sp2mp	בְּ/רוּחֲ/כֶ֖ם		39Qpj
-Mal.2.16	17	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		39MDS
-Mal.2.16	18	תִבְגֹּֽדוּ		׃ ס 		898	HVqi2mp			39YBx
-Mal.2.17	1	הוֹגַעְתֶּ֤ם		 	1	3021	HVhp2mp			39kMZ
-Mal.2.17	2	יְהוָה֙		 		3068	HNp			39uqC
-Mal.2.17	3	בְּדִבְרֵיכֶ֔ם		 		b/1697	HR/Ncmpc/Sp2mp	בְּ/דִבְרֵי/כֶ֔ם		39VY5
-Mal.2.17	4	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּ֖ם		39WJY
-Mal.2.17	5	בַּמָּ֣ה		 		b/4100	HR/Ti	בַּ/מָּ֣ה		39brh
-Mal.2.17	6	הוֹגָ֑עְנוּ		 		3021	HVhp1cp			39w1U
-Mal.2.17	7	בֶּאֱמָרְכֶ֗ם		 		b/559	HR/Vqc/Sp2mp	בֶּ/אֱמָרְ/כֶ֗ם		39aqT
-Mal.2.17	8	כָּל		־		3605	HNcmsc			39zXi
-Mal.2.17	9	עֹ֨שֵׂה		 		6213 a	HVqrmsc			39H8a
-Mal.2.17	10	רָ֜ע		 		7451 a	HAamsa			39Sjh
-Mal.2.17	11	ט֣וֹב		 ׀ 		2896 a	HAamsa			39oYp
-Mal.2.17	12	בְּעֵינֵ֣י		 		b/5869 a	HR/Ncbdc	בְּ/עֵינֵ֣י		39Pht
-Mal.2.17	13	יְהוָ֗ה		 		3068	HNp			39idy
-Mal.2.17	14	וּבָהֶם֙		 		c/b	HC/R/Sp3mp	וּ/בָ/הֶם֙		39PU6
-Mal.2.17	15	ה֣וּא		 		1931	HPp3ms			39FCP
-Mal.2.17	16	חָפֵ֔ץ		 		2654 a	HVqp3ms			39YuY
-Mal.2.17	17	א֥וֹ		 		176 a	HC			398Js
-Mal.2.17	18	אַיֵּ֖ה		 		346	HTi			39FyK
-Mal.2.17	19	אֱלֹהֵ֥י		 		430	HNcmpc			39XjR
-Mal.2.17	20	הַמִּשְׁפָּֽט		׃ 		d/4941	HTd/Ncmsa	הַ/מִּשְׁפָּֽט		39jaD
-Mal.3.1	1	הִנְנִ֤י		 		2005	HTm/Sp1cs	הִנְ/נִ֤י		39W7V
-Mal.3.1	2	שֹׁלֵחַ֙		 		7971	HVqrmsa			39U2Y
-Mal.3.1	3	מַלְאָכִ֔י		 		4397	HNcmsc/Sp1cs	מַלְאָכִ֔/י		398na
-Mal.3.1	4	וּפִנָּה		־		c/6437	HC/Vpq3ms	וּ/פִנָּה		39sgw
-Mal.3.1	5	דֶ֖רֶךְ		 		1870	HNcbsa			39MDX
-Mal.3.1	6	לְפָנָ֑י		 		l/6440	HR/Ncbpc/Sp1cs	לְ/פָנָ֑/י		39pPp
-Mal.3.1	7	וּפִתְאֹם֩		 		c/6597	HC/D	וּ/פִתְאֹם֩		39ieN
-Mal.3.1	8	יָב֨וֹא		 		935	HVqi3ms			39Csj
-Mal.3.1	9	אֶל		־		413	HR			39rHn
-Mal.3.1	10	הֵיכָל֜וֹ		 		1964	HNcmsc/Sp3ms	הֵיכָל֜/וֹ		39ViB
-Mal.3.1	11	הָאָד֣וֹן		 ׀ 		d/113	HTd/Ncmsa	הָ/אָד֣וֹן		39CFo
-Mal.3.1	12	אֲשֶׁר		־		834 a	HTr			395Ja
-Mal.3.1	13	אַתֶּ֣ם		 		859 d	HPp2mp			39UXS
-Mal.3.1	14	מְבַקְשִׁ֗ים		 		1245	HVprmpa			39YQ8
-Mal.3.1	15	וּמַלְאַ֨ךְ		 		c/4397	HC/Ncmsc	וּ/מַלְאַ֨ךְ		39Abd
-Mal.3.1	16	הַבְּרִ֜ית		 		d/1285	HTd/Ncfsa	הַ/בְּרִ֜ית		392UV
-Mal.3.1	17	אֲשֶׁר		־		834 a	HTr			39ZtS
-Mal.3.1	18	אַתֶּ֤ם		 		859 d	HPp2mp			39gMU
-Mal.3.1	19	חֲפֵצִים֙		 		2655	HAampa			39nWb
-Mal.3.1	20	הִנֵּה		־		2009	HTm			39GXk
-Mal.3.1	21	בָ֔א		 		935	HVqrmsa			39TZa
-Mal.3.1	22	אָמַ֖ר		 		559	HVqp3ms			395qp
-Mal.3.1	23	יְהוָ֥ה		 		3068	HNp			39uHZ
-Mal.3.1	24	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39pAL
-Mal.3.2	1	וּמִ֤י		 		c/4310	HC/Ti	וּ/מִ֤י		39hSr
-Mal.3.2	2	מְכַלְכֵּל֙		 		3557	HVlrmsa			39ZMk
-Mal.3.2	3	אֶת		־		853	HTo			39irW
-Mal.3.2	4	י֣וֹם		 		3117	HNcmsc			39x72
-Mal.3.2	5	בּוֹא֔וֹ		 		935	HVqc/Sp3ms	בּוֹא֔/וֹ		39FYV
-Mal.3.2	6	וּמִ֥י		 		c/4310	HC/Ti	וּ/מִ֥י		39Uoo
-Mal.3.2	7	הָעֹמֵ֖ד		 		d/5975	HTd/Vqrmsa	הָ/עֹמֵ֖ד		39sC3
-Mal.3.2	8	בְּהֵרָֽאוֹת֑וֹ		 		b/7200	HR/VNc/Sp3ms	בְּ/הֵרָֽאוֹת֑/וֹ		394CS
-Mal.3.2	9	כִּֽי		־		3588 a	HC			396n2
-Mal.3.2	10	הוּא֙		 		1931	HPp3ms			39HqY
-Mal.3.2	11	כְּאֵ֣שׁ		 		k/784	HR/Ncbsa	כְּ/אֵ֣שׁ		39BFZ
-Mal.3.2	12	מְצָרֵ֔ף		 		6884	HVprmsa			39shy
-Mal.3.2	13	וּכְבֹרִ֖ית		 		c/k/1287	HC/R/Ncfsa	וּ/כְ/בֹרִ֖ית		39nzj
-Mal.3.2	14	מְכַבְּסִֽים		׃ 		3526	HVprmpa			39vpT
-Mal.3.3	1	וְיָשַׁ֨ב		 		c/3427	HC/Vqq3ms	וְ/יָשַׁ֨ב		393Sx
-Mal.3.3	2	מְצָרֵ֤ף		 		6884	HVprmsa			39qVv
-Mal.3.3	3	וּמְטַהֵר֙		 		c/2891	HC/Vprmsa	וּ/מְטַהֵר֙		39Kov
-Mal.3.3	4	כֶּ֔סֶף		 		3701	HNcmsa			39HNy
-Mal.3.3	5	וְטִהַ֤ר		 		c/2891	HC/Vpq3ms	וְ/טִהַ֤ר		39Ta6
-Mal.3.3	6	אֶת		־		853	HTo			39ER2
-Mal.3.3	7	בְּנֵֽי		־		1121 a	HNcmpc			39yP1
-Mal.3.3	8	לֵוִי֙		 		3878	HNp			39w4T
-Mal.3.3	9	וְזִקַּ֣ק		 		c/2212	HC/Vpq3ms	וְ/זִקַּ֣ק		39Cyx
-Mal.3.3	10	אֹתָ֔ם		 		853	HTo/Sp3mp	אֹתָ֔/ם		39qTT
-Mal.3.3	11	כַּזָּהָ֖ב		 		k/2091	HRd/Ncmsa	כַּ/זָּהָ֖ב		39m55
-Mal.3.3	12	וְכַכָּ֑סֶף		 		c/k/3701	HC/Rd/Ncmsa	וְ/כַ/כָּ֑סֶף		39AF1
-Mal.3.3	13	וְהָיוּ֙		 		c/1961	HC/Vqq3cp	וְ/הָיוּ֙		395ED
-Mal.3.3	14	לַֽיהוָ֔ה		 		l/3068	HR/Np	לַֽ/יהוָ֔ה		39zCS
-Mal.3.3	15	מַגִּישֵׁ֥י		 		5066	HVhrmpc			39LsC
-Mal.3.3	16	מִנְחָ֖ה		 		4503	HNcfsa			39B4x
-Mal.3.3	17	בִּצְדָקָֽה		׃ 		b/6666	HR/Ncfsa	בִּ/צְדָקָֽה		39JB6
-Mal.3.4	1	וְעָֽרְבָה֙		 		c/6149	HC/Vqq3fs	וְ/עָֽרְבָה֙		39LzS
-Mal.3.4	2	לַֽיהוָ֔ה		 		l/3068	HR/Np	לַֽ/יהוָ֔ה		3983E
-Mal.3.4	3	מִנְחַ֥ת		 		4503	HNcfsc			39hQD
-Mal.3.4	4	יְהוּדָ֖ה		 		3063	HNp			39LZD
-Mal.3.4	5	וִירֽוּשָׁלִָ֑ם		 		c/3389	HC/Np	וִ/ירֽוּשָׁלִָ֑ם		396bH
-Mal.3.4	6	כִּימֵ֣י		 		k/3117	HR/Ncmpc	כִּ/ימֵ֣י		39Ekx
-Mal.3.4	7	עוֹלָ֔ם		 		5769	HNcmsa			39PG7
-Mal.3.4	8	וּכְשָׁנִ֖ים		 		c/k/8141	HC/R/Ncfpa	וּ/כְ/שָׁנִ֖ים		39EL8
-Mal.3.4	9	קַדְמֹנִיּֽוֹת		׃ 		6931	HAafpa			39ufm
-Mal.3.5	1	וְקָרַבְתִּ֣י		 		c/7126	HC/Vqq1cs	וְ/קָרַבְתִּ֣י		39XSi
-Mal.3.5	2	אֲלֵיכֶם֮		 		413	HR/Sp2mp	אֲלֵי/כֶם֮		39ELV
-Mal.3.5	3	לַמִּשְׁפָּט֒		 		l/4941	HRd/Ncmsa	לַ/מִּשְׁפָּט֒		39Y6w
-Mal.3.5	4	וְהָיִ֣יתִי		 ׀ 		c/1961	HC/Vqq1cs	וְ/הָיִ֣יתִי		39qLR
-Mal.3.5	5	עֵ֣ד		 		5707	HNcmsa			39vfq
-Mal.3.5	6	מְמַהֵ֗ר		 		4116 a	HVprmsa			39Qsx
-Mal.3.5	7	בַּֽמְכַשְּׁפִים֙		 		b/3784	HRd/Vprmpa	בַּֽ/מְכַשְּׁפִים֙		398KZ
-Mal.3.5	8	וּבַמְנָ֣אֲפִ֔ים		 		c/b/5003	HC/Rd/Vprmpa	וּ/בַ/מְנָ֣אֲפִ֔ים		39GXq
-Mal.3.5	9	וּבַנִּשְׁבָּעִ֖ים		 		c/b/7650	HC/Rd/VNrmpa	וּ/בַ/נִּשְׁבָּעִ֖ים		39iCi
-Mal.3.5	10	לַשָּׁ֑קֶר		 		l/8267	HRd/Ncmsa	לַ/שָּׁ֑קֶר		39vwH
-Mal.3.5	11	וּבְעֹשְׁקֵ֣י		 		c/b/6231	HC/R/Vqrmpc	וּ/בְ/עֹשְׁקֵ֣י		39dbM
-Mal.3.5	12	שְׂכַר		־		7939	HNcmsc			39Dqb
-Mal.3.5	13	שָׂ֠כִיר		 		7916	HAamsa			39kCD
-Mal.3.5	14	אַלְמָנָ֨ה		 		490	HNcfsa			39XgW
-Mal.3.5	15	וְיָת֤וֹם		 		c/3490	HC/Ncmsa	וְ/יָת֤וֹם		396PV
-Mal.3.5	16	וּמַטֵּי		־		c/5186	HC/Vhrmpc	וּ/מַטֵּי		39qGs
-Mal.3.5	17	גֵר֙		 		1616	HNcmsa			39w7p
-Mal.3.5	18	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		39k7H
-Mal.3.5	19	יְרֵא֔וּנִי		 		3372	HVqp3cp/Sp1cs	יְרֵא֔וּ/נִי		39r6F
-Mal.3.5	20	אָמַ֖ר		 		559	HVqp3ms			39Ugz
-Mal.3.5	21	יְהוָ֥ה		 		3068	HNp			39Mjg
-Mal.3.5	22	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39mdR
-Mal.3.6	1	כִּ֛י		 		3588 a	HC			39eWA
-Mal.3.6	2	אֲנִ֥י		 		589	HPp1cs			39CqN
-Mal.3.6	3	יְהוָ֖ה		 		3068	HNp			39Cpt
-Mal.3.6	4	לֹ֣א		 		3808	HTn			39aSi
-Mal.3.6	5	שָׁנִ֑יתִי		 		8138 a	HVqp1cs			397VU
-Mal.3.6	6	וְאַתֶּ֥ם		 		c/859 d	HC/Pp2mp	וְ/אַתֶּ֥ם		39eK3
-Mal.3.6	7	בְּנֵֽי		־		1121 a	HNcmpc			39c63
-Mal.3.6	8	יַעֲקֹ֖ב		 		3290	HNp			39TuL
-Mal.3.6	9	לֹ֥א		 		3808	HTn			39emQ
-Mal.3.6	10	כְלִיתֶֽם		׃ 		3615	HVqp2mp			39uf4
-Mal.3.7	1	לְמִימֵ֨י		 		l/m/3117	HR/R/Ncmpc	לְ/מִ/ימֵ֨י		39jQv
-Mal.3.7	2	אֲבֹתֵיכֶ֜ם		 		1	HNcmpc/Sp2mp	אֲבֹתֵי/כֶ֜ם		39ME1
-Mal.3.7	3	סַרְתֶּ֤ם		 		5493	HVqp2mp			39ht4
-Mal.3.7	4	מֵֽחֻקַּי֙		 		m/2706	HR/Ncmpc/Sp1cs	מֵֽ/חֻקַּ/י֙		393Yo
-Mal.3.7	5	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		39pYb
-Mal.3.7	6	שְׁמַרְתֶּ֔ם		 		8104	HVqp2mp			39g5u
-Mal.3.7	7	שׁ֤וּבוּ		 		7725	HVqv2mp			39w6U
-Mal.3.7	8	אֵלַי֙		 		413	HR/Sp1cs	אֵלַ/י֙		39ifL
-Mal.3.7	9	וְאָשׁ֣וּבָה		 		c/7725	HC/Vqh1cs	וְ/אָשׁ֣וּבָה		39LZU
-Mal.3.7	10	אֲלֵיכֶ֔ם		 		413	HR/Sp2mp	אֲלֵי/כֶ֔ם		39yHT
-Mal.3.7	11	אָמַ֖ר		 		559	HVqp3ms			399Dq
-Mal.3.7	12	יְהוָ֣ה		 		3068	HNp			397Vg
-Mal.3.7	13	צְבָא֑וֹת		 		6635 b	HNcbpa			393LR
-Mal.3.7	14	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּ֖ם		39vdQ
-Mal.3.7	15	בַּמֶּ֥ה		 		b/4100	HR/Ti	בַּ/מֶּ֥ה		39zAa
-Mal.3.7	16	נָשֽׁוּב		׃ 		7725	HVqi1cp			39HK3
-Mal.3.8	1	הֲיִקְבַּ֨ע		 		i/6906	HTi/Vqi3ms	הֲ/יִקְבַּ֨ע		39sCi
-Mal.3.8	2	אָדָ֜ם		 		120	HNcmsa			39S3d
-Mal.3.8	3	אֱלֹהִ֗ים		 		430	HNcmpa			39RFe
-Mal.3.8	4	כִּ֤י		 		3588 a	HC			39PfQ
-Mal.3.8	5	אַתֶּם֙		 		859 d	HPp2mp			39AwN
-Mal.3.8	6	קֹבְעִ֣ים		 		6906	HVqrmpa			39khc
-Mal.3.8	7	אֹתִ֔י		 		853	HTo/Sp1cs	אֹתִ֔/י		39kYA
-Mal.3.8	8	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּ֖ם		39u6F
-Mal.3.8	9	בַּמֶּ֣ה		 		b/4100	HR/Ti	בַּ/מֶּ֣ה		39PYJ
-Mal.3.8	10	קְבַעֲנ֑וּךָ		 		6906	HVqp1cp/Sp2ms	קְבַעֲנ֑וּ/ךָ		391Za
-Mal.3.8	11	הַֽמַּעֲשֵׂ֖ר		 		d/4643	HTd/Ncmsa	הַֽ/מַּעֲשֵׂ֖ר		39gam
-Mal.3.8	12	וְהַתְּרוּמָֽה		׃ 		c/d/8641	HC/Td/Ncfsa	וְ/הַ/תְּרוּמָֽה		39un5
-Mal.3.9	1	בַּמְּאֵרָה֙		 		b/3994	HRd/Ncfsa	בַּ/מְּאֵרָה֙		39WSe
-Mal.3.9	2	אַתֶּ֣ם		 		859 d	HPp2mp			39AFs
-Mal.3.9	3	נֵֽאָרִ֔ים		 		779	HVNsmpa			39aJe
-Mal.3.9	4	וְאֹתִ֖י		 		c/853	HC/To/Sp1cs	וְ/אֹתִ֖/י		39g2t
-Mal.3.9	5	אַתֶּ֣ם		 		859 d	HPp2mp			398HV
-Mal.3.9	6	קֹבְעִ֑ים		 		6906	HVqrmpa			39j8W
-Mal.3.9	7	הַגּ֖וֹי		 		d/1471 a	HTd/Ncmsa	הַ/גּ֖וֹי		39h73
-Mal.3.9	8	כֻּלּֽוֹ		׃ 		3605	HNcmsc/Sp3ms	כֻּלּֽ/וֹ		399Yh
-Mal.3.10	1	הָבִ֨יאוּ		 		935	HVhv2mp			39SkM
-Mal.3.10	2	אֶת		־		853	HTo			39yXK
-Mal.3.10	3	כָּל		־		3605	HNcmsc			39hDf
-Mal.3.10	4	הַֽמַּעֲשֵׂ֜ר		 		d/4643	HTd/Ncmsa	הַֽ/מַּעֲשֵׂ֜ר		39PuA
-Mal.3.10	5	אֶל		־		413	HR			39myi
-Mal.3.10	6	בֵּ֣ית		 		1004 b	HNcmsc			39YLn
-Mal.3.10	7	הָאוֹצָ֗ר		 		d/214	HTd/Ncmsa	הָ/אוֹצָ֗ר		39AXU
-Mal.3.10	8	וִיהִ֥י		 		c/1961	HC/Vqj3ms	וִ/יהִ֥י		39reD
-Mal.3.10	9	טֶ֨רֶף֙		 		2964	HNcmsa			39VFM
-Mal.3.10	10	בְּבֵיתִ֔י		 		b/1004 b	HR/Ncmsc/Sp1cs	בְּ/בֵיתִ֔/י		39SGf
-Mal.3.10	11	וּבְחָנ֤וּנִי		 		c/974	HC/Vqv2mp/Sp1cs	וּ/בְחָנ֤וּ/נִי		399jX
-Mal.3.10	12	נָא֙		 		4994	HTe			396t4
-Mal.3.10	13	בָּזֹ֔את		 		b/2063	HR/Pdxfs	בָּ/זֹ֔את		39Yu7
-Mal.3.10	14	אָמַ֖ר		 		559	HVqp3ms			39vL9
-Mal.3.10	15	יְהוָ֣ה		 		3068	HNp			39G2d
-Mal.3.10	16	צְבָא֑וֹת		 		6635 b	HNcbpa			39xY3
-Mal.3.10	17	אִם		־		518 a	HC			39Zmd
-Mal.3.10	18	לֹ֧א		 		3808	HTn			39Wyn
-Mal.3.10	19	אֶפְתַּ֣ח		 		6605 a	HVqi1cs			39njg
-Mal.3.10	20	לָכֶ֗ם		 		l	HR/Sp2mp	לָ/כֶ֗ם		39L6G
-Mal.3.10	21	אֵ֚ת		 		853	HTo			39EDP
-Mal.3.10	22	אֲרֻבּ֣וֹת		 		699	HNcfpc			39QUP
-Mal.3.10	23	הַשָּׁמַ֔יִם		 		d/8064	HTd/Ncmpa	הַ/שָּׁמַ֔יִם		39fv8
-Mal.3.10	24	וַהֲרִיקֹתִ֥י		 		c/7324	HC/Vhq1cs	וַ/הֲרִיקֹתִ֥י		392SX
-Mal.3.10	25	לָכֶ֛ם		 		l	HR/Sp2mp	לָ/כֶ֛ם		39pwZ
-Mal.3.10	26	בְּרָכָ֖ה		 		1293	HNcfsa			39KKJ
-Mal.3.10	27	עַד		־		5704	HR			39U9v
-Mal.3.10	28	בְּלִי		־		1097	HTn			393V4
-Mal.3.10	29	דָֽי		׃ 		1767	HNcmsa			39gJ1
-Mal.3.11	1	וְגָעַרְתִּ֤י		 		c/1605	HC/Vqq1cs	וְ/גָעַרְתִּ֤י		39rWk
-Mal.3.11	2	לָכֶם֙		 		l	HR/Sp2mp	לָ/כֶם֙		396gQ
-Mal.3.11	3	בָּֽאֹכֵ֔ל		 		b/398	HRd/Vqrmsa	בָּֽ/אֹכֵ֔ל		39mSF
-Mal.3.11	4	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		39awX
-Mal.3.11	5	יַשְׁחִ֥ת		 		7843	HVhi3ms			39wik
-Mal.3.11	6	לָכֶ֖ם		 		l	HR/Sp2mp	לָ/כֶ֖ם		39CVM
-Mal.3.11	7	אֶת		־		853	HTo			39gbT
-Mal.3.11	8	פְּרִ֣י		 		6529	HNcmsc			39wMq
-Mal.3.11	9	הָאֲדָמָ֑ה		 		d/127	HTd/Ncfsa	הָ/אֲדָמָ֑ה		392GY
-Mal.3.11	10	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		39Doj
-Mal.3.11	11	תְשַׁכֵּ֨ל		 		7921 a	HVpi3fs			39m3h
-Mal.3.11	12	לָכֶ֤ם		 		l	HR/Sp2mp	לָ/כֶ֤ם		39Djb
-Mal.3.11	13	הַגֶּ֨פֶן֙		 		d/1612	HTd/Ncbsa	הַ/גֶּ֨פֶן֙		39F5r
-Mal.3.11	14	בַּשָּׂדֶ֔ה		 		b/7704 b	HRd/Ncmsa	בַּ/שָּׂדֶ֔ה		39V4p
-Mal.3.11	15	אָמַ֖ר		 		559	HVqp3ms			39HsZ
-Mal.3.11	16	יְהוָ֥ה		 		3068	HNp			39DgA
-Mal.3.11	17	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39QCa
-Mal.3.12	1	וְאִשְּׁר֥וּ		 		c/833	HC/Vpq3cp	וְ/אִשְּׁר֥וּ		39nps
-Mal.3.12	2	אֶתְכֶ֖ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֖ם		39oA2
-Mal.3.12	3	כָּל		־		3605	HNcmsc			39CYW
-Mal.3.12	4	הַגּוֹיִ֑ם		 		d/1471 a	HTd/Ncmpa	הַ/גּוֹיִ֑ם		39TDs
-Mal.3.12	5	כִּֽי		־		3588 a	HC			39fhx
-Mal.3.12	6	תִהְי֤וּ		 		1961	HVqi2mp			39JPp
-Mal.3.12	7	אַתֶּם֙		 		859 d	HPp2mp			39dWm
-Mal.3.12	8	אֶ֣רֶץ		 		776	HNcbsc			39BYg
-Mal.3.12	9	חֵ֔פֶץ		 		2656	HNcmsa			399by
-Mal.3.12	10	אָמַ֖ר		 		559	HVqp3ms			39VRt
-Mal.3.12	11	יְהוָ֥ה		 		3068	HNp			39CPS
-Mal.3.12	12	צְבָאֽוֹת		׃ ס 		6635 b	HNcbpa			39fiV
-Mal.3.13	1	חָזְק֥וּ		 	1	2388	HVqp3cp			39vAa
-Mal.3.13	2	עָלַ֛י		 		5921 a	HR/Sp1cs	עָלַ֛/י		398Na
-Mal.3.13	3	דִּבְרֵיכֶ֖ם		 		1697	HNcmpc/Sp2mp	דִּבְרֵי/כֶ֖ם		39RZN
-Mal.3.13	4	אָמַ֣ר		 		559	HVqp3ms			39krV
-Mal.3.13	5	יְהוָ֑ה		 		3068	HNp			39sQy
-Mal.3.13	6	וַאֲמַרְתֶּ֕ם		 		c/559	HC/Vqq2mp	וַ/אֲמַרְתֶּ֕ם		39asy
-Mal.3.13	7	מַה		־		4100	HTi			39rxG
-Mal.3.13	8	נִּדְבַּ֖רְנוּ		 		1696	HVNp1cp			396fj
-Mal.3.13	9	עָלֶֽיךָ		׃ 		5921 a	HR/Sp2ms	עָלֶֽי/ךָ		39oGi
-Mal.3.14	1	אֲמַרְתֶּ֕ם		 		559	HVqp2mp			39PrG
-Mal.3.14	2	שָׁ֖וְא		 		7723	HNcmsa			39Ao4
-Mal.3.14	3	עֲבֹ֣ד		 		5647	HVqc			39fjK
-Mal.3.14	4	אֱלֹהִ֑ים		 		430	HNcmpa			39Dwm
-Mal.3.14	5	וּמַה		־		c/4100	HC/Ti	וּ/מַה		3931Z
-Mal.3.14	6	בֶּ֗צַע		 		1215	HNcmsa			39nRw
-Mal.3.14	7	כִּ֤י		 		3588 a	HC			39qjY
-Mal.3.14	8	שָׁמַ֨רְנוּ֙		 		8104	HVqp1cp			392oH
-Mal.3.14	9	מִשְׁמַרְתּ֔וֹ		 		4931	HNcfsc/Sp3ms	מִשְׁמַרְתּ֔/וֹ		39H3W
-Mal.3.14	10	וְכִ֤י		 		c/3588 a	HC/C	וְ/כִ֤י		39wQL
-Mal.3.14	11	הָלַ֨כְנוּ֙		 		1980	HVqp1cp			394LW
-Mal.3.14	12	קְדֹ֣רַנִּ֔ית		 		6941	HD			39q4j
-Mal.3.14	13	מִפְּנֵ֖י		 		m/6440	HR/Ncbpc	מִ/פְּנֵ֖י		39Jdu
-Mal.3.14	14	יְהוָ֥ה		 		3068	HNp			39cgg
-Mal.3.14	15	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			39x5W
-Mal.3.15	1	וְעַתָּ֕ה		 		c/6258	HC/D	וְ/עַתָּ֕ה		39s3h
-Mal.3.15	2	אֲנַ֖חְנוּ		 		587	HPp1cp			39ymv
-Mal.3.15	3	מְאַשְּׁרִ֣ים		 		833	HVprmpa			3962T
-Mal.3.15	4	זֵדִ֑ים		 		2086	HAampa			39NmZ
-Mal.3.15	5	גַּם		־		1571	HTa			39RD4
-Mal.3.15	6	נִבְנוּ֙		 		1129	HVNp3cp			39Xjv
-Mal.3.15	7	עֹשֵׂ֣י		 		6213 a	HVqrmpc			39WVH
-Mal.3.15	8	רִשְׁעָ֔ה		 		7564	HNcfsa			39WMK
-Mal.3.15	9	גַּ֧ם		 		1571	HTa			39ctU
-Mal.3.15	10	בָּחֲנ֛וּ		 		974	HVqp3cp			39CmP
-Mal.3.15	11	אֱלֹהִ֖ים		 		430	HNcmpa			39LY2
-Mal.3.15	12	וַיִּמָּלֵֽטוּ		׃ 		c/4422	HC/VNw3mp	וַ/יִּמָּלֵֽטוּ		39k7w
-Mal.3.16	1	אָ֧ז		 		227 a	HD			39JFy
-Mal.3.16	2	נִדְבְּר֛וּ		 		1696	HVNp3cp			39Amf
-Mal.3.16	3	יִרְאֵ֥י		 		3372	HAampc			39i9m
-Mal.3.16	4	יְהוָ֖ה		 		3068	HNp			39FCo
-Mal.3.16	5	אִ֣ישׁ		 		376	HNcmsa			39wNS
-Mal.3.16	6	אֶת		־		854	HR			39XPV
-Mal.3.16	7	רֵעֵ֑הוּ		 		7453	HNcmsc/Sp3ms	רֵעֵ֑/הוּ		39K9E
-Mal.3.16	8	וַיַּקְשֵׁ֤ב		 		c/7181	HC/Vhw3ms	וַ/יַּקְשֵׁ֤ב		39sNR
-Mal.3.16	9	יְהוָה֙		 		3068	HNp			39pww
-Mal.3.16	10	וַיִּשְׁמָ֔ע		 		c/8085	HC/Vqw3ms	וַ/יִּשְׁמָ֔ע		39d1k
-Mal.3.16	11	וַ֠יִּכָּתֵב		 		c/3789	HC/VNw3ms	וַ֠/יִּכָּתֵב		39Gpp
-Mal.3.16	12	סֵ֣פֶר		 		5612 a	HNcmsc			39T85
-Mal.3.16	13	זִכָּר֤וֹן		 		2146	HNcmsa			39E2x
-Mal.3.16	14	לְפָנָיו֙		 		l/6440	HR/Ncbpc/Sp3ms	לְ/פָנָי/ו֙		39vUM
-Mal.3.16	15	לְיִרְאֵ֣י		 		l/3372	HR/Aampc	לְ/יִרְאֵ֣י		39pMW
-Mal.3.16	16	יְהוָ֔ה		 		3068	HNp			39fiZ
-Mal.3.16	17	וּלְחֹשְׁבֵ֖י		 		c/l/2803	HC/R/Vqrmpc	וּ/לְ/חֹשְׁבֵ֖י		39FQf
-Mal.3.16	18	שְׁמֽוֹ		׃ 		8034	HNcmsc/Sp3ms	שְׁמֽ/וֹ		39Gbx
-Mal.3.17	1	וְהָ֣יוּ		 		c/1961	HC/Vqq3cp	וְ/הָ֣יוּ		39H82
-Mal.3.17	2	לִ֗י		 		l	HR/Sp1cs	לִ֗/י		39XaZ
-Mal.3.17	3	אָמַר֙		 		559	HVqp3ms			39RGz
-Mal.3.17	4	יְהוָ֣ה		 		3068	HNp			39tQ1
-Mal.3.17	5	צְבָא֔וֹת		 		6635 b	HNcbpa			39oSR
-Mal.3.17	6	לַיּ֕וֹם		 		l/3117	HRd/Ncmsa	לַ/יּ֕וֹם		39rUR
-Mal.3.17	7	אֲשֶׁ֥ר		 		834 a	HTr			39NME
-Mal.3.17	8	אֲנִ֖י		 		589	HPp1cs			39eQs
-Mal.3.17	9	עֹשֶׂ֣ה		 		6213 a	HVqrmsa			39fE2
-Mal.3.17	10	סְגֻלָּ֑ה		 		5459	HNcfsa			39rio
-Mal.3.17	11	וְחָמַלְתִּ֣י		 		c/2550	HC/Vqq1cs	וְ/חָמַלְתִּ֣י		39hum
-Mal.3.17	12	עֲלֵיהֶ֔ם		 		5921 a	HR/Sp3mp	עֲלֵי/הֶ֔ם		39UG5
-Mal.3.17	13	כַּֽאֲשֶׁר֙		 		k/834 d	HR/Tr	כַּֽ/אֲשֶׁר֙		39tZb
-Mal.3.17	14	יַחְמֹ֣ל		 		2550	HVqi3ms			39UEd
-Mal.3.17	15	אִ֔ישׁ		 		376	HNcmsa			39zit
-Mal.3.17	16	עַל		־		5921 a	HR			39pcg
-Mal.3.17	17	בְּנ֖וֹ		 		1121 a	HNcmsc/Sp3ms	בְּנ֖/וֹ		391pD
-Mal.3.17	18	הָעֹבֵ֥ד		 		d/5647	HTd/Vqrmsa	הָ/עֹבֵ֥ד		39UCh
-Mal.3.17	19	אֹתֽוֹ		׃ 		853	HTo/Sp3ms	אֹתֽ/וֹ		39jZZ
-Mal.3.18	1	וְשַׁבְתֶּם֙		 		c/7725	HC/Vqq2mp	וְ/שַׁבְתֶּם֙		397a3
-Mal.3.18	2	וּרְאִיתֶ֔ם		 		c/7200	HC/Vqq2mp	וּ/רְאִיתֶ֔ם		39k23
-Mal.3.18	3	בֵּ֥ין		 		996	HR			39nxs
-Mal.3.18	4	צַדִּ֖יק		 		6662	HAamsa			39Rs7
-Mal.3.18	5	לְרָשָׁ֑ע		 		l/7563	HR/Aamsa	לְ/רָשָׁ֑ע		39x1q
-Mal.3.18	6	בֵּ֚ין		 		996	HR			39ozK
-Mal.3.18	7	עֹבֵ֣ד		 		5647	HVqrmsc			396Tj
-Mal.3.18	8	אֱלֹהִ֔ים		 		430	HNcmpa			39Wp4
-Mal.3.18	9	לַאֲשֶׁ֖ר		 		l/834 a	HR/Tr	לַ/אֲשֶׁ֖ר		39ayu
-Mal.3.18	10	לֹ֥א		 		3808	HTn			39izi
-Mal.3.18	11	עֲבָדֽוֹ		׃ ס 		5647	HVqp3ms/Sp3ms	עֲבָדֽ/וֹ		39cNi
-Mal.3.19	1	כִּֽי		־	1	3588 a	HC			392Z3
-Mal.3.19	2	הִנֵּ֤ה		 		2009	HTm			39bTo
-Mal.3.19	3	הַיּוֹם֙		 		d/3117	HTd/Ncmsa	הַ/יּוֹם֙		39hvK
-Mal.3.19	4	בָּ֔א		 		935	HVqrmsa			39XQw
-Mal.3.19	5	בֹּעֵ֖ר		 		1197 a	HVqrmsa			39Ssi
-Mal.3.19	6	כַּתַּנּ֑וּר		 		k/8574	HRd/Ncmsa	כַּ/תַּנּ֑וּר		39UtQ
-Mal.3.19	7	וְהָי֨וּ		 		c/1961	HC/Vqq3cp	וְ/הָי֨וּ		39MVx
-Mal.3.19	8	כָל		־		3605	HNcmsc			394dp
-Mal.3.19	9	זֵדִ֜ים		 		2086	HAampa			39nsw
-Mal.3.19	10	וְכָל		־		c/3605	HC/Ncmsc	וְ/כָל		39KGj
-Mal.3.19	11	עֹשֵׂ֤ה		 		6213 a	HVqrmsc			398xz
-Mal.3.19	12	רִשְׁעָה֙		 		7564	HNcfsa			39y1Z
-Mal.3.19	13	קַ֔שׁ		 		7179	HNcmsa			39Uq9
-Mal.3.19	14	וְלִהַ֨ט		 		c/3857	HC/Vpp3ms	וְ/לִהַ֨ט		39TiM
-Mal.3.19	15	אֹתָ֜ם		 		853	HTo/Sp3mp	אֹתָ֜/ם		39NqW
-Mal.3.19	16	הַיּ֣וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֣וֹם		39emv
-Mal.3.19	17	הַבָּ֗א		 		d/935	HTd/Vqrmsa	הַ/בָּ֗א		393r3
-Mal.3.19	18	אָמַר֙		 		559	HVqp3ms			39sEP
-Mal.3.19	19	יְהוָ֣ה		 		3068	HNp			39BYi
-Mal.3.19	20	צְבָא֔וֹת		 		6635 b	HNcbpa			39K78
-Mal.3.19	21	אֲשֶׁ֛ר		 		834 a	HTr			39LG5
-Mal.3.19	22	לֹא		־		3808	HTn			39pvY
-Mal.3.19	23	יַעֲזֹ֥ב		 		5800 a	HVqi3ms			39B6g
-Mal.3.19	24	לָהֶ֖ם		 		l	HR/Sp3mp	לָ/הֶ֖ם		39UDg
-Mal.3.19	25	שֹׁ֥רֶשׁ		 		8328	HNcmsa			39Baw
-Mal.3.19	26	וְעָנָֽף		׃ 		c/6057	HC/Ncmsa	וְ/עָנָֽף		39MZ9
-Mal.3.20	1	וְזָרְחָ֨ה		 		c/2224	HC/Vqq3fs	וְ/זָרְחָ֨ה		39Svn
-Mal.3.20	2	לָכֶ֜ם		 		l	HR/Sp2mp	לָ/כֶ֜ם		39x62
-Mal.3.20	3	יִרְאֵ֤י		 		3373	HAampc			39dQK
-Mal.3.20	4	שְׁמִי֙		 		8034	HNcmsc/Sp1cs	שְׁמִ/י֙		39dDm
-Mal.3.20	5	שֶׁ֣מֶשׁ		 		8121	HNcbsc			39XwG
-Mal.3.20	6	צְדָקָ֔ה		 		6666	HNcfsa			39iPC
-Mal.3.20	7	וּמַרְפֵּ֖א		 		c/4832	HC/Ncmsa	וּ/מַרְפֵּ֖א		398E1
-Mal.3.20	8	בִּכְנָפֶ֑יהָ		 		b/3671	HR/Ncfdc/Sp3fs	בִּ/כְנָפֶ֑י/הָ		394vF
-Mal.3.20	9	וִֽיצָאתֶ֥ם		 		c/3318	HC/Vqq2mp	וִֽ/יצָאתֶ֥ם		39y7z
-Mal.3.20	10	וּפִשְׁתֶּ֖ם		 		c/6335 a	HC/Vqq2mp	וּ/פִשְׁתֶּ֖ם		39bvs
-Mal.3.20	11	כְּעֶגְלֵ֥י		 		k/5695	HR/Ncmpc	כְּ/עֶגְלֵ֥י		39Gxe
-Mal.3.20	12	מַרְבֵּֽק		׃ 		4770	HNcmsa			39Qjd
-Mal.3.21	1	וְעַסּוֹתֶ֣ם		 		c/6072	HC/Vqq2mp	וְ/עַסּוֹתֶ֣ם		39t98
-Mal.3.21	2	רְשָׁעִ֔ים		 		7563	HAampa			39YfW
-Mal.3.21	3	כִּֽי		־		3588 a	HC			39P1s
-Mal.3.21	4	יִהְי֣וּ		 		1961	HVqi3mp			39a9X
-Mal.3.21	5	אֵ֔פֶר		 		665	HNcmsa			39RUp
-Mal.3.21	6	תַּ֖חַת		 		8478	HR			397Kw
-Mal.3.21	7	כַּפּ֣וֹת		 		3709	HNcfpc			39E6n
-Mal.3.21	8	רַגְלֵיכֶ֑ם		 		7272	HNcfdc/Sp2mp	רַגְלֵי/כֶ֑ם		394YU
-Mal.3.21	9	בַּיּוֹם֙		 		b/3117	HRd/Ncmsa	בַּ/יּוֹם֙		39yMS
-Mal.3.21	10	אֲשֶׁ֣ר		 		834 a	HTr			39RZD
-Mal.3.21	11	אֲנִ֣י		 		589	HPp1cs			39T97
-Mal.3.21	12	עֹשֶׂ֔ה		 		6213 a	HVqrmsa			395L1
-Mal.3.21	13	אָמַ֖ר		 		559	HVqp3ms			39nY7
-Mal.3.21	14	יְהוָ֥ה		 		3068	HNp			39S83
-Mal.3.21	15	צְבָאֽוֹת		׃ פ 		6635 b	HNcbpa			39SDb
-Mal.3.22	1	זִכְר֕וּ		 	1	2142	HVqv2mp			39DKS
-Mal.3.22	2	תּוֹרַ֖ת		 		8451	HNcfsc			39YKr
-Mal.3.22	3	מֹשֶׁ֣ה		 		4872	HNp			39r66
-Mal.3.22	4	עַבְדִּ֑י		 		5650	HNcmsc/Sp1cs	עַבְדִּ֑/י		39TW5
-Mal.3.22	5	אֲשֶׁר֩		 		834 a	HTr			39KaN
-Mal.3.22	6	צִוִּ֨יתִי		 		6680	HVpp1cs			39FsE
-Mal.3.22	7	אוֹת֤וֹ		 		853	HTo/Sp3ms	אוֹת֤/וֹ		397Np
-Mal.3.22	8	בְחֹרֵב֙		 		b/2722	HR/Np	בְ/חֹרֵב֙		39965
-Mal.3.22	9	עַל		־		5921 a	HR			39MeK
-Mal.3.22	10	כָּל		־		3605	HNcmsc			39Pw8
-Mal.3.22	11	יִשְׂרָאֵ֔ל		 		3478	HNp			39Bxn
-Mal.3.22	12	חֻקִּ֖ים		 		2706	HNcmpa			39Gne
-Mal.3.22	13	וּמִשְׁפָּטִֽים		׃ 		c/4941	HC/Ncmpa	וּ/מִשְׁפָּטִֽים		39uXm
-Mal.3.23	1	הִנֵּ֤ה		 		2009	HTm			39Cmf
-Mal.3.23	2	אָֽנֹכִי֙		 		595	HPp1cs			39K6T
-Mal.3.23	3	שֹׁלֵ֣חַ		 		7971	HVqrmsa			39XFF
-Mal.3.23	4	לָכֶ֔ם		 		l	HR/Sp2mp	לָ/כֶ֔ם		39gKP
-Mal.3.23	5	אֵ֖ת		 		853	HTo			39YUv
-Mal.3.23	6	אֵלִיָּ֣ה		 		452	HNp			39HQ9
-Mal.3.23	7	הַנָּבִ֑יא		 		d/5030	HTd/Ncmsa	הַ/נָּבִ֑יא		39D5P
-Mal.3.23	8	לִפְנֵ֗י		 		l/6440	HR/Ncbpc	לִ/פְנֵ֗י		39pVx
-Mal.3.23	9	בּ֚וֹא		 		935	HVqc			39WAq
-Mal.3.23	10	י֣וֹם		 		3117	HNcmsc			39PxM
-Mal.3.23	11	יְהוָ֔ה		 		3068	HNp			39oCH
-Mal.3.23	12	הַגָּד֖וֹל		 		d/1419 a	HTd/Aamsa	הַ/גָּד֖וֹל		39tQE
-Mal.3.23	13	וְהַנּוֹרָֽא		׃ 		c/d/3372	HC/Td/VNrmsa	וְ/הַ/נּוֹרָֽא		39wtX
-Mal.3.24	1	וְהֵשִׁ֤יב		 		c/7725	HC/Vhq3ms	וְ/הֵשִׁ֤יב		39Hso
-Mal.3.24	2	לֵב		־		3820 a	HNcmsc			39yS3
-Mal.3.24	3	אָבוֹת֙		 		1	HNcmpa			39PHG
-Mal.3.24	4	עַל		־		5921 a	HR			391go
-Mal.3.24	5	בָּנִ֔ים		 		1121 a	HNcmpa			39XLB
-Mal.3.24	6	וְלֵ֥ב		 		c/3820 a	HC/Ncmsc	וְ/לֵ֥ב		39KTJ
-Mal.3.24	7	בָּנִ֖ים		 		1121 a	HNcmpa			39twL
-Mal.3.24	8	עַל		־		5921 a	HR			393MS
-Mal.3.24	9	אֲבוֹתָ֑ם		 		1	HNcmpc/Sp3mp	אֲבוֹתָ֑/ם		39GnD
-Mal.3.24	10	פֶּן		־		6435	HC			39rVJ
-Mal.3.24	11	אָב֕וֹא		 		935	HVqi1cs			39w2R
-Mal.3.24	12	וְהִכֵּיתִ֥י		 		c/5221	HC/Vhq1cs	וְ/הִכֵּיתִ֥י		39JsR
-Mal.3.24	13	אֶת		־		853	HTo			39Sv8
-Mal.3.24	14	הָאָ֖רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֖רֶץ		39adR
-Mal.3.24	15	חֵֽרֶם		׃ 		2764 a	HNcmsa			39xek
+ref	pos	text	before	after	para	lemma	morph	strong	gloss	segs	qere	wid
+Mal.1.1	1	מַשָּׂ֥א		 	1	4853 b	HNcmsa	H4853b				39xeN
+Mal.1.1	2	דְבַר		־		1697	HNcmsc	H1697				39Nvk
+Mal.1.1	3	יְהוָ֖ה		 		3068	HNp	H3068				39TyA
+Mal.1.1	4	אֶל		־		413	HR	H413				39vuQ
+Mal.1.1	5	יִשְׂרָאֵ֑ל		 		3478	HNp	H3478				39TSc
+Mal.1.1	6	בְּיַ֖ד		 		b/3027	HR/Ncbsc	H3027		בְּ/יַ֖ד		39k5P
+Mal.1.1	7	מַלְאָכִֽי		׃ 		4401	HNp	H4401				39nPh
+Mal.1.2	1	אָהַ֤בְתִּי		 		157	HVqp1cs	H157				39LN3
+Mal.1.2	2	אֶתְכֶם֙		 		853	HTo/Sp2mp	H853		אֶתְ/כֶם֙		39Qzf
+Mal.1.2	3	אָמַ֣ר		 		559	HVqp3ms	H559				39aPd
+Mal.1.2	4	יְהוָ֔ה		 		3068	HNp	H3068				39eYX
+Mal.1.2	5	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqp2mp	H559		וַ/אֲמַרְתֶּ֖ם		39C5U
+Mal.1.2	6	בַּמָּ֣ה		 		b/4100	HR/Ti	H4100		בַּ/מָּ֣ה		39qNN
+Mal.1.2	7	אֲהַבְתָּ֑נוּ		 		157	HVqp2ms/Sp1cp	H157		אֲהַבְתָּ֑/נוּ		39EVS
+Mal.1.2	8	הֲלוֹא		־		i/3808	HTi/Tn	H3808		הֲ/לוֹא		39PB6
+Mal.1.2	9	אָ֨ח		 		251	HNcmsa	H251				3937c
+Mal.1.2	10	עֵשָׂ֤ו		 		6215	HNp	H6215				39x9c
+Mal.1.2	11	לְיַֽעֲקֹב֙		 		l/3290	HR/Np	H3290		לְ/יַֽעֲקֹב֙		39yNB
+Mal.1.2	12	נְאֻם		־		5002	HNcmsc	H5002				3929t
+Mal.1.2	13	יְהוָ֔ה		 		3068	HNp	H3068				39KZG
+Mal.1.2	14	וָאֹהַ֖ב		 		c/157	HC/Vqw1cs	H157		וָ/אֹהַ֖ב		39TZE
+Mal.1.2	15	אֶֽת		־		853	HTo	H853				39thY
+Mal.1.2	16	יַעֲקֹֽב		׃ 		3290	HNp	H3290				39JM7
+Mal.1.3	1	וְאֶת		־		c/853	HC/To	H853		וְ/אֶת		39fpo
+Mal.1.3	2	עֵשָׂ֖ו		 		6215	HNp	H6215				39W26
+Mal.1.3	3	שָׂנֵ֑אתִי		 		8130	HVqp1cs	H8130				39yw4
+Mal.1.3	4	וָאָשִׂ֤ים		 		c/7760 a	HC/Vqw1cs	H7760a		וָ/אָשִׂ֤ים		39jbg
+Mal.1.3	5	אֶת		־		853	HTo	H853				39USR
+Mal.1.3	6	הָרָיו֙		 		2022	HNcmpc/Sp3ms	H2022		הָרָי/ו֙		39v6U
+Mal.1.3	7	שְׁמָמָ֔ה		 		8077 a	HNcfsa	H8077a				395SS
+Mal.1.3	8	וְאֶת		־		c/853	HC/To	H853		וְ/אֶת		39GzE
+Mal.1.3	9	נַחֲלָת֖וֹ		 		5159	HNcfsc/Sp3ms	H5159		נַחֲלָת֖/וֹ		39qCU
+Mal.1.3	10	לְתַנּ֥וֹת		 		l/8568	HR/Ncbpc	H8568		לְ/תַנּ֥וֹת		39g2y
+Mal.1.3	11	מִדְבָּֽר		׃ 		4057 b	HNcmsa	H4057b				39jQb
+Mal.1.4	1	כִּֽי		־		3588 a	HC	H3588a				39794
+Mal.1.4	2	תֹאמַ֨ר		 		559	HVqi3fs	H559				39CsU
+Mal.1.4	3	אֱד֜וֹם		 		123	HNp	H123				39XR4
+Mal.1.4	4	רֻשַּׁ֗שְׁנוּ		 		7567	HVPp1cp	H7567				39KvS
+Mal.1.4	5	וְנָשׁוּב֙		 		c/7725	HC/Vqi1cp	H7725		וְ/נָשׁוּב֙		39dBc
+Mal.1.4	6	וְנִבְנֶ֣ה		 		c/1129	HC/Vqi1cp	H1129		וְ/נִבְנֶ֣ה		39nAB
+Mal.1.4	7	חֳרָב֔וֹת		 		2723	HNcfpa	H2723				39kfX
+Mal.1.4	8	כֹּ֤ה		 		3541	HD	H3541				39Wkf
+Mal.1.4	9	אָמַר֙		 		559	HVqp3ms	H559				39wrL
+Mal.1.4	10	יְהוָ֣ה		 		3068	HNp	H3068				393TL
+Mal.1.4	11	צְבָא֔וֹת		 		6635 b	HNcbpa	H6635b				39LeN
+Mal.1.4	12	הֵ֥מָּה		 		1992	HPp3mp	H1992				39sMn
+Mal.1.4	13	יִבְנ֖וּ		 		1129	HVqi3mp	H1129				39Y3z
+Mal.1.4	14	וַאֲנִ֣י		 		c/589	HC/Pp1cs	H589		וַ/אֲנִ֣י		39NQN
+Mal.1.4	15	אֶהֱר֑וֹס		 		2040	HVqi1cs	H2040				39uLf
+Mal.1.4	16	וְקָרְא֤וּ		 		c/7121	HC/Vqq3cp	H7121		וְ/קָרְא֤וּ		39kA7
+Mal.1.4	17	לָהֶם֙		 		l	HR/Sp3mp			לָ/הֶם֙		393TS
+Mal.1.4	18	גְּב֣וּל		 		1366	HNcmsc	H1366				39NFp
+Mal.1.4	19	רִשְׁעָ֔ה		 		7564	HNcfsa	H7564				397am
+Mal.1.4	20	וְהָעָ֛ם		 		c/d/5971 a	HC/Td/Ncmsa	H5971a		וְ/הָ/עָ֛ם		39hh7
+Mal.1.4	21	אֲשֶׁר		־		834 a	HTr	H834a				39BsK
+Mal.1.4	22	זָעַ֥ם		 		2194	HVqp3ms	H2194				39fsu
+Mal.1.4	23	יְהוָ֖ה		 		3068	HNp	H3068				398M6
+Mal.1.4	24	עַד		־		5704	HR	H5704				39wM5
+Mal.1.4	25	עוֹלָֽם		׃ 		5769	HNcmsa	H5769				39qty
+Mal.1.5	1	וְעֵינֵיכֶ֖ם		 		c/5869 a	HC/Ncbdc/Sp2mp	H5869a		וְ/עֵינֵי/כֶ֖ם		395gQ
+Mal.1.5	2	תִּרְאֶ֑ינָה		 		7200	HVqi3fp	H7200				39Xw6
+Mal.1.5	3	וְאַתֶּ֤ם		 		c/859 d	HC/Pp2mp	H859d		וְ/אַתֶּ֤ם		39eHJ
+Mal.1.5	4	תֹּֽאמְרוּ֙		 		559	HVqi2mp	H559				39H6L
+Mal.1.5	5	יִגְדַּ֣ל		 		1431	HVqj3ms	H1431				39bmv
+Mal.1.5	6	יְהוָ֔ה		 		3068	HNp	H3068				39FV9
+Mal.1.5	7	מֵעַ֖ל		 		m/5921 a	HR/R	H5921a		מֵ/עַ֖ל		39Xm1
+Mal.1.5	8	לִגְב֥וּל		 		l/1366	HR/Ncmsc	H1366		לִ/גְב֥וּל		39UE6
+Mal.1.5	9	יִשְׂרָאֵֽל		׃ 		3478	HNp	H3478				39goK
+Mal.1.6	1	בֵּ֛ן		 		1121 a	HNcmsa	H1121a				39CyH
+Mal.1.6	2	יְכַבֵּ֥ד		 		3513	HVpi3ms	H3513				39A4a
+Mal.1.6	3	אָ֖ב		 		1	HNcmsa	H1				395Pr
+Mal.1.6	4	וְעֶ֣בֶד		 		c/5650	HC/Ncmsa	H5650		וְ/עֶ֣בֶד		39L4k
+Mal.1.6	5	אֲדֹנָ֑יו		 		113	HNcmpc/Sp3ms	H113		אֲדֹנָ֑י/ו		39Mnv
+Mal.1.6	6	וְאִם		־		c/518 a	HC/C	H518a		וְ/אִם		39mwU
+Mal.1.6	7	אָ֣ב		 		1	HNcmsa	H1				39tKT
+Mal.1.6	8	אָ֣נִי		 		589	HPp1cs	H589				39NRT
+Mal.1.6	9	אַיֵּ֣ה		 		346	HTi	H346				39sRU
+Mal.1.6	10	כְבוֹדִ֡י		 		3519	HNcbsc/Sp1cs	H3519		כְבוֹדִ֡/י		39Wxq
+Mal.1.6	11	וְאִם		־		c/518 a	HC/C	H518a		וְ/אִם		399qY
+Mal.1.6	12	אֲדוֹנִ֣ים		 		113	HNcmpa	H113				39n5f
+Mal.1.6	13	אָנִי֩		 		589	HPp1cs	H589				39YUq
+Mal.1.6	14	אַיֵּ֨ה		 		346	HTi	H346				39fQr
+Mal.1.6	15	מוֹרָאִ֜י		 		4172 a	HNcmsc/Sp1cs	H4172a		מוֹרָאִ֜/י		39L7t
+Mal.1.6	16	אָמַ֣ר		 ׀ 		559	HVqp3ms	H559				39A74
+Mal.1.6	17	יְהוָ֣ה		 		3068	HNp	H3068				39dNE
+Mal.1.6	18	צְבָא֗וֹת		 		6635 b	HNcbpa	H6635b				39xdF
+Mal.1.6	19	לָכֶם֙		 		l	HR/Sp2mp			לָ/כֶם֙		39AYg
+Mal.1.6	20	הַכֹּֽהֲנִים֙		 		d/3548	HTd/Ncmpa	H3548		הַ/כֹּֽהֲנִים֙		39Ls9
+Mal.1.6	21	בּוֹזֵ֣י		 		959	HVqrmpc	H959				39Snp
+Mal.1.6	22	שְׁמִ֔י		 		8034	HNcmsc/Sp1cs	H8034		שְׁמִ֔/י		3987B
+Mal.1.6	23	וַאֲמַרְתֶּ֕ם		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּ֕ם		39nLp
+Mal.1.6	24	בַּמֶּ֥ה		 		b/4100	HR/Ti	H4100		בַּ/מֶּ֥ה		39PzC
+Mal.1.6	25	בָזִ֖ינוּ		 		959	HVqp1cp	H959				39NPq
+Mal.1.6	26	אֶת		־		853	HTo	H853				39d5m
+Mal.1.6	27	שְׁמֶֽךָ		׃ 		8034	HNcmsc/Sp2ms	H8034		שְׁמֶֽ/ךָ		39BYa
+Mal.1.7	1	מַגִּישִׁ֤ים		 		5066	HVhrmpa	H5066				39LJh
+Mal.1.7	2	עַֽל		־		5921 a	HR	H5921a				39tRR
+Mal.1.7	3	מִזְבְּחִי֙		 		4196	HNcmsc/Sp1cs	H4196		מִזְבְּחִ/י֙		39Q7E
+Mal.1.7	4	לֶ֣חֶם		 		3899	HNcbsa	H3899				39dv1
+Mal.1.7	5	מְגֹאָ֔ל		 		1351	HVPsmsa	H1351				39QwM
+Mal.1.7	6	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּ֖ם		39a62
+Mal.1.7	7	בַּמֶּ֣ה		 		b/4100	HR/Ti	H4100		בַּ/מֶּ֣ה		39KvD
+Mal.1.7	8	גֵֽאַלְנ֑וּךָ		 		1351	HVpp1cp/Sp2ms	H1351		גֵֽאַלְנ֑וּ/ךָ		39GLz
+Mal.1.7	9	בֶּאֱמָרְכֶ֕ם		 		b/559	HR/Vqc/Sp2mp	H559		בֶּ/אֱמָרְ/כֶ֕ם		39BU7
+Mal.1.7	10	שֻׁלְחַ֥ן		 		7979	HNcmsc	H7979				39iy2
+Mal.1.7	11	יְהוָ֖ה		 		3068	HNp	H3068				39zQ2
+Mal.1.7	12	נִבְזֶ֥ה		 		959	HVNrmsa	H959				39Wxx
+Mal.1.7	13	הֽוּא		׃ 		1931	HPp3ms	H1931				39jQ8
+Mal.1.8	1	וְכִֽי		־		c/3588 a	HC/C	H3588a		וְ/כִֽי		39Haa
+Mal.1.8	2	תַגִּשׁ֨וּן		 		5066	HVhi2mp/Sn	H5066		תַגִּשׁ֨וּ/ן		39fJN
+Mal.1.8	3	עִוֵּ֤ר		 		5787	HAamsa	H5787				399KV
+Mal.1.8	4	לִזְבֹּ֨חַ֙		 		l/2076	HR/Vqc	H2076		לִ/זְבֹּ֨חַ֙		39F1s
+Mal.1.8	5	אֵ֣ין		 		369	HTn	H369				39dns
+Mal.1.8	6	רָ֔ע		 		7451 a	HAamsa	H7451a				39GK3
+Mal.1.8	7	וְכִ֥י		 		c/3588 a	HC/C	H3588a		וְ/כִ֥י		39nRZ
+Mal.1.8	8	תַגִּ֛ישׁוּ		 		5066	HVhi2mp	H5066				39cpb
+Mal.1.8	9	פִּסֵּ֥חַ		 		6455	HAamsa	H6455				39zio
+Mal.1.8	10	וְחֹלֶ֖ה		 		c/2470 a	HC/Vqrmsa	H2470a		וְ/חֹלֶ֖ה		39Qsh
+Mal.1.8	11	אֵ֣ין		 		369	HTn	H369				39zTj
+Mal.1.8	12	רָ֑ע		 		7451 a	HAamsa	H7451a				39fPi
+Mal.1.8	13	הַקְרִיבֵ֨הוּ		 		7126	HVhv2ms/Sp3ms	H7126		הַקְרִיבֵ֨/הוּ		39GYe
+Mal.1.8	14	נָ֜א		 		4994	HTe	H4994				39Bbz
+Mal.1.8	15	לְפֶחָתֶ֗ךָ		 		l/6346	HR/Ncmsc/Sp2ms	H6346		לְ/פֶחָתֶ֗/ךָ		39VA9
+Mal.1.8	16	הֲיִּרְצְךָ֙		 		i/7521	HTi/Vqi3ms/Sp2ms	H7521		הֲ/יִּרְצְ/ךָ֙		39fV3
+Mal.1.8	17	א֚וֹ		 		176 a	HC	H176a				39Sov
+Mal.1.8	18	הֲיִשָּׂ֣א		 		i/5375	HTi/Vqi3ms	H5375		הֲ/יִשָּׂ֣א		39V27
+Mal.1.8	19	פָנֶ֔יךָ		 		6440	HNcbpc/Sp2ms	H6440		פָנֶ֔י/ךָ		39ifp
+Mal.1.8	20	אָמַ֖ר		 		559	HVqp3ms	H559				397ZG
+Mal.1.8	21	יְהוָ֥ה		 		3068	HNp	H3068				39B2d
+Mal.1.8	22	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39ewe
+Mal.1.9	1	וְעַתָּ֛ה		 		c/6258	HC/D	H6258		וְ/עַתָּ֛ה		39SV6
+Mal.1.9	2	חַלּוּ		־		2470 b	HVpv2mp	H2470b				39G83
+Mal.1.9	3	נָ֥א		 		4994	HTe	H4994				39vzS
+Mal.1.9	4	פְנֵי		־		6440	HNcbpc	H6440				39Gq9
+Mal.1.9	5	אֵ֖ל		 		410	HNcmsa	H410				393y8
+Mal.1.9	6	וִֽיחָנֵ֑נוּ		 		c/2603 a	HC/Vqj3ms/Sp1cp	H2603a		וִֽ/יחָנֵ֑/נוּ		39TXw
+Mal.1.9	7	מִיֶּדְכֶם֙		 		m/3027	HR/Ncbsc/Sp2mp	H3027		מִ/יֶּדְ/כֶם֙		39Y4K
+Mal.1.9	8	הָ֣יְתָה		 		1961	HVqp3fs	H1961				39C32
+Mal.1.9	9	זֹּ֔את		 		2063	HPdxfs	H2063				39aMT
+Mal.1.9	10	הֲיִשָּׂ֤א		 		i/5375	HTi/Vqi3ms	H5375		הֲ/יִשָּׂ֤א		39Cof
+Mal.1.9	11	מִכֶּם֙		 		m/4480 a	HR/Sp2mp	H4480a		מִ/כֶּם֙		39YWU
+Mal.1.9	12	פָּנִ֔ים		 		6440	HNcbpa	H6440				39rAQ
+Mal.1.9	13	אָמַ֖ר		 		559	HVqp3ms	H559				39fLi
+Mal.1.9	14	יְהוָ֥ה		 		3068	HNp	H3068				39Ptj
+Mal.1.9	15	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39AJj
+Mal.1.10	1	מִ֤י		 		4310	HTi	H4310				399Hv
+Mal.1.10	2	גַם		־		1571	HD	H1571				39j1i
+Mal.1.10	3	בָּכֶם֙		 		b	HR/Sp2mp			בָּ/כֶם֙		39J9J
+Mal.1.10	4	וְיִסְגֹּ֣ר		 		c/5462	HC/Vqj3ms	H5462		וְ/יִסְגֹּ֣ר		39U4n
+Mal.1.10	5	דְּלָתַ֔יִם		 		1817 c	HNcfda	H1817c				392Kt
+Mal.1.10	6	וְלֹֽא		־		c/3808	HC/Tn	H3808		וְ/לֹֽא		39RmH
+Mal.1.10	7	תָאִ֥ירוּ		 		215	HVhi2mp	H215				39SWL
+Mal.1.10	8	מִזְבְּחִ֖י		 		4196	HNcmsc/Sp1cs	H4196		מִזְבְּחִ֖/י		3975P
+Mal.1.10	9	חִנָּ֑ם		 		2600	HD	H2600				393Lj
+Mal.1.10	10	אֵֽין		־		369	HTn	H369				39Qa3
+Mal.1.10	11	לִ֨י		 		l	HR/Sp1cs			לִ֨/י		39WTe
+Mal.1.10	12	חֵ֜פֶץ		 		2656	HNcmsa	H2656				396VM
+Mal.1.10	13	בָּכֶ֗ם		 		b	HR/Sp2mp			בָּ/כֶ֗ם		39sKn
+Mal.1.10	14	אָמַר֙		 		559	HVqp3ms	H559				39oAj
+Mal.1.10	15	יְהוָ֣ה		 		3068	HNp	H3068				39AxB
+Mal.1.10	16	צְבָא֔וֹת		 		6635 b	HNcbpa	H6635b				39Ap3
+Mal.1.10	17	וּמִנְחָ֖ה		 		c/4503	HC/Ncfsa	H4503		וּ/מִנְחָ֖ה		39CEu
+Mal.1.10	18	לֹֽא		־		3808	HTn	H3808				39zpy
+Mal.1.10	19	אֶרְצֶ֥ה		 		7521	HVqi1cs	H7521				39FiN
+Mal.1.10	20	מִיֶּדְכֶֽם		׃ 		m/3027	HR/Ncbsc/Sp2mp	H3027		מִ/יֶּדְ/כֶֽם		39cLk
+Mal.1.11	1	כִּ֣י		 		3588 a	HC	H3588a				3992v
+Mal.1.11	2	מִמִּזְרַח		־		m/4217	HR/Ncmsc	H4217		מִ/מִּזְרַח		39j63
+Mal.1.11	3	שֶׁ֜מֶשׁ		 		8121	HNcbsa	H8121				39LFW
+Mal.1.11	4	וְעַד		־		c/5704	HC/R	H5704		וְ/עַד		39FbT
+Mal.1.11	5	מְבוֹא֗וֹ		 		3996	HNcmsc/Sp3ms	H3996		מְבוֹא֗/וֹ		39Bx7
+Mal.1.11	6	גָּד֤וֹל		 		1419 a	HAamsa	H1419a				39btu
+Mal.1.11	7	שְׁמִי֙		 		8034	HNcmsc/Sp1cs	H8034		שְׁמִ/י֙		39rTK
+Mal.1.11	8	בַּגּוֹיִ֔ם		 		b/1471 a	HRd/Ncmpa	H1471a		בַּ/גּוֹיִ֔ם		39SHw
+Mal.1.11	9	וּבְכָל		־		c/b/3605	HC/R/Ncmsc	H3605		וּ/בְ/כָל		39VuH
+Mal.1.11	10	מָק֗וֹם		 		4725	HNcmsa	H4725				39Axb
+Mal.1.11	11	מֻקְטָ֥ר		 		6999 b	HVHsmsa	H6999b				39xva
+Mal.1.11	12	מֻגָּ֛שׁ		 		5066	HVHsmsa	H5066				39NrT
+Mal.1.11	13	לִשְׁמִ֖י		 		l/8034	HR/Ncmsc/Sp1cs	H8034		לִ/שְׁמִ֖/י		39iAD
+Mal.1.11	14	וּמִנְחָ֣ה		 		c/4503	HC/Ncfsa	H4503		וּ/מִנְחָ֣ה		39372
+Mal.1.11	15	טְהוֹרָ֑ה		 		2889	HAafsa	H2889				39FMU
+Mal.1.11	16	כִּֽי		־		3588 a	HC	H3588a				39SaV
+Mal.1.11	17	גָד֤וֹל		 		1419 a	HAamsa	H1419a				394W9
+Mal.1.11	18	שְׁמִי֙		 		8034	HNcmsc/Sp1cs	H8034		שְׁמִ/י֙		39MmM
+Mal.1.11	19	בַּגּוֹיִ֔ם		 		b/1471 a	HRd/Ncmpa	H1471a		בַּ/גּוֹיִ֔ם		39wJn
+Mal.1.11	20	אָמַ֖ר		 		559	HVqp3ms	H559				39CQo
+Mal.1.11	21	יְהוָ֥ה		 		3068	HNp	H3068				39XyU
+Mal.1.11	22	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39BG4
+Mal.1.12	1	וְאַתֶּ֖ם		 		c/859 d	HC/Pp2mp	H859d		וְ/אַתֶּ֖ם		39YHH
+Mal.1.12	2	מְחַלְּלִ֣ים		 		2490 c	HVprmpa	H2490c				39sHf
+Mal.1.12	3	אוֹת֑וֹ		 		853	HTo/Sp3ms	H853		אוֹת֑/וֹ		39iee
+Mal.1.12	4	בֶּאֱמָרְכֶ֗ם		 		b/559	HR/Vqc/Sp2mp	H559		בֶּ/אֱמָרְ/כֶ֗ם		393eS
+Mal.1.12	5	שֻׁלְחַ֤ן		 		7979	HNcmsc	H7979				39ddd
+Mal.1.12	6	אֲדֹנָי֙		 		136	HNcmpc/Sp1cs	H136		אֲדֹנָ/י֙		39hxo
+Mal.1.12	7	מְגֹאָ֣ל		 		1351	HVPsmsa	H1351				39TW6
+Mal.1.12	8	ה֔וּא		 		1931	HPp3ms	H1931				39PVx
+Mal.1.12	9	וְנִיב֖וֹ		 		c/5108 b	HC/Ncmsc/Sp3ms	H5108b		וְ/נִיב֖/וֹ		39PGK
+Mal.1.12	10	נִבְזֶ֥ה		 		959	HVNrmsa	H959				39U4a
+Mal.1.12	11	אָכְלֽוֹ		׃ 		400	HNcmsc/Sp3ms	H400		אָכְלֽ/וֹ		39dSQ
+Mal.1.13	1	וַאֲמַרְתֶּם֩		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּם֩		39Qbs
+Mal.1.13	2	הִנֵּ֨ה		 		2009	HTm	H2009				39ndZ
+Mal.1.13	3	מַתְּלָאָ֜ה		 		m/4972	HTi/Ncfsa	H4972		מַ/תְּלָאָ֜ה		39Xa1
+Mal.1.13	4	וְהִפַּחְתֶּ֣ם		 		c/5301	HC/Vhq2mp	H5301		וְ/הִפַּחְתֶּ֣ם		393yJ
+Mal.1.13	5	אוֹת֗וֹ		 		853	HTo/Sp3ms	H853		אוֹת֗/וֹ		39B6c
+Mal.1.13	6	אָמַר֙		 		559	HVqp3ms	H559				39bju
+Mal.1.13	7	יְהוָ֣ה		 		3068	HNp	H3068				39cn3
+Mal.1.13	8	צְבָא֔וֹת		 		6635 b	HNcbpa	H6635b				397mS
+Mal.1.13	9	וַהֲבֵאתֶ֣ם		 		c/935	HC/Vhq2mp	H935		וַ/הֲבֵאתֶ֣ם		39dJe
+Mal.1.13	10	גָּז֗וּל		 		1497	HVqsmsa	H1497				39WvG
+Mal.1.13	11	וְאֶת		־		c/853	HC/To	H853		וְ/אֶת		39RXg
+Mal.1.13	12	הַפִּסֵּ֨חַ֙		 		d/6455	HTd/Aamsa	H6455		הַ/פִּסֵּ֨חַ֙		39pqY
+Mal.1.13	13	וְאֶת		־		c/853	HC/To	H853		וְ/אֶת		39n9v
+Mal.1.13	14	הַ֣חוֹלֶ֔ה		 		d/2470 a	HTd/Vqrmsa	H2470a		הַ֣/חוֹלֶ֔ה		39gYe
+Mal.1.13	15	וַהֲבֵאתֶ֖ם		 		c/935	HC/Vhq2mp	H935		וַ/הֲבֵאתֶ֖ם		39eXj
+Mal.1.13	16	אֶת		־		853	HTo	H853				398ro
+Mal.1.13	17	הַמִּנְחָ֑ה		 		d/4503	HTd/Ncfsa	H4503		הַ/מִּנְחָ֑ה		39v5z
+Mal.1.13	18	הַאֶרְצֶ֥ה		 		i/7521	HTi/Vqi1cs	H7521		הַ/אֶרְצֶ֥ה		39bCC
+Mal.1.13	19	אוֹתָ֛הּ		 		853	HTo/Sp3fs	H853		אוֹתָ֛/הּ		396By
+Mal.1.13	20	מִיֶּדְכֶ֖ם		 		m/3027	HR/Ncbsc/Sp2mp	H3027		מִ/יֶּדְ/כֶ֖ם		39CZB
+Mal.1.13	21	אָמַ֥ר		 		559	HVqp3ms	H559				39VTb
+Mal.1.13	22	יְהוָֽה		׃ ס 		3068	HNp	H3068				396qf
+Mal.1.14	1	וְאָר֣וּר		 	1	c/779	HC/Vqsmsa	H779		וְ/אָר֣וּר		39efz
+Mal.1.14	2	נוֹכֵ֗ל		 		5230	HVqrmsa	H5230				39QG5
+Mal.1.14	3	וְיֵ֤שׁ		 		c/3426	HC/Tm	H3426		וְ/יֵ֤שׁ		393k3
+Mal.1.14	4	בְּעֶדְרוֹ֙		 		b/5739	HR/Ncmsc/Sp3ms	H5739		בְּ/עֶדְר/וֹ֙		391rL
+Mal.1.14	5	זָכָ֔ר		 		2145	HAamsa	H2145				39W2c
+Mal.1.14	6	וְנֹדֵ֛ר		 		c/5087	HC/Vqrmsa	H5087		וְ/נֹדֵ֛ר		39mL3
+Mal.1.14	7	וְזֹבֵ֥חַ		 		c/2076	HC/Vqrmsa	H2076		וְ/זֹבֵ֥חַ		39zfc
+Mal.1.14	8	מָשְׁחָ֖ת		 		7843	HVHsmsa	H7843				39sYp
+Mal.1.14	9	לַֽאדֹנָ֑י		 		l/136	HR/Ncmpc/Sp1cs	H136		לַֽ/אדֹנָ֑/י		39GvF
+Mal.1.14	10	כִּי֩		 		3588 a	HC	H3588a				39dAC
+Mal.1.14	11	מֶ֨לֶךְ		 		4428	HNcmsa	H4428				39i4W
+Mal.1.14	12	גָּד֜וֹל		 		1419 a	HAamsa	H1419a				39chR
+Mal.1.14	13	אָ֗נִי		 		589	HPp1cs	H589				39Ddq
+Mal.1.14	14	אָמַר֙		 		559	HVqp3ms	H559				39dSp
+Mal.1.14	15	יְהוָ֣ה		 		3068	HNp	H3068				39ecS
+Mal.1.14	16	צְבָא֔וֹת		 		6635 b	HNcbpa	H6635b				392tG
+Mal.1.14	17	וּשְׁמִ֖י		 		c/8034	HC/Ncmsc/Sp1cs	H8034		וּ/שְׁמִ֖/י		39Xzm
+Mal.1.14	18	נוֹרָ֥א		 		3372	HVNrmsa	H3372				39CCj
+Mal.1.14	19	בַגּוֹיִֽם		׃ 		b/1471 a	HRd/Ncmpa	H1471a		בַ/גּוֹיִֽם		39gV8
+Mal.2.1	1	וְעַתָּ֗ה		 		c/6258	HC/D	H6258		וְ/עַתָּ֗ה		39Czz
+Mal.2.1	2	אֲלֵיכֶ֛ם		 		413	HR/Sp2mp	H413		אֲלֵי/כֶ֛ם		39uXX
+Mal.2.1	3	הַמִּצְוָ֥ה		 		d/4687	HTd/Ncfsa	H4687		הַ/מִּצְוָ֥ה		39xCL
+Mal.2.1	4	הַזֹּ֖את		 		d/2063	HTd/Pdxfs	H2063		הַ/זֹּ֖את		39Qnr
+Mal.2.1	5	הַכֹּהֲנִֽים		׃ 		d/3548	HTd/Ncmpa	H3548		הַ/כֹּהֲנִֽים		396kU
+Mal.2.2	1	אִם		־		518 a	HC	H518a				39qry
+Mal.2.2	2	לֹ֣א		 		3808	HTn	H3808				39bvP
+Mal.2.2	3	תִשְׁמְע֡וּ		 		8085	HVqi2mp	H8085				39wjj
+Mal.2.2	4	וְאִם		־		c/518 a	HC/C	H518a		וְ/אִם		39Tn7
+Mal.2.2	5	לֹא֩		 		3808	HTn	H3808				39hEs
+Mal.2.2	6	תָשִׂ֨ימוּ		 		7760 a	HVqi2mp	H7760a				39xAF
+Mal.2.2	7	עַל		־		5921 a	HR	H5921a				39qg1
+Mal.2.2	8	לֵ֜ב		 		3820 a	HNcmsa	H3820a				396w9
+Mal.2.2	9	לָתֵ֧ת		 		l/5414	HR/Vqc	H5414		לָ/תֵ֧ת		39wA4
+Mal.2.2	10	כָּב֣וֹד		 		3519	HNcbsa	H3519				39ibe
+Mal.2.2	11	לִשְׁמִ֗י		 		l/8034	HR/Ncmsc/Sp1cs	H8034		לִ/שְׁמִ֗/י		39v8V
+Mal.2.2	12	אָמַר֙		 		559	HVqp3ms	H559				39T2S
+Mal.2.2	13	יְהוָ֣ה		 		3068	HNp	H3068				39tkJ
+Mal.2.2	14	צְבָא֔וֹת		 		6635 b	HNcbpa	H6635b				39EXL
+Mal.2.2	15	וְשִׁלַּחְתִּ֤י		 		c/7971	HC/Vpq1cs	H7971		וְ/שִׁלַּחְתִּ֤י		39ZPN
+Mal.2.2	16	בָכֶם֙		 		b	HR/Sp2mp			בָ/כֶם֙		39q1G
+Mal.2.2	17	אֶת		־		853	HTo	H853				39bYD
+Mal.2.2	18	הַמְּאֵרָ֔ה		 		d/3994	HTd/Ncfsa	H3994		הַ/מְּאֵרָ֔ה		39v2F
+Mal.2.2	19	וְאָרוֹתִ֖י		 		c/779	HC/Vqq1cs	H779		וְ/אָרוֹתִ֖י		397vt
+Mal.2.2	20	אֶת		־		853	HTo	H853				39kDm
+Mal.2.2	21	בִּרְכֽוֹתֵיכֶ֑ם		 		1293	HNcfpc/Sp2mp	H1293		בִּרְכֽוֹתֵי/כֶ֑ם		39doW
+Mal.2.2	22	וְגַם֙		 		c/1571	HC/Ta	H1571		וְ/גַם֙		39eRa
+Mal.2.2	23	אָרוֹתִ֔יהָ		 		779	HVqp1cs/Sp3fs	H779		אָרוֹתִ֔י/הָ		39kDf
+Mal.2.2	24	כִּ֥י		 		3588 a	HC	H3588a				3963G
+Mal.2.2	25	אֵינְכֶ֖ם		 		369	HTn/Sp2mp	H369		אֵינְ/כֶ֖ם		39WPn
+Mal.2.2	26	שָׂמִ֥ים		 		7760 a	HVqrmpa	H7760a				391jv
+Mal.2.2	27	עַל		־		5921 a	HR	H5921a				39cK8
+Mal.2.2	28	לֵֽב		׃ 		3820 a	HNcmsa	H3820a				39DDb
+Mal.2.3	1	הִנְנִ֨י		 		2005	HTm/Sp1cs	H2005		הִנְ/נִ֨י		39RCg
+Mal.2.3	2	גֹעֵ֤ר		 		1605	HVqrmsa	H1605				395KE
+Mal.2.3	3	לָכֶם֙		 		l	HR/Sp2mp			לָ/כֶם֙		39qVd
+Mal.2.3	4	אֶת		־		853	HTo	H853				39koG
+Mal.2.3	5	הַזֶּ֔רַע		 		d/2233	HTd/Ncmsa	H2233		הַ/זֶּ֔רַע		39e6B
+Mal.2.3	6	וְזֵרִ֤יתִי		 		c/2219	HC/Vpq1cs	H2219		וְ/זֵרִ֤יתִי		398GY
+Mal.2.3	7	פֶ֨רֶשׁ֙		 		6569	HNcmsa	H6569				39GpK
+Mal.2.3	8	עַל		־		5921 a	HR	H5921a				3968C
+Mal.2.3	9	פְּנֵיכֶ֔ם		 		6440	HNcbpc/Sp2mp	H6440		פְּנֵי/כֶ֔ם		39CMz
+Mal.2.3	10	פֶּ֖רֶשׁ		 		6569	HNcmsc	H6569				39D4c
+Mal.2.3	11	חַגֵּיכֶ֑ם		 		2282	HNcmpc/Sp2mp	H2282		חַגֵּי/כֶ֑ם		39ta1
+Mal.2.3	12	וְנָשָׂ֥א		 		c/5375	HC/Vqq3ms	H5375		וְ/נָשָׂ֥א		39JnD
+Mal.2.3	13	אֶתְכֶ֖ם		 		853	HTo/Sp2mp	H853		אֶתְ/כֶ֖ם		39jfz
+Mal.2.3	14	אֵלָֽיו		׃ 		413	HR/Sp3ms	H413		אֵלָֽי/ו		39ErQ
+Mal.2.4	1	וִֽידַעְתֶּ֕ם		 		c/3045	HC/Vqq2mp	H3045		וִֽ/ידַעְתֶּ֕ם		394fv
+Mal.2.4	2	כִּ֚י		 		3588 a	HC	H3588a				39yDv
+Mal.2.4	3	שִׁלַּ֣חְתִּי		 		7971	HVpp1cs	H7971				39jyT
+Mal.2.4	4	אֲלֵיכֶ֔ם		 		413	HR/Sp2mp	H413		אֲלֵי/כֶ֔ם		39Unh
+Mal.2.4	5	אֵ֖ת		 		853	HTo	H853				39QH2
+Mal.2.4	6	הַמִּצְוָ֣ה		 		d/4687	HTd/Ncfsa	H4687		הַ/מִּצְוָ֣ה		39xxn
+Mal.2.4	7	הַזֹּ֑את		 		d/2063	HTd/Pdxfs	H2063		הַ/זֹּ֑את		39ou4
+Mal.2.4	8	לִֽהְי֤וֹת		 		l/1961	HR/Vqc	H1961		לִֽ/הְי֤וֹת		393KZ
+Mal.2.4	9	בְּרִיתִי֙		 		1285	HNcfsc/Sp1cs	H1285		בְּרִיתִ/י֙		39jNE
+Mal.2.4	10	אֶת		־		854	HR	H854				39hj3
+Mal.2.4	11	לֵוִ֔י		 		3878	HNp	H3878				39iDs
+Mal.2.4	12	אָמַ֖ר		 		559	HVqp3ms	H559				396Lo
+Mal.2.4	13	יְהוָ֥ה		 		3068	HNp	H3068				39JZq
+Mal.2.4	14	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39ZpQ
+Mal.2.5	1	בְּרִיתִ֣י		 ׀ 		1285	HNcfsc/Sp1cs	H1285		בְּרִיתִ֣/י		399gS
+Mal.2.5	2	הָיְתָ֣ה		 		1961	HVqp3fs	H1961				39LAe
+Mal.2.5	3	אִתּ֗וֹ		 		854	HR/Sp3ms	H854		אִתּ֗/וֹ		39qK3
+Mal.2.5	4	הַֽחַיִּים֙		 		d/2416 e	HTd/Ncmpa	H2416e		הַֽ/חַיִּים֙		391Cv
+Mal.2.5	5	וְהַ֨שָּׁל֔וֹם		 		c/d/7965	HC/Td/Ncmsa	H7965		וְ/הַ֨/שָּׁל֔וֹם		39PBQ
+Mal.2.5	6	וָאֶתְּנֵֽם		־		c/5414	HC/Vqw1cs/Sp3mp	H5414		וָ/אֶתְּנֵֽ/ם		39mr5
+Mal.2.5	7	ל֥וֹ		 		l	HR/Sp3ms			ל֥/וֹ		39QDu
+Mal.2.5	8	מוֹרָ֖א		 		4172 a	HNcmsa	H4172a				39PbY
+Mal.2.5	9	וַיִּֽירָאֵ֑נִי		 		c/3372	HC/Vqw3ms/Sp1cs	H3372		וַ/יִּֽירָאֵ֑/נִי		39Ew6
+Mal.2.5	10	וּמִפְּנֵ֥י		 		c/m/6440	HC/R/Ncbpc	H6440		וּ/מִ/פְּנֵ֥י		3974R
+Mal.2.5	11	שְׁמִ֖י		 		8034	HNcmsc/Sp1cs	H8034		שְׁמִ֖/י		396zt
+Mal.2.5	12	נִחַ֥ת		 		2865	HVNp3ms	H2865				39zEm
+Mal.2.5	13	הֽוּא		׃ 		1931	HPp3ms	H1931				392dm
+Mal.2.6	1	תּוֹרַ֤ת		 		8451	HNcfsc	H8451				39uYh
+Mal.2.6	2	אֱמֶת֙		 		571	HNcfsa	H571				39YxK
+Mal.2.6	3	הָיְתָ֣ה		 		1961	HVqp3fs	H1961				39aSJ
+Mal.2.6	4	בְּפִ֔יהוּ		 		b/6310	HR/Ncmsc/Sp3ms	H6310		בְּ/פִ֔י/הוּ		39Kz2
+Mal.2.6	5	וְעַוְלָ֖ה		 		c/5766 b	HC/Ncbsa	H5766b		וְ/עַוְלָ֖ה		39YhQ
+Mal.2.6	6	לֹא		־		3808	HTn	H3808				39azZ
+Mal.2.6	7	נִמְצָ֣א		 		4672	HVNp3ms	H4672				39oiy
+Mal.2.6	8	בִשְׂפָתָ֑יו		 		b/8193	HR/Ncfdc/Sp3ms	H8193		בִ/שְׂפָתָ֑י/ו		39gPX
+Mal.2.6	9	בְּשָׁל֤וֹם		 		b/7965	HR/Ncmsa	H7965		בְּ/שָׁל֤וֹם		39gtq
+Mal.2.6	10	וּבְמִישׁוֹר֙		 		c/b/4334	HC/R/Ncmsa	H4334		וּ/בְ/מִישׁוֹר֙		39HSQ
+Mal.2.6	11	הָלַ֣ךְ		 		1980	HVqp3ms	H1980				39fbB
+Mal.2.6	12	אִתִּ֔י		 		854	HR/Sp1cs	H854		אִתִּ֔/י		39k1L
+Mal.2.6	13	וְרַבִּ֖ים		 		c/7227 a	HC/Aampa	H7227a		וְ/רַבִּ֖ים		392tS
+Mal.2.6	14	הֵשִׁ֥יב		 		7725	HVhp3ms	H7725				39EVu
+Mal.2.6	15	מֵעָוֺֽן		׃ 		m/5771	HR/Ncbsa	H5771		מֵ/עָוֺֽן		39ygU
+Mal.2.7	1	כִּֽי		־		3588 a	HC	H3588a				39swV
+Mal.2.7	2	שִׂפְתֵ֤י		 		8193	HNcfdc	H8193				39HjU
+Mal.2.7	3	כֹהֵן֙		 		3548	HNcmsa	H3548				39d3U
+Mal.2.7	4	יִשְׁמְרוּ		־		8104	HVqi3mp	H8104				39NtK
+Mal.2.7	5	דַ֔עַת		 		1847	HNcfsa	H1847				39U94
+Mal.2.7	6	וְתוֹרָ֖ה		 		c/8451	HC/Ncfsa	H8451		וְ/תוֹרָ֖ה		39zqr
+Mal.2.7	7	יְבַקְשׁ֣וּ		 		1245	HVpi3mp	H1245				396JA
+Mal.2.7	8	מִפִּ֑יהוּ		 		m/6310	HR/Ncmsc/Sp3ms	H6310		מִ/פִּ֑י/הוּ		39JyD
+Mal.2.7	9	כִּ֛י		 		3588 a	HC	H3588a				39jjy
+Mal.2.7	10	מַלְאַ֥ךְ		 		4397	HNcmsc	H4397				3979E
+Mal.2.7	11	יְהוָֽה		־		3068	HNp	H3068				39Zuo
+Mal.2.7	12	צְבָא֖וֹת		 		6635 b	HNcbpa	H6635b				39LXS
+Mal.2.7	13	הֽוּא		׃ 		1931	HPp3ms	H1931				39mR4
+Mal.2.8	1	וְאַתֶּם֙		 		c/859 d	HC/Pp2mp	H859d		וְ/אַתֶּם֙		39MC8
+Mal.2.8	2	סַרְתֶּ֣ם		 		5493	HVqp2mp	H5493				39BnR
+Mal.2.8	3	מִן		־		4480 a	HR	H4480a				39PUg
+Mal.2.8	4	הַדֶּ֔רֶךְ		 		d/1870	HTd/Ncbsa	H1870		הַ/דֶּ֔רֶךְ		39pUN
+Mal.2.8	5	הִכְשַׁלְתֶּ֥ם		 		3782	HVhp2mp	H3782				39gc8
+Mal.2.8	6	רַבִּ֖ים		 		7227 a	HAampa	H7227a				39Lsp
+Mal.2.8	7	בַּתּוֹרָ֑ה		 		b/8451	HRd/Ncfsa	H8451		בַּ/תּוֹרָ֑ה		39SAE
+Mal.2.8	8	שִֽׁחַתֶּם֙		 		7843	HVpp2mp	H7843				393gY
+Mal.2.8	9	בְּרִ֣ית		 		1285	HNcfsc	H1285				39RuM
+Mal.2.8	10	הַלֵּוִ֔י		 		d/3878	HTd/Np	H3878		הַ/לֵּוִ֔י		39WFU
+Mal.2.8	11	אָמַ֖ר		 		559	HVqp3ms	H559				39BJv
+Mal.2.8	12	יְהוָ֥ה		 		3068	HNp	H3068				39ExP
+Mal.2.8	13	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39ypu
+Mal.2.9	1	וְגַם		־		c/1571	HC/Ta	H1571		וְ/גַם		39mP3
+Mal.2.9	2	אֲנִ֞י		 		589	HPp1cs	H589				39V8b
+Mal.2.9	3	נָתַ֧תִּי		 		5414	HVqp1cs	H5414				39suQ
+Mal.2.9	4	אֶתְכֶ֛ם		 		853	HTo/Sp2mp	H853		אֶתְ/כֶ֛ם		391Su
+Mal.2.9	5	נִבְזִ֥ים		 		959	HVNsmpa	H959				39MEz
+Mal.2.9	6	וּשְׁפָלִ֖ים		 		c/8217	HC/Aampa	H8217		וּ/שְׁפָלִ֖ים		39Q2u
+Mal.2.9	7	לְכָל		־		l/3605	HR/Ncmsc	H3605		לְ/כָל		39yT5
+Mal.2.9	8	הָעָ֑ם		 		d/5971 a	HTd/Ncmsa	H5971a		הָ/עָ֑ם		39b5Q
+Mal.2.9	9	כְּפִ֗י		 		k/6310	HR/Ncmsc	H6310		כְּ/פִ֗י		39F88
+Mal.2.9	10	אֲשֶׁ֤ר		 		834 a	HTr	H834a				39AXb
+Mal.2.9	11	אֵֽינְכֶם֙		 		369	HTn/Sp2mp	H369		אֵֽינְ/כֶם֙		39Wjz
+Mal.2.9	12	שֹׁמְרִ֣ים		 		8104	HVqrmpa	H8104				39bPJ
+Mal.2.9	13	אֶת		־		853	HTo	H853				39hS1
+Mal.2.9	14	דְּרָכַ֔י		 		1870	HNcbpc/Sp1cs	H1870		דְּרָכַ֔/י		39h53
+Mal.2.9	15	וְנֹשְׂאִ֥ים		 		c/5375	HC/Vqrmpa	H5375		וְ/נֹשְׂאִ֥ים		39vpK
+Mal.2.9	16	פָּנִ֖ים		 		6440	HNcbpa	H6440				39G6E
+Mal.2.9	17	בַּתּוֹרָֽה		׃ פ 		b/8451	HRd/Ncfsa	H8451		בַּ/תּוֹרָֽה		394vX
+Mal.2.10	1	הֲל֨וֹא		 	1	i/3808	HTi/Tn	H3808		הֲ/ל֨וֹא		39X1R
+Mal.2.10	2	אָ֤ב		 		1	HNcmsa	H1				39bsu
+Mal.2.10	3	אֶחָד֙		 		259	HAcmsa	H259				39Ygn
+Mal.2.10	4	לְכֻלָּ֔נוּ		 		l/3605	HR/Ncmsc/Sp1cp	H3605		לְ/כֻלָּ֔/נוּ		392gM
+Mal.2.10	5	הֲל֛וֹא		 		i/3808	HTi/Tn	H3808		הֲ/ל֛וֹא		39pAw
+Mal.2.10	6	אֵ֥ל		 		410	HNcmsa	H410				39mVV
+Mal.2.10	7	אֶֽחָ֖ד		 		259	HAcmsa	H259				39FMa
+Mal.2.10	8	בְּרָאָ֑נוּ		 		1254 a	HVqp3ms/Sp1cp	H1254a		בְּרָאָ֑/נוּ		39KPU
+Mal.2.10	9	מַדּ֗וּעַ		 		4069	HTi	H4069				39ki2
+Mal.2.10	10	נִבְגַּד֙		 		898	HVqi1cp	H898				395pZ
+Mal.2.10	11	אִ֣ישׁ		 		376	HNcmsa	H376				39HWo
+Mal.2.10	12	בְּאָחִ֔יו		 		b/251	HR/Ncmsc/Sp3ms	H251		בְּ/אָחִ֔י/ו		39zkA
+Mal.2.10	13	לְחַלֵּ֖ל		 		l/2490 c	HR/Vpc	H2490c		לְ/חַלֵּ֖ל		39JMT
+Mal.2.10	14	בְּרִ֥ית		 		1285	HNcfsc	H1285				39jEX
+Mal.2.10	15	אֲבֹתֵֽינוּ		׃ 		1	HNcmpc/Sp1cp	H1		אֲבֹתֵֽי/נוּ		39uUA
+Mal.2.11	1	בָּגְדָ֣ה		 		898	HVqp3fs	H898				39tKf
+Mal.2.11	2	יְהוּדָ֔ה		 		3063	HNp	H3063				39awE
+Mal.2.11	3	וְתוֹעֵבָ֛ה		 		c/8441	HC/Ncfsa	H8441		וְ/תוֹעֵבָ֛ה		39yNT
+Mal.2.11	4	נֶעֶשְׂתָ֥ה		 		6213 a	HVNp3fs	H6213a				39Azu
+Mal.2.11	5	בְיִשְׂרָאֵ֖ל		 		b/3478	HR/Np	H3478		בְ/יִשְׂרָאֵ֖ל		39884
+Mal.2.11	6	וּבִירֽוּשָׁלִָ֑ם		 		c/b/3389	HC/R/Np	H3389		וּ/בִ/ירֽוּשָׁלִָ֑ם		39XMu
+Mal.2.11	7	כִּ֣י		 ׀ 		3588 a	HC	H3588a				39mrn
+Mal.2.11	8	חִלֵּ֣ל		 		2490 c	HVpp3ms	H2490c				39Xh9
+Mal.2.11	9	יְהוּדָ֗ה		 		3063	HNp	H3063				39D3a
+Mal.2.11	10	קֹ֤דֶשׁ		 		6944	HNcmsc	H6944				39wEr
+Mal.2.11	11	יְהוָה֙		 		3068	HNp	H3068				39Rvc
+Mal.2.11	12	אֲשֶׁ֣ר		 		834 a	HTr	H834a				39c6V
+Mal.2.11	13	אָהֵ֔ב		 		157	HVqp3ms	H157				398eM
+Mal.2.11	14	וּבָעַ֖ל		 		c/1166	HC/Vqp3ms	H1166		וּ/בָעַ֖ל		39xkK
+Mal.2.11	15	בַּת		־		1323	HNcfsc	H1323				39rGa
+Mal.2.11	16	אֵ֥ל		 		410	HNcmsc	H410				39fp1
+Mal.2.11	17	נֵכָֽר		׃ 		5236	HNcmsa	H5236				39Y9g
+Mal.2.12	1	יַכְרֵ֨ת		 		3772	HVhj3ms	H3772				39mGU
+Mal.2.12	2	יְהוָ֜ה		 		3068	HNp	H3068				39gBW
+Mal.2.12	3	לָאִ֨ישׁ		 		l/376	HRd/Ncmsa	H376		לָ/אִ֨ישׁ		39eLD
+Mal.2.12	4	אֲשֶׁ֤ר		 		834 a	HTr	H834a				3993F
+Mal.2.12	5	יַעֲשֶׂ֨נָּה֙		 		6213 a	HVqi3ms/Sn	H6213a		יַעֲשֶׂ֨/נָּה֙		39eyL
+Mal.2.12	6	עֵ֣ר		 		5782	HVqrmsa	H5782				39pm7
+Mal.2.12	7	וְעֹנֶ֔ה		 		c/6030 b	HC/Vqrmsa	H6030b		וְ/עֹנֶ֔ה		39teU
+Mal.2.12	8	מֵאָהֳלֵ֖י		 		m/168	HR/Ncmpc	H168		מֵ/אָהֳלֵ֖י		39c58
+Mal.2.12	9	יַֽעֲקֹ֑ב		 		3290	HNp	H3290				39MRA
+Mal.2.12	10	וּמַגִּ֣ישׁ		 		c/5066	HC/Vhrmsa	H5066		וּ/מַגִּ֣ישׁ		39xp4
+Mal.2.12	11	מִנְחָ֔ה		 		4503	HNcfsa	H4503				39Hki
+Mal.2.12	12	לַֽיהוָ֖ה		 		l/3068	HR/Np	H3068		לַֽ/יהוָ֖ה		39QvZ
+Mal.2.12	13	צְבָאֽוֹת		׃ פ 		6635 b	HNcbpa	H6635b				39S38
+Mal.2.13	1	וְזֹאת֙		 	1	c/2063	HC/Pdxfs	H2063		וְ/זֹאת֙		39eN1
+Mal.2.13	2	שֵׁנִ֣ית		 		8145	HAofsa	H8145				39HoD
+Mal.2.13	3	תַּֽעֲשׂ֔וּ		 		6213 a	HVqi2mp	H6213a				39P5s
+Mal.2.13	4	כַּסּ֤וֹת		 		3680	HVpc	H3680				395QX
+Mal.2.13	5	דִּמְעָה֙		 		1832	HNcfsa	H1832				39Mxy
+Mal.2.13	6	אֶת		־		853	HTo	H853				39w6u
+Mal.2.13	7	מִזְבַּ֣ח		 		4196	HNcmsc	H4196				39e3z
+Mal.2.13	8	יְהוָ֔ה		 		3068	HNp	H3068				392c6
+Mal.2.13	9	בְּכִ֖י		 		1065	HNcmsa	H1065				393RL
+Mal.2.13	10	וַֽאֲנָקָ֑ה		 		c/603	HC/Ncfsa	H603		וַֽ/אֲנָקָ֑ה		39JUf
+Mal.2.13	11	מֵאֵ֣ין		 		m/369	HR/Tn	H369		מֵ/אֵ֣ין		39ce9
+Mal.2.13	12	ע֗וֹד		 		5750	HD	H5750				39dPK
+Mal.2.13	13	פְּנוֹת֙		 		6437	HVqc	H6437				39vLv
+Mal.2.13	14	אֶל		־		413	HR	H413				39UrG
+Mal.2.13	15	הַמִּנְחָ֔ה		 		d/4503	HTd/Ncfsa	H4503		הַ/מִּנְחָ֔ה		39Sxc
+Mal.2.13	16	וְלָקַ֥חַת		 		c/l/3947	HC/R/Vqc	H3947		וְ/לָ/קַ֥חַת		39xwN
+Mal.2.13	17	רָצ֖וֹן		 		7522	HNcmsa	H7522				39GjY
+Mal.2.13	18	מִיֶּדְכֶֽם		׃ 		m/3027	HR/Ncbsc/Sp2mp	H3027		מִ/יֶּדְ/כֶֽם		39KNo
+Mal.2.14	1	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּ֖ם		39NLD
+Mal.2.14	2	עַל		־		5921 a	HR	H5921a				39GUh
+Mal.2.14	3	מָ֑ה		 		4100	HTi	H4100				395aF
+Mal.2.14	4	עַ֡ל		 		5921 a	HR	H5921a				39taY
+Mal.2.14	5	כִּי		־		3588 a	HC	H3588a				39EZz
+Mal.2.14	6	יְהוָה֩		 		3068	HNp	H3068				39Hnw
+Mal.2.14	7	הֵעִ֨יד		 		5749 b	HVhp3ms	H5749b				39pXi
+Mal.2.14	8	בֵּינְךָ֜		 		996	HR/Sp2ms	H996		בֵּינְ/ךָ֜		39Nq4
+Mal.2.14	9	וּבֵ֣ין		 ׀ 		c/996	HC/R	H996		וּ/בֵ֣ין		39rZH
+Mal.2.14	10	אֵ֣שֶׁת		 		802	HNcfsc	H802				39GtT
+Mal.2.14	11	נְעוּרֶ֗יךָ		 		5271 a	HNcbpc/Sp2ms	H5271a		נְעוּרֶ֗י/ךָ		39kwz
+Mal.2.14	12	אֲשֶׁ֤ר		 		834 a	HTr	H834a				39tc4
+Mal.2.14	13	אַתָּה֙		 		859 a	HPp2ms	H859a				39CMD
+Mal.2.14	14	בָּגַ֣דְתָּה		 		898	HVqp2ms	H898				395eq
+Mal.2.14	15	בָּ֔הּ		 		b	HR/Sp3fs			בָּ֔/הּ		39Cj2
+Mal.2.14	16	וְהִ֥יא		 		c/1931	HC/Pp3fs	H1931		וְ/הִ֥יא		39Ttm
+Mal.2.14	17	חֲבֶרְתְּךָ֖		 		2278	HNcfsc/Sp2ms	H2278		חֲבֶרְתְּ/ךָ֖		396Vi
+Mal.2.14	18	וְאֵ֥שֶׁת		 		c/802	HC/Ncfsc	H802		וְ/אֵ֥שֶׁת		39V8W
+Mal.2.14	19	בְּרִיתֶֽךָ		׃ 		1285	HNcfsc/Sp2ms	H1285		בְּרִיתֶֽ/ךָ		39zg2
+Mal.2.15	1	וְלֹא		־		c/3808	HC/Tn	H3808		וְ/לֹא		39gXh
+Mal.2.15	2	אֶחָ֣ד		 		259	HAcmsa	H259				393iR
+Mal.2.15	3	עָשָׂ֗ה		 		6213 a	HVqp3ms	H6213a				39RoG
+Mal.2.15	4	וּשְׁאָ֥ר		 		c/7605	HC/Ncmsc	H7605		וּ/שְׁאָ֥ר		39jP7
+Mal.2.15	5	ר֨וּחַ֙		 		7307	HNcbsa	H7307				39vCn
+Mal.2.15	6	ל֔וֹ		 		l	HR/Sp3ms			ל֔/וֹ		39jv3
+Mal.2.15	7	וּמָה֙		 		c/4100	HC/Ti	H4100		וּ/מָה֙		39ggL
+Mal.2.15	8	הָֽאֶחָ֔ד		 		d/259	HTd/Acmsa	H259		הָֽ/אֶחָ֔ד		39MVq
+Mal.2.15	9	מְבַקֵּ֖שׁ		 		1245	HVprmsa	H1245				39g1y
+Mal.2.15	10	זֶ֣רַע		 		2233	HNcmsc	H2233				39CBH
+Mal.2.15	11	אֱלֹהִ֑ים		 		430	HNcmpa	H430				393t6
+Mal.2.15	12	וְנִשְׁמַרְתֶּם֙		 		c/8104	HC/VNq2mp	H8104		וְ/נִשְׁמַרְתֶּם֙		39g33
+Mal.2.15	13	בְּר֣וּחֲכֶ֔ם		 		b/7307	HR/Ncbsc/Sp2mp	H7307		בְּ/ר֣וּחֲ/כֶ֔ם		39LDn
+Mal.2.15	14	וּבְאֵ֥שֶׁת		 		c/b/802	HC/R/Ncfsc	H802		וּ/בְ/אֵ֥שֶׁת		393jG
+Mal.2.15	15	נְעוּרֶ֖יךָ		 		5271 a	HNcbpc/Sp2ms	H5271a		נְעוּרֶ֖י/ךָ		39WDP
+Mal.2.15	16	אַל		־		408	HTn	H408				39eeF
+Mal.2.15	17	יִבְגֹּֽד		׃ 		898	HVqj3ms	H898				39idA
+Mal.2.16	1	כִּֽי		־		3588 a	HC	H3588a				39Z4D
+Mal.2.16	2	שָׂנֵ֣א		 		8130	HVqp3ms	H8130				39VMC
+Mal.2.16	3	שַׁלַּ֗ח		 		7971	HVpc	H7971				39K8W
+Mal.2.16	4	אָמַ֤ר		 		559	HVqp3ms	H559				396RX
+Mal.2.16	5	יְהוָה֙		 		3068	HNp	H3068				39bYm
+Mal.2.16	6	אֱלֹהֵ֣י		 		430	HNcmpc	H430				39M7H
+Mal.2.16	7	יִשְׂרָאֵ֔ל		 		3478	HNp	H3478				39gcK
+Mal.2.16	8	וְכִסָּ֤ה		 		c/3680	HC/Vpq3ms	H3680		וְ/כִסָּ֤ה		39p7s
+Mal.2.16	9	חָמָס֙		 		2555	HNcmsa	H2555				39ZBR
+Mal.2.16	10	עַל		־		5921 a	HR	H5921a				39ACh
+Mal.2.16	11	לְבוּשׁ֔וֹ		 		3830	HNcmsc/Sp3ms	H3830		לְבוּשׁ֔/וֹ		39mnL
+Mal.2.16	12	אָמַ֖ר		 		559	HVqp3ms	H559				3989r
+Mal.2.16	13	יְהוָ֣ה		 		3068	HNp	H3068				39GmF
+Mal.2.16	14	צְבָא֑וֹת		 		6635 b	HNcbpa	H6635b				39fcv
+Mal.2.16	15	וְנִשְׁמַרְתֶּ֥ם		 		c/8104	HC/VNq2mp	H8104		וְ/נִשְׁמַרְתֶּ֥ם		39knb
+Mal.2.16	16	בְּרוּחֲכֶ֖ם		 		b/7307	HR/Ncbsc/Sp2mp	H7307		בְּ/רוּחֲ/כֶ֖ם		39Qpj
+Mal.2.16	17	וְלֹ֥א		 		c/3808	HC/Tn	H3808		וְ/לֹ֥א		39MDS
+Mal.2.16	18	תִבְגֹּֽדוּ		׃ ס 		898	HVqi2mp	H898				39YBx
+Mal.2.17	1	הוֹגַעְתֶּ֤ם		 	1	3021	HVhp2mp	H3021				39kMZ
+Mal.2.17	2	יְהוָה֙		 		3068	HNp	H3068				39uqC
+Mal.2.17	3	בְּדִבְרֵיכֶ֔ם		 		b/1697	HR/Ncmpc/Sp2mp	H1697		בְּ/דִבְרֵי/כֶ֔ם		39VY5
+Mal.2.17	4	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּ֖ם		39WJY
+Mal.2.17	5	בַּמָּ֣ה		 		b/4100	HR/Ti	H4100		בַּ/מָּ֣ה		39brh
+Mal.2.17	6	הוֹגָ֑עְנוּ		 		3021	HVhp1cp	H3021				39w1U
+Mal.2.17	7	בֶּאֱמָרְכֶ֗ם		 		b/559	HR/Vqc/Sp2mp	H559		בֶּ/אֱמָרְ/כֶ֗ם		39aqT
+Mal.2.17	8	כָּל		־		3605	HNcmsc	H3605				39zXi
+Mal.2.17	9	עֹ֨שֵׂה		 		6213 a	HVqrmsc	H6213a				39H8a
+Mal.2.17	10	רָ֜ע		 		7451 a	HAamsa	H7451a				39Sjh
+Mal.2.17	11	ט֣וֹב		 ׀ 		2896 a	HAamsa	H2896a				39oYp
+Mal.2.17	12	בְּעֵינֵ֣י		 		b/5869 a	HR/Ncbdc	H5869a		בְּ/עֵינֵ֣י		39Pht
+Mal.2.17	13	יְהוָ֗ה		 		3068	HNp	H3068				39idy
+Mal.2.17	14	וּבָהֶם֙		 		c/b	HC/R/Sp3mp			וּ/בָ/הֶם֙		39PU6
+Mal.2.17	15	ה֣וּא		 		1931	HPp3ms	H1931				39FCP
+Mal.2.17	16	חָפֵ֔ץ		 		2654 a	HVqp3ms	H2654a				39YuY
+Mal.2.17	17	א֥וֹ		 		176 a	HC	H176a				398Js
+Mal.2.17	18	אַיֵּ֖ה		 		346	HTi	H346				39FyK
+Mal.2.17	19	אֱלֹהֵ֥י		 		430	HNcmpc	H430				39XjR
+Mal.2.17	20	הַמִּשְׁפָּֽט		׃ 		d/4941	HTd/Ncmsa	H4941		הַ/מִּשְׁפָּֽט		39jaD
+Mal.3.1	1	הִנְנִ֤י		 		2005	HTm/Sp1cs	H2005		הִנְ/נִ֤י		39W7V
+Mal.3.1	2	שֹׁלֵחַ֙		 		7971	HVqrmsa	H7971				39U2Y
+Mal.3.1	3	מַלְאָכִ֔י		 		4397	HNcmsc/Sp1cs	H4397		מַלְאָכִ֔/י		398na
+Mal.3.1	4	וּפִנָּה		־		c/6437	HC/Vpq3ms	H6437		וּ/פִנָּה		39sgw
+Mal.3.1	5	דֶ֖רֶךְ		 		1870	HNcbsa	H1870				39MDX
+Mal.3.1	6	לְפָנָ֑י		 		l/6440	HR/Ncbpc/Sp1cs	H6440		לְ/פָנָ֑/י		39pPp
+Mal.3.1	7	וּפִתְאֹם֩		 		c/6597	HC/D	H6597		וּ/פִתְאֹם֩		39ieN
+Mal.3.1	8	יָב֨וֹא		 		935	HVqi3ms	H935				39Csj
+Mal.3.1	9	אֶל		־		413	HR	H413				39rHn
+Mal.3.1	10	הֵיכָל֜וֹ		 		1964	HNcmsc/Sp3ms	H1964		הֵיכָל֜/וֹ		39ViB
+Mal.3.1	11	הָאָד֣וֹן		 ׀ 		d/113	HTd/Ncmsa	H113		הָ/אָד֣וֹן		39CFo
+Mal.3.1	12	אֲשֶׁר		־		834 a	HTr	H834a				395Ja
+Mal.3.1	13	אַתֶּ֣ם		 		859 d	HPp2mp	H859d				39UXS
+Mal.3.1	14	מְבַקְשִׁ֗ים		 		1245	HVprmpa	H1245				39YQ8
+Mal.3.1	15	וּמַלְאַ֨ךְ		 		c/4397	HC/Ncmsc	H4397		וּ/מַלְאַ֨ךְ		39Abd
+Mal.3.1	16	הַבְּרִ֜ית		 		d/1285	HTd/Ncfsa	H1285		הַ/בְּרִ֜ית		392UV
+Mal.3.1	17	אֲשֶׁר		־		834 a	HTr	H834a				39ZtS
+Mal.3.1	18	אַתֶּ֤ם		 		859 d	HPp2mp	H859d				39gMU
+Mal.3.1	19	חֲפֵצִים֙		 		2655	HAampa	H2655				39nWb
+Mal.3.1	20	הִנֵּה		־		2009	HTm	H2009				39GXk
+Mal.3.1	21	בָ֔א		 		935	HVqrmsa	H935				39TZa
+Mal.3.1	22	אָמַ֖ר		 		559	HVqp3ms	H559				395qp
+Mal.3.1	23	יְהוָ֥ה		 		3068	HNp	H3068				39uHZ
+Mal.3.1	24	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39pAL
+Mal.3.2	1	וּמִ֤י		 		c/4310	HC/Ti	H4310		וּ/מִ֤י		39hSr
+Mal.3.2	2	מְכַלְכֵּל֙		 		3557	HVlrmsa	H3557				39ZMk
+Mal.3.2	3	אֶת		־		853	HTo	H853				39irW
+Mal.3.2	4	י֣וֹם		 		3117	HNcmsc	H3117				39x72
+Mal.3.2	5	בּוֹא֔וֹ		 		935	HVqc/Sp3ms	H935		בּוֹא֔/וֹ		39FYV
+Mal.3.2	6	וּמִ֥י		 		c/4310	HC/Ti	H4310		וּ/מִ֥י		39Uoo
+Mal.3.2	7	הָעֹמֵ֖ד		 		d/5975	HTd/Vqrmsa	H5975		הָ/עֹמֵ֖ד		39sC3
+Mal.3.2	8	בְּהֵרָֽאוֹת֑וֹ		 		b/7200	HR/VNc/Sp3ms	H7200		בְּ/הֵרָֽאוֹת֑/וֹ		394CS
+Mal.3.2	9	כִּֽי		־		3588 a	HC	H3588a				396n2
+Mal.3.2	10	הוּא֙		 		1931	HPp3ms	H1931				39HqY
+Mal.3.2	11	כְּאֵ֣שׁ		 		k/784	HR/Ncbsa	H784		כְּ/אֵ֣שׁ		39BFZ
+Mal.3.2	12	מְצָרֵ֔ף		 		6884	HVprmsa	H6884				39shy
+Mal.3.2	13	וּכְבֹרִ֖ית		 		c/k/1287	HC/R/Ncfsa	H1287		וּ/כְ/בֹרִ֖ית		39nzj
+Mal.3.2	14	מְכַבְּסִֽים		׃ 		3526	HVprmpa	H3526				39vpT
+Mal.3.3	1	וְיָשַׁ֨ב		 		c/3427	HC/Vqq3ms	H3427		וְ/יָשַׁ֨ב		393Sx
+Mal.3.3	2	מְצָרֵ֤ף		 		6884	HVprmsa	H6884				39qVv
+Mal.3.3	3	וּמְטַהֵר֙		 		c/2891	HC/Vprmsa	H2891		וּ/מְטַהֵר֙		39Kov
+Mal.3.3	4	כֶּ֔סֶף		 		3701	HNcmsa	H3701				39HNy
+Mal.3.3	5	וְטִהַ֤ר		 		c/2891	HC/Vpq3ms	H2891		וְ/טִהַ֤ר		39Ta6
+Mal.3.3	6	אֶת		־		853	HTo	H853				39ER2
+Mal.3.3	7	בְּנֵֽי		־		1121 a	HNcmpc	H1121a				39yP1
+Mal.3.3	8	לֵוִי֙		 		3878	HNp	H3878				39w4T
+Mal.3.3	9	וְזִקַּ֣ק		 		c/2212	HC/Vpq3ms	H2212		וְ/זִקַּ֣ק		39Cyx
+Mal.3.3	10	אֹתָ֔ם		 		853	HTo/Sp3mp	H853		אֹתָ֔/ם		39qTT
+Mal.3.3	11	כַּזָּהָ֖ב		 		k/2091	HRd/Ncmsa	H2091		כַּ/זָּהָ֖ב		39m55
+Mal.3.3	12	וְכַכָּ֑סֶף		 		c/k/3701	HC/Rd/Ncmsa	H3701		וְ/כַ/כָּ֑סֶף		39AF1
+Mal.3.3	13	וְהָיוּ֙		 		c/1961	HC/Vqq3cp	H1961		וְ/הָיוּ֙		395ED
+Mal.3.3	14	לַֽיהוָ֔ה		 		l/3068	HR/Np	H3068		לַֽ/יהוָ֔ה		39zCS
+Mal.3.3	15	מַגִּישֵׁ֥י		 		5066	HVhrmpc	H5066				39LsC
+Mal.3.3	16	מִנְחָ֖ה		 		4503	HNcfsa	H4503				39B4x
+Mal.3.3	17	בִּצְדָקָֽה		׃ 		b/6666	HR/Ncfsa	H6666		בִּ/צְדָקָֽה		39JB6
+Mal.3.4	1	וְעָֽרְבָה֙		 		c/6149	HC/Vqq3fs	H6149		וְ/עָֽרְבָה֙		39LzS
+Mal.3.4	2	לַֽיהוָ֔ה		 		l/3068	HR/Np	H3068		לַֽ/יהוָ֔ה		3983E
+Mal.3.4	3	מִנְחַ֥ת		 		4503	HNcfsc	H4503				39hQD
+Mal.3.4	4	יְהוּדָ֖ה		 		3063	HNp	H3063				39LZD
+Mal.3.4	5	וִירֽוּשָׁלִָ֑ם		 		c/3389	HC/Np	H3389		וִ/ירֽוּשָׁלִָ֑ם		396bH
+Mal.3.4	6	כִּימֵ֣י		 		k/3117	HR/Ncmpc	H3117		כִּ/ימֵ֣י		39Ekx
+Mal.3.4	7	עוֹלָ֔ם		 		5769	HNcmsa	H5769				39PG7
+Mal.3.4	8	וּכְשָׁנִ֖ים		 		c/k/8141	HC/R/Ncfpa	H8141		וּ/כְ/שָׁנִ֖ים		39EL8
+Mal.3.4	9	קַדְמֹנִיּֽוֹת		׃ 		6931	HAafpa	H6931				39ufm
+Mal.3.5	1	וְקָרַבְתִּ֣י		 		c/7126	HC/Vqq1cs	H7126		וְ/קָרַבְתִּ֣י		39XSi
+Mal.3.5	2	אֲלֵיכֶם֮		 		413	HR/Sp2mp	H413		אֲלֵי/כֶם֮		39ELV
+Mal.3.5	3	לַמִּשְׁפָּט֒		 		l/4941	HRd/Ncmsa	H4941		לַ/מִּשְׁפָּט֒		39Y6w
+Mal.3.5	4	וְהָיִ֣יתִי		 ׀ 		c/1961	HC/Vqq1cs	H1961		וְ/הָיִ֣יתִי		39qLR
+Mal.3.5	5	עֵ֣ד		 		5707	HNcmsa	H5707				39vfq
+Mal.3.5	6	מְמַהֵ֗ר		 		4116 a	HVprmsa	H4116a				39Qsx
+Mal.3.5	7	בַּֽמְכַשְּׁפִים֙		 		b/3784	HRd/Vprmpa	H3784		בַּֽ/מְכַשְּׁפִים֙		398KZ
+Mal.3.5	8	וּבַמְנָ֣אֲפִ֔ים		 		c/b/5003	HC/Rd/Vprmpa	H5003		וּ/בַ/מְנָ֣אֲפִ֔ים		39GXq
+Mal.3.5	9	וּבַנִּשְׁבָּעִ֖ים		 		c/b/7650	HC/Rd/VNrmpa	H7650		וּ/בַ/נִּשְׁבָּעִ֖ים		39iCi
+Mal.3.5	10	לַשָּׁ֑קֶר		 		l/8267	HRd/Ncmsa	H8267		לַ/שָּׁ֑קֶר		39vwH
+Mal.3.5	11	וּבְעֹשְׁקֵ֣י		 		c/b/6231	HC/R/Vqrmpc	H6231		וּ/בְ/עֹשְׁקֵ֣י		39dbM
+Mal.3.5	12	שְׂכַר		־		7939	HNcmsc	H7939				39Dqb
+Mal.3.5	13	שָׂ֠כִיר		 		7916	HAamsa	H7916				39kCD
+Mal.3.5	14	אַלְמָנָ֨ה		 		490	HNcfsa	H490				39XgW
+Mal.3.5	15	וְיָת֤וֹם		 		c/3490	HC/Ncmsa	H3490		וְ/יָת֤וֹם		396PV
+Mal.3.5	16	וּמַטֵּי		־		c/5186	HC/Vhrmpc	H5186		וּ/מַטֵּי		39qGs
+Mal.3.5	17	גֵר֙		 		1616	HNcmsa	H1616				39w7p
+Mal.3.5	18	וְלֹ֣א		 		c/3808	HC/Tn	H3808		וְ/לֹ֣א		39k7H
+Mal.3.5	19	יְרֵא֔וּנִי		 		3372	HVqp3cp/Sp1cs	H3372		יְרֵא֔וּ/נִי		39r6F
+Mal.3.5	20	אָמַ֖ר		 		559	HVqp3ms	H559				39Ugz
+Mal.3.5	21	יְהוָ֥ה		 		3068	HNp	H3068				39Mjg
+Mal.3.5	22	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39mdR
+Mal.3.6	1	כִּ֛י		 		3588 a	HC	H3588a				39eWA
+Mal.3.6	2	אֲנִ֥י		 		589	HPp1cs	H589				39CqN
+Mal.3.6	3	יְהוָ֖ה		 		3068	HNp	H3068				39Cpt
+Mal.3.6	4	לֹ֣א		 		3808	HTn	H3808				39aSi
+Mal.3.6	5	שָׁנִ֑יתִי		 		8138 a	HVqp1cs	H8138a				397VU
+Mal.3.6	6	וְאַתֶּ֥ם		 		c/859 d	HC/Pp2mp	H859d		וְ/אַתֶּ֥ם		39eK3
+Mal.3.6	7	בְּנֵֽי		־		1121 a	HNcmpc	H1121a				39c63
+Mal.3.6	8	יַעֲקֹ֖ב		 		3290	HNp	H3290				39TuL
+Mal.3.6	9	לֹ֥א		 		3808	HTn	H3808				39emQ
+Mal.3.6	10	כְלִיתֶֽם		׃ 		3615	HVqp2mp	H3615				39uf4
+Mal.3.7	1	לְמִימֵ֨י		 		l/m/3117	HR/R/Ncmpc	H3117		לְ/מִ/ימֵ֨י		39jQv
+Mal.3.7	2	אֲבֹתֵיכֶ֜ם		 		1	HNcmpc/Sp2mp	H1		אֲבֹתֵי/כֶ֜ם		39ME1
+Mal.3.7	3	סַרְתֶּ֤ם		 		5493	HVqp2mp	H5493				39ht4
+Mal.3.7	4	מֵֽחֻקַּי֙		 		m/2706	HR/Ncmpc/Sp1cs	H2706		מֵֽ/חֻקַּ/י֙		393Yo
+Mal.3.7	5	וְלֹ֣א		 		c/3808	HC/Tn	H3808		וְ/לֹ֣א		39pYb
+Mal.3.7	6	שְׁמַרְתֶּ֔ם		 		8104	HVqp2mp	H8104				39g5u
+Mal.3.7	7	שׁ֤וּבוּ		 		7725	HVqv2mp	H7725				39w6U
+Mal.3.7	8	אֵלַי֙		 		413	HR/Sp1cs	H413		אֵלַ/י֙		39ifL
+Mal.3.7	9	וְאָשׁ֣וּבָה		 		c/7725	HC/Vqh1cs	H7725		וְ/אָשׁ֣וּבָה		39LZU
+Mal.3.7	10	אֲלֵיכֶ֔ם		 		413	HR/Sp2mp	H413		אֲלֵי/כֶ֔ם		39yHT
+Mal.3.7	11	אָמַ֖ר		 		559	HVqp3ms	H559				399Dq
+Mal.3.7	12	יְהוָ֣ה		 		3068	HNp	H3068				397Vg
+Mal.3.7	13	צְבָא֑וֹת		 		6635 b	HNcbpa	H6635b				393LR
+Mal.3.7	14	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּ֖ם		39vdQ
+Mal.3.7	15	בַּמֶּ֥ה		 		b/4100	HR/Ti	H4100		בַּ/מֶּ֥ה		39zAa
+Mal.3.7	16	נָשֽׁוּב		׃ 		7725	HVqi1cp	H7725				39HK3
+Mal.3.8	1	הֲיִקְבַּ֨ע		 		i/6906	HTi/Vqi3ms	H6906		הֲ/יִקְבַּ֨ע		39sCi
+Mal.3.8	2	אָדָ֜ם		 		120	HNcmsa	H120				39S3d
+Mal.3.8	3	אֱלֹהִ֗ים		 		430	HNcmpa	H430				39RFe
+Mal.3.8	4	כִּ֤י		 		3588 a	HC	H3588a				39PfQ
+Mal.3.8	5	אַתֶּם֙		 		859 d	HPp2mp	H859d				39AwN
+Mal.3.8	6	קֹבְעִ֣ים		 		6906	HVqrmpa	H6906				39khc
+Mal.3.8	7	אֹתִ֔י		 		853	HTo/Sp1cs	H853		אֹתִ֔/י		39kYA
+Mal.3.8	8	וַאֲמַרְתֶּ֖ם		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּ֖ם		39u6F
+Mal.3.8	9	בַּמֶּ֣ה		 		b/4100	HR/Ti	H4100		בַּ/מֶּ֣ה		39PYJ
+Mal.3.8	10	קְבַעֲנ֑וּךָ		 		6906	HVqp1cp/Sp2ms	H6906		קְבַעֲנ֑וּ/ךָ		391Za
+Mal.3.8	11	הַֽמַּעֲשֵׂ֖ר		 		d/4643	HTd/Ncmsa	H4643		הַֽ/מַּעֲשֵׂ֖ר		39gam
+Mal.3.8	12	וְהַתְּרוּמָֽה		׃ 		c/d/8641	HC/Td/Ncfsa	H8641		וְ/הַ/תְּרוּמָֽה		39un5
+Mal.3.9	1	בַּמְּאֵרָה֙		 		b/3994	HRd/Ncfsa	H3994		בַּ/מְּאֵרָה֙		39WSe
+Mal.3.9	2	אַתֶּ֣ם		 		859 d	HPp2mp	H859d				39AFs
+Mal.3.9	3	נֵֽאָרִ֔ים		 		779	HVNsmpa	H779				39aJe
+Mal.3.9	4	וְאֹתִ֖י		 		c/853	HC/To/Sp1cs	H853		וְ/אֹתִ֖/י		39g2t
+Mal.3.9	5	אַתֶּ֣ם		 		859 d	HPp2mp	H859d				398HV
+Mal.3.9	6	קֹבְעִ֑ים		 		6906	HVqrmpa	H6906				39j8W
+Mal.3.9	7	הַגּ֖וֹי		 		d/1471 a	HTd/Ncmsa	H1471a		הַ/גּ֖וֹי		39h73
+Mal.3.9	8	כֻּלּֽוֹ		׃ 		3605	HNcmsc/Sp3ms	H3605		כֻּלּֽ/וֹ		399Yh
+Mal.3.10	1	הָבִ֨יאוּ		 		935	HVhv2mp	H935				39SkM
+Mal.3.10	2	אֶת		־		853	HTo	H853				39yXK
+Mal.3.10	3	כָּל		־		3605	HNcmsc	H3605				39hDf
+Mal.3.10	4	הַֽמַּעֲשֵׂ֜ר		 		d/4643	HTd/Ncmsa	H4643		הַֽ/מַּעֲשֵׂ֜ר		39PuA
+Mal.3.10	5	אֶל		־		413	HR	H413				39myi
+Mal.3.10	6	בֵּ֣ית		 		1004 b	HNcmsc	H1004b				39YLn
+Mal.3.10	7	הָאוֹצָ֗ר		 		d/214	HTd/Ncmsa	H214		הָ/אוֹצָ֗ר		39AXU
+Mal.3.10	8	וִיהִ֥י		 		c/1961	HC/Vqj3ms	H1961		וִ/יהִ֥י		39reD
+Mal.3.10	9	טֶ֨רֶף֙		 		2964	HNcmsa	H2964				39VFM
+Mal.3.10	10	בְּבֵיתִ֔י		 		b/1004 b	HR/Ncmsc/Sp1cs	H1004b		בְּ/בֵיתִ֔/י		39SGf
+Mal.3.10	11	וּבְחָנ֤וּנִי		 		c/974	HC/Vqv2mp/Sp1cs	H974		וּ/בְחָנ֤וּ/נִי		399jX
+Mal.3.10	12	נָא֙		 		4994	HTe	H4994				396t4
+Mal.3.10	13	בָּזֹ֔את		 		b/2063	HR/Pdxfs	H2063		בָּ/זֹ֔את		39Yu7
+Mal.3.10	14	אָמַ֖ר		 		559	HVqp3ms	H559				39vL9
+Mal.3.10	15	יְהוָ֣ה		 		3068	HNp	H3068				39G2d
+Mal.3.10	16	צְבָא֑וֹת		 		6635 b	HNcbpa	H6635b				39xY3
+Mal.3.10	17	אִם		־		518 a	HC	H518a				39Zmd
+Mal.3.10	18	לֹ֧א		 		3808	HTn	H3808				39Wyn
+Mal.3.10	19	אֶפְתַּ֣ח		 		6605 a	HVqi1cs	H6605a				39njg
+Mal.3.10	20	לָכֶ֗ם		 		l	HR/Sp2mp			לָ/כֶ֗ם		39L6G
+Mal.3.10	21	אֵ֚ת		 		853	HTo	H853				39EDP
+Mal.3.10	22	אֲרֻבּ֣וֹת		 		699	HNcfpc	H699				39QUP
+Mal.3.10	23	הַשָּׁמַ֔יִם		 		d/8064	HTd/Ncmpa	H8064		הַ/שָּׁמַ֔יִם		39fv8
+Mal.3.10	24	וַהֲרִיקֹתִ֥י		 		c/7324	HC/Vhq1cs	H7324		וַ/הֲרִיקֹתִ֥י		392SX
+Mal.3.10	25	לָכֶ֛ם		 		l	HR/Sp2mp			לָ/כֶ֛ם		39pwZ
+Mal.3.10	26	בְּרָכָ֖ה		 		1293	HNcfsa	H1293				39KKJ
+Mal.3.10	27	עַד		־		5704	HR	H5704				39U9v
+Mal.3.10	28	בְּלִי		־		1097	HTn	H1097				393V4
+Mal.3.10	29	דָֽי		׃ 		1767	HNcmsa	H1767				39gJ1
+Mal.3.11	1	וְגָעַרְתִּ֤י		 		c/1605	HC/Vqq1cs	H1605		וְ/גָעַרְתִּ֤י		39rWk
+Mal.3.11	2	לָכֶם֙		 		l	HR/Sp2mp			לָ/כֶם֙		396gQ
+Mal.3.11	3	בָּֽאֹכֵ֔ל		 		b/398	HRd/Vqrmsa	H398		בָּֽ/אֹכֵ֔ל		39mSF
+Mal.3.11	4	וְלֹֽא		־		c/3808	HC/Tn	H3808		וְ/לֹֽא		39awX
+Mal.3.11	5	יַשְׁחִ֥ת		 		7843	HVhi3ms	H7843				39wik
+Mal.3.11	6	לָכֶ֖ם		 		l	HR/Sp2mp			לָ/כֶ֖ם		39CVM
+Mal.3.11	7	אֶת		־		853	HTo	H853				39gbT
+Mal.3.11	8	פְּרִ֣י		 		6529	HNcmsc	H6529				39wMq
+Mal.3.11	9	הָאֲדָמָ֑ה		 		d/127	HTd/Ncfsa	H127		הָ/אֲדָמָ֑ה		392GY
+Mal.3.11	10	וְלֹא		־		c/3808	HC/Tn	H3808		וְ/לֹא		39Doj
+Mal.3.11	11	תְשַׁכֵּ֨ל		 		7921 a	HVpi3fs	H7921a				39m3h
+Mal.3.11	12	לָכֶ֤ם		 		l	HR/Sp2mp			לָ/כֶ֤ם		39Djb
+Mal.3.11	13	הַגֶּ֨פֶן֙		 		d/1612	HTd/Ncbsa	H1612		הַ/גֶּ֨פֶן֙		39F5r
+Mal.3.11	14	בַּשָּׂדֶ֔ה		 		b/7704 b	HRd/Ncmsa	H7704b		בַּ/שָּׂדֶ֔ה		39V4p
+Mal.3.11	15	אָמַ֖ר		 		559	HVqp3ms	H559				39HsZ
+Mal.3.11	16	יְהוָ֥ה		 		3068	HNp	H3068				39DgA
+Mal.3.11	17	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39QCa
+Mal.3.12	1	וְאִשְּׁר֥וּ		 		c/833	HC/Vpq3cp	H833		וְ/אִשְּׁר֥וּ		39nps
+Mal.3.12	2	אֶתְכֶ֖ם		 		853	HTo/Sp2mp	H853		אֶתְ/כֶ֖ם		39oA2
+Mal.3.12	3	כָּל		־		3605	HNcmsc	H3605				39CYW
+Mal.3.12	4	הַגּוֹיִ֑ם		 		d/1471 a	HTd/Ncmpa	H1471a		הַ/גּוֹיִ֑ם		39TDs
+Mal.3.12	5	כִּֽי		־		3588 a	HC	H3588a				39fhx
+Mal.3.12	6	תִהְי֤וּ		 		1961	HVqi2mp	H1961				39JPp
+Mal.3.12	7	אַתֶּם֙		 		859 d	HPp2mp	H859d				39dWm
+Mal.3.12	8	אֶ֣רֶץ		 		776	HNcbsc	H776				39BYg
+Mal.3.12	9	חֵ֔פֶץ		 		2656	HNcmsa	H2656				399by
+Mal.3.12	10	אָמַ֖ר		 		559	HVqp3ms	H559				39VRt
+Mal.3.12	11	יְהוָ֥ה		 		3068	HNp	H3068				39CPS
+Mal.3.12	12	צְבָאֽוֹת		׃ ס 		6635 b	HNcbpa	H6635b				39fiV
+Mal.3.13	1	חָזְק֥וּ		 	1	2388	HVqp3cp	H2388				39vAa
+Mal.3.13	2	עָלַ֛י		 		5921 a	HR/Sp1cs	H5921a		עָלַ֛/י		398Na
+Mal.3.13	3	דִּבְרֵיכֶ֖ם		 		1697	HNcmpc/Sp2mp	H1697		דִּבְרֵי/כֶ֖ם		39RZN
+Mal.3.13	4	אָמַ֣ר		 		559	HVqp3ms	H559				39krV
+Mal.3.13	5	יְהוָ֑ה		 		3068	HNp	H3068				39sQy
+Mal.3.13	6	וַאֲמַרְתֶּ֕ם		 		c/559	HC/Vqq2mp	H559		וַ/אֲמַרְתֶּ֕ם		39asy
+Mal.3.13	7	מַה		־		4100	HTi	H4100				39rxG
+Mal.3.13	8	נִּדְבַּ֖רְנוּ		 		1696	HVNp1cp	H1696				396fj
+Mal.3.13	9	עָלֶֽיךָ		׃ 		5921 a	HR/Sp2ms	H5921a		עָלֶֽי/ךָ		39oGi
+Mal.3.14	1	אֲמַרְתֶּ֕ם		 		559	HVqp2mp	H559				39PrG
+Mal.3.14	2	שָׁ֖וְא		 		7723	HNcmsa	H7723				39Ao4
+Mal.3.14	3	עֲבֹ֣ד		 		5647	HVqc	H5647				39fjK
+Mal.3.14	4	אֱלֹהִ֑ים		 		430	HNcmpa	H430				39Dwm
+Mal.3.14	5	וּמַה		־		c/4100	HC/Ti	H4100		וּ/מַה		3931Z
+Mal.3.14	6	בֶּ֗צַע		 		1215	HNcmsa	H1215				39nRw
+Mal.3.14	7	כִּ֤י		 		3588 a	HC	H3588a				39qjY
+Mal.3.14	8	שָׁמַ֨רְנוּ֙		 		8104	HVqp1cp	H8104				392oH
+Mal.3.14	9	מִשְׁמַרְתּ֔וֹ		 		4931	HNcfsc/Sp3ms	H4931		מִשְׁמַרְתּ֔/וֹ		39H3W
+Mal.3.14	10	וְכִ֤י		 		c/3588 a	HC/C	H3588a		וְ/כִ֤י		39wQL
+Mal.3.14	11	הָלַ֨כְנוּ֙		 		1980	HVqp1cp	H1980				394LW
+Mal.3.14	12	קְדֹ֣רַנִּ֔ית		 		6941	HD	H6941				39q4j
+Mal.3.14	13	מִפְּנֵ֖י		 		m/6440	HR/Ncbpc	H6440		מִ/פְּנֵ֖י		39Jdu
+Mal.3.14	14	יְהוָ֥ה		 		3068	HNp	H3068				39cgg
+Mal.3.14	15	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				39x5W
+Mal.3.15	1	וְעַתָּ֕ה		 		c/6258	HC/D	H6258		וְ/עַתָּ֕ה		39s3h
+Mal.3.15	2	אֲנַ֖חְנוּ		 		587	HPp1cp	H587				39ymv
+Mal.3.15	3	מְאַשְּׁרִ֣ים		 		833	HVprmpa	H833				3962T
+Mal.3.15	4	זֵדִ֑ים		 		2086	HAampa	H2086				39NmZ
+Mal.3.15	5	גַּם		־		1571	HTa	H1571				39RD4
+Mal.3.15	6	נִבְנוּ֙		 		1129	HVNp3cp	H1129				39Xjv
+Mal.3.15	7	עֹשֵׂ֣י		 		6213 a	HVqrmpc	H6213a				39WVH
+Mal.3.15	8	רִשְׁעָ֔ה		 		7564	HNcfsa	H7564				39WMK
+Mal.3.15	9	גַּ֧ם		 		1571	HTa	H1571				39ctU
+Mal.3.15	10	בָּחֲנ֛וּ		 		974	HVqp3cp	H974				39CmP
+Mal.3.15	11	אֱלֹהִ֖ים		 		430	HNcmpa	H430				39LY2
+Mal.3.15	12	וַיִּמָּלֵֽטוּ		׃ 		c/4422	HC/VNw3mp	H4422		וַ/יִּמָּלֵֽטוּ		39k7w
+Mal.3.16	1	אָ֧ז		 		227 a	HD	H227a				39JFy
+Mal.3.16	2	נִדְבְּר֛וּ		 		1696	HVNp3cp	H1696				39Amf
+Mal.3.16	3	יִרְאֵ֥י		 		3372	HAampc	H3372				39i9m
+Mal.3.16	4	יְהוָ֖ה		 		3068	HNp	H3068				39FCo
+Mal.3.16	5	אִ֣ישׁ		 		376	HNcmsa	H376				39wNS
+Mal.3.16	6	אֶת		־		854	HR	H854				39XPV
+Mal.3.16	7	רֵעֵ֑הוּ		 		7453	HNcmsc/Sp3ms	H7453		רֵעֵ֑/הוּ		39K9E
+Mal.3.16	8	וַיַּקְשֵׁ֤ב		 		c/7181	HC/Vhw3ms	H7181		וַ/יַּקְשֵׁ֤ב		39sNR
+Mal.3.16	9	יְהוָה֙		 		3068	HNp	H3068				39pww
+Mal.3.16	10	וַיִּשְׁמָ֔ע		 		c/8085	HC/Vqw3ms	H8085		וַ/יִּשְׁמָ֔ע		39d1k
+Mal.3.16	11	וַ֠יִּכָּתֵב		 		c/3789	HC/VNw3ms	H3789		וַ֠/יִּכָּתֵב		39Gpp
+Mal.3.16	12	סֵ֣פֶר		 		5612 a	HNcmsc	H5612a				39T85
+Mal.3.16	13	זִכָּר֤וֹן		 		2146	HNcmsa	H2146				39E2x
+Mal.3.16	14	לְפָנָיו֙		 		l/6440	HR/Ncbpc/Sp3ms	H6440		לְ/פָנָי/ו֙		39vUM
+Mal.3.16	15	לְיִרְאֵ֣י		 		l/3372	HR/Aampc	H3372		לְ/יִרְאֵ֣י		39pMW
+Mal.3.16	16	יְהוָ֔ה		 		3068	HNp	H3068				39fiZ
+Mal.3.16	17	וּלְחֹשְׁבֵ֖י		 		c/l/2803	HC/R/Vqrmpc	H2803		וּ/לְ/חֹשְׁבֵ֖י		39FQf
+Mal.3.16	18	שְׁמֽוֹ		׃ 		8034	HNcmsc/Sp3ms	H8034		שְׁמֽ/וֹ		39Gbx
+Mal.3.17	1	וְהָ֣יוּ		 		c/1961	HC/Vqq3cp	H1961		וְ/הָ֣יוּ		39H82
+Mal.3.17	2	לִ֗י		 		l	HR/Sp1cs			לִ֗/י		39XaZ
+Mal.3.17	3	אָמַר֙		 		559	HVqp3ms	H559				39RGz
+Mal.3.17	4	יְהוָ֣ה		 		3068	HNp	H3068				39tQ1
+Mal.3.17	5	צְבָא֔וֹת		 		6635 b	HNcbpa	H6635b				39oSR
+Mal.3.17	6	לַיּ֕וֹם		 		l/3117	HRd/Ncmsa	H3117		לַ/יּ֕וֹם		39rUR
+Mal.3.17	7	אֲשֶׁ֥ר		 		834 a	HTr	H834a				39NME
+Mal.3.17	8	אֲנִ֖י		 		589	HPp1cs	H589				39eQs
+Mal.3.17	9	עֹשֶׂ֣ה		 		6213 a	HVqrmsa	H6213a				39fE2
+Mal.3.17	10	סְגֻלָּ֑ה		 		5459	HNcfsa	H5459				39rio
+Mal.3.17	11	וְחָמַלְתִּ֣י		 		c/2550	HC/Vqq1cs	H2550		וְ/חָמַלְתִּ֣י		39hum
+Mal.3.17	12	עֲלֵיהֶ֔ם		 		5921 a	HR/Sp3mp	H5921a		עֲלֵי/הֶ֔ם		39UG5
+Mal.3.17	13	כַּֽאֲשֶׁר֙		 		k/834 d	HR/Tr	H834d		כַּֽ/אֲשֶׁר֙		39tZb
+Mal.3.17	14	יַחְמֹ֣ל		 		2550	HVqi3ms	H2550				39UEd
+Mal.3.17	15	אִ֔ישׁ		 		376	HNcmsa	H376				39zit
+Mal.3.17	16	עַל		־		5921 a	HR	H5921a				39pcg
+Mal.3.17	17	בְּנ֖וֹ		 		1121 a	HNcmsc/Sp3ms	H1121a		בְּנ֖/וֹ		391pD
+Mal.3.17	18	הָעֹבֵ֥ד		 		d/5647	HTd/Vqrmsa	H5647		הָ/עֹבֵ֥ד		39UCh
+Mal.3.17	19	אֹתֽוֹ		׃ 		853	HTo/Sp3ms	H853		אֹתֽ/וֹ		39jZZ
+Mal.3.18	1	וְשַׁבְתֶּם֙		 		c/7725	HC/Vqq2mp	H7725		וְ/שַׁבְתֶּם֙		397a3
+Mal.3.18	2	וּרְאִיתֶ֔ם		 		c/7200	HC/Vqq2mp	H7200		וּ/רְאִיתֶ֔ם		39k23
+Mal.3.18	3	בֵּ֥ין		 		996	HR	H996				39nxs
+Mal.3.18	4	צַדִּ֖יק		 		6662	HAamsa	H6662				39Rs7
+Mal.3.18	5	לְרָשָׁ֑ע		 		l/7563	HR/Aamsa	H7563		לְ/רָשָׁ֑ע		39x1q
+Mal.3.18	6	בֵּ֚ין		 		996	HR	H996				39ozK
+Mal.3.18	7	עֹבֵ֣ד		 		5647	HVqrmsc	H5647				396Tj
+Mal.3.18	8	אֱלֹהִ֔ים		 		430	HNcmpa	H430				39Wp4
+Mal.3.18	9	לַאֲשֶׁ֖ר		 		l/834 a	HR/Tr	H834a		לַ/אֲשֶׁ֖ר		39ayu
+Mal.3.18	10	לֹ֥א		 		3808	HTn	H3808				39izi
+Mal.3.18	11	עֲבָדֽוֹ		׃ ס 		5647	HVqp3ms/Sp3ms	H5647		עֲבָדֽ/וֹ		39cNi
+Mal.3.19	1	כִּֽי		־	1	3588 a	HC	H3588a				392Z3
+Mal.3.19	2	הִנֵּ֤ה		 		2009	HTm	H2009				39bTo
+Mal.3.19	3	הַיּוֹם֙		 		d/3117	HTd/Ncmsa	H3117		הַ/יּוֹם֙		39hvK
+Mal.3.19	4	בָּ֔א		 		935	HVqrmsa	H935				39XQw
+Mal.3.19	5	בֹּעֵ֖ר		 		1197 a	HVqrmsa	H1197a				39Ssi
+Mal.3.19	6	כַּתַּנּ֑וּר		 		k/8574	HRd/Ncmsa	H8574		כַּ/תַּנּ֑וּר		39UtQ
+Mal.3.19	7	וְהָי֨וּ		 		c/1961	HC/Vqq3cp	H1961		וְ/הָי֨וּ		39MVx
+Mal.3.19	8	כָל		־		3605	HNcmsc	H3605				394dp
+Mal.3.19	9	זֵדִ֜ים		 		2086	HAampa	H2086				39nsw
+Mal.3.19	10	וְכָל		־		c/3605	HC/Ncmsc	H3605		וְ/כָל		39KGj
+Mal.3.19	11	עֹשֵׂ֤ה		 		6213 a	HVqrmsc	H6213a				398xz
+Mal.3.19	12	רִשְׁעָה֙		 		7564	HNcfsa	H7564				39y1Z
+Mal.3.19	13	קַ֔שׁ		 		7179	HNcmsa	H7179				39Uq9
+Mal.3.19	14	וְלִהַ֨ט		 		c/3857	HC/Vpp3ms	H3857		וְ/לִהַ֨ט		39TiM
+Mal.3.19	15	אֹתָ֜ם		 		853	HTo/Sp3mp	H853		אֹתָ֜/ם		39NqW
+Mal.3.19	16	הַיּ֣וֹם		 		d/3117	HTd/Ncmsa	H3117		הַ/יּ֣וֹם		39emv
+Mal.3.19	17	הַבָּ֗א		 		d/935	HTd/Vqrmsa	H935		הַ/בָּ֗א		393r3
+Mal.3.19	18	אָמַר֙		 		559	HVqp3ms	H559				39sEP
+Mal.3.19	19	יְהוָ֣ה		 		3068	HNp	H3068				39BYi
+Mal.3.19	20	צְבָא֔וֹת		 		6635 b	HNcbpa	H6635b				39K78
+Mal.3.19	21	אֲשֶׁ֛ר		 		834 a	HTr	H834a				39LG5
+Mal.3.19	22	לֹא		־		3808	HTn	H3808				39pvY
+Mal.3.19	23	יַעֲזֹ֥ב		 		5800 a	HVqi3ms	H5800a				39B6g
+Mal.3.19	24	לָהֶ֖ם		 		l	HR/Sp3mp			לָ/הֶ֖ם		39UDg
+Mal.3.19	25	שֹׁ֥רֶשׁ		 		8328	HNcmsa	H8328				39Baw
+Mal.3.19	26	וְעָנָֽף		׃ 		c/6057	HC/Ncmsa	H6057		וְ/עָנָֽף		39MZ9
+Mal.3.20	1	וְזָרְחָ֨ה		 		c/2224	HC/Vqq3fs	H2224		וְ/זָרְחָ֨ה		39Svn
+Mal.3.20	2	לָכֶ֜ם		 		l	HR/Sp2mp			לָ/כֶ֜ם		39x62
+Mal.3.20	3	יִרְאֵ֤י		 		3373	HAampc	H3373				39dQK
+Mal.3.20	4	שְׁמִי֙		 		8034	HNcmsc/Sp1cs	H8034		שְׁמִ/י֙		39dDm
+Mal.3.20	5	שֶׁ֣מֶשׁ		 		8121	HNcbsc	H8121				39XwG
+Mal.3.20	6	צְדָקָ֔ה		 		6666	HNcfsa	H6666				39iPC
+Mal.3.20	7	וּמַרְפֵּ֖א		 		c/4832	HC/Ncmsa	H4832		וּ/מַרְפֵּ֖א		398E1
+Mal.3.20	8	בִּכְנָפֶ֑יהָ		 		b/3671	HR/Ncfdc/Sp3fs	H3671		בִּ/כְנָפֶ֑י/הָ		394vF
+Mal.3.20	9	וִֽיצָאתֶ֥ם		 		c/3318	HC/Vqq2mp	H3318		וִֽ/יצָאתֶ֥ם		39y7z
+Mal.3.20	10	וּפִשְׁתֶּ֖ם		 		c/6335 a	HC/Vqq2mp	H6335a		וּ/פִשְׁתֶּ֖ם		39bvs
+Mal.3.20	11	כְּעֶגְלֵ֥י		 		k/5695	HR/Ncmpc	H5695		כְּ/עֶגְלֵ֥י		39Gxe
+Mal.3.20	12	מַרְבֵּֽק		׃ 		4770	HNcmsa	H4770				39Qjd
+Mal.3.21	1	וְעַסּוֹתֶ֣ם		 		c/6072	HC/Vqq2mp	H6072		וְ/עַסּוֹתֶ֣ם		39t98
+Mal.3.21	2	רְשָׁעִ֔ים		 		7563	HAampa	H7563				39YfW
+Mal.3.21	3	כִּֽי		־		3588 a	HC	H3588a				39P1s
+Mal.3.21	4	יִהְי֣וּ		 		1961	HVqi3mp	H1961				39a9X
+Mal.3.21	5	אֵ֔פֶר		 		665	HNcmsa	H665				39RUp
+Mal.3.21	6	תַּ֖חַת		 		8478	HR	H8478				397Kw
+Mal.3.21	7	כַּפּ֣וֹת		 		3709	HNcfpc	H3709				39E6n
+Mal.3.21	8	רַגְלֵיכֶ֑ם		 		7272	HNcfdc/Sp2mp	H7272		רַגְלֵי/כֶ֑ם		394YU
+Mal.3.21	9	בַּיּוֹם֙		 		b/3117	HRd/Ncmsa	H3117		בַּ/יּוֹם֙		39yMS
+Mal.3.21	10	אֲשֶׁ֣ר		 		834 a	HTr	H834a				39RZD
+Mal.3.21	11	אֲנִ֣י		 		589	HPp1cs	H589				39T97
+Mal.3.21	12	עֹשֶׂ֔ה		 		6213 a	HVqrmsa	H6213a				395L1
+Mal.3.21	13	אָמַ֖ר		 		559	HVqp3ms	H559				39nY7
+Mal.3.21	14	יְהוָ֥ה		 		3068	HNp	H3068				39S83
+Mal.3.21	15	צְבָאֽוֹת		׃ פ 		6635 b	HNcbpa	H6635b				39SDb
+Mal.3.22	1	זִכְר֕וּ		 	1	2142	HVqv2mp	H2142				39DKS
+Mal.3.22	2	תּוֹרַ֖ת		 		8451	HNcfsc	H8451				39YKr
+Mal.3.22	3	מֹשֶׁ֣ה		 		4872	HNp	H4872				39r66
+Mal.3.22	4	עַבְדִּ֑י		 		5650	HNcmsc/Sp1cs	H5650		עַבְדִּ֑/י		39TW5
+Mal.3.22	5	אֲשֶׁר֩		 		834 a	HTr	H834a				39KaN
+Mal.3.22	6	צִוִּ֨יתִי		 		6680	HVpp1cs	H6680				39FsE
+Mal.3.22	7	אוֹת֤וֹ		 		853	HTo/Sp3ms	H853		אוֹת֤/וֹ		397Np
+Mal.3.22	8	בְחֹרֵב֙		 		b/2722	HR/Np	H2722		בְ/חֹרֵב֙		39965
+Mal.3.22	9	עַל		־		5921 a	HR	H5921a				39MeK
+Mal.3.22	10	כָּל		־		3605	HNcmsc	H3605				39Pw8
+Mal.3.22	11	יִשְׂרָאֵ֔ל		 		3478	HNp	H3478				39Bxn
+Mal.3.22	12	חֻקִּ֖ים		 		2706	HNcmpa	H2706				39Gne
+Mal.3.22	13	וּמִשְׁפָּטִֽים		׃ 		c/4941	HC/Ncmpa	H4941		וּ/מִשְׁפָּטִֽים		39uXm
+Mal.3.23	1	הִנֵּ֤ה		 		2009	HTm	H2009				39Cmf
+Mal.3.23	2	אָֽנֹכִי֙		 		595	HPp1cs	H595				39K6T
+Mal.3.23	3	שֹׁלֵ֣חַ		 		7971	HVqrmsa	H7971				39XFF
+Mal.3.23	4	לָכֶ֔ם		 		l	HR/Sp2mp			לָ/כֶ֔ם		39gKP
+Mal.3.23	5	אֵ֖ת		 		853	HTo	H853				39YUv
+Mal.3.23	6	אֵלִיָּ֣ה		 		452	HNp	H452				39HQ9
+Mal.3.23	7	הַנָּבִ֑יא		 		d/5030	HTd/Ncmsa	H5030		הַ/נָּבִ֑יא		39D5P
+Mal.3.23	8	לִפְנֵ֗י		 		l/6440	HR/Ncbpc	H6440		לִ/פְנֵ֗י		39pVx
+Mal.3.23	9	בּ֚וֹא		 		935	HVqc	H935				39WAq
+Mal.3.23	10	י֣וֹם		 		3117	HNcmsc	H3117				39PxM
+Mal.3.23	11	יְהוָ֔ה		 		3068	HNp	H3068				39oCH
+Mal.3.23	12	הַגָּד֖וֹל		 		d/1419 a	HTd/Aamsa	H1419a		הַ/גָּד֖וֹל		39tQE
+Mal.3.23	13	וְהַנּוֹרָֽא		׃ 		c/d/3372	HC/Td/VNrmsa	H3372		וְ/הַ/נּוֹרָֽא		39wtX
+Mal.3.24	1	וְהֵשִׁ֤יב		 		c/7725	HC/Vhq3ms	H7725		וְ/הֵשִׁ֤יב		39Hso
+Mal.3.24	2	לֵב		־		3820 a	HNcmsc	H3820a				39yS3
+Mal.3.24	3	אָבוֹת֙		 		1	HNcmpa	H1				39PHG
+Mal.3.24	4	עַל		־		5921 a	HR	H5921a				391go
+Mal.3.24	5	בָּנִ֔ים		 		1121 a	HNcmpa	H1121a				39XLB
+Mal.3.24	6	וְלֵ֥ב		 		c/3820 a	HC/Ncmsc	H3820a		וְ/לֵ֥ב		39KTJ
+Mal.3.24	7	בָּנִ֖ים		 		1121 a	HNcmpa	H1121a				39twL
+Mal.3.24	8	עַל		־		5921 a	HR	H5921a				393MS
+Mal.3.24	9	אֲבוֹתָ֑ם		 		1	HNcmpc/Sp3mp	H1		אֲבוֹתָ֑/ם		39GnD
+Mal.3.24	10	פֶּן		־		6435	HC	H6435				39rVJ
+Mal.3.24	11	אָב֕וֹא		 		935	HVqi1cs	H935				39w2R
+Mal.3.24	12	וְהִכֵּיתִ֥י		 		c/5221	HC/Vhq1cs	H5221		וְ/הִכֵּיתִ֥י		39JsR
+Mal.3.24	13	אֶת		־		853	HTo	H853				39Sv8
+Mal.3.24	14	הָאָ֖רֶץ		 		d/776	HTd/Ncbsa	H776		הָ/אָ֖רֶץ		39adR
+Mal.3.24	15	חֵֽרֶם		׃ 		2764 a	HNcmsa	H2764a				39xek
