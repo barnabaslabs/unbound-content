@@ -1,20 +1,26 @@
 id = "sblgnt"
 type = "bible"
 format = "words"
-title = "SBL Greek New Testament"
+title = "SBL Greek New Testament with MACULA tagging"
 abbreviation = "SBLGNT"
 language = "grc"
 canon = "nt"
 versification = "english"
 license = "CC-BY-4.0"
-copyright = "Copyright 2010 by the Society of Biblical Literature and Logos Bible Software."
-attribution = "Scripture quotations marked SBLGNT are from the SBL Greek New Testament. Copyright © 2010 Society of Biblical Literature and Logos Bible Software. Licensed under CC BY 4.0."
-version = "1.0.0"
+copyright = "Greek text © 2010 Society of Biblical Literature and Logos Bible Software. MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc."
+attribution = "Greek text: SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software, CC BY 4.0. Lemmas, parsing and Strong's numbers: MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/, CC BY 4.0. English glosses: Berean Interlinear Bible (public domain)."
+version = "1.1.0"
 review_status = "source"
 notes = """
-SBLGNT v1.2 (2023), relicensed by SBL and Logos under CC BY 4.0. Words only: the SBLGNT
-has no lemmas or morphology of its own. Critical-apparatus markers (⸀ ⸁ ⟦ ⟧ …) are kept
-in the 'before' and 'after' columns.
+SBLGNT v1.2 (2023), relicensed by SBL and Logos under CC BY 4.0. Critical-apparatus
+markers (⸀ ⸁ ⟦ ⟧ …) are kept in the 'before' and 'after' columns.
+
+1.1.0 adds, for every word, the lemma, Robinson-style parsing code, Strong's number and
+Berean Interlinear gloss from MACULA Greek's SBLGNT edition, matched word by word. All
+7,939 verses have the same word count in both; 32 words differ only in accent between
+SBLGNT releases, and one (John 8:5, Μωσῆς / Μωϋσῆς) is a listed spelling variant.
+MACULA's Louw-Nida word-sense columns are not used: that data is from the UBS MARBLE
+project "used with permission", not under an open license.
 """
 
 [source]
@@ -24,3 +30,12 @@ repository = "https://github.com/LogosBible/SBLGNT"
 commit = "d7f35adca9ec410e1d1499c63b4dd989d76c8d4d"
 version = "1.2"
 retrieved = 2026-12-01
+
+[tagging]
+name = "Clear-Bible/macula-greek, SBLGNT/tsv/macula-greek-SBLGNT.tsv"
+url = "https://github.com/Clear-Bible/macula-greek"
+commit = "8423afe47b9e8f24b7772e808af45c7159a6fe7e"
+sha256 = "7f71504fdee8659bdd9f85342e4103d645864c2851b8205915bb298f0c004cc5"
+license = "CC-BY-4.0"
+columns = ["lemma", "morph", "strong", "gloss"]
+retrieved = 2026-12-02

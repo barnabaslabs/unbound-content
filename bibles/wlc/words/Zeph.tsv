@@ -1,768 +1,768 @@
-ref	pos	text	before	after	para	lemma	morph	segs	qere	wid
-Zeph.1.1	1	דְּבַר		־	1	1697	HNcmsc			36xeN
-Zeph.1.1	2	יְהוָ֣ה		 ׀ 		3068	HNp			36Nvk
-Zeph.1.1	3	אֲשֶׁ֣ר		 		834 a	HTr			36TyA
-Zeph.1.1	4	הָיָ֗ה		 		1961	HVqp3ms			36vuQ
-Zeph.1.1	5	אֶל		־		413	HR			36TSc
-Zeph.1.1	6	צְפַנְיָה֙		 		6846	HNp			36k5P
-Zeph.1.1	7	בֶּן		־		1121 a	HNcmsc			36nPh
-Zeph.1.1	8	כּוּשִׁ֣י		 		3570	HNp			36LN3
-Zeph.1.1	9	בֶן		־		1121 a	HNcmsc			36Qzf
-Zeph.1.1	10	גְּדַלְיָ֔ה		 		1436 a	HNp			36aPd
-Zeph.1.1	11	בֶּן		־		1121 a	HNcmsc			36eYX
-Zeph.1.1	12	אֲמַרְיָ֖ה		 		568	HNp			36C5U
-Zeph.1.1	13	בֶּן		־		1121 a	HNcmsc			36qNN
-Zeph.1.1	14	חִזְקִיָּ֑ה		 		2396	HNp			36EVS
-Zeph.1.1	15	בִּימֵ֛י		 		b/3117	HR/Ncmpc	בִּ/ימֵ֛י		36PB6
-Zeph.1.1	16	יֹאשִׁיָּ֥הוּ		 		2977	HNp			3637c
-Zeph.1.1	17	בֶן		־		1121 a	HNcmsc			36x9c
-Zeph.1.1	18	אָמ֖וֹן		 		526	HNp			36yNB
-Zeph.1.1	19	מֶ֥לֶךְ		 		4428	HNcmsc			3629t
-Zeph.1.1	20	יְהוּדָֽה		׃ 		3063	HNp			36KZG
-Zeph.1.2	1	אָסֹ֨ף		 		622	HVqa			36TZE
-Zeph.1.2	2	אָסֵ֜ף		 		5486	HVhi1cs			36thY
-Zeph.1.2	3	כֹּ֗ל		 		3605	HNcmsa			36JM7
-Zeph.1.2	4	מֵעַ֛ל		 		m/5921 a	HR/R	מֵ/עַ֛ל		36fpo
-Zeph.1.2	5	פְּנֵ֥י		 		6440	HNcbpc			36W26
-Zeph.1.2	6	הָאֲדָמָ֖ה		 		d/127	HTd/Ncfsa	הָ/אֲדָמָ֖ה		36yw4
-Zeph.1.2	7	נְאֻם		־		5002	HNcmsc			36jbg
-Zeph.1.2	8	יְהוָֽה		׃ 		3068	HNp			36USR
-Zeph.1.3	1	אָסֵ֨ף		 		622	HVhi1cs			36v6U
-Zeph.1.3	2	אָדָ֜ם		 		120	HNcmsa			365SS
-Zeph.1.3	3	וּבְהֵמָ֗ה		 		c/929	HC/Ncfsa	וּ/בְהֵמָ֗ה		36GzE
-Zeph.1.3	4	אָסֵ֤ף		 		622	HVhi1cs			36qCU
-Zeph.1.3	5	עוֹף		־		5775	HNcmsc			36g2y
-Zeph.1.3	6	הַשָּׁמַ֨יִם֙		 		d/8064	HTd/Ncmpa	הַ/שָּׁמַ֨יִם֙		36jQb
-Zeph.1.3	7	וּדְגֵ֣י		 		c/1709	HC/Ncmpc	וּ/דְגֵ֣י		36794
-Zeph.1.3	8	הַיָּ֔ם		 		d/3220	HTd/Ncmsa	הַ/יָּ֔ם		36CsU
-Zeph.1.3	9	וְהַמַּכְשֵׁל֖וֹת		 		c/d/4384	HC/Td/Ncfpa	וְ/הַ/מַּכְשֵׁל֖וֹת		36XR4
-Zeph.1.3	10	אֶת		־		854	HR			36KvS
-Zeph.1.3	11	הָרְשָׁעִ֑ים		 		d/7563	HTd/Aampa	הָ/רְשָׁעִ֑ים		36dBc
-Zeph.1.3	12	וְהִכְרַתִּ֣י		 		c/3772	HC/Vhq1cs	וְ/הִכְרַתִּ֣י		36nAB
-Zeph.1.3	13	אֶת		־		853	HTo			36kfX
-Zeph.1.3	14	הָאָדָ֗ם		 		d/120	HTd/Ncmsa	הָ/אָדָ֗ם		36Wkf
-Zeph.1.3	15	מֵעַ֛ל		 		m/5921 a	HR/R	מֵ/עַ֛ל		36wrL
-Zeph.1.3	16	פְּנֵ֥י		 		6440	HNcbpc			363TL
-Zeph.1.3	17	הָאֲדָמָ֖ה		 		d/127	HTd/Ncfsa	הָ/אֲדָמָ֖ה		36LeN
-Zeph.1.3	18	נְאֻם		־		5002	HNcmsc			36sMn
-Zeph.1.3	19	יְהוָֽה		׃ 		3068	HNp			36Y3z
-Zeph.1.4	1	וְנָטִ֤יתִי		 		c/5186	HC/Vqq1cs	וְ/נָטִ֤יתִי		36NQN
-Zeph.1.4	2	יָדִי֙		 		3027	HNcbsc/Sp1cs	יָדִ/י֙		36uLf
-Zeph.1.4	3	עַל		־		5921 a	HR			36kA7
-Zeph.1.4	4	יְהוּדָ֔ה		 		3063	HNp			363TS
-Zeph.1.4	5	וְעַ֖ל		 		c/5921 a	HC/R	וְ/עַ֖ל		36NFp
-Zeph.1.4	6	כָּל		־		3605	HNcmsc			367am
-Zeph.1.4	7	יוֹשְׁבֵ֣י		 		3427	HVqrmpc			36hh7
-Zeph.1.4	8	יְרוּשָׁלִָ֑ם		 		3389	HNp			36BsK
-Zeph.1.4	9	וְהִכְרַתִּ֞י		 		c/3772	HC/Vhq1cs	וְ/הִכְרַתִּ֞י		36fsu
-Zeph.1.4	10	מִן		־		4480 a	HR			368M6
-Zeph.1.4	11	הַמָּק֤וֹם		 		d/4725	HTd/Ncmsa	הַ/מָּק֤וֹם		36wM5
-Zeph.1.4	12	הַזֶּה֙		 		d/2088	HTd/Pdxms	הַ/זֶּה֙		36qty
-Zeph.1.4	13	אֶת		־		853	HTo			365gQ
-Zeph.1.4	14	שְׁאָ֣ר		 		7605	HNcmsc			36Xw6
-Zeph.1.4	15	הַבַּ֔עַל		 		d/1168 a	HTd/Np	הַ/בַּ֔עַל		36eHJ
-Zeph.1.4	16	אֶת		־		853	HTo			36H6L
-Zeph.1.4	17	שֵׁ֥ם		 		8034	HNcmsc			36bmv
-Zeph.1.4	18	הַכְּמָרִ֖ים		 		d/3649	HTd/Ncmpa	הַ/כְּמָרִ֖ים		36FV9
-Zeph.1.4	19	עִם		־		5973 a	HR			36Xm1
-Zeph.1.4	20	הַכֹּהֲנִֽים		׃ 		d/3548	HTd/Ncmpa	הַ/כֹּהֲנִֽים		36UE6
-Zeph.1.5	1	וְאֶת		־		c/853	HC/To	וְ/אֶת		36goK
-Zeph.1.5	2	הַמִּשְׁתַּחֲוִ֥ים		 		d/7812	HTd/Vvrmpa	הַ/מִּשְׁתַּחֲוִ֥ים		36CyH
-Zeph.1.5	3	עַל		־		5921 a	HR			36A4a
-Zeph.1.5	4	הַגַּגּ֖וֹת		 		d/1406	HTd/Ncmpa	הַ/גַּגּ֖וֹת		365Pr
-Zeph.1.5	5	לִצְבָ֣א		 		l/6635 a	HR/Ncbsc	לִ/צְבָ֣א		36L4k
-Zeph.1.5	6	הַשָּׁמָ֑יִם		 		d/8064	HTd/Ncmpa	הַ/שָּׁמָ֑יִם		36Mnv
-Zeph.1.5	7	וְאֶת		־		c/853	HC/To	וְ/אֶת		36mwU
-Zeph.1.5	8	הַמִּֽשְׁתַּחֲוִים֙		 		d/7812	HTd/Vvrmpa	הַ/מִּֽשְׁתַּחֲוִים֙		36tKT
-Zeph.1.5	9	הַנִּשְׁבָּעִ֣ים		 		d/7650	HTd/VNrmpa	הַ/נִּשְׁבָּעִ֣ים		36NRT
-Zeph.1.5	10	לַֽיהוָ֔ה		 		l/3068	HR/Np	לַֽ/יהוָ֔ה		36sRU
-Zeph.1.5	11	וְהַנִּשְׁבָּעִ֖ים		 		c/d/7650	HC/Td/VNrmpa	וְ/הַ/נִּשְׁבָּעִ֖ים		36Wxq
-Zeph.1.5	12	בְּמַלְכָּֽם		׃ 		b/4445 b	HR/Ncmsc/Sp3mp	בְּ/מַלְכָּֽ/ם		369qY
-Zeph.1.6	1	וְאֶת		־		c/853	HC/To	וְ/אֶת		36n5f
-Zeph.1.6	2	הַנְּסוֹגִ֖ים		 		d/5472	HTd/VNrmpa	הַ/נְּסוֹגִ֖ים		36YUq
-Zeph.1.6	3	מֵאַחֲרֵ֣י		 		m/310 a	HR/R	מֵ/אַחֲרֵ֣י		36fQr
-Zeph.1.6	4	יְהוָ֑ה		 		3068	HNp			36L7t
-Zeph.1.6	5	וַאֲשֶׁ֛ר		 		c/834 a	HC/Tr	וַ/אֲשֶׁ֛ר		36A74
-Zeph.1.6	6	לֹֽא		־		3808	HTn			36dNE
-Zeph.1.6	7	בִקְשׁ֥וּ		 		1245	HVpp3cp			36xdF
-Zeph.1.6	8	אֶת		־		853	HTo			36AYg
-Zeph.1.6	9	יְהוָ֖ה		 		3068	HNp			36Ls9
-Zeph.1.6	10	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		36Snp
-Zeph.1.6	11	דְרָשֻֽׁהוּ		׃ 		1875	HVqp3cp/Sp3ms	דְרָשֻֽׁ/הוּ		3687B
-Zeph.1.7	1	הַ֕ס		 		2013	HTj			36nLp
-Zeph.1.7	2	מִפְּנֵ֖י		 		m/6440	HR/Ncbpc	מִ/פְּנֵ֖י		36PzC
-Zeph.1.7	3	אֲדֹנָ֣י		 		136	HNcmpc/Sp1cs	אֲדֹנָ֣/י		36NPq
-Zeph.1.7	4	יְהוִ֑ה		 		3069	HNp			36d5m
-Zeph.1.7	5	כִּ֤י		 		3588 a	HC			36BYa
-Zeph.1.7	6	קָרוֹב֙		 		7138	HAamsa			36LJh
-Zeph.1.7	7	י֣וֹם		 		3117	HNcmsc			36tRR
-Zeph.1.7	8	יְהוָ֔ה		 		3068	HNp			36Q7E
-Zeph.1.7	9	כִּֽי		־		3588 a	HC			36dv1
-Zeph.1.7	10	הֵכִ֧ין		 		3559 a	HVhp3ms			36QwM
-Zeph.1.7	11	יְהוָ֛ה		 		3068	HNp			36a62
-Zeph.1.7	12	זֶ֖בַח		 		2077	HNcmsa			36KvD
-Zeph.1.7	13	הִקְדִּ֥ישׁ		 		6942	HVhp3ms			36GLz
-Zeph.1.7	14	קְרֻאָֽיו		׃ 		7121	HVqsmpc/Sp3ms	קְרֻאָֽי/ו		36BU7
-Zeph.1.8	1	וְהָיָ֗ה		 		c/1961	HC/Vqq3ms	וְ/הָיָ֗ה		36iy2
-Zeph.1.8	2	בְּיוֹם֙		 		b/3117	HR/Ncmsc	בְּ/יוֹם֙		36zQ2
-Zeph.1.8	3	זֶ֣בַח		 		2077	HNcmsc			36Wxx
-Zeph.1.8	4	יְהוָ֔ה		 		3068	HNp			36jQ8
-Zeph.1.8	5	וּפָקַדְתִּ֥י		 		c/6485 a	HC/Vqq1cs	וּ/פָקַדְתִּ֥י		36Haa
-Zeph.1.8	6	עַל		־		5921 a	HR			36fJN
-Zeph.1.8	7	הַשָּׂרִ֖ים		 		d/8269	HTd/Ncmpa	הַ/שָּׂרִ֖ים		369KV
-Zeph.1.8	8	וְעַל		־		c/5921 a	HC/R	וְ/עַל		36F1s
-Zeph.1.8	9	בְּנֵ֣י		 		1121 a	HNcmpc			36dns
-Zeph.1.8	10	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	הַ/מֶּ֑לֶךְ		36GK3
-Zeph.1.8	11	וְעַ֥ל		 		c/5921 a	HC/R	וְ/עַ֥ל		36nRZ
-Zeph.1.8	12	כָּל		־		3605	HNcmsc			36cpb
-Zeph.1.8	13	הַלֹּבְשִׁ֖ים		 		d/3847	HTd/Vqrmpa	הַ/לֹּבְשִׁ֖ים		36zio
-Zeph.1.8	14	מַלְבּ֥וּשׁ		 		4403	HNcmsa			36Qsh
-Zeph.1.8	15	נָכְרִֽי		׃ 		5237	HAamsa			36zTj
-Zeph.1.9	1	וּפָקַדְתִּ֗י		 		c/6485 a	HC/Vqq1cs	וּ/פָקַדְתִּ֗י		36fPi
-Zeph.1.9	2	עַ֧ל		 		5921 a	HR			36GYe
-Zeph.1.9	3	כָּל		־		3605	HNcmsc			36Bbz
-Zeph.1.9	4	הַדּוֹלֵ֛ג		 		d/1801	HTd/Vqrmsa	הַ/דּוֹלֵ֛ג		36VA9
-Zeph.1.9	5	עַל		־		5921 a	HR			36fV3
-Zeph.1.9	6	הַמִּפְתָּ֖ן		 		d/4670	HTd/Ncmsa	הַ/מִּפְתָּ֖ן		36Sov
-Zeph.1.9	7	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		36V27
-Zeph.1.9	8	הַה֑וּא		 		d/1931	HTd/Pp3ms	הַ/ה֑וּא		36ifp
-Zeph.1.9	9	הַֽמְמַלְאִ֛ים		 		d/4390	HTd/Vprmpa	הַֽ/מְמַלְאִ֛ים		367ZG
-Zeph.1.9	10	בֵּ֥ית		 		1004 b	HNcmsc			36B2d
-Zeph.1.9	11	אֲדֹנֵיהֶ֖ם		 		113	HNcmpc/Sp3mp	אֲדֹנֵי/הֶ֖ם		36ewe
-Zeph.1.9	12	חָמָ֥ס		 		2555	HNcmsa			36SV6
-Zeph.1.9	13	וּמִרְמָֽה		׃ ס 		c/4820	HC/Ncfsa	וּ/מִרְמָֽה		36G83
-Zeph.1.10	1	וְהָיָה֩		 	1	c/1961	HC/Vqq3ms	וְ/הָיָה֩		36vzS
-Zeph.1.10	2	בַיּ֨וֹם		 		b/3117	HRd/Ncmsa	בַ/יּ֨וֹם		36Gq9
-Zeph.1.10	3	הַה֜וּא		 		d/1931	HTd/Pp3ms	הַ/ה֜וּא		363y8
-Zeph.1.10	4	נְאֻם		־		5002	HNcmsc			36TXw
-Zeph.1.10	5	יְהוָ֗ה		 		3068	HNp			36Y4K
-Zeph.1.10	6	ק֤וֹל		 		6963 a	HNcmsc			36C32
-Zeph.1.10	7	צְעָקָה֙		 		6818	HNcfsa			36aMT
-Zeph.1.10	8	מִשַּׁ֣עַר		 		m/8179	HR/Ncmsc	מִ/שַּׁ֣עַר		36Cof
-Zeph.1.10	9	הַדָּגִ֔ים		 		d/1709	HTd/Ncmpa	הַ/דָּגִ֔ים		36YWU
-Zeph.1.10	10	וִֽילָלָ֖ה		 		c/3215	HC/Ncfsa	וִֽ/ילָלָ֖ה		36rAQ
-Zeph.1.10	11	מִן		־		4480 a	HR			36fLi
-Zeph.1.10	12	הַמִּשְׁנֶ֑ה		 		d/4932	HTd/Ncmsa	הַ/מִּשְׁנֶ֑ה		36Ptj
-Zeph.1.10	13	וְשֶׁ֥בֶר		 		c/7667	HC/Ncmsa	וְ/שֶׁ֥בֶר		36AJj
-Zeph.1.10	14	גָּד֖וֹל		 		1419 a	HAamsa			369Hv
-Zeph.1.10	15	מֵהַגְּבָעֽוֹת		׃ 		m/d/1389	HR/Td/Ncfpa	מֵ/הַ/גְּבָעֽוֹת		36j1i
-Zeph.1.11	1	הֵילִ֖ילוּ		 		3213	HVhv2mp			36J9J
-Zeph.1.11	2	יֹשְׁבֵ֣י		 		3427	HVqrmpc			36U4n
-Zeph.1.11	3	הַמַּכְתֵּ֑שׁ		 		d/4389	HTd/Ncmsa	הַ/מַּכְתֵּ֑שׁ		362Kt
-Zeph.1.11	4	כִּ֤י		 		3588 a	HC			36RmH
-Zeph.1.11	5	נִדְמָה֙		 		1820	HVNp3ms			36SWL
-Zeph.1.11	6	כָּל		־		3605	HNcmsc			3675P
-Zeph.1.11	7	עַ֣ם		 		5971 a	HNcmsc			363Lj
-Zeph.1.11	8	כְּנַ֔עַן		 		3667 b	HNp			36Qa3
-Zeph.1.11	9	נִכְרְת֖וּ		 		3772	HVNp3cp			36WTe
-Zeph.1.11	10	כָּל		־		3605	HNcmsc			366VM
-Zeph.1.11	11	נְטִ֥ילֵי		 		5187	HNcmpc			36sKn
-Zeph.1.11	12	כָֽסֶף		׃ 		3701	HNcmsa			36oAj
-Zeph.1.12	1	וְהָיָה֙		 		c/1961	HC/Vqq3ms	וְ/הָיָה֙		36AxB
-Zeph.1.12	2	בָּעֵ֣ת		 		b/6256	HRd/Ncbsa	בָּ/עֵ֣ת		36Ap3
-Zeph.1.12	3	הַהִ֔יא		 		d/1931	HTd/Pp3fs	הַ/הִ֔יא		36CEu
-Zeph.1.12	4	אֲחַפֵּ֥שׂ		 		2664	HVpi1cs			36zpy
-Zeph.1.12	5	אֶת		־		853	HTo			36FiN
-Zeph.1.12	6	יְרוּשָׁלִַ֖ם		 		3389	HNp			36cLk
-Zeph.1.12	7	בַּנֵּר֑וֹת		 		b/5216 a	HRd/Ncmpa	בַּ/נֵּר֑וֹת		3692v
-Zeph.1.12	8	וּפָקַדְתִּ֣י		 		c/6485 a	HC/Vqq1cs	וּ/פָקַדְתִּ֣י		36j63
-Zeph.1.12	9	עַל		־		5921 a	HR			36LFW
-Zeph.1.12	10	הָאֲנָשִׁ֗ים		 		d/376	HTd/Ncmpa	הָ/אֲנָשִׁ֗ים		36FbT
-Zeph.1.12	11	הַקֹּֽפְאִים֙		 		d/7087 a	HTd/Vqrmpa	הַ/קֹּֽפְאִים֙		36Bx7
-Zeph.1.12	12	עַל		־		5921 a	HR			36btu
-Zeph.1.12	13	שִׁמְרֵיהֶ֔ם		 		8105	HNcmpc/Sp3mp	שִׁמְרֵי/הֶ֔ם		36rTK
-Zeph.1.12	14	הָאֹֽמְרִים֙		 		d/559	HTd/Vqrmpa	הָ/אֹֽמְרִים֙		36SHw
-Zeph.1.12	15	בִּלְבָבָ֔ם		 		b/3824	HR/Ncmsc/Sp3mp	בִּ/לְבָבָ֔/ם		36VuH
-Zeph.1.12	16	לֹֽא		־		3808	HTn			36Axb
-Zeph.1.12	17	יֵיטִ֥יב		 		3190	HVhi3ms			36xva
-Zeph.1.12	18	יְהוָ֖ה		 		3068	HNp			36NrT
-Zeph.1.12	19	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		36iAD
-Zeph.1.12	20	יָרֵֽעַ		׃ 		7489 a	HVhi3ms			36372
-Zeph.1.13	1	וְהָיָ֤ה		 		c/1961	HC/Vqq3ms	וְ/הָיָ֤ה		36FMU
-Zeph.1.13	2	חֵילָם֙		 		2428	HNcmsc/Sp3mp	חֵילָ/ם֙		36SaV
-Zeph.1.13	3	לִמְשִׁסָּ֔ה		 		l/4933	HR/Ncfsa	לִ/מְשִׁסָּ֔ה		364W9
-Zeph.1.13	4	וּבָתֵּיהֶ֖ם		 		c/1004 b	HC/Ncmpc/Sp3mp	וּ/בָתֵּי/הֶ֖ם		36MmM
-Zeph.1.13	5	לִשְׁמָמָ֑ה		 		l/8077 a	HR/Ncfsa	לִ/שְׁמָמָ֑ה		36wJn
-Zeph.1.13	6	וּבָנ֤וּ		 		c/1129	HC/Vqq3cp	וּ/בָנ֤וּ		36CQo
-Zeph.1.13	7	בָתִּים֙		 		1004 b	HNcmpa			36XyU
-Zeph.1.13	8	וְלֹ֣א		 		c/3808	HC/Tn	וְ/לֹ֣א		36BG4
-Zeph.1.13	9	יֵשֵׁ֔בוּ		 		3427	HVqi3mp			36YHH
-Zeph.1.13	10	וְנָטְע֣וּ		 		c/5193	HC/Vqq3cp	וְ/נָטְע֣וּ		36sHf
-Zeph.1.13	11	כְרָמִ֔ים		 		3754	HNcbpa			36iee
-Zeph.1.13	12	וְלֹ֥א		 		c/3808	HC/Tn	וְ/לֹ֥א		363eS
-Zeph.1.13	13	יִשְׁתּ֖וּ		 		8354	HVqi3mp			36ddd
-Zeph.1.13	14	אֶת		־		853	HTo			36hxo
-Zeph.1.13	15	יֵינָֽם		׃ 		3196	HNcmsc/Sp3mp	יֵינָֽ/ם		36TW6
-Zeph.1.14	1	קָר֤וֹב		 		7138	HAamsa			36PVx
-Zeph.1.14	2	יוֹם		־		3117	HNcmsc			36PGK
-Zeph.1.14	3	יְהוָה֙		 		3068	HNp			36U4a
-Zeph.1.14	4	הַגָּד֔וֹל		 		d/1419 a	HTd/Aamsa	הַ/גָּד֔וֹל		36dSQ
-Zeph.1.14	5	קָר֖וֹב		 		7138	HAamsa			36Qbs
-Zeph.1.14	6	וּמַהֵ֣ר		 		c/4118 a	HC/Aamsa	וּ/מַהֵ֣ר		36ndZ
-Zeph.1.14	7	מְאֹ֑ד		 		3966	HD			36Xa1
-Zeph.1.14	8	ק֚וֹל		 		6963 a	HNcmsc			363yJ
-Zeph.1.14	9	י֣וֹם		 		3117	HNcmsc			36B6c
-Zeph.1.14	10	יְהוָ֔ה		 		3068	HNp			36bju
-Zeph.1.14	11	מַ֥ר		 		4751	HAamsa			36cn3
-Zeph.1.14	12	צֹרֵ֖חַ		 		6873	HVqrmsa			367mS
-Zeph.1.14	13	שָׁ֥ם		 		8033	HD			36dJe
-Zeph.1.14	14	גִּבּֽוֹר		׃ 		1368	HAamsa			36WvG
-Zeph.1.15	1	י֥וֹם		 		3117	HNcmsc			36RXg
-Zeph.1.15	2	עֶבְרָ֖ה		 		5678	HNcfsa			36pqY
-Zeph.1.15	3	הַיּ֣וֹם		 		d/3117	HTd/Ncmsa	הַ/יּ֣וֹם		36n9v
-Zeph.1.15	4	הַה֑וּא		 		d/1931	HTd/Pp3ms	הַ/ה֑וּא		36gYe
-Zeph.1.15	5	י֧וֹם		 		3117	HNcmsc			36eXj
-Zeph.1.15	6	צָרָ֣ה		 		6869 b	HNcfsa			368ro
-Zeph.1.15	7	וּמְצוּקָ֗ה		 		c/4691	HC/Ncfsa	וּ/מְצוּקָ֗ה		36v5z
-Zeph.1.15	8	י֤וֹם		 		3117	HNcmsc			36bCC
-Zeph.1.15	9	שֹׁאָה֙		 		7722 b	HNcfsa			366By
-Zeph.1.15	10	וּמְשׁוֹאָ֔ה		 		c/4875	HC/Ncfsa	וּ/מְשׁוֹאָ֔ה		36CZB
-Zeph.1.15	11	י֥וֹם		 		3117	HNcmsc			36VTb
-Zeph.1.15	12	חֹ֨שֶׁךְ֙		 		2822	HNcmsa			366qf
-Zeph.1.15	13	וַאֲפֵלָ֔ה		 		c/653	HC/Ncfsa	וַ/אֲפֵלָ֔ה		36efz
-Zeph.1.15	14	י֥וֹם		 		3117	HNcmsc			36QG5
-Zeph.1.15	15	עָנָ֖ן		 		6051	HNcmsa			363k3
-Zeph.1.15	16	וַעֲרָפֶֽל		׃ 		c/6205	HC/Ncmsa	וַ/עֲרָפֶֽל		361rL
-Zeph.1.16	1	י֥וֹם		 		3117	HNcmsc			36W2c
-Zeph.1.16	2	שׁוֹפָ֖ר		 		7782	HNcmsa			36mL3
-Zeph.1.16	3	וּתְרוּעָ֑ה		 		c/8643	HC/Ncfsa	וּ/תְרוּעָ֑ה		36zfc
-Zeph.1.16	4	עַ֚ל		 		5921 a	HR			36sYp
-Zeph.1.16	5	הֶעָרִ֣ים		 		d/5892 b	HTd/Ncfpa	הֶ/עָרִ֣ים		36GvF
-Zeph.1.16	6	הַבְּצֻר֔וֹת		 		d/1219	HTd/Aafpa	הַ/בְּצֻר֔וֹת		36dAC
-Zeph.1.16	7	וְעַ֖ל		 		c/5921 a	HC/R	וְ/עַ֖ל		36i4W
-Zeph.1.16	8	הַפִּנּ֥וֹת		 		d/6438	HTd/Ncfpa	הַ/פִּנּ֥וֹת		36chR
-Zeph.1.16	9	הַגְּבֹהֽוֹת		׃ 		d/1364	HTd/Aafpa	הַ/גְּבֹהֽוֹת		36Ddq
-Zeph.1.17	1	וַהֲצֵרֹ֣תִי		 		c/6887 b	HC/Vhq1cs	וַ/הֲצֵרֹ֣תִי		36dSp
-Zeph.1.17	2	לָאָדָ֗ם		 		l/120	HRd/Ncmsa	לָ/אָדָ֗ם		36ecS
-Zeph.1.17	3	וְהָֽלְכוּ֙		 		c/1980	HC/Vqq3cp	וְ/הָֽלְכוּ֙		362tG
-Zeph.1.17	4	כַּֽעִוְרִ֔ים		 		k/5787	HRd/Aampa	כַּֽ/עִוְרִ֔ים		36Xzm
-Zeph.1.17	5	כִּ֥י		 		3588 a	HC			36CCj
-Zeph.1.17	6	לַֽיהוָ֖ה		 		l/3068	HR/Np	לַֽ/יהוָ֖ה		36gV8
-Zeph.1.17	7	חָטָ֑אוּ		 		2398	HVqp3cp			36Czz
-Zeph.1.17	8	וְשֻׁפַּ֤ךְ		 		c/8210	HC/VQq3ms	וְ/שֻׁפַּ֤ךְ		36uXX
-Zeph.1.17	9	דָּמָם֙		 		1818	HNcmsc/Sp3mp	דָּמָ/ם֙		36xCL
-Zeph.1.17	10	כֶּֽעָפָ֔ר		 		k/6083	HRd/Ncmsa	כֶּֽ/עָפָ֔ר		36Qnr
-Zeph.1.17	11	וּלְחֻמָ֖ם		 		c/3894	HC/Ncmsc/Sp3mp	וּ/לְחֻמָ֖/ם		366kU
-Zeph.1.17	12	כַּגְּלָלִֽים		׃ 		k/1561	HRd/Ncmpa	כַּ/גְּלָלִֽים		36qry
-Zeph.1.18	1	גַּם		־		1571	HTa			36bvP
-Zeph.1.18	2	כַּסְפָּ֨ם		 		3701	HNcmsc/Sp3mp	כַּסְפָּ֨/ם		36wjj
-Zeph.1.18	3	גַּם		־		1571	HTa			36Tn7
-Zeph.1.18	4	זְהָבָ֜ם		 		2091	HNcmsc/Sp3mp	זְהָבָ֜/ם		36hEs
-Zeph.1.18	5	לֹֽא		־		3808	HTn			36xAF
-Zeph.1.18	6	יוּכַ֣ל		 		3201	HVqi3ms			36qg1
-Zeph.1.18	7	לְהַצִּילָ֗ם		 		l/5337	HR/Vhc/Sp3mp	לְ/הַצִּילָ֗/ם		366w9
-Zeph.1.18	8	בְּיוֹם֙		 		b/3117	HR/Ncmsc	בְּ/יוֹם֙		36wA4
-Zeph.1.18	9	עֶבְרַ֣ת		 		5678	HNcfsc			36ibe
-Zeph.1.18	10	יְהוָ֔ה		 		3068	HNp			36v8V
-Zeph.1.18	11	וּבְאֵשׁ֙		 		c/b/784	HC/R/Ncbsc	וּ/בְ/אֵשׁ֙		36T2S
-Zeph.1.18	12	קִנְאָת֔וֹ		 		7068	HNcfsc/Sp3ms	קִנְאָת֔/וֹ		36tkJ
-Zeph.1.18	13	תֵּאָכֵ֖ל		 		398	HVNi3fs			36EXL
-Zeph.1.18	14	כָּל		־		3605	HNcmsc			36ZPN
-Zeph.1.18	15	הָאָ֑רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֑רֶץ		36q1G
-Zeph.1.18	16	כִּֽי		־		3588 a	HC			36bYD
-Zeph.1.18	17	כָלָ֤ה		 		3617	HNcfsa			36v2F
-Zeph.1.18	18	אַךְ		־		389	HTa			367vt
-Zeph.1.18	19	נִבְהָלָה֙		 		926	HVNsfsa			36kDm
-Zeph.1.18	20	יַֽעֲשֶׂ֔ה		 		6213 a	HVqi3ms			36doW
-Zeph.1.18	21	אֵ֥ת		 		853	HTo			36eRa
-Zeph.1.18	22	כָּל		־		3605	HNcmsc			36kDf
-Zeph.1.18	23	יֹשְׁבֵ֖י		 		3427	HVqrmpc			3663G
-Zeph.1.18	24	הָאָֽרֶץ		׃ ס 		d/776	HTd/Ncbsa	הָ/אָֽרֶץ		36WPn
-Zeph.2.1	1	הִֽתְקוֹשְׁשׁ֖וּ		 	1	7197 b	HVrv2mp			361jv
-Zeph.2.1	2	וָק֑וֹשּׁוּ		 		c/7197 b	HC/Vqv2mp	וָ/ק֑וֹשּׁוּ		36cK8
-Zeph.2.1	3	הַגּ֖וֹי		 		d/1471 a	HTd/Ncmsa	הַ/גּ֖וֹי		36DDb
-Zeph.2.1	4	לֹ֥א		 		3808	HTn			36RCg
-Zeph.2.1	5	נִכְסָֽף		׃ 		3700	HVNp3ms			365KE
-Zeph.2.2	1	בְּטֶ֨רֶם֙		 		b/2962	HR/D	בְּ/טֶ֨רֶם֙		36qVd
-Zeph.2.2	2	לֶ֣דֶת		 		3205	HVqc			36koG
-Zeph.2.2	3	חֹ֔ק		 		2706	HNcmsa			36e6B
-Zeph.2.2	4	כְּמֹ֖ץ		 		k/4671	HR/Ncmsa	כְּ/מֹ֖ץ		368GY
-Zeph.2.2	5	עָ֣בַר		 		5674 a	HVqp3ms			36GpK
-Zeph.2.2	6	י֑וֹם		 		3117	HNcmsa			3668C
-Zeph.2.2	7	בְּטֶ֣רֶם		 ׀ 		b/2962	HR/D	בְּ/טֶ֣רֶם		36CMz
-Zeph.2.2	8	לֹא		־		3808	HTn			36D4c
-Zeph.2.2	9	יָב֣וֹא		 		935	HVqi3ms			36ta1
-Zeph.2.2	10	עֲלֵיכֶ֗ם		 		5921 a	HR/Sp2mp	עֲלֵי/כֶ֗ם		36JnD
-Zeph.2.2	11	חֲרוֹן֙		 		2740	HNcmsc			36jfz
-Zeph.2.2	12	אַף		־		639	HTa			36ErQ
-Zeph.2.2	13	יְהוָ֔ה		 		3068	HNp			364fv
-Zeph.2.2	14	בְּטֶ֨רֶם֙		 		b/2962	HR/D	בְּ/טֶ֨רֶם֙		36yDv
-Zeph.2.2	15	לֹא		־		3808	HTn			36jyT
-Zeph.2.2	16	יָב֣וֹא		 		935	HVqi3ms			36Unh
-Zeph.2.2	17	עֲלֵיכֶ֔ם		 		5921 a	HR/Sp2mp	עֲלֵי/כֶ֔ם		36QH2
-Zeph.2.2	18	י֖וֹם		 		3117	HNcmsc			36xxn
-Zeph.2.2	19	אַף		־		639	HTa			36ou4
-Zeph.2.2	20	יְהוָֽה		׃ 		3068	HNp			363KZ
-Zeph.2.3	1	בַּקְּשׁ֤וּ		 		1245	HVpv2mp			36jNE
-Zeph.2.3	2	אֶת		־		853	HTo			36hj3
-Zeph.2.3	3	יְהוָה֙		 		3068	HNp			36iDs
-Zeph.2.3	4	כָּל		־		3605	HNcmsc			366Lo
-Zeph.2.3	5	עַנְוֵ֣י		 		6035	HAampc			36JZq
-Zeph.2.3	6	הָאָ֔רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֔רֶץ		36ZpQ
-Zeph.2.3	7	אֲשֶׁ֥ר		 		834 a	HTr			369gS
-Zeph.2.3	8	מִשְׁפָּט֖וֹ		 		4941	HNcmsc/Sp3ms	מִשְׁפָּט֖/וֹ		36LAe
-Zeph.2.3	9	פָּעָ֑לוּ		 		6466	HVqp3cp			36qK3
-Zeph.2.3	10	בַּקְּשׁוּ		־		1245	HVpv2mp			361Cv
-Zeph.2.3	11	צֶ֨דֶק֙		 		6664	HNcmsa			36PBQ
-Zeph.2.3	12	בַּקְּשׁ֣וּ		 		1245	HVpv2mp			36mr5
-Zeph.2.3	13	עֲנָוָ֔ה		 		6038	HNcfsa			36QDu
-Zeph.2.3	14	אוּלַי֙		 		194	HD			36PbY
-Zeph.2.3	15	תִּסָּ֣תְר֔וּ		 		5641	HVNi2mp			36Ew6
-Zeph.2.3	16	בְּי֖וֹם		 		b/3117	HR/Ncmsc	בְּ/י֖וֹם		3674R
-Zeph.2.3	17	אַף		־		639	HTa			366zt
-Zeph.2.3	18	יְהוָֽה		׃ 		3068	HNp			36zEm
-Zeph.2.4	1	כִּ֤י		 		3588 a	HC			362dm
-Zeph.2.4	2	עַזָּה֙		 		5804	HNp			36uYh
-Zeph.2.4	3	עֲזוּבָ֣ה		 		5800 a	HVqsfsa			36YxK
-Zeph.2.4	4	תִֽהְיֶ֔ה		 		1961	HVqi3fs			36aSJ
-Zeph.2.4	5	וְאַשְׁקְל֖וֹן		 		c/831	HC/Np	וְ/אַשְׁקְל֖וֹן		36Kz2
-Zeph.2.4	6	לִשְׁמָמָ֑ה		 		l/8077 a	HR/Ncfsa	לִ/שְׁמָמָ֑ה		36YhQ
-Zeph.2.4	7	אַשְׁדּ֗וֹד		 		795	HNp			36azZ
-Zeph.2.4	8	בַּֽצָּהֳרַ֨יִם֙		 		b/6672 a	HRd/Ncmpa	בַּֽ/צָּהֳרַ֨יִם֙		36oiy
-Zeph.2.4	9	יְגָ֣רְשׁ֔וּהָ		 		1644	HVpi3mp/Sp3fs	יְגָ֣רְשׁ֔וּ/הָ		36gPX
-Zeph.2.4	10	וְעֶקְר֖וֹן		 		c/6138	HC/Np	וְ/עֶקְר֖וֹן		36gtq
-Zeph.2.4	11	תֵּעָקֵֽר		׃ ס 		6131 a	HVNi3fs			36HSQ
-Zeph.2.5	1	ה֗וֹי		 	1	1945	HTj			36fbB
-Zeph.2.5	2	יֹֽשְׁבֵ֛י		 		3427	HVqrmpc			36k1L
-Zeph.2.5	3	חֶ֥בֶל		 		2256 a	HNcbsc			362tS
-Zeph.2.5	4	הַיָּ֖ם		 		d/3220	HTd/Ncmsa	הַ/יָּ֖ם		36EVu
-Zeph.2.5	5	גּ֣וֹי		 		1471 a	HNcmsc			36ygU
-Zeph.2.5	6	כְּרֵתִ֑ים		 		3774	HNgmpa			36swV
-Zeph.2.5	7	דְּבַר		־		1697	HNcmsc			36HjU
-Zeph.2.5	8	יְהוָ֣ה		 		3068	HNp			36d3U
-Zeph.2.5	9	עֲלֵיכֶ֗ם		 		5921 a	HR/Sp2mp	עֲלֵי/כֶ֗ם		36NtK
-Zeph.2.5	10	כְּנַ֨עַן֙		 		3667 a	HNp			36U94
-Zeph.2.5	11	אֶ֣רֶץ		 		776	HNcbsc			36zqr
-Zeph.2.5	12	פְּלִשְׁתִּ֔ים		 		6430	HNgmpa			366JA
-Zeph.2.5	13	וְהַאֲבַדְתִּ֖יךְ		 		c/6	HC/Vhq1cs/Sp3fs	וְ/הַאֲבַדְתִּ֖י/ךְ		36JyD
-Zeph.2.5	14	מֵאֵ֥ין		 		m/369	HR/Tn	מֵ/אֵ֥ין		36jjy
-Zeph.2.5	15	יוֹשֵֽׁב		׃ 		3427	HVqrmsa			3679E
-Zeph.2.6	1	וְֽהָיְתָ֞ה		 		c/1961	HC/Vqq3fs	וְֽ/הָיְתָ֞ה		36Zuo
-Zeph.2.6	2	חֶ֣בֶל		 		2256 a	HNcbsc			36LXS
-Zeph.2.6	3	הַיָּ֗ם		 		d/3220	HTd/Ncmsa	הַ/יָּ֗ם		36mR4
-Zeph.2.6	4	נְוֺ֛ת		 		5116 a	HNcbpc			36MC8
-Zeph.2.6	5	כְּרֹ֥ת		 		3741	HNcfpc			36BnR
-Zeph.2.6	6	רֹעִ֖ים		 		7462 b	HVqrmpa			36PUg
-Zeph.2.6	7	וְגִדְר֥וֹת		 		c/1448	HC/Ncfpc	וְ/גִדְר֥וֹת		36pUN
-Zeph.2.6	8	צֹֽאן		׃ 		6629	HNcbsa			36gc8
-Zeph.2.7	1	וְהָ֣יָה		 		c/1961	HC/Vqq3ms	וְ/הָ֣יָה		36Lsp
-Zeph.2.7	2	חֶ֗בֶל		 		2256 a	HNcbsa			36SAE
-Zeph.2.7	3	לִשְׁאֵרִ֛ית		 		l/7611	HR/Ncfsc	לִ/שְׁאֵרִ֛ית		363gY
-Zeph.2.7	4	בֵּ֥ית		 		1004 b	HNcmsc			36RuM
-Zeph.2.7	5	יְהוּדָ֖ה		 		3063	HNp			36WFU
-Zeph.2.7	6	עֲלֵיהֶ֣ם		 		5921 a	HR/Sp3mp	עֲלֵי/הֶ֣ם		36BJv
-Zeph.2.7	7	יִרְע֑וּן		 		7462 b	HVqi3mp/Sn	יִרְע֑וּ/ן		36ExP
-Zeph.2.7	8	בְּבָתֵּ֣י		 		b/1004 b	HR/Ncmpc	בְּ/בָתֵּ֣י		36ypu
-Zeph.2.7	9	אַשְׁקְל֗וֹן		 		831	HNp			36mP3
-Zeph.2.7	10	בָּעֶ֨רֶב֙		 		b/6153	HRd/Ncmsa	בָּ/עֶ֨רֶב֙		36V8b
-Zeph.2.7	11	יִרְבָּצ֔וּן		 		7257	HVqi3mp/Sn	יִרְבָּצ֔וּ/ן		36suQ
-Zeph.2.7	12	כִּ֧י		 		3588 a	HC			361Su
-Zeph.2.7	13	יִפְקְדֵ֛ם		 		6485 a	HVqi3ms/Sp3mp	יִפְקְדֵ֛/ם		36MEz
-Zeph.2.7	14	יְהוָ֥ה		 		3068	HNp			36Q2u
-Zeph.2.7	15	אֱלֹהֵיהֶ֖ם		 		430	HNcmpc/Sp3mp	אֱלֹהֵי/הֶ֖ם		36yT5
-Zeph.2.7	16	וְשָׁ֥ב		 		c/7725	HC/Vqq3ms	וְ/שָׁ֥ב		36b5Q
-Zeph.2.7	17	שבותם		׃ 		7622	HNcfsc/Sp3mp	שבות/ם	שְׁבִיתָֽם	36F88
-Zeph.2.8	1	שָׁמַ֨עְתִּי֙		 		8085	HVqp1cs			36Wjz
-Zeph.2.8	2	חֶרְפַּ֣ת		 		2781	HNcfsc			36bPJ
-Zeph.2.8	3	מוֹאָ֔ב		 		4124	HNp			36hS1
-Zeph.2.8	4	וְגִדּוּפֵ֖י		 		c/1421	HC/Ncbpc	וְ/גִדּוּפֵ֖י		36h53
-Zeph.2.8	5	בְּנֵ֣י		 		1121 a	HNcmpc			36vpK
-Zeph.2.8	6	עַמּ֑וֹן		 		5983	HNp			36G6E
-Zeph.2.8	7	אֲשֶׁ֤ר		 		834 a	HTr			364vX
-Zeph.2.8	8	חֵֽרְפוּ֙		 		2778 a	HVpp3cp			36X1R
-Zeph.2.8	9	אֶת		־		853	HTo			36bsu
-Zeph.2.8	10	עַמִּ֔י		 		5971 a	HNcmsc/Sp1cs	עַמִּ֔/י		36Ygn
-Zeph.2.8	11	וַיַּגְדִּ֖ילוּ		 		c/1431	HC/Vhw3mp	וַ/יַּגְדִּ֖ילוּ		362gM
-Zeph.2.8	12	עַל		־		5921 a	HR			36pAw
-Zeph.2.8	13	גְּבוּלָֽם		׃ 		1366	HNcmsc/Sp3mp	גְּבוּלָֽ/ם		36mVV
-Zeph.2.9	1	לָכֵ֣ן		 		l/3651 c	HR/D	לָ/כֵ֣ן		36FMa
-Zeph.2.9	2	חַי		־		2416 a	HAamsa			36KPU
-Zeph.2.9	3	אָ֡נִי		 		589	HPp1cs			36ki2
-Zeph.2.9	4	נְאֻם֩		 		5002	HNcmsc			365pZ
-Zeph.2.9	5	יְהוָ֨ה		 		3068	HNp			36HWo
-Zeph.2.9	6	צְבָא֜וֹת		 		6635 b	HNcbpa			36zkA
-Zeph.2.9	7	אֱלֹהֵ֣י		 		430	HNcmpc			36JMT
-Zeph.2.9	8	יִשְׂרָאֵ֗ל		 		3478	HNp			36jEX
-Zeph.2.9	9	כִּֽי		־		3588 a	HC			36uUA
-Zeph.2.9	10	מוֹאָ֞ב		 		4124	HNp			36tKf
-Zeph.2.9	11	כִּסְדֹ֤ם		 		k/5467	HR/Np	כִּ/סְדֹ֤ם		36awE
-Zeph.2.9	12	תִּֽהְיֶה֙		 		1961	HVqi3fs			36yNT
-Zeph.2.9	13	וּבְנֵ֤י		 		c/1121 a	HC/Ncmpc	וּ/בְנֵ֤י		36Azu
-Zeph.2.9	14	עַמּוֹן֙		 		5983	HNp			36884
-Zeph.2.9	15	כַּֽעֲמֹרָ֔ה		 		k/6017	HR/Np	כַּֽ/עֲמֹרָ֔ה		36XMu
-Zeph.2.9	16	מִמְשַׁ֥ק		 		4476	HNcmsc			36mrn
-Zeph.2.9	17	חָר֛וּל		 		2738	HNcmsa			36Xh9
-Zeph.2.9	18	וּמִכְרֵה		־		c/4379	HC/Ncmsc	וּ/מִכְרֵה		36D3a
-Zeph.2.9	19	מֶ֥לַח		 		4417	HNcmsa			36wEr
-Zeph.2.9	20	וּשְׁמָמָ֖ה		 		c/8077 a	HC/Ncfsa	וּ/שְׁמָמָ֖ה		36Rvc
-Zeph.2.9	21	עַד		־		5704	HR			36c6V
-Zeph.2.9	22	עוֹלָ֑ם		 		5769	HNcmsa			368eM
-Zeph.2.9	23	שְׁאֵרִ֤ית		 		7611	HNcfsc			36xkK
-Zeph.2.9	24	עַמִּי֙		 		5971 a	HNcmsc/Sp1cs	עַמִּ/י֙		36rGa
-Zeph.2.9	25	יְבָזּ֔וּם		 		962	HVqi3mp/Sp3mp	יְבָזּ֔וּ/ם		36fp1
-Zeph.2.9	26	וְיֶ֥תֶר		 		c/3499 a	HC/Ncmsc	וְ/יֶ֥תֶר		36Y9g
-Zeph.2.9	27	גוי		 		1471 a	HNcmsa		גּוֹיִ֖י	36mGU
-Zeph.2.9	28	יִנְחָלֽוּם		׃ 		5157	HVqi3mp/Sp3mp	יִנְחָלֽוּ/ם		36eLD
-Zeph.2.10	1	זֹ֥את		 		2063	HPdxfs			3693F
-Zeph.2.10	2	לָהֶ֖ם		 		l	HR/Sp3mp	לָ/הֶ֖ם		36eyL
-Zeph.2.10	3	תַּ֣חַת		 		8478	HR			36pm7
-Zeph.2.10	4	גְּאוֹנָ֑ם		 		1347	HNcmsc/Sp3mp	גְּאוֹנָ֑/ם		36teU
-Zeph.2.10	5	כִּ֤י		 		3588 a	HC			36c58
-Zeph.2.10	6	חֵֽרְפוּ֙		 		2778 a	HVpp3cp			36MRA
-Zeph.2.10	7	וַיַּגְדִּ֔לוּ		 		c/1431	HC/Vhw3mp	וַ/יַּגְדִּ֔לוּ		36xp4
-Zeph.2.10	8	עַל		־		5921 a	HR			36Hki
-Zeph.2.10	9	עַ֖ם		 		5971 a	HNcmsc			36QvZ
-Zeph.2.10	10	יְהוָ֥ה		 		3068	HNp			36S38
-Zeph.2.10	11	צְבָאֽוֹת		׃ 		6635 b	HNcbpa			36eN1
-Zeph.2.11	1	נוֹרָ֤א		 		3372	HVNrmsa			36HoD
-Zeph.2.11	2	יְהוָה֙		 		3068	HNp			36P5s
-Zeph.2.11	3	עֲלֵיהֶ֔ם		 		5921 a	HR/Sp3mp	עֲלֵי/הֶ֔ם		365QX
-Zeph.2.11	4	כִּ֣י		 		3588 a	HC			36Mxy
-Zeph.2.11	5	רָזָ֔ה		 		7329	HVqp3ms			36w6u
-Zeph.2.11	6	אֵ֖ת		 		853	HTo			36e3z
-Zeph.2.11	7	כָּל		־		3605	HNcmsc			362c6
-Zeph.2.11	8	אֱלֹהֵ֣י		 		430	HNcmpc			363RL
-Zeph.2.11	9	הָאָ֑רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֑רֶץ		36JUf
-Zeph.2.11	10	וְיִשְׁתַּֽחֲווּ		־		c/7812	HC/Vvi3mp	וְ/יִשְׁתַּֽחֲווּ		36ce9
-Zeph.2.11	11	לוֹ֙		 		l	HR/Sp3ms	ל/וֹ֙		36dPK
-Zeph.2.11	12	אִ֣ישׁ		 		376	HNcmsa			36vLv
-Zeph.2.11	13	מִמְּקוֹמ֔וֹ		 		m/4725	HR/Ncmsc/Sp3ms	מִ/מְּקוֹמ֔/וֹ		36UrG
-Zeph.2.11	14	כֹּ֖ל		 		3605	HNcmsc			36Sxc
-Zeph.2.11	15	אִיֵּ֥י		 		339	HNcmpc			36xwN
-Zeph.2.11	16	הַגּוֹיִֽם		׃ 		d/1471 a	HTd/Ncmpa	הַ/גּוֹיִֽם		36GjY
-Zeph.2.12	1	גַּם		־		1571	HTa			36KNo
-Zeph.2.12	2	אַתֶּ֣ם		 		859 d	HPp2mp			36NLD
-Zeph.2.12	3	כּוּשִׁ֔ים		 		3569	HNgmpa			36GUh
-Zeph.2.12	4	חַֽלְלֵ֥י		 		2491 a	HAampc			365aF
-Zeph.2.12	5	חַרְבִּ֖י		 		2719	HNcfsc/Sp1cs	חַרְבִּ֖/י		36taY
-Zeph.2.12	6	הֵֽמָּה		׃ 		1992	HPp3mp			36EZz
-Zeph.2.13	1	וְיֵ֤ט		 		c/5186	HC/Vqj3ms	וְ/יֵ֤ט		36Hnw
-Zeph.2.13	2	יָדוֹ֙		 		3027	HNcbsc/Sp3ms	יָד/וֹ֙		36pXi
-Zeph.2.13	3	עַל		־		5921 a	HR			36Nq4
-Zeph.2.13	4	צָפ֔וֹן		 		6828	HNcfsa			36rZH
-Zeph.2.13	5	וִֽיאַבֵּ֖ד		 		c/6	HC/Vpi3ms	וִֽ/יאַבֵּ֖ד		36GtT
-Zeph.2.13	6	אֶת		־		853	HTo			36kwz
-Zeph.2.13	7	אַשּׁ֑וּר		 		804	HNp			36tc4
-Zeph.2.13	8	וְיָשֵׂ֤ם		 		c/7760 a	HC/Vqj3ms	וְ/יָשֵׂ֤ם		36CMD
-Zeph.2.13	9	אֶת		־		853	HTo			365eq
-Zeph.2.13	10	נִֽינְוֵה֙		 		5210	HNp			36Cj2
-Zeph.2.13	11	לִשְׁמָמָ֔ה		 		l/8077 a	HR/Ncfsa	לִ/שְׁמָמָ֔ה		36Ttm
-Zeph.2.13	12	צִיָּ֖ה		 		6723	HNcfsa			366Vi
-Zeph.2.13	13	כַּמִּדְבָּֽר		׃ 		k/4057 b	HRd/Ncmsa	כַּ/מִּדְבָּֽר		36V8W
-Zeph.2.14	1	וְרָבְצ֨וּ		 		c/7257	HC/Vqq3cp	וְ/רָבְצ֨וּ		36zg2
-Zeph.2.14	2	בְתוֹכָ֤הּ		 		b/8432	HR/Ncmsc/Sp3fs	בְ/תוֹכָ֤/הּ		36gXh
-Zeph.2.14	3	עֲדָרִים֙		 		5739	HNcmpa			363iR
-Zeph.2.14	4	כָּל		־		3605	HNcmsc			36RoG
-Zeph.2.14	5	חַיְתוֹ		־		2416 c	HNcfsc/Sp3ms	חַיְת/וֹ		36jP7
-Zeph.2.14	6	ג֔וֹי		 		1471 a	HNcmsa			36vCn
-Zeph.2.14	7	גַּם		־		1571	HTa			36jv3
-Zeph.2.14	8	קָאַת֙		 		6893	HNcfsa			36ggL
-Zeph.2.14	9	גַּם		־		1571	HTa			36MVq
-Zeph.2.14	10	קִפֹּ֔ד		 		7090	HNcmsa			36g1y
-Zeph.2.14	11	בְּכַפְתֹּרֶ֖יהָ		 		b/3730	HR/Ncmpc/Sp3fs	בְּ/כַפְתֹּרֶ֖י/הָ		36CBH
-Zeph.2.14	12	יָלִ֑ינוּ		 		3885 a	HVqi3mp			363t6
-Zeph.2.14	13	ק֠וֹל		 		6963 a	HNcmsa			36g33
-Zeph.2.14	14	יְשׁוֹרֵ֤ר		 		7891	HVoi3ms			36LDn
-Zeph.2.14	15	בַּֽחַלּוֹן֙		 		b/2474	HRd/Ncbsa	בַּֽ/חַלּוֹן֙		363jG
-Zeph.2.14	16	חֹ֣רֶב		 		2721 b	HNcmsa			36WDP
-Zeph.2.14	17	בַּסַּ֔ף		 		b/5592 b	HRd/Ncmsa	בַּ/סַּ֔ף		36eeF
-Zeph.2.14	18	כִּ֥י		 		3588 a	HC			36idA
-Zeph.2.14	19	אַרְזָ֖ה		 		731	HNcfsa			36Z4D
-Zeph.2.14	20	עֵרָֽה		׃ 		6168	HVpp3ms			36VMC
-Zeph.2.15	1	זֹ֞֠את		 		2063	HPdxfs			36K8W
-Zeph.2.15	2	הָעִ֤יר		 		d/5892 b	HTd/Ncfsa	הָ/עִ֤יר		366RX
-Zeph.2.15	3	הָעַלִּיזָה֙		 		d/5947	HTd/Aafsa	הָ/עַלִּיזָה֙		36bYm
-Zeph.2.15	4	הַיּוֹשֶׁ֣בֶת		 		d/3427	HTd/Vqrfsa	הַ/יּוֹשֶׁ֣בֶת		36M7H
-Zeph.2.15	5	לָבֶ֔טַח		 		l/983	HR/Ncmsa	לָ/בֶ֔טַח		36gcK
-Zeph.2.15	6	הָאֹֽמְרָה֙		 		d/559	HTd/Vqrfsa	הָ/אֹֽמְרָה֙		36p7s
-Zeph.2.15	7	בִּלְבָבָ֔הּ		 		b/3824	HR/Ncmsc/Sp3fs	בִּ/לְבָבָ֔/הּ		36ZBR
-Zeph.2.15	8	אֲנִ֖י		 		589	HPp1cs			36ACh
-Zeph.2.15	9	וְאַפְסִ֣י		 		c/657 a	HC/Ncmsc/Sp1cs	וְ/אַפְסִ֣/י		36mnL
-Zeph.2.15	10	ע֑וֹד		 		5750	HD			3689r
-Zeph.2.15	11	אֵ֣יךְ		 ׀ 		349 a	HTi			36GmF
-Zeph.2.15	12	הָיְתָ֣ה		 		1961	HVqp3fs			36fcv
-Zeph.2.15	13	לְשַׁמָּ֗ה		 		l/8047	HR/Ncfsa	לְ/שַׁמָּ֗ה		36knb
-Zeph.2.15	14	מַרְבֵּץ֙		 		4769	HNcmsa			36Qpj
-Zeph.2.15	15	לַֽחַיָּ֔ה		 		l/2416 c	HRd/Ncfsa	לַֽ/חַיָּ֔ה		36MDS
-Zeph.2.15	16	כֹּ֚ל		 		3605	HNcmsa			36YBx
-Zeph.2.15	17	עוֹבֵ֣ר		 		5674 a	HVqrmsa			36kMZ
-Zeph.2.15	18	עָלֶ֔יהָ		 		5921 a	HR/Sp3fs	עָלֶ֔י/הָ		36uqC
-Zeph.2.15	19	יִשְׁרֹ֖ק		 		8319	HVqi3ms			36VY5
-Zeph.2.15	20	יָנִ֥יעַ		 		5128	HVhi3ms			36WJY
-Zeph.2.15	21	יָדֽוֹ		׃ ס 		3027	HNcbsc/Sp3ms	יָדֽ/וֹ		36brh
-Zeph.3.1	1	ה֥וֹי		 	1	1945	HTj			36w1U
-Zeph.3.1	2	מֹרְאָ֖ה		 		4754	HVqrfsa			36aqT
-Zeph.3.1	3	וְנִגְאָלָ֑ה		 		c/1351	HC/VNsfsa	וְ/נִגְאָלָ֑ה		36zXi
-Zeph.3.1	4	הָעִ֖יר		 		d/5892 b	HTd/Ncfsa	הָ/עִ֖יר		36H8a
-Zeph.3.1	5	הַיּוֹנָֽה		׃ 		d/3238	HTd/Vqrfsa	הַ/יּוֹנָֽה		36Sjh
-Zeph.3.2	1	לֹ֤א		 		3808	HTn			36oYp
-Zeph.3.2	2	שָֽׁמְעָה֙		 		8085	HVqp3fs			36Pht
-Zeph.3.2	3	בְּק֔וֹל		 		b/6963 a	HR/Ncmsa	בְּ/ק֔וֹל		36idy
-Zeph.3.2	4	לֹ֥א		 		3808	HTn			36PU6
-Zeph.3.2	5	לָקְחָ֖ה		 		3947	HVqp3fs			36FCP
-Zeph.3.2	6	מוּסָ֑ר		 		4148	HNcmsa			36YuY
-Zeph.3.2	7	בַּֽיהוָה֙		 		b/3068	HR/Np	בַּֽ/יהוָה֙		368Js
-Zeph.3.2	8	לֹ֣א		 		3808	HTn			36FyK
-Zeph.3.2	9	בָטָ֔חָה		 		982	HVqp3fs			36XjR
-Zeph.3.2	10	אֶל		־		413	HR			36jaD
-Zeph.3.2	11	אֱלֹהֶ֖יהָ		 		430	HNcmpc/Sp3fs	אֱלֹהֶ֖י/הָ		36W7V
-Zeph.3.2	12	לֹ֥א		 		3808	HTn			36U2Y
-Zeph.3.2	13	קָרֵֽבָה		׃ 		7126	HVqp3fs			368na
-Zeph.3.3	1	שָׂרֶ֣יהָ		 		8269	HNcmpc/Sp3fs	שָׂרֶ֣י/הָ		36sgw
-Zeph.3.3	2	בְקִרְבָּ֔הּ		 		b/7130	HR/Ncmsc/Sp3fs	בְ/קִרְבָּ֔/הּ		36MDX
-Zeph.3.3	3	אֲרָי֖וֹת		 		738 a	HNcmpa			36pPp
-Zeph.3.3	4	שֹֽׁאֲגִ֑ים		 		7580	HVqrmpa			36ieN
-Zeph.3.3	5	שֹׁפְטֶ֨יהָ֙		 		8199	HVqrmpc/Sp3fs	שֹׁפְטֶ֨י/הָ֙		36Csj
-Zeph.3.3	6	זְאֵ֣בֵי		 		2061	HNcmpc			36rHn
-Zeph.3.3	7	עֶ֔רֶב		 		6153	HNcmsa			36ViB
-Zeph.3.3	8	לֹ֥א		 		3808	HTn			36CFo
-Zeph.3.3	9	גָרְמ֖וּ		 		1633 a	HVqp3cp			365Ja
-Zeph.3.3	10	לַבֹּֽקֶר		׃ 		l/1242	HRd/Ncmsa	לַ/בֹּֽקֶר		36UXS
-Zeph.3.4	1	נְבִיאֶ֨יהָ֙		 		5030	HNcmpc/Sp3fs	נְבִיאֶ֨י/הָ֙		36YQ8
-Zeph.3.4	2	פֹּֽחֲזִ֔ים		 		6348	HVqrmpa			36Abd
-Zeph.3.4	3	אַנְשֵׁ֖י		 		376	HNcmpc			362UV
-Zeph.3.4	4	בֹּֽגְד֑וֹת		 		900	HNcfpa			36ZtS
-Zeph.3.4	5	כֹּהֲנֶ֨יהָ֙		 		3548	HNcmpc/Sp3fs	כֹּהֲנֶ֨י/הָ֙		36gMU
-Zeph.3.4	6	חִלְּלוּ		־		2490 c	HVpp3cp			36nWb
-Zeph.3.4	7	קֹ֔דֶשׁ		 		6944	HNcmsa			36GXk
-Zeph.3.4	8	חָמְס֖וּ		 		2554	HVqp3cp			36TZa
-Zeph.3.4	9	תּוֹרָֽה		׃ 		8451	HNcfsa			365qp
-Zeph.3.5	1	יְהוָ֤ה		 		3068	HNp			36uHZ
-Zeph.3.5	2	צַדִּיק֙		 		6662	HAamsa			36pAL
-Zeph.3.5	3	בְּקִרְבָּ֔הּ		 		b/7130	HR/Ncmsc/Sp3fs	בְּ/קִרְבָּ֔/הּ		36hSr
-Zeph.3.5	4	לֹ֥א		 		3808	HTn			36ZMk
-Zeph.3.5	5	יַעֲשֶׂ֖ה		 		6213 a	HVqi3ms			36irW
-Zeph.3.5	6	עַוְלָ֑ה		 		5766 b	HNcbsa			36x72
-Zeph.3.5	7	בַּבֹּ֨קֶר		 		b/1242	HRd/Ncmsa	בַּ/בֹּ֨קֶר		36FYV
-Zeph.3.5	8	בַּבֹּ֜קֶר		 		b/1242	HRd/Ncmsa	בַּ/בֹּ֜קֶר		36Uoo
-Zeph.3.5	9	מִשְׁפָּט֨וֹ		 		4941	HNcmsc/Sp3ms	מִשְׁפָּט֨/וֹ		36sC3
-Zeph.3.5	10	יִתֵּ֤ן		 		5414	HVqi3ms			364CS
-Zeph.3.5	11	לָאוֹר֙		 		l/216	HRd/Ncbsa	לָ/אוֹר֙		366n2
-Zeph.3.5	12	לֹ֣א		 		3808	HTn			36HqY
-Zeph.3.5	13	נֶעְדָּ֔ר		 		5737 c	HVNp3ms			36BFZ
-Zeph.3.5	14	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		36shy
-Zeph.3.5	15	יוֹדֵ֥עַ		 		3045	HVqrmsa			36nzj
-Zeph.3.5	16	עַוָּ֖ל		 		5767	HNcmsa			36vpT
-Zeph.3.5	17	בֹּֽשֶׁת		׃ 		1322	HNcfsa			363Sx
-Zeph.3.6	1	הִכְרַ֣תִּי		 		3772	HVhp1cs			36qVv
-Zeph.3.6	2	גוֹיִ֗ם		 		1471 a	HNcmpa			36Kov
-Zeph.3.6	3	נָשַׁ֨מּוּ֙		 		8074	HVNp3cp			36HNy
-Zeph.3.6	4	פִּנּוֹתָ֔ם		 		6438	HNcfpc/Sp3mp	פִּנּוֹתָ֔/ם		36Ta6
-Zeph.3.6	5	הֶחֱרַ֥בְתִּי		 		2717 b	HVhp1cs			36ER2
-Zeph.3.6	6	חֽוּצוֹתָ֖ם		 		2351	HNcmpc/Sp3mp	חֽוּצוֹתָ֖/ם		36yP1
-Zeph.3.6	7	מִבְּלִ֣י		 		m/1097	HR/Ncmsc	מִ/בְּלִ֣י		36w4T
-Zeph.3.6	8	עוֹבֵ֑ר		 		5674 a	HVqrmsa			36Cyx
-Zeph.3.6	9	נִצְדּ֧וּ		 		6658 b	HVNp3cp			36qTT
-Zeph.3.6	10	עָרֵיהֶ֛ם		 		5892 b	HNcfpc/Sp3mp	עָרֵי/הֶ֛ם		36m55
-Zeph.3.6	11	מִבְּלִי		־		m/1097	HR/Ncmsc	מִ/בְּלִי		36AF1
-Zeph.3.6	12	אִ֖ישׁ		 		376	HNcmsa			365ED
-Zeph.3.6	13	מֵאֵ֥ין		 		m/369	HR/Tn	מֵ/אֵ֥ין		36zCS
-Zeph.3.6	14	יוֹשֵֽׁב		׃ 		3427	HVqrmsa			36LsC
-Zeph.3.7	1	אָמַ֜רְתִּי		 		559	HVqp1cs			36B4x
-Zeph.3.7	2	אַךְ		־		389	HTa			36JB6
-Zeph.3.7	3	תִּירְאִ֤י		 		3372	HVqi2fs			36LzS
-Zeph.3.7	4	אוֹתִי֙		 		853	HTo/Sp1cs	אוֹתִ/י֙		3683E
-Zeph.3.7	5	תִּקְחִ֣י		 		3947	HVqi2fs			36hQD
-Zeph.3.7	6	מוּסָ֔ר		 		4148	HNcmsa			36LZD
-Zeph.3.7	7	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		366bH
-Zeph.3.7	8	יִכָּרֵ֣ת		 		3772	HVNi3ms			36Ekx
-Zeph.3.7	9	מְעוֹנָ֔הּ		 		4585	HNcbsc/Sp3fs	מְעוֹנָ֔/הּ		36PG7
-Zeph.3.7	10	כֹּ֥ל		 		3605	HNcmsa			36EL8
-Zeph.3.7	11	אֲשֶׁר		־		834 a	HTr			36ufm
-Zeph.3.7	12	פָּקַ֖דְתִּי		 		6485 a	HVqp1cs			36XSi
-Zeph.3.7	13	עָלֶ֑יהָ		 		5921 a	HR/Sp3fs	עָלֶ֑י/הָ		36ELV
-Zeph.3.7	14	אָכֵן֙		 		403	HD			36Y6w
-Zeph.3.7	15	הִשְׁכִּ֣ימוּ		 		7925	HVhp3cp			36qLR
-Zeph.3.7	16	הִשְׁחִ֔יתוּ		 		7843	HVhp3cp			36vfq
-Zeph.3.7	17	כֹּ֖ל		 		3605	HNcmsc			36Qsx
-Zeph.3.7	18	עֲלִילוֹתָֽם		׃ 		5949	HNcfpc/Sp3mp	עֲלִילוֹתָֽ/ם		368KZ
-Zeph.3.8	1	לָכֵ֤ן		 		l/3651 c	HR/D	לָ/כֵ֤ן		36GXq
-Zeph.3.8	2	חַכּוּ		־		2442	HVpv2mp			36iCi
-Zeph.3.8	3	לִי֙		 		l	HR/Sp1cs	לִ/י֙		36vwH
-Zeph.3.8	4	נְאֻם		־		5002	HNcmsc			36dbM
-Zeph.3.8	5	יְהוָ֔ה		 		3068	HNp			36Dqb
-Zeph.3.8	6	לְי֖וֹם		 		l/3117	HR/Ncmsc	לְ/י֖וֹם		36kCD
-Zeph.3.8	7	קוּמִ֣י		 		6965 b	HVqc/Sp1cs	קוּמִ֣/י		36XgW
-Zeph.3.8	8	לְעַ֑ד		 		l/5706	HR/Ncmsa	לְ/עַ֑ד		366PV
-Zeph.3.8	9	כִּ֣י		 		3588 a	HC			36qGs
-Zeph.3.8	10	מִשְׁפָּטִי֩		 		4941	HNcmsc/Sp1cs	מִשְׁפָּטִ/י֩		36w7p
-Zeph.3.8	11	לֶאֱסֹ֨ף		 		l/622	HR/Vqc	לֶ/אֱסֹ֨ף		36k7H
-Zeph.3.8	12	גּוֹיִ֜ם		 		1471 a	HNcmpa			36r6F
-Zeph.3.8	13	לְקָבְצִ֣י		 		l/6908	HR/Vqc/Sp1cs	לְ/קָבְצִ֣/י		36Ugz
-Zeph.3.8	14	מַמְלָכ֗וֹת		 		4467	HNcfpa			36Mjg
-Zeph.3.8	15	לִשְׁפֹּ֨ךְ		 		l/8210	HR/Vqc	לִ/שְׁפֹּ֨ךְ		36mdR
-Zeph.3.8	16	עֲלֵיהֶ֤ם		 		5921 a	HR/Sp3mp	עֲלֵי/הֶ֤ם		36eWA
-Zeph.3.8	17	זַעְמִי֙		 		2195	HNcmsc/Sp1cs	זַעְמִ/י֙		36CqN
-Zeph.3.8	18	כֹּ֚ל		 		3605	HNcmsc			36Cpt
-Zeph.3.8	19	חֲר֣וֹן		 		2740	HNcmsc			36aSi
-Zeph.3.8	20	אַפִּ֔י		 		639	HNcmsc/Sp1cs	אַפִּ֔/י		367VU
-Zeph.3.8	21	כִּ֚י		 		3588 a	HC			36eK3
-Zeph.3.8	22	בְּאֵ֣שׁ		 		b/784	HR/Ncbsc	בְּ/אֵ֣שׁ		36c63
-Zeph.3.8	23	קִנְאָתִ֔י		 		7068	HNcfsc/Sp1cs	קִנְאָתִ֔/י		36TuL
-Zeph.3.8	24	תֵּאָכֵ֖ל		 		398	HVNi3fs			36emQ
-Zeph.3.8	25	כָּל		־		3605	HNcmsc			36uf4
-Zeph.3.8	26	הָאָֽרֶץ		׃ 		d/776	HTd/Ncbsa	הָ/אָֽרֶץ		36jQv
-Zeph.3.9	1	כִּֽי		־		3588 a	HC			36ME1
-Zeph.3.9	2	אָ֛ז		 		227 a	HD			36ht4
-Zeph.3.9	3	אֶהְפֹּ֥ךְ		 		2015	HVqi1cs			363Yo
-Zeph.3.9	4	אֶל		־		413	HR			36pYb
-Zeph.3.9	5	עַמִּ֖ים		 		5971 a	HNcmpa			36g5u
-Zeph.3.9	6	שָׂפָ֣ה		 		8193	HNcfsa			36w6U
-Zeph.3.9	7	בְרוּרָ֑ה		 		1305	HAafsa			36ifL
-Zeph.3.9	8	לִקְרֹ֤א		 		l/7121	HR/Vqc	לִ/קְרֹ֤א		36LZU
-Zeph.3.9	9	כֻלָּם֙		 		3605	HNcmsc/Sp3mp	כֻלָּ/ם֙		36yHT
-Zeph.3.9	10	בְּשֵׁ֣ם		 		b/8034	HR/Ncmsc	בְּ/שֵׁ֣ם		369Dq
-Zeph.3.9	11	יְהוָ֔ה		 		3068	HNp			367Vg
-Zeph.3.9	12	לְעָבְד֖וֹ		 		l/5647	HR/Vqc/Sp3ms	לְ/עָבְד֖/וֹ		363LR
-Zeph.3.9	13	שְׁכֶ֥ם		 		7926	HNcmsa			36vdQ
-Zeph.3.9	14	אֶחָֽד		׃ 		259	HAcmsa			36zAa
-Zeph.3.10	1	מֵעֵ֖בֶר		 		m/5676	HR/Ncmsa	מֵ/עֵ֖בֶר		36HK3
-Zeph.3.10	2	לְנַֽהֲרֵי		־		l/5104	HR/Ncmpc	לְ/נַֽהֲרֵי		36sCi
-Zeph.3.10	3	כ֑וּשׁ		 		3568 a	HNp			36S3d
-Zeph.3.10	4	עֲתָרַי֙		 		6282 a	HNcmpc/Sp1cs	עֲתָרַ/י֙		36RFe
-Zeph.3.10	5	בַּת		־		1323	HNcfsc			36PfQ
-Zeph.3.10	6	פוּצַ֔י		 		6327 a	HVqsmsc/Sp1cs	פוּצַ֔/י		36AwN
-Zeph.3.10	7	יוֹבִל֖וּן		 		2986	HVhi3mp/Sn	יוֹבִל֖וּ/ן		36khc
-Zeph.3.10	8	מִנְחָתִֽי		׃ 		4503	HNcfsc/Sp1cs	מִנְחָתִֽ/י		36kYA
-Zeph.3.11	1	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		36u6F
-Zeph.3.11	2	הַה֗וּא		 		d/1931	HTd/Pp3ms	הַ/ה֗וּא		36PYJ
-Zeph.3.11	3	לֹ֤א		 		3808	HTn			361Za
-Zeph.3.11	4	תֵב֨וֹשִׁי֙		 		954	HVqi2fs			36gam
-Zeph.3.11	5	מִכֹּ֣ל		 		m/3605	HR/Ncmsc	מִ/כֹּ֣ל		36un5
-Zeph.3.11	6	עֲלִילֹתַ֔יִךְ		 		5949	HNcfpc/Sp2fs	עֲלִילֹתַ֔יִ/ךְ		36WSe
-Zeph.3.11	7	אֲשֶׁ֥ר		 		834 a	HTr			36AFs
-Zeph.3.11	8	פָּשַׁ֖עַתְּ		 		6586	HVqp2fs			36aJe
-Zeph.3.11	9	בִּ֑י		 		b	HR/Sp1cs	בִּ֑/י		36g2t
-Zeph.3.11	10	כִּי		־		3588 a	HC			368HV
-Zeph.3.11	11	אָ֣ז		 ׀ 		227 a	HD			36j8W
-Zeph.3.11	12	אָסִ֣יר		 		5493	HVhi1cs			36h73
-Zeph.3.11	13	מִקִּרְבֵּ֗ךְ		 		m/7130	HR/Ncmsc/Sp2fs	מִ/קִּרְבֵּ֗/ךְ		369Yh
-Zeph.3.11	14	עַלִּיזֵי֙		 		5947	HAampc			36SkM
-Zeph.3.11	15	גַּאֲוָתֵ֔ךְ		 		1346	HNcfsc/Sp2fs	גַּאֲוָתֵ֔/ךְ		36yXK
-Zeph.3.11	16	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		36hDf
-Zeph.3.11	17	תוֹסִ֧פִי		 		3254	HVhi2fs			36PuA
-Zeph.3.11	18	לְגָבְהָ֛ה		 		l/1361	HR/Vqc	לְ/גָבְהָ֛ה		36myi
-Zeph.3.11	19	ע֖וֹד		 		5750	HD			36YLn
-Zeph.3.11	20	בְּהַ֥ר		 		b/2022	HR/Ncmsc	בְּ/הַ֥ר		36AXU
-Zeph.3.11	21	קָדְשִֽׁי		׃ 		6944	HNcmsc/Sp1cs	קָדְשִֽׁ/י		36reD
-Zeph.3.12	1	וְהִשְׁאַרְתִּ֣י		 		c/7604	HC/Vhq1cs	וְ/הִשְׁאַרְתִּ֣י		36VFM
-Zeph.3.12	2	בְקִרְבֵּ֔ךְ		 		b/7130	HR/Ncmsc/Sp2fs	בְ/קִרְבֵּ֔/ךְ		36SGf
-Zeph.3.12	3	עַ֥ם		 		5971 a	HNcmsa			369jX
-Zeph.3.12	4	עָנִ֖י		 		6041	HAamsa			366t4
-Zeph.3.12	5	וָדָ֑ל		 		c/1800	HC/Aamsa	וָ/דָ֑ל		36Yu7
-Zeph.3.12	6	וְחָס֖וּ		 		c/2620	HC/Vqq3cp	וְ/חָס֖וּ		36vL9
-Zeph.3.12	7	בְּשֵׁ֥ם		 		b/8034	HR/Ncmsc	בְּ/שֵׁ֥ם		36G2d
-Zeph.3.12	8	יְהוָֽה		׃ 		3068	HNp			36xY3
-Zeph.3.13	1	שְׁאֵרִ֨ית		 		7611	HNcfsc			36Zmd
-Zeph.3.13	2	יִשְׂרָאֵ֜ל		 		3478	HNp			36Wyn
-Zeph.3.13	3	לֹֽא		־		3808	HTn			36njg
-Zeph.3.13	4	יַעֲשׂ֤וּ		 		6213 a	HVqi3mp			36L6G
-Zeph.3.13	5	עַוְלָה֙		 		5766 b	HNcbsa			36EDP
-Zeph.3.13	6	וְלֹא		־		c/3808	HC/Tn	וְ/לֹא		36QUP
-Zeph.3.13	7	יְדַבְּר֣וּ		 		1696	HVpi3mp			36fv8
-Zeph.3.13	8	כָזָ֔ב		 		3577	HNcmsa			362SX
-Zeph.3.13	9	וְלֹֽא		־		c/3808	HC/Tn	וְ/לֹֽא		36pwZ
-Zeph.3.13	10	יִמָּצֵ֥א		 		4672	HVNi3ms			36KKJ
-Zeph.3.13	11	בְּפִיהֶ֖ם		 		b/6310	HR/Ncmsc/Sp3mp	בְּ/פִי/הֶ֖ם		36U9v
-Zeph.3.13	12	לְשׁ֣וֹן		 		3956	HNcbsc			363V4
-Zeph.3.13	13	תַּרְמִ֑ית		 		8649 b	HNcfsa			36gJ1
-Zeph.3.13	14	כִּֽי		־		3588 a	HC			36rWk
-Zeph.3.13	15	הֵ֛מָּה		 		1992	HPp3mp			366gQ
-Zeph.3.13	16	יִרְע֥וּ		 		7462 b	HVqi3mp			36mSF
-Zeph.3.13	17	וְרָבְצ֖וּ		 		c/7257	HC/Vqq3cp	וְ/רָבְצ֖וּ		36awX
-Zeph.3.13	18	וְאֵ֥ין		 		c/369	HC/Tn	וְ/אֵ֥ין		36wik
-Zeph.3.13	19	מַחֲרִֽיד		׃ ס 		2729	HVhrmsa			36CVM
-Zeph.3.14	1	רָנִּי֙		 	1	7442 b	HVqv2fs			36gbT
-Zeph.3.14	2	בַּת		־		1323	HNcfsc			36wMq
-Zeph.3.14	3	צִיּ֔וֹן		 		6726	HNp			362GY
-Zeph.3.14	4	הָרִ֖יעוּ		 		7321	HVhv2mp			36Doj
-Zeph.3.14	5	יִשְׂרָאֵ֑ל		 		3478	HNp			36m3h
-Zeph.3.14	6	שִׂמְחִ֤י		 		8055	HVqv2fs			36Djb
-Zeph.3.14	7	וְעָלְזִי֙		 		c/5937	HC/Vqv2fs	וְ/עָלְזִי֙		36F5r
-Zeph.3.14	8	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		36V4p
-Zeph.3.14	9	לֵ֔ב		 		3820 a	HNcmsa			36HsZ
-Zeph.3.14	10	בַּ֖ת		 		1323	HNcfsc			36DgA
-Zeph.3.14	11	יְרוּשָׁלִָֽם		׃ 		3389	HNp			36QCa
-Zeph.3.15	1	הֵסִ֤יר		 		5493	HVhp3ms			36nps
-Zeph.3.15	2	יְהוָה֙		 		3068	HNp			36oA2
-Zeph.3.15	3	מִשְׁפָּטַ֔יִךְ		 		4941	HNcmpc/Sp2fs	מִשְׁפָּטַ֔יִ/ךְ		36CYW
-Zeph.3.15	4	פִּנָּ֖ה		 		6437	HVpp3ms			36TDs
-Zeph.3.15	5	אֹֽיְבֵ֑ךְ		 		341	HVqrmsc/Sp2fs	אֹֽיְבֵ֑/ךְ		36fhx
-Zeph.3.15	6	מֶ֣לֶךְ		 		4428	HNcmsc			36JPp
-Zeph.3.15	7	יִשְׂרָאֵ֤ל		 ׀ 		3478	HNp			36dWm
-Zeph.3.15	8	יְהוָה֙		 		3068	HNp			36BYg
-Zeph.3.15	9	בְּקִרְבֵּ֔ךְ		 		b/7130	HR/Ncmsc/Sp2fs	בְּ/קִרְבֵּ֔/ךְ		369by
-Zeph.3.15	10	לֹא		־		3808	HTn			36VRt
-Zeph.3.15	11	תִֽירְאִ֥י		 		3372	HVqi2fs			36CPS
-Zeph.3.15	12	רָ֖ע		 		7451 b	HAamsa			36fiV
-Zeph.3.15	13	עֽוֹד		׃ 		5750	HD			36vAa
-Zeph.3.16	1	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	בַּ/יּ֣וֹם		368Na
-Zeph.3.16	2	הַה֔וּא		 		d/1931	HTd/Pp3ms	הַ/ה֔וּא		36RZN
-Zeph.3.16	3	יֵאָמֵ֥ר		 		559	HVNi3ms			36krV
-Zeph.3.16	4	לִירֽוּשָׁלִַ֖ם		 		l/3389	HR/Np	לִ/ירֽוּשָׁלִַ֖ם		36sQy
-Zeph.3.16	5	אַל		־		408	HTn			36asy
-Zeph.3.16	6	תִּירָ֑אִי		 		3372	HVqj2fs			36rxG
-Zeph.3.16	7	צִיּ֖וֹן		 		6726	HNp			366fj
-Zeph.3.16	8	אַל		־		408	HTn			36oGi
-Zeph.3.16	9	יִרְפּ֥וּ		 		7503	HVqj3mp			36PrG
-Zeph.3.16	10	יָדָֽיִךְ		׃ 		3027	HNcbdc/Sp2fs	יָדָֽיִ/ךְ		36Ao4
-Zeph.3.17	1	יְהוָ֧ה		 		3068	HNp			36fjK
-Zeph.3.17	2	אֱלֹהַ֛יִךְ		 		430	HNcmpc/Sp2fs	אֱלֹהַ֛יִ/ךְ		36Dwm
-Zeph.3.17	3	בְּקִרְבֵּ֖ך		 		b/7130	HR/Ncmsc/Sp2fs	בְּ/קִרְבֵּ֖/ך		3631Z
-Zeph.3.17	4	גִּבּ֣וֹר		 		1368	HAamsa			36nRw
-Zeph.3.17	5	יוֹשִׁ֑יעַ		 		3467	HVhi3ms			36qjY
-Zeph.3.17	6	יָשִׂ֨ישׂ		 		7797	HVqi3ms			362oH
-Zeph.3.17	7	עָלַ֜יִךְ		 		5921 a	HR/Sp2fs	עָלַ֜יִ/ךְ		36H3W
-Zeph.3.17	8	בְּשִׂמְחָ֗ה		 		b/8057	HR/Ncfsa	בְּ/שִׂמְחָ֗ה		36wQL
-Zeph.3.17	9	יַחֲרִישׁ֙		 		2790 b	HVhi3ms			364LW
-Zeph.3.17	10	בְּאַ֣הֲבָת֔וֹ		 		b/160	HR/Ncfsc/Sp3ms	בְּ/אַ֣הֲבָת֔/וֹ		36q4j
-Zeph.3.17	11	יָגִ֥יל		 		1523	HVqi3ms			36Jdu
-Zeph.3.17	12	עָלַ֖יִךְ		 		5921 a	HR/Sp2fs	עָלַ֖יִ/ךְ		36cgg
-Zeph.3.17	13	בְּרִנָּֽה		׃ 		b/7440	HR/Ncfsa	בְּ/רִנָּֽה		36x5W
-Zeph.3.18	1	נוּגֵ֧י		 		3013	HVNrmpc			36s3h
-Zeph.3.18	2	מִמּוֹעֵ֛ד		 		m/4150	HR/Ncmsa	מִ/מּוֹעֵ֛ד		36ymv
-Zeph.3.18	3	אָסַ֖פְתִּי		 		622	HVqp1cs			3662T
-Zeph.3.18	4	מִמֵּ֣ךְ		 		4480 a	HR/Sp2fs	מִמֵּ֣/ךְ		36NmZ
-Zeph.3.18	5	הָי֑וּ		 		1961	HVqp3cp			36RD4
-Zeph.3.18	6	מַשְׂאֵ֥ת		 		4864	HNcfsa			36Xjv
-Zeph.3.18	7	עָלֶ֖יהָ		 		5921 a	HR/Sp3fs	עָלֶ֖י/הָ		36WVH
-Zeph.3.18	8	חֶרְפָּֽה		׃ 		2781	HNcfsa			36WMK
-Zeph.3.19	1	הִנְנִ֥י		 		2005	HTm/Sp1cs	הִנְ/נִ֥י		36ctU
-Zeph.3.19	2	עֹשֶׂ֛ה		 		6213 a	HVqrmsa			36CmP
-Zeph.3.19	3	אֶת		־		853	HTo			36LY2
-Zeph.3.19	4	כָּל		־		3605	HNcmsc			36k7w
-Zeph.3.19	5	מְעַנַּ֖יִךְ		 		6031 b	HVprmpc/Sp2fs	מְעַנַּ֖יִ/ךְ		36JFy
-Zeph.3.19	6	בָּעֵ֣ת		 		b/6256	HRd/Ncbsa	בָּ/עֵ֣ת		36Amf
-Zeph.3.19	7	הַהִ֑יא		 		d/1931	HTd/Pp3fs	הַ/הִ֑יא		36i9m
-Zeph.3.19	8	וְהוֹשַׁעְתִּ֣י		 		c/3467	HC/Vhq1cs	וְ/הוֹשַׁעְתִּ֣י		36FCo
-Zeph.3.19	9	אֶת		־		853	HTo			36wNS
-Zeph.3.19	10	הַצֹּלֵעָ֗ה		 		d/6760	HTd/Vqrfsa	הַ/צֹּלֵעָ֗ה		36XPV
-Zeph.3.19	11	וְהַנִּדָּחָה֙		 		c/d/5080	HC/Td/VNsfsa	וְ/הַ/נִּדָּחָה֙		36K9E
-Zeph.3.19	12	אֲקַבֵּ֔ץ		 		6908	HVpi1cs			36sNR
-Zeph.3.19	13	וְשַׂמְתִּים֙		 		c/7760 a	HC/Vqq1cs/Sp3mp	וְ/שַׂמְתִּי/ם֙		36pww
-Zeph.3.19	14	לִתְהִלָּ֣ה		 		l/8416	HR/Ncfsa	לִ/תְהִלָּ֣ה		36d1k
-Zeph.3.19	15	וּלְשֵׁ֔ם		 		c/l/8034	HC/R/Ncmsa	וּ/לְ/שֵׁ֔ם		36Gpp
-Zeph.3.19	16	בְּכָל		־		b/3605	HR/Ncmsc	בְּ/כָל		36T85
-Zeph.3.19	17	הָאָ֖רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֖רֶץ		36E2x
-Zeph.3.19	18	בָּשְׁתָּֽם		׃ 		1322	HNcfsc/Sp3mp	בָּשְׁתָּֽ/ם		36vUM
-Zeph.3.20	1	בָּעֵ֤ת		 		b/6256	HRd/Ncbsa	בָּ/עֵ֤ת		36pMW
-Zeph.3.20	2	הַהִיא֙		 		d/1931	HTd/Pp3fs	הַ/הִיא֙		36fiZ
-Zeph.3.20	3	אָבִ֣יא		 		935	HVhi1cs			36FQf
-Zeph.3.20	4	אֶתְכֶ֔ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֔ם		36Gbx
-Zeph.3.20	5	וּבָעֵ֖ת		 		c/b/6256	HC/Rd/Ncbsa	וּ/בָ/עֵ֖ת		36H82
-Zeph.3.20	6	קַבְּצִ֣י		 		6908	HVpc/Sp1cs	קַבְּצִ֣/י		36XaZ
-Zeph.3.20	7	אֶתְכֶ֑ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֑ם		36RGz
-Zeph.3.20	8	כִּֽי		־		3588 a	HC			36tQ1
-Zeph.3.20	9	אֶתֵּ֨ן		 		5414	HVqi1cs			36oSR
-Zeph.3.20	10	אֶתְכֶ֜ם		 		853	HTo/Sp2mp	אֶתְ/כֶ֜ם		36rUR
-Zeph.3.20	11	לְשֵׁ֣ם		 		l/8034	HR/Ncmsa	לְ/שֵׁ֣ם		36NME
-Zeph.3.20	12	וְלִתְהִלָּ֗ה		 		c/l/8416	HC/R/Ncfsa	וְ/לִ/תְהִלָּ֗ה		36eQs
-Zeph.3.20	13	בְּכֹל֙		 		b/3605	HR/Ncmsc	בְּ/כֹל֙		36fE2
-Zeph.3.20	14	עַמֵּ֣י		 		5971 a	HNcmpc			36rio
-Zeph.3.20	15	הָאָ֔רֶץ		 		d/776	HTd/Ncbsa	הָ/אָ֔רֶץ		36hum
-Zeph.3.20	16	בְּשׁוּבִ֧י		 		b/7725	HR/Vqc/Sp1cs	בְּ/שׁוּבִ֧/י		36UG5
-Zeph.3.20	17	אֶת		־		853	HTo			36tZb
-Zeph.3.20	18	שְׁבוּתֵיכֶ֛ם		 		7622	HNcfpc/Sp2mp	שְׁבוּתֵי/כֶ֛ם		36UEd
-Zeph.3.20	19	לְעֵינֵיכֶ֖ם		 		l/5869 a	HR/Ncbdc/Sp2mp	לְ/עֵינֵי/כֶ֖ם		36zit
-Zeph.3.20	20	אָמַ֥ר		 		559	HVqp3ms			36pcg
-Zeph.3.20	21	יְהוָֽה		׃ 		3068	HNp			361pD
+ref	pos	text	before	after	para	lemma	morph	strong	gloss	segs	qere	wid
+Zeph.1.1	1	דְּבַר		־	1	1697	HNcmsc	H1697				36xeN
+Zeph.1.1	2	יְהוָ֣ה		 ׀ 		3068	HNp	H3068				36Nvk
+Zeph.1.1	3	אֲשֶׁ֣ר		 		834 a	HTr	H834a				36TyA
+Zeph.1.1	4	הָיָ֗ה		 		1961	HVqp3ms	H1961				36vuQ
+Zeph.1.1	5	אֶל		־		413	HR	H413				36TSc
+Zeph.1.1	6	צְפַנְיָה֙		 		6846	HNp	H6846				36k5P
+Zeph.1.1	7	בֶּן		־		1121 a	HNcmsc	H1121a				36nPh
+Zeph.1.1	8	כּוּשִׁ֣י		 		3570	HNp	H3570				36LN3
+Zeph.1.1	9	בֶן		־		1121 a	HNcmsc	H1121a				36Qzf
+Zeph.1.1	10	גְּדַלְיָ֔ה		 		1436 a	HNp	H1436a				36aPd
+Zeph.1.1	11	בֶּן		־		1121 a	HNcmsc	H1121a				36eYX
+Zeph.1.1	12	אֲמַרְיָ֖ה		 		568	HNp	H568				36C5U
+Zeph.1.1	13	בֶּן		־		1121 a	HNcmsc	H1121a				36qNN
+Zeph.1.1	14	חִזְקִיָּ֑ה		 		2396	HNp	H2396				36EVS
+Zeph.1.1	15	בִּימֵ֛י		 		b/3117	HR/Ncmpc	H3117		בִּ/ימֵ֛י		36PB6
+Zeph.1.1	16	יֹאשִׁיָּ֥הוּ		 		2977	HNp	H2977				3637c
+Zeph.1.1	17	בֶן		־		1121 a	HNcmsc	H1121a				36x9c
+Zeph.1.1	18	אָמ֖וֹן		 		526	HNp	H526				36yNB
+Zeph.1.1	19	מֶ֥לֶךְ		 		4428	HNcmsc	H4428				3629t
+Zeph.1.1	20	יְהוּדָֽה		׃ 		3063	HNp	H3063				36KZG
+Zeph.1.2	1	אָסֹ֨ף		 		622	HVqa	H622				36TZE
+Zeph.1.2	2	אָסֵ֜ף		 		5486	HVhi1cs	H5486				36thY
+Zeph.1.2	3	כֹּ֗ל		 		3605	HNcmsa	H3605				36JM7
+Zeph.1.2	4	מֵעַ֛ל		 		m/5921 a	HR/R	H5921a		מֵ/עַ֛ל		36fpo
+Zeph.1.2	5	פְּנֵ֥י		 		6440	HNcbpc	H6440				36W26
+Zeph.1.2	6	הָאֲדָמָ֖ה		 		d/127	HTd/Ncfsa	H127		הָ/אֲדָמָ֖ה		36yw4
+Zeph.1.2	7	נְאֻם		־		5002	HNcmsc	H5002				36jbg
+Zeph.1.2	8	יְהוָֽה		׃ 		3068	HNp	H3068				36USR
+Zeph.1.3	1	אָסֵ֨ף		 		622	HVhi1cs	H622				36v6U
+Zeph.1.3	2	אָדָ֜ם		 		120	HNcmsa	H120				365SS
+Zeph.1.3	3	וּבְהֵמָ֗ה		 		c/929	HC/Ncfsa	H929		וּ/בְהֵמָ֗ה		36GzE
+Zeph.1.3	4	אָסֵ֤ף		 		622	HVhi1cs	H622				36qCU
+Zeph.1.3	5	עוֹף		־		5775	HNcmsc	H5775				36g2y
+Zeph.1.3	6	הַשָּׁמַ֨יִם֙		 		d/8064	HTd/Ncmpa	H8064		הַ/שָּׁמַ֨יִם֙		36jQb
+Zeph.1.3	7	וּדְגֵ֣י		 		c/1709	HC/Ncmpc	H1709		וּ/דְגֵ֣י		36794
+Zeph.1.3	8	הַיָּ֔ם		 		d/3220	HTd/Ncmsa	H3220		הַ/יָּ֔ם		36CsU
+Zeph.1.3	9	וְהַמַּכְשֵׁל֖וֹת		 		c/d/4384	HC/Td/Ncfpa	H4384		וְ/הַ/מַּכְשֵׁל֖וֹת		36XR4
+Zeph.1.3	10	אֶת		־		854	HR	H854				36KvS
+Zeph.1.3	11	הָרְשָׁעִ֑ים		 		d/7563	HTd/Aampa	H7563		הָ/רְשָׁעִ֑ים		36dBc
+Zeph.1.3	12	וְהִכְרַתִּ֣י		 		c/3772	HC/Vhq1cs	H3772		וְ/הִכְרַתִּ֣י		36nAB
+Zeph.1.3	13	אֶת		־		853	HTo	H853				36kfX
+Zeph.1.3	14	הָאָדָ֗ם		 		d/120	HTd/Ncmsa	H120		הָ/אָדָ֗ם		36Wkf
+Zeph.1.3	15	מֵעַ֛ל		 		m/5921 a	HR/R	H5921a		מֵ/עַ֛ל		36wrL
+Zeph.1.3	16	פְּנֵ֥י		 		6440	HNcbpc	H6440				363TL
+Zeph.1.3	17	הָאֲדָמָ֖ה		 		d/127	HTd/Ncfsa	H127		הָ/אֲדָמָ֖ה		36LeN
+Zeph.1.3	18	נְאֻם		־		5002	HNcmsc	H5002				36sMn
+Zeph.1.3	19	יְהוָֽה		׃ 		3068	HNp	H3068				36Y3z
+Zeph.1.4	1	וְנָטִ֤יתִי		 		c/5186	HC/Vqq1cs	H5186		וְ/נָטִ֤יתִי		36NQN
+Zeph.1.4	2	יָדִי֙		 		3027	HNcbsc/Sp1cs	H3027		יָדִ/י֙		36uLf
+Zeph.1.4	3	עַל		־		5921 a	HR	H5921a				36kA7
+Zeph.1.4	4	יְהוּדָ֔ה		 		3063	HNp	H3063				363TS
+Zeph.1.4	5	וְעַ֖ל		 		c/5921 a	HC/R	H5921a		וְ/עַ֖ל		36NFp
+Zeph.1.4	6	כָּל		־		3605	HNcmsc	H3605				367am
+Zeph.1.4	7	יוֹשְׁבֵ֣י		 		3427	HVqrmpc	H3427				36hh7
+Zeph.1.4	8	יְרוּשָׁלִָ֑ם		 		3389	HNp	H3389				36BsK
+Zeph.1.4	9	וְהִכְרַתִּ֞י		 		c/3772	HC/Vhq1cs	H3772		וְ/הִכְרַתִּ֞י		36fsu
+Zeph.1.4	10	מִן		־		4480 a	HR	H4480a				368M6
+Zeph.1.4	11	הַמָּק֤וֹם		 		d/4725	HTd/Ncmsa	H4725		הַ/מָּק֤וֹם		36wM5
+Zeph.1.4	12	הַזֶּה֙		 		d/2088	HTd/Pdxms	H2088		הַ/זֶּה֙		36qty
+Zeph.1.4	13	אֶת		־		853	HTo	H853				365gQ
+Zeph.1.4	14	שְׁאָ֣ר		 		7605	HNcmsc	H7605				36Xw6
+Zeph.1.4	15	הַבַּ֔עַל		 		d/1168 a	HTd/Np	H1168a		הַ/בַּ֔עַל		36eHJ
+Zeph.1.4	16	אֶת		־		853	HTo	H853				36H6L
+Zeph.1.4	17	שֵׁ֥ם		 		8034	HNcmsc	H8034				36bmv
+Zeph.1.4	18	הַכְּמָרִ֖ים		 		d/3649	HTd/Ncmpa	H3649		הַ/כְּמָרִ֖ים		36FV9
+Zeph.1.4	19	עִם		־		5973 a	HR	H5973a				36Xm1
+Zeph.1.4	20	הַכֹּהֲנִֽים		׃ 		d/3548	HTd/Ncmpa	H3548		הַ/כֹּהֲנִֽים		36UE6
+Zeph.1.5	1	וְאֶת		־		c/853	HC/To	H853		וְ/אֶת		36goK
+Zeph.1.5	2	הַמִּשְׁתַּחֲוִ֥ים		 		d/7812	HTd/Vvrmpa	H7812		הַ/מִּשְׁתַּחֲוִ֥ים		36CyH
+Zeph.1.5	3	עַל		־		5921 a	HR	H5921a				36A4a
+Zeph.1.5	4	הַגַּגּ֖וֹת		 		d/1406	HTd/Ncmpa	H1406		הַ/גַּגּ֖וֹת		365Pr
+Zeph.1.5	5	לִצְבָ֣א		 		l/6635 a	HR/Ncbsc	H6635a		לִ/צְבָ֣א		36L4k
+Zeph.1.5	6	הַשָּׁמָ֑יִם		 		d/8064	HTd/Ncmpa	H8064		הַ/שָּׁמָ֑יִם		36Mnv
+Zeph.1.5	7	וְאֶת		־		c/853	HC/To	H853		וְ/אֶת		36mwU
+Zeph.1.5	8	הַמִּֽשְׁתַּחֲוִים֙		 		d/7812	HTd/Vvrmpa	H7812		הַ/מִּֽשְׁתַּחֲוִים֙		36tKT
+Zeph.1.5	9	הַנִּשְׁבָּעִ֣ים		 		d/7650	HTd/VNrmpa	H7650		הַ/נִּשְׁבָּעִ֣ים		36NRT
+Zeph.1.5	10	לַֽיהוָ֔ה		 		l/3068	HR/Np	H3068		לַֽ/יהוָ֔ה		36sRU
+Zeph.1.5	11	וְהַנִּשְׁבָּעִ֖ים		 		c/d/7650	HC/Td/VNrmpa	H7650		וְ/הַ/נִּשְׁבָּעִ֖ים		36Wxq
+Zeph.1.5	12	בְּמַלְכָּֽם		׃ 		b/4445 b	HR/Ncmsc/Sp3mp	H4445b		בְּ/מַלְכָּֽ/ם		369qY
+Zeph.1.6	1	וְאֶת		־		c/853	HC/To	H853		וְ/אֶת		36n5f
+Zeph.1.6	2	הַנְּסוֹגִ֖ים		 		d/5472	HTd/VNrmpa	H5472		הַ/נְּסוֹגִ֖ים		36YUq
+Zeph.1.6	3	מֵאַחֲרֵ֣י		 		m/310 a	HR/R	H310a		מֵ/אַחֲרֵ֣י		36fQr
+Zeph.1.6	4	יְהוָ֑ה		 		3068	HNp	H3068				36L7t
+Zeph.1.6	5	וַאֲשֶׁ֛ר		 		c/834 a	HC/Tr	H834a		וַ/אֲשֶׁ֛ר		36A74
+Zeph.1.6	6	לֹֽא		־		3808	HTn	H3808				36dNE
+Zeph.1.6	7	בִקְשׁ֥וּ		 		1245	HVpp3cp	H1245				36xdF
+Zeph.1.6	8	אֶת		־		853	HTo	H853				36AYg
+Zeph.1.6	9	יְהוָ֖ה		 		3068	HNp	H3068				36Ls9
+Zeph.1.6	10	וְלֹ֥א		 		c/3808	HC/Tn	H3808		וְ/לֹ֥א		36Snp
+Zeph.1.6	11	דְרָשֻֽׁהוּ		׃ 		1875	HVqp3cp/Sp3ms	H1875		דְרָשֻֽׁ/הוּ		3687B
+Zeph.1.7	1	הַ֕ס		 		2013	HTj	H2013				36nLp
+Zeph.1.7	2	מִפְּנֵ֖י		 		m/6440	HR/Ncbpc	H6440		מִ/פְּנֵ֖י		36PzC
+Zeph.1.7	3	אֲדֹנָ֣י		 		136	HNcmpc/Sp1cs	H136		אֲדֹנָ֣/י		36NPq
+Zeph.1.7	4	יְהוִ֑ה		 		3069	HNp	H3069				36d5m
+Zeph.1.7	5	כִּ֤י		 		3588 a	HC	H3588a				36BYa
+Zeph.1.7	6	קָרוֹב֙		 		7138	HAamsa	H7138				36LJh
+Zeph.1.7	7	י֣וֹם		 		3117	HNcmsc	H3117				36tRR
+Zeph.1.7	8	יְהוָ֔ה		 		3068	HNp	H3068				36Q7E
+Zeph.1.7	9	כִּֽי		־		3588 a	HC	H3588a				36dv1
+Zeph.1.7	10	הֵכִ֧ין		 		3559 a	HVhp3ms	H3559a				36QwM
+Zeph.1.7	11	יְהוָ֛ה		 		3068	HNp	H3068				36a62
+Zeph.1.7	12	זֶ֖בַח		 		2077	HNcmsa	H2077				36KvD
+Zeph.1.7	13	הִקְדִּ֥ישׁ		 		6942	HVhp3ms	H6942				36GLz
+Zeph.1.7	14	קְרֻאָֽיו		׃ 		7121	HVqsmpc/Sp3ms	H7121		קְרֻאָֽי/ו		36BU7
+Zeph.1.8	1	וְהָיָ֗ה		 		c/1961	HC/Vqq3ms	H1961		וְ/הָיָ֗ה		36iy2
+Zeph.1.8	2	בְּיוֹם֙		 		b/3117	HR/Ncmsc	H3117		בְּ/יוֹם֙		36zQ2
+Zeph.1.8	3	זֶ֣בַח		 		2077	HNcmsc	H2077				36Wxx
+Zeph.1.8	4	יְהוָ֔ה		 		3068	HNp	H3068				36jQ8
+Zeph.1.8	5	וּפָקַדְתִּ֥י		 		c/6485 a	HC/Vqq1cs	H6485a		וּ/פָקַדְתִּ֥י		36Haa
+Zeph.1.8	6	עַל		־		5921 a	HR	H5921a				36fJN
+Zeph.1.8	7	הַשָּׂרִ֖ים		 		d/8269	HTd/Ncmpa	H8269		הַ/שָּׂרִ֖ים		369KV
+Zeph.1.8	8	וְעַל		־		c/5921 a	HC/R	H5921a		וְ/עַל		36F1s
+Zeph.1.8	9	בְּנֵ֣י		 		1121 a	HNcmpc	H1121a				36dns
+Zeph.1.8	10	הַמֶּ֑לֶךְ		 		d/4428	HTd/Ncmsa	H4428		הַ/מֶּ֑לֶךְ		36GK3
+Zeph.1.8	11	וְעַ֥ל		 		c/5921 a	HC/R	H5921a		וְ/עַ֥ל		36nRZ
+Zeph.1.8	12	כָּל		־		3605	HNcmsc	H3605				36cpb
+Zeph.1.8	13	הַלֹּבְשִׁ֖ים		 		d/3847	HTd/Vqrmpa	H3847		הַ/לֹּבְשִׁ֖ים		36zio
+Zeph.1.8	14	מַלְבּ֥וּשׁ		 		4403	HNcmsa	H4403				36Qsh
+Zeph.1.8	15	נָכְרִֽי		׃ 		5237	HAamsa	H5237				36zTj
+Zeph.1.9	1	וּפָקַדְתִּ֗י		 		c/6485 a	HC/Vqq1cs	H6485a		וּ/פָקַדְתִּ֗י		36fPi
+Zeph.1.9	2	עַ֧ל		 		5921 a	HR	H5921a				36GYe
+Zeph.1.9	3	כָּל		־		3605	HNcmsc	H3605				36Bbz
+Zeph.1.9	4	הַדּוֹלֵ֛ג		 		d/1801	HTd/Vqrmsa	H1801		הַ/דּוֹלֵ֛ג		36VA9
+Zeph.1.9	5	עַל		־		5921 a	HR	H5921a				36fV3
+Zeph.1.9	6	הַמִּפְתָּ֖ן		 		d/4670	HTd/Ncmsa	H4670		הַ/מִּפְתָּ֖ן		36Sov
+Zeph.1.9	7	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	H3117		בַּ/יּ֣וֹם		36V27
+Zeph.1.9	8	הַה֑וּא		 		d/1931	HTd/Pp3ms	H1931		הַ/ה֑וּא		36ifp
+Zeph.1.9	9	הַֽמְמַלְאִ֛ים		 		d/4390	HTd/Vprmpa	H4390		הַֽ/מְמַלְאִ֛ים		367ZG
+Zeph.1.9	10	בֵּ֥ית		 		1004 b	HNcmsc	H1004b				36B2d
+Zeph.1.9	11	אֲדֹנֵיהֶ֖ם		 		113	HNcmpc/Sp3mp	H113		אֲדֹנֵי/הֶ֖ם		36ewe
+Zeph.1.9	12	חָמָ֥ס		 		2555	HNcmsa	H2555				36SV6
+Zeph.1.9	13	וּמִרְמָֽה		׃ ס 		c/4820	HC/Ncfsa	H4820		וּ/מִרְמָֽה		36G83
+Zeph.1.10	1	וְהָיָה֩		 	1	c/1961	HC/Vqq3ms	H1961		וְ/הָיָה֩		36vzS
+Zeph.1.10	2	בַיּ֨וֹם		 		b/3117	HRd/Ncmsa	H3117		בַ/יּ֨וֹם		36Gq9
+Zeph.1.10	3	הַה֜וּא		 		d/1931	HTd/Pp3ms	H1931		הַ/ה֜וּא		363y8
+Zeph.1.10	4	נְאֻם		־		5002	HNcmsc	H5002				36TXw
+Zeph.1.10	5	יְהוָ֗ה		 		3068	HNp	H3068				36Y4K
+Zeph.1.10	6	ק֤וֹל		 		6963 a	HNcmsc	H6963a				36C32
+Zeph.1.10	7	צְעָקָה֙		 		6818	HNcfsa	H6818				36aMT
+Zeph.1.10	8	מִשַּׁ֣עַר		 		m/8179	HR/Ncmsc	H8179		מִ/שַּׁ֣עַר		36Cof
+Zeph.1.10	9	הַדָּגִ֔ים		 		d/1709	HTd/Ncmpa	H1709		הַ/דָּגִ֔ים		36YWU
+Zeph.1.10	10	וִֽילָלָ֖ה		 		c/3215	HC/Ncfsa	H3215		וִֽ/ילָלָ֖ה		36rAQ
+Zeph.1.10	11	מִן		־		4480 a	HR	H4480a				36fLi
+Zeph.1.10	12	הַמִּשְׁנֶ֑ה		 		d/4932	HTd/Ncmsa	H4932		הַ/מִּשְׁנֶ֑ה		36Ptj
+Zeph.1.10	13	וְשֶׁ֥בֶר		 		c/7667	HC/Ncmsa	H7667		וְ/שֶׁ֥בֶר		36AJj
+Zeph.1.10	14	גָּד֖וֹל		 		1419 a	HAamsa	H1419a				369Hv
+Zeph.1.10	15	מֵהַגְּבָעֽוֹת		׃ 		m/d/1389	HR/Td/Ncfpa	H1389		מֵ/הַ/גְּבָעֽוֹת		36j1i
+Zeph.1.11	1	הֵילִ֖ילוּ		 		3213	HVhv2mp	H3213				36J9J
+Zeph.1.11	2	יֹשְׁבֵ֣י		 		3427	HVqrmpc	H3427				36U4n
+Zeph.1.11	3	הַמַּכְתֵּ֑שׁ		 		d/4389	HTd/Ncmsa	H4389		הַ/מַּכְתֵּ֑שׁ		362Kt
+Zeph.1.11	4	כִּ֤י		 		3588 a	HC	H3588a				36RmH
+Zeph.1.11	5	נִדְמָה֙		 		1820	HVNp3ms	H1820				36SWL
+Zeph.1.11	6	כָּל		־		3605	HNcmsc	H3605				3675P
+Zeph.1.11	7	עַ֣ם		 		5971 a	HNcmsc	H5971a				363Lj
+Zeph.1.11	8	כְּנַ֔עַן		 		3667 b	HNp	H3667b				36Qa3
+Zeph.1.11	9	נִכְרְת֖וּ		 		3772	HVNp3cp	H3772				36WTe
+Zeph.1.11	10	כָּל		־		3605	HNcmsc	H3605				366VM
+Zeph.1.11	11	נְטִ֥ילֵי		 		5187	HNcmpc	H5187				36sKn
+Zeph.1.11	12	כָֽסֶף		׃ 		3701	HNcmsa	H3701				36oAj
+Zeph.1.12	1	וְהָיָה֙		 		c/1961	HC/Vqq3ms	H1961		וְ/הָיָה֙		36AxB
+Zeph.1.12	2	בָּעֵ֣ת		 		b/6256	HRd/Ncbsa	H6256		בָּ/עֵ֣ת		36Ap3
+Zeph.1.12	3	הַהִ֔יא		 		d/1931	HTd/Pp3fs	H1931		הַ/הִ֔יא		36CEu
+Zeph.1.12	4	אֲחַפֵּ֥שׂ		 		2664	HVpi1cs	H2664				36zpy
+Zeph.1.12	5	אֶת		־		853	HTo	H853				36FiN
+Zeph.1.12	6	יְרוּשָׁלִַ֖ם		 		3389	HNp	H3389				36cLk
+Zeph.1.12	7	בַּנֵּר֑וֹת		 		b/5216 a	HRd/Ncmpa	H5216a		בַּ/נֵּר֑וֹת		3692v
+Zeph.1.12	8	וּפָקַדְתִּ֣י		 		c/6485 a	HC/Vqq1cs	H6485a		וּ/פָקַדְתִּ֣י		36j63
+Zeph.1.12	9	עַל		־		5921 a	HR	H5921a				36LFW
+Zeph.1.12	10	הָאֲנָשִׁ֗ים		 		d/376	HTd/Ncmpa	H376		הָ/אֲנָשִׁ֗ים		36FbT
+Zeph.1.12	11	הַקֹּֽפְאִים֙		 		d/7087 a	HTd/Vqrmpa	H7087a		הַ/קֹּֽפְאִים֙		36Bx7
+Zeph.1.12	12	עַל		־		5921 a	HR	H5921a				36btu
+Zeph.1.12	13	שִׁמְרֵיהֶ֔ם		 		8105	HNcmpc/Sp3mp	H8105		שִׁמְרֵי/הֶ֔ם		36rTK
+Zeph.1.12	14	הָאֹֽמְרִים֙		 		d/559	HTd/Vqrmpa	H559		הָ/אֹֽמְרִים֙		36SHw
+Zeph.1.12	15	בִּלְבָבָ֔ם		 		b/3824	HR/Ncmsc/Sp3mp	H3824		בִּ/לְבָבָ֔/ם		36VuH
+Zeph.1.12	16	לֹֽא		־		3808	HTn	H3808				36Axb
+Zeph.1.12	17	יֵיטִ֥יב		 		3190	HVhi3ms	H3190				36xva
+Zeph.1.12	18	יְהוָ֖ה		 		3068	HNp	H3068				36NrT
+Zeph.1.12	19	וְלֹ֥א		 		c/3808	HC/Tn	H3808		וְ/לֹ֥א		36iAD
+Zeph.1.12	20	יָרֵֽעַ		׃ 		7489 a	HVhi3ms	H7489a				36372
+Zeph.1.13	1	וְהָיָ֤ה		 		c/1961	HC/Vqq3ms	H1961		וְ/הָיָ֤ה		36FMU
+Zeph.1.13	2	חֵילָם֙		 		2428	HNcmsc/Sp3mp	H2428		חֵילָ/ם֙		36SaV
+Zeph.1.13	3	לִמְשִׁסָּ֔ה		 		l/4933	HR/Ncfsa	H4933		לִ/מְשִׁסָּ֔ה		364W9
+Zeph.1.13	4	וּבָתֵּיהֶ֖ם		 		c/1004 b	HC/Ncmpc/Sp3mp	H1004b		וּ/בָתֵּי/הֶ֖ם		36MmM
+Zeph.1.13	5	לִשְׁמָמָ֑ה		 		l/8077 a	HR/Ncfsa	H8077a		לִ/שְׁמָמָ֑ה		36wJn
+Zeph.1.13	6	וּבָנ֤וּ		 		c/1129	HC/Vqq3cp	H1129		וּ/בָנ֤וּ		36CQo
+Zeph.1.13	7	בָתִּים֙		 		1004 b	HNcmpa	H1004b				36XyU
+Zeph.1.13	8	וְלֹ֣א		 		c/3808	HC/Tn	H3808		וְ/לֹ֣א		36BG4
+Zeph.1.13	9	יֵשֵׁ֔בוּ		 		3427	HVqi3mp	H3427				36YHH
+Zeph.1.13	10	וְנָטְע֣וּ		 		c/5193	HC/Vqq3cp	H5193		וְ/נָטְע֣וּ		36sHf
+Zeph.1.13	11	כְרָמִ֔ים		 		3754	HNcbpa	H3754				36iee
+Zeph.1.13	12	וְלֹ֥א		 		c/3808	HC/Tn	H3808		וְ/לֹ֥א		363eS
+Zeph.1.13	13	יִשְׁתּ֖וּ		 		8354	HVqi3mp	H8354				36ddd
+Zeph.1.13	14	אֶת		־		853	HTo	H853				36hxo
+Zeph.1.13	15	יֵינָֽם		׃ 		3196	HNcmsc/Sp3mp	H3196		יֵינָֽ/ם		36TW6
+Zeph.1.14	1	קָר֤וֹב		 		7138	HAamsa	H7138				36PVx
+Zeph.1.14	2	יוֹם		־		3117	HNcmsc	H3117				36PGK
+Zeph.1.14	3	יְהוָה֙		 		3068	HNp	H3068				36U4a
+Zeph.1.14	4	הַגָּד֔וֹל		 		d/1419 a	HTd/Aamsa	H1419a		הַ/גָּד֔וֹל		36dSQ
+Zeph.1.14	5	קָר֖וֹב		 		7138	HAamsa	H7138				36Qbs
+Zeph.1.14	6	וּמַהֵ֣ר		 		c/4118 a	HC/Aamsa	H4118a		וּ/מַהֵ֣ר		36ndZ
+Zeph.1.14	7	מְאֹ֑ד		 		3966	HD	H3966				36Xa1
+Zeph.1.14	8	ק֚וֹל		 		6963 a	HNcmsc	H6963a				363yJ
+Zeph.1.14	9	י֣וֹם		 		3117	HNcmsc	H3117				36B6c
+Zeph.1.14	10	יְהוָ֔ה		 		3068	HNp	H3068				36bju
+Zeph.1.14	11	מַ֥ר		 		4751	HAamsa	H4751				36cn3
+Zeph.1.14	12	צֹרֵ֖חַ		 		6873	HVqrmsa	H6873				367mS
+Zeph.1.14	13	שָׁ֥ם		 		8033	HD	H8033				36dJe
+Zeph.1.14	14	גִּבּֽוֹר		׃ 		1368	HAamsa	H1368				36WvG
+Zeph.1.15	1	י֥וֹם		 		3117	HNcmsc	H3117				36RXg
+Zeph.1.15	2	עֶבְרָ֖ה		 		5678	HNcfsa	H5678				36pqY
+Zeph.1.15	3	הַיּ֣וֹם		 		d/3117	HTd/Ncmsa	H3117		הַ/יּ֣וֹם		36n9v
+Zeph.1.15	4	הַה֑וּא		 		d/1931	HTd/Pp3ms	H1931		הַ/ה֑וּא		36gYe
+Zeph.1.15	5	י֧וֹם		 		3117	HNcmsc	H3117				36eXj
+Zeph.1.15	6	צָרָ֣ה		 		6869 b	HNcfsa	H6869b				368ro
+Zeph.1.15	7	וּמְצוּקָ֗ה		 		c/4691	HC/Ncfsa	H4691		וּ/מְצוּקָ֗ה		36v5z
+Zeph.1.15	8	י֤וֹם		 		3117	HNcmsc	H3117				36bCC
+Zeph.1.15	9	שֹׁאָה֙		 		7722 b	HNcfsa	H7722b				366By
+Zeph.1.15	10	וּמְשׁוֹאָ֔ה		 		c/4875	HC/Ncfsa	H4875		וּ/מְשׁוֹאָ֔ה		36CZB
+Zeph.1.15	11	י֥וֹם		 		3117	HNcmsc	H3117				36VTb
+Zeph.1.15	12	חֹ֨שֶׁךְ֙		 		2822	HNcmsa	H2822				366qf
+Zeph.1.15	13	וַאֲפֵלָ֔ה		 		c/653	HC/Ncfsa	H653		וַ/אֲפֵלָ֔ה		36efz
+Zeph.1.15	14	י֥וֹם		 		3117	HNcmsc	H3117				36QG5
+Zeph.1.15	15	עָנָ֖ן		 		6051	HNcmsa	H6051				363k3
+Zeph.1.15	16	וַעֲרָפֶֽל		׃ 		c/6205	HC/Ncmsa	H6205		וַ/עֲרָפֶֽל		361rL
+Zeph.1.16	1	י֥וֹם		 		3117	HNcmsc	H3117				36W2c
+Zeph.1.16	2	שׁוֹפָ֖ר		 		7782	HNcmsa	H7782				36mL3
+Zeph.1.16	3	וּתְרוּעָ֑ה		 		c/8643	HC/Ncfsa	H8643		וּ/תְרוּעָ֑ה		36zfc
+Zeph.1.16	4	עַ֚ל		 		5921 a	HR	H5921a				36sYp
+Zeph.1.16	5	הֶעָרִ֣ים		 		d/5892 b	HTd/Ncfpa	H5892b		הֶ/עָרִ֣ים		36GvF
+Zeph.1.16	6	הַבְּצֻר֔וֹת		 		d/1219	HTd/Aafpa	H1219		הַ/בְּצֻר֔וֹת		36dAC
+Zeph.1.16	7	וְעַ֖ל		 		c/5921 a	HC/R	H5921a		וְ/עַ֖ל		36i4W
+Zeph.1.16	8	הַפִּנּ֥וֹת		 		d/6438	HTd/Ncfpa	H6438		הַ/פִּנּ֥וֹת		36chR
+Zeph.1.16	9	הַגְּבֹהֽוֹת		׃ 		d/1364	HTd/Aafpa	H1364		הַ/גְּבֹהֽוֹת		36Ddq
+Zeph.1.17	1	וַהֲצֵרֹ֣תִי		 		c/6887 b	HC/Vhq1cs	H6887b		וַ/הֲצֵרֹ֣תִי		36dSp
+Zeph.1.17	2	לָאָדָ֗ם		 		l/120	HRd/Ncmsa	H120		לָ/אָדָ֗ם		36ecS
+Zeph.1.17	3	וְהָֽלְכוּ֙		 		c/1980	HC/Vqq3cp	H1980		וְ/הָֽלְכוּ֙		362tG
+Zeph.1.17	4	כַּֽעִוְרִ֔ים		 		k/5787	HRd/Aampa	H5787		כַּֽ/עִוְרִ֔ים		36Xzm
+Zeph.1.17	5	כִּ֥י		 		3588 a	HC	H3588a				36CCj
+Zeph.1.17	6	לַֽיהוָ֖ה		 		l/3068	HR/Np	H3068		לַֽ/יהוָ֖ה		36gV8
+Zeph.1.17	7	חָטָ֑אוּ		 		2398	HVqp3cp	H2398				36Czz
+Zeph.1.17	8	וְשֻׁפַּ֤ךְ		 		c/8210	HC/VQq3ms	H8210		וְ/שֻׁפַּ֤ךְ		36uXX
+Zeph.1.17	9	דָּמָם֙		 		1818	HNcmsc/Sp3mp	H1818		דָּמָ/ם֙		36xCL
+Zeph.1.17	10	כֶּֽעָפָ֔ר		 		k/6083	HRd/Ncmsa	H6083		כֶּֽ/עָפָ֔ר		36Qnr
+Zeph.1.17	11	וּלְחֻמָ֖ם		 		c/3894	HC/Ncmsc/Sp3mp	H3894		וּ/לְחֻמָ֖/ם		366kU
+Zeph.1.17	12	כַּגְּלָלִֽים		׃ 		k/1561	HRd/Ncmpa	H1561		כַּ/גְּלָלִֽים		36qry
+Zeph.1.18	1	גַּם		־		1571	HTa	H1571				36bvP
+Zeph.1.18	2	כַּסְפָּ֨ם		 		3701	HNcmsc/Sp3mp	H3701		כַּסְפָּ֨/ם		36wjj
+Zeph.1.18	3	גַּם		־		1571	HTa	H1571				36Tn7
+Zeph.1.18	4	זְהָבָ֜ם		 		2091	HNcmsc/Sp3mp	H2091		זְהָבָ֜/ם		36hEs
+Zeph.1.18	5	לֹֽא		־		3808	HTn	H3808				36xAF
+Zeph.1.18	6	יוּכַ֣ל		 		3201	HVqi3ms	H3201				36qg1
+Zeph.1.18	7	לְהַצִּילָ֗ם		 		l/5337	HR/Vhc/Sp3mp	H5337		לְ/הַצִּילָ֗/ם		366w9
+Zeph.1.18	8	בְּיוֹם֙		 		b/3117	HR/Ncmsc	H3117		בְּ/יוֹם֙		36wA4
+Zeph.1.18	9	עֶבְרַ֣ת		 		5678	HNcfsc	H5678				36ibe
+Zeph.1.18	10	יְהוָ֔ה		 		3068	HNp	H3068				36v8V
+Zeph.1.18	11	וּבְאֵשׁ֙		 		c/b/784	HC/R/Ncbsc	H784		וּ/בְ/אֵשׁ֙		36T2S
+Zeph.1.18	12	קִנְאָת֔וֹ		 		7068	HNcfsc/Sp3ms	H7068		קִנְאָת֔/וֹ		36tkJ
+Zeph.1.18	13	תֵּאָכֵ֖ל		 		398	HVNi3fs	H398				36EXL
+Zeph.1.18	14	כָּל		־		3605	HNcmsc	H3605				36ZPN
+Zeph.1.18	15	הָאָ֑רֶץ		 		d/776	HTd/Ncbsa	H776		הָ/אָ֑רֶץ		36q1G
+Zeph.1.18	16	כִּֽי		־		3588 a	HC	H3588a				36bYD
+Zeph.1.18	17	כָלָ֤ה		 		3617	HNcfsa	H3617				36v2F
+Zeph.1.18	18	אַךְ		־		389	HTa	H389				367vt
+Zeph.1.18	19	נִבְהָלָה֙		 		926	HVNsfsa	H926				36kDm
+Zeph.1.18	20	יַֽעֲשֶׂ֔ה		 		6213 a	HVqi3ms	H6213a				36doW
+Zeph.1.18	21	אֵ֥ת		 		853	HTo	H853				36eRa
+Zeph.1.18	22	כָּל		־		3605	HNcmsc	H3605				36kDf
+Zeph.1.18	23	יֹשְׁבֵ֖י		 		3427	HVqrmpc	H3427				3663G
+Zeph.1.18	24	הָאָֽרֶץ		׃ ס 		d/776	HTd/Ncbsa	H776		הָ/אָֽרֶץ		36WPn
+Zeph.2.1	1	הִֽתְקוֹשְׁשׁ֖וּ		 	1	7197 b	HVrv2mp	H7197b				361jv
+Zeph.2.1	2	וָק֑וֹשּׁוּ		 		c/7197 b	HC/Vqv2mp	H7197b		וָ/ק֑וֹשּׁוּ		36cK8
+Zeph.2.1	3	הַגּ֖וֹי		 		d/1471 a	HTd/Ncmsa	H1471a		הַ/גּ֖וֹי		36DDb
+Zeph.2.1	4	לֹ֥א		 		3808	HTn	H3808				36RCg
+Zeph.2.1	5	נִכְסָֽף		׃ 		3700	HVNp3ms	H3700				365KE
+Zeph.2.2	1	בְּטֶ֨רֶם֙		 		b/2962	HR/D	H2962		בְּ/טֶ֨רֶם֙		36qVd
+Zeph.2.2	2	לֶ֣דֶת		 		3205	HVqc	H3205				36koG
+Zeph.2.2	3	חֹ֔ק		 		2706	HNcmsa	H2706				36e6B
+Zeph.2.2	4	כְּמֹ֖ץ		 		k/4671	HR/Ncmsa	H4671		כְּ/מֹ֖ץ		368GY
+Zeph.2.2	5	עָ֣בַר		 		5674 a	HVqp3ms	H5674a				36GpK
+Zeph.2.2	6	י֑וֹם		 		3117	HNcmsa	H3117				3668C
+Zeph.2.2	7	בְּטֶ֣רֶם		 ׀ 		b/2962	HR/D	H2962		בְּ/טֶ֣רֶם		36CMz
+Zeph.2.2	8	לֹא		־		3808	HTn	H3808				36D4c
+Zeph.2.2	9	יָב֣וֹא		 		935	HVqi3ms	H935				36ta1
+Zeph.2.2	10	עֲלֵיכֶ֗ם		 		5921 a	HR/Sp2mp	H5921a		עֲלֵי/כֶ֗ם		36JnD
+Zeph.2.2	11	חֲרוֹן֙		 		2740	HNcmsc	H2740				36jfz
+Zeph.2.2	12	אַף		־		639	HTa	H639				36ErQ
+Zeph.2.2	13	יְהוָ֔ה		 		3068	HNp	H3068				364fv
+Zeph.2.2	14	בְּטֶ֨רֶם֙		 		b/2962	HR/D	H2962		בְּ/טֶ֨רֶם֙		36yDv
+Zeph.2.2	15	לֹא		־		3808	HTn	H3808				36jyT
+Zeph.2.2	16	יָב֣וֹא		 		935	HVqi3ms	H935				36Unh
+Zeph.2.2	17	עֲלֵיכֶ֔ם		 		5921 a	HR/Sp2mp	H5921a		עֲלֵי/כֶ֔ם		36QH2
+Zeph.2.2	18	י֖וֹם		 		3117	HNcmsc	H3117				36xxn
+Zeph.2.2	19	אַף		־		639	HTa	H639				36ou4
+Zeph.2.2	20	יְהוָֽה		׃ 		3068	HNp	H3068				363KZ
+Zeph.2.3	1	בַּקְּשׁ֤וּ		 		1245	HVpv2mp	H1245				36jNE
+Zeph.2.3	2	אֶת		־		853	HTo	H853				36hj3
+Zeph.2.3	3	יְהוָה֙		 		3068	HNp	H3068				36iDs
+Zeph.2.3	4	כָּל		־		3605	HNcmsc	H3605				366Lo
+Zeph.2.3	5	עַנְוֵ֣י		 		6035	HAampc	H6035				36JZq
+Zeph.2.3	6	הָאָ֔רֶץ		 		d/776	HTd/Ncbsa	H776		הָ/אָ֔רֶץ		36ZpQ
+Zeph.2.3	7	אֲשֶׁ֥ר		 		834 a	HTr	H834a				369gS
+Zeph.2.3	8	מִשְׁפָּט֖וֹ		 		4941	HNcmsc/Sp3ms	H4941		מִשְׁפָּט֖/וֹ		36LAe
+Zeph.2.3	9	פָּעָ֑לוּ		 		6466	HVqp3cp	H6466				36qK3
+Zeph.2.3	10	בַּקְּשׁוּ		־		1245	HVpv2mp	H1245				361Cv
+Zeph.2.3	11	צֶ֨דֶק֙		 		6664	HNcmsa	H6664				36PBQ
+Zeph.2.3	12	בַּקְּשׁ֣וּ		 		1245	HVpv2mp	H1245				36mr5
+Zeph.2.3	13	עֲנָוָ֔ה		 		6038	HNcfsa	H6038				36QDu
+Zeph.2.3	14	אוּלַי֙		 		194	HD	H194				36PbY
+Zeph.2.3	15	תִּסָּ֣תְר֔וּ		 		5641	HVNi2mp	H5641				36Ew6
+Zeph.2.3	16	בְּי֖וֹם		 		b/3117	HR/Ncmsc	H3117		בְּ/י֖וֹם		3674R
+Zeph.2.3	17	אַף		־		639	HTa	H639				366zt
+Zeph.2.3	18	יְהוָֽה		׃ 		3068	HNp	H3068				36zEm
+Zeph.2.4	1	כִּ֤י		 		3588 a	HC	H3588a				362dm
+Zeph.2.4	2	עַזָּה֙		 		5804	HNp	H5804				36uYh
+Zeph.2.4	3	עֲזוּבָ֣ה		 		5800 a	HVqsfsa	H5800a				36YxK
+Zeph.2.4	4	תִֽהְיֶ֔ה		 		1961	HVqi3fs	H1961				36aSJ
+Zeph.2.4	5	וְאַשְׁקְל֖וֹן		 		c/831	HC/Np	H831		וְ/אַשְׁקְל֖וֹן		36Kz2
+Zeph.2.4	6	לִשְׁמָמָ֑ה		 		l/8077 a	HR/Ncfsa	H8077a		לִ/שְׁמָמָ֑ה		36YhQ
+Zeph.2.4	7	אַשְׁדּ֗וֹד		 		795	HNp	H795				36azZ
+Zeph.2.4	8	בַּֽצָּהֳרַ֨יִם֙		 		b/6672 a	HRd/Ncmpa	H6672a		בַּֽ/צָּהֳרַ֨יִם֙		36oiy
+Zeph.2.4	9	יְגָ֣רְשׁ֔וּהָ		 		1644	HVpi3mp/Sp3fs	H1644		יְגָ֣רְשׁ֔וּ/הָ		36gPX
+Zeph.2.4	10	וְעֶקְר֖וֹן		 		c/6138	HC/Np	H6138		וְ/עֶקְר֖וֹן		36gtq
+Zeph.2.4	11	תֵּעָקֵֽר		׃ ס 		6131 a	HVNi3fs	H6131a				36HSQ
+Zeph.2.5	1	ה֗וֹי		 	1	1945	HTj	H1945				36fbB
+Zeph.2.5	2	יֹֽשְׁבֵ֛י		 		3427	HVqrmpc	H3427				36k1L
+Zeph.2.5	3	חֶ֥בֶל		 		2256 a	HNcbsc	H2256a				362tS
+Zeph.2.5	4	הַיָּ֖ם		 		d/3220	HTd/Ncmsa	H3220		הַ/יָּ֖ם		36EVu
+Zeph.2.5	5	גּ֣וֹי		 		1471 a	HNcmsc	H1471a				36ygU
+Zeph.2.5	6	כְּרֵתִ֑ים		 		3774	HNgmpa	H3774				36swV
+Zeph.2.5	7	דְּבַר		־		1697	HNcmsc	H1697				36HjU
+Zeph.2.5	8	יְהוָ֣ה		 		3068	HNp	H3068				36d3U
+Zeph.2.5	9	עֲלֵיכֶ֗ם		 		5921 a	HR/Sp2mp	H5921a		עֲלֵי/כֶ֗ם		36NtK
+Zeph.2.5	10	כְּנַ֨עַן֙		 		3667 a	HNp	H3667a				36U94
+Zeph.2.5	11	אֶ֣רֶץ		 		776	HNcbsc	H776				36zqr
+Zeph.2.5	12	פְּלִשְׁתִּ֔ים		 		6430	HNgmpa	H6430				366JA
+Zeph.2.5	13	וְהַאֲבַדְתִּ֖יךְ		 		c/6	HC/Vhq1cs/Sp3fs	H6		וְ/הַאֲבַדְתִּ֖י/ךְ		36JyD
+Zeph.2.5	14	מֵאֵ֥ין		 		m/369	HR/Tn	H369		מֵ/אֵ֥ין		36jjy
+Zeph.2.5	15	יוֹשֵֽׁב		׃ 		3427	HVqrmsa	H3427				3679E
+Zeph.2.6	1	וְֽהָיְתָ֞ה		 		c/1961	HC/Vqq3fs	H1961		וְֽ/הָיְתָ֞ה		36Zuo
+Zeph.2.6	2	חֶ֣בֶל		 		2256 a	HNcbsc	H2256a				36LXS
+Zeph.2.6	3	הַיָּ֗ם		 		d/3220	HTd/Ncmsa	H3220		הַ/יָּ֗ם		36mR4
+Zeph.2.6	4	נְוֺ֛ת		 		5116 a	HNcbpc	H5116a				36MC8
+Zeph.2.6	5	כְּרֹ֥ת		 		3741	HNcfpc	H3741				36BnR
+Zeph.2.6	6	רֹעִ֖ים		 		7462 b	HVqrmpa	H7462b				36PUg
+Zeph.2.6	7	וְגִדְר֥וֹת		 		c/1448	HC/Ncfpc	H1448		וְ/גִדְר֥וֹת		36pUN
+Zeph.2.6	8	צֹֽאן		׃ 		6629	HNcbsa	H6629				36gc8
+Zeph.2.7	1	וְהָ֣יָה		 		c/1961	HC/Vqq3ms	H1961		וְ/הָ֣יָה		36Lsp
+Zeph.2.7	2	חֶ֗בֶל		 		2256 a	HNcbsa	H2256a				36SAE
+Zeph.2.7	3	לִשְׁאֵרִ֛ית		 		l/7611	HR/Ncfsc	H7611		לִ/שְׁאֵרִ֛ית		363gY
+Zeph.2.7	4	בֵּ֥ית		 		1004 b	HNcmsc	H1004b				36RuM
+Zeph.2.7	5	יְהוּדָ֖ה		 		3063	HNp	H3063				36WFU
+Zeph.2.7	6	עֲלֵיהֶ֣ם		 		5921 a	HR/Sp3mp	H5921a		עֲלֵי/הֶ֣ם		36BJv
+Zeph.2.7	7	יִרְע֑וּן		 		7462 b	HVqi3mp/Sn	H7462b		יִרְע֑וּ/ן		36ExP
+Zeph.2.7	8	בְּבָתֵּ֣י		 		b/1004 b	HR/Ncmpc	H1004b		בְּ/בָתֵּ֣י		36ypu
+Zeph.2.7	9	אַשְׁקְל֗וֹן		 		831	HNp	H831				36mP3
+Zeph.2.7	10	בָּעֶ֨רֶב֙		 		b/6153	HRd/Ncmsa	H6153		בָּ/עֶ֨רֶב֙		36V8b
+Zeph.2.7	11	יִרְבָּצ֔וּן		 		7257	HVqi3mp/Sn	H7257		יִרְבָּצ֔וּ/ן		36suQ
+Zeph.2.7	12	כִּ֧י		 		3588 a	HC	H3588a				361Su
+Zeph.2.7	13	יִפְקְדֵ֛ם		 		6485 a	HVqi3ms/Sp3mp	H6485a		יִפְקְדֵ֛/ם		36MEz
+Zeph.2.7	14	יְהוָ֥ה		 		3068	HNp	H3068				36Q2u
+Zeph.2.7	15	אֱלֹהֵיהֶ֖ם		 		430	HNcmpc/Sp3mp	H430		אֱלֹהֵי/הֶ֖ם		36yT5
+Zeph.2.7	16	וְשָׁ֥ב		 		c/7725	HC/Vqq3ms	H7725		וְ/שָׁ֥ב		36b5Q
+Zeph.2.7	17	שבותם		׃ 		7622	HNcfsc/Sp3mp	H7622		שבות/ם	שְׁבִיתָֽם	36F88
+Zeph.2.8	1	שָׁמַ֨עְתִּי֙		 		8085	HVqp1cs	H8085				36Wjz
+Zeph.2.8	2	חֶרְפַּ֣ת		 		2781	HNcfsc	H2781				36bPJ
+Zeph.2.8	3	מוֹאָ֔ב		 		4124	HNp	H4124				36hS1
+Zeph.2.8	4	וְגִדּוּפֵ֖י		 		c/1421	HC/Ncbpc	H1421		וְ/גִדּוּפֵ֖י		36h53
+Zeph.2.8	5	בְּנֵ֣י		 		1121 a	HNcmpc	H1121a				36vpK
+Zeph.2.8	6	עַמּ֑וֹן		 		5983	HNp	H5983				36G6E
+Zeph.2.8	7	אֲשֶׁ֤ר		 		834 a	HTr	H834a				364vX
+Zeph.2.8	8	חֵֽרְפוּ֙		 		2778 a	HVpp3cp	H2778a				36X1R
+Zeph.2.8	9	אֶת		־		853	HTo	H853				36bsu
+Zeph.2.8	10	עַמִּ֔י		 		5971 a	HNcmsc/Sp1cs	H5971a		עַמִּ֔/י		36Ygn
+Zeph.2.8	11	וַיַּגְדִּ֖ילוּ		 		c/1431	HC/Vhw3mp	H1431		וַ/יַּגְדִּ֖ילוּ		362gM
+Zeph.2.8	12	עַל		־		5921 a	HR	H5921a				36pAw
+Zeph.2.8	13	גְּבוּלָֽם		׃ 		1366	HNcmsc/Sp3mp	H1366		גְּבוּלָֽ/ם		36mVV
+Zeph.2.9	1	לָכֵ֣ן		 		l/3651 c	HR/D	H3651c		לָ/כֵ֣ן		36FMa
+Zeph.2.9	2	חַי		־		2416 a	HAamsa	H2416a				36KPU
+Zeph.2.9	3	אָ֡נִי		 		589	HPp1cs	H589				36ki2
+Zeph.2.9	4	נְאֻם֩		 		5002	HNcmsc	H5002				365pZ
+Zeph.2.9	5	יְהוָ֨ה		 		3068	HNp	H3068				36HWo
+Zeph.2.9	6	צְבָא֜וֹת		 		6635 b	HNcbpa	H6635b				36zkA
+Zeph.2.9	7	אֱלֹהֵ֣י		 		430	HNcmpc	H430				36JMT
+Zeph.2.9	8	יִשְׂרָאֵ֗ל		 		3478	HNp	H3478				36jEX
+Zeph.2.9	9	כִּֽי		־		3588 a	HC	H3588a				36uUA
+Zeph.2.9	10	מוֹאָ֞ב		 		4124	HNp	H4124				36tKf
+Zeph.2.9	11	כִּסְדֹ֤ם		 		k/5467	HR/Np	H5467		כִּ/סְדֹ֤ם		36awE
+Zeph.2.9	12	תִּֽהְיֶה֙		 		1961	HVqi3fs	H1961				36yNT
+Zeph.2.9	13	וּבְנֵ֤י		 		c/1121 a	HC/Ncmpc	H1121a		וּ/בְנֵ֤י		36Azu
+Zeph.2.9	14	עַמּוֹן֙		 		5983	HNp	H5983				36884
+Zeph.2.9	15	כַּֽעֲמֹרָ֔ה		 		k/6017	HR/Np	H6017		כַּֽ/עֲמֹרָ֔ה		36XMu
+Zeph.2.9	16	מִמְשַׁ֥ק		 		4476	HNcmsc	H4476				36mrn
+Zeph.2.9	17	חָר֛וּל		 		2738	HNcmsa	H2738				36Xh9
+Zeph.2.9	18	וּמִכְרֵה		־		c/4379	HC/Ncmsc	H4379		וּ/מִכְרֵה		36D3a
+Zeph.2.9	19	מֶ֥לַח		 		4417	HNcmsa	H4417				36wEr
+Zeph.2.9	20	וּשְׁמָמָ֖ה		 		c/8077 a	HC/Ncfsa	H8077a		וּ/שְׁמָמָ֖ה		36Rvc
+Zeph.2.9	21	עַד		־		5704	HR	H5704				36c6V
+Zeph.2.9	22	עוֹלָ֑ם		 		5769	HNcmsa	H5769				368eM
+Zeph.2.9	23	שְׁאֵרִ֤ית		 		7611	HNcfsc	H7611				36xkK
+Zeph.2.9	24	עַמִּי֙		 		5971 a	HNcmsc/Sp1cs	H5971a		עַמִּ/י֙		36rGa
+Zeph.2.9	25	יְבָזּ֔וּם		 		962	HVqi3mp/Sp3mp	H962		יְבָזּ֔וּ/ם		36fp1
+Zeph.2.9	26	וְיֶ֥תֶר		 		c/3499 a	HC/Ncmsc	H3499a		וְ/יֶ֥תֶר		36Y9g
+Zeph.2.9	27	גוי		 		1471 a	HNcmsa	H1471a			גּוֹיִ֖י	36mGU
+Zeph.2.9	28	יִנְחָלֽוּם		׃ 		5157	HVqi3mp/Sp3mp	H5157		יִנְחָלֽוּ/ם		36eLD
+Zeph.2.10	1	זֹ֥את		 		2063	HPdxfs	H2063				3693F
+Zeph.2.10	2	לָהֶ֖ם		 		l	HR/Sp3mp			לָ/הֶ֖ם		36eyL
+Zeph.2.10	3	תַּ֣חַת		 		8478	HR	H8478				36pm7
+Zeph.2.10	4	גְּאוֹנָ֑ם		 		1347	HNcmsc/Sp3mp	H1347		גְּאוֹנָ֑/ם		36teU
+Zeph.2.10	5	כִּ֤י		 		3588 a	HC	H3588a				36c58
+Zeph.2.10	6	חֵֽרְפוּ֙		 		2778 a	HVpp3cp	H2778a				36MRA
+Zeph.2.10	7	וַיַּגְדִּ֔לוּ		 		c/1431	HC/Vhw3mp	H1431		וַ/יַּגְדִּ֔לוּ		36xp4
+Zeph.2.10	8	עַל		־		5921 a	HR	H5921a				36Hki
+Zeph.2.10	9	עַ֖ם		 		5971 a	HNcmsc	H5971a				36QvZ
+Zeph.2.10	10	יְהוָ֥ה		 		3068	HNp	H3068				36S38
+Zeph.2.10	11	צְבָאֽוֹת		׃ 		6635 b	HNcbpa	H6635b				36eN1
+Zeph.2.11	1	נוֹרָ֤א		 		3372	HVNrmsa	H3372				36HoD
+Zeph.2.11	2	יְהוָה֙		 		3068	HNp	H3068				36P5s
+Zeph.2.11	3	עֲלֵיהֶ֔ם		 		5921 a	HR/Sp3mp	H5921a		עֲלֵי/הֶ֔ם		365QX
+Zeph.2.11	4	כִּ֣י		 		3588 a	HC	H3588a				36Mxy
+Zeph.2.11	5	רָזָ֔ה		 		7329	HVqp3ms	H7329				36w6u
+Zeph.2.11	6	אֵ֖ת		 		853	HTo	H853				36e3z
+Zeph.2.11	7	כָּל		־		3605	HNcmsc	H3605				362c6
+Zeph.2.11	8	אֱלֹהֵ֣י		 		430	HNcmpc	H430				363RL
+Zeph.2.11	9	הָאָ֑רֶץ		 		d/776	HTd/Ncbsa	H776		הָ/אָ֑רֶץ		36JUf
+Zeph.2.11	10	וְיִשְׁתַּֽחֲווּ		־		c/7812	HC/Vvi3mp	H7812		וְ/יִשְׁתַּֽחֲווּ		36ce9
+Zeph.2.11	11	לוֹ֙		 		l	HR/Sp3ms			ל/וֹ֙		36dPK
+Zeph.2.11	12	אִ֣ישׁ		 		376	HNcmsa	H376				36vLv
+Zeph.2.11	13	מִמְּקוֹמ֔וֹ		 		m/4725	HR/Ncmsc/Sp3ms	H4725		מִ/מְּקוֹמ֔/וֹ		36UrG
+Zeph.2.11	14	כֹּ֖ל		 		3605	HNcmsc	H3605				36Sxc
+Zeph.2.11	15	אִיֵּ֥י		 		339	HNcmpc	H339				36xwN
+Zeph.2.11	16	הַגּוֹיִֽם		׃ 		d/1471 a	HTd/Ncmpa	H1471a		הַ/גּוֹיִֽם		36GjY
+Zeph.2.12	1	גַּם		־		1571	HTa	H1571				36KNo
+Zeph.2.12	2	אַתֶּ֣ם		 		859 d	HPp2mp	H859d				36NLD
+Zeph.2.12	3	כּוּשִׁ֔ים		 		3569	HNgmpa	H3569				36GUh
+Zeph.2.12	4	חַֽלְלֵ֥י		 		2491 a	HAampc	H2491a				365aF
+Zeph.2.12	5	חַרְבִּ֖י		 		2719	HNcfsc/Sp1cs	H2719		חַרְבִּ֖/י		36taY
+Zeph.2.12	6	הֵֽמָּה		׃ 		1992	HPp3mp	H1992				36EZz
+Zeph.2.13	1	וְיֵ֤ט		 		c/5186	HC/Vqj3ms	H5186		וְ/יֵ֤ט		36Hnw
+Zeph.2.13	2	יָדוֹ֙		 		3027	HNcbsc/Sp3ms	H3027		יָד/וֹ֙		36pXi
+Zeph.2.13	3	עַל		־		5921 a	HR	H5921a				36Nq4
+Zeph.2.13	4	צָפ֔וֹן		 		6828	HNcfsa	H6828				36rZH
+Zeph.2.13	5	וִֽיאַבֵּ֖ד		 		c/6	HC/Vpi3ms	H6		וִֽ/יאַבֵּ֖ד		36GtT
+Zeph.2.13	6	אֶת		־		853	HTo	H853				36kwz
+Zeph.2.13	7	אַשּׁ֑וּר		 		804	HNp	H804				36tc4
+Zeph.2.13	8	וְיָשֵׂ֤ם		 		c/7760 a	HC/Vqj3ms	H7760a		וְ/יָשֵׂ֤ם		36CMD
+Zeph.2.13	9	אֶת		־		853	HTo	H853				365eq
+Zeph.2.13	10	נִֽינְוֵה֙		 		5210	HNp	H5210				36Cj2
+Zeph.2.13	11	לִשְׁמָמָ֔ה		 		l/8077 a	HR/Ncfsa	H8077a		לִ/שְׁמָמָ֔ה		36Ttm
+Zeph.2.13	12	צִיָּ֖ה		 		6723	HNcfsa	H6723				366Vi
+Zeph.2.13	13	כַּמִּדְבָּֽר		׃ 		k/4057 b	HRd/Ncmsa	H4057b		כַּ/מִּדְבָּֽר		36V8W
+Zeph.2.14	1	וְרָבְצ֨וּ		 		c/7257	HC/Vqq3cp	H7257		וְ/רָבְצ֨וּ		36zg2
+Zeph.2.14	2	בְתוֹכָ֤הּ		 		b/8432	HR/Ncmsc/Sp3fs	H8432		בְ/תוֹכָ֤/הּ		36gXh
+Zeph.2.14	3	עֲדָרִים֙		 		5739	HNcmpa	H5739				363iR
+Zeph.2.14	4	כָּל		־		3605	HNcmsc	H3605				36RoG
+Zeph.2.14	5	חַיְתוֹ		־		2416 c	HNcfsc/Sp3ms	H2416c		חַיְת/וֹ		36jP7
+Zeph.2.14	6	ג֔וֹי		 		1471 a	HNcmsa	H1471a				36vCn
+Zeph.2.14	7	גַּם		־		1571	HTa	H1571				36jv3
+Zeph.2.14	8	קָאַת֙		 		6893	HNcfsa	H6893				36ggL
+Zeph.2.14	9	גַּם		־		1571	HTa	H1571				36MVq
+Zeph.2.14	10	קִפֹּ֔ד		 		7090	HNcmsa	H7090				36g1y
+Zeph.2.14	11	בְּכַפְתֹּרֶ֖יהָ		 		b/3730	HR/Ncmpc/Sp3fs	H3730		בְּ/כַפְתֹּרֶ֖י/הָ		36CBH
+Zeph.2.14	12	יָלִ֑ינוּ		 		3885 a	HVqi3mp	H3885a				363t6
+Zeph.2.14	13	ק֠וֹל		 		6963 a	HNcmsa	H6963a				36g33
+Zeph.2.14	14	יְשׁוֹרֵ֤ר		 		7891	HVoi3ms	H7891				36LDn
+Zeph.2.14	15	בַּֽחַלּוֹן֙		 		b/2474	HRd/Ncbsa	H2474		בַּֽ/חַלּוֹן֙		363jG
+Zeph.2.14	16	חֹ֣רֶב		 		2721 b	HNcmsa	H2721b				36WDP
+Zeph.2.14	17	בַּסַּ֔ף		 		b/5592 b	HRd/Ncmsa	H5592b		בַּ/סַּ֔ף		36eeF
+Zeph.2.14	18	כִּ֥י		 		3588 a	HC	H3588a				36idA
+Zeph.2.14	19	אַרְזָ֖ה		 		731	HNcfsa	H731				36Z4D
+Zeph.2.14	20	עֵרָֽה		׃ 		6168	HVpp3ms	H6168				36VMC
+Zeph.2.15	1	זֹ֞֠את		 		2063	HPdxfs	H2063				36K8W
+Zeph.2.15	2	הָעִ֤יר		 		d/5892 b	HTd/Ncfsa	H5892b		הָ/עִ֤יר		366RX
+Zeph.2.15	3	הָעַלִּיזָה֙		 		d/5947	HTd/Aafsa	H5947		הָ/עַלִּיזָה֙		36bYm
+Zeph.2.15	4	הַיּוֹשֶׁ֣בֶת		 		d/3427	HTd/Vqrfsa	H3427		הַ/יּוֹשֶׁ֣בֶת		36M7H
+Zeph.2.15	5	לָבֶ֔טַח		 		l/983	HR/Ncmsa	H983		לָ/בֶ֔טַח		36gcK
+Zeph.2.15	6	הָאֹֽמְרָה֙		 		d/559	HTd/Vqrfsa	H559		הָ/אֹֽמְרָה֙		36p7s
+Zeph.2.15	7	בִּלְבָבָ֔הּ		 		b/3824	HR/Ncmsc/Sp3fs	H3824		בִּ/לְבָבָ֔/הּ		36ZBR
+Zeph.2.15	8	אֲנִ֖י		 		589	HPp1cs	H589				36ACh
+Zeph.2.15	9	וְאַפְסִ֣י		 		c/657 a	HC/Ncmsc/Sp1cs	H657a		וְ/אַפְסִ֣/י		36mnL
+Zeph.2.15	10	ע֑וֹד		 		5750	HD	H5750				3689r
+Zeph.2.15	11	אֵ֣יךְ		 ׀ 		349 a	HTi	H349a				36GmF
+Zeph.2.15	12	הָיְתָ֣ה		 		1961	HVqp3fs	H1961				36fcv
+Zeph.2.15	13	לְשַׁמָּ֗ה		 		l/8047	HR/Ncfsa	H8047		לְ/שַׁמָּ֗ה		36knb
+Zeph.2.15	14	מַרְבֵּץ֙		 		4769	HNcmsa	H4769				36Qpj
+Zeph.2.15	15	לַֽחַיָּ֔ה		 		l/2416 c	HRd/Ncfsa	H2416c		לַֽ/חַיָּ֔ה		36MDS
+Zeph.2.15	16	כֹּ֚ל		 		3605	HNcmsa	H3605				36YBx
+Zeph.2.15	17	עוֹבֵ֣ר		 		5674 a	HVqrmsa	H5674a				36kMZ
+Zeph.2.15	18	עָלֶ֔יהָ		 		5921 a	HR/Sp3fs	H5921a		עָלֶ֔י/הָ		36uqC
+Zeph.2.15	19	יִשְׁרֹ֖ק		 		8319	HVqi3ms	H8319				36VY5
+Zeph.2.15	20	יָנִ֥יעַ		 		5128	HVhi3ms	H5128				36WJY
+Zeph.2.15	21	יָדֽוֹ		׃ ס 		3027	HNcbsc/Sp3ms	H3027		יָדֽ/וֹ		36brh
+Zeph.3.1	1	ה֥וֹי		 	1	1945	HTj	H1945				36w1U
+Zeph.3.1	2	מֹרְאָ֖ה		 		4754	HVqrfsa	H4754				36aqT
+Zeph.3.1	3	וְנִגְאָלָ֑ה		 		c/1351	HC/VNsfsa	H1351		וְ/נִגְאָלָ֑ה		36zXi
+Zeph.3.1	4	הָעִ֖יר		 		d/5892 b	HTd/Ncfsa	H5892b		הָ/עִ֖יר		36H8a
+Zeph.3.1	5	הַיּוֹנָֽה		׃ 		d/3238	HTd/Vqrfsa	H3238		הַ/יּוֹנָֽה		36Sjh
+Zeph.3.2	1	לֹ֤א		 		3808	HTn	H3808				36oYp
+Zeph.3.2	2	שָֽׁמְעָה֙		 		8085	HVqp3fs	H8085				36Pht
+Zeph.3.2	3	בְּק֔וֹל		 		b/6963 a	HR/Ncmsa	H6963a		בְּ/ק֔וֹל		36idy
+Zeph.3.2	4	לֹ֥א		 		3808	HTn	H3808				36PU6
+Zeph.3.2	5	לָקְחָ֖ה		 		3947	HVqp3fs	H3947				36FCP
+Zeph.3.2	6	מוּסָ֑ר		 		4148	HNcmsa	H4148				36YuY
+Zeph.3.2	7	בַּֽיהוָה֙		 		b/3068	HR/Np	H3068		בַּֽ/יהוָה֙		368Js
+Zeph.3.2	8	לֹ֣א		 		3808	HTn	H3808				36FyK
+Zeph.3.2	9	בָטָ֔חָה		 		982	HVqp3fs	H982				36XjR
+Zeph.3.2	10	אֶל		־		413	HR	H413				36jaD
+Zeph.3.2	11	אֱלֹהֶ֖יהָ		 		430	HNcmpc/Sp3fs	H430		אֱלֹהֶ֖י/הָ		36W7V
+Zeph.3.2	12	לֹ֥א		 		3808	HTn	H3808				36U2Y
+Zeph.3.2	13	קָרֵֽבָה		׃ 		7126	HVqp3fs	H7126				368na
+Zeph.3.3	1	שָׂרֶ֣יהָ		 		8269	HNcmpc/Sp3fs	H8269		שָׂרֶ֣י/הָ		36sgw
+Zeph.3.3	2	בְקִרְבָּ֔הּ		 		b/7130	HR/Ncmsc/Sp3fs	H7130		בְ/קִרְבָּ֔/הּ		36MDX
+Zeph.3.3	3	אֲרָי֖וֹת		 		738 a	HNcmpa	H738a				36pPp
+Zeph.3.3	4	שֹֽׁאֲגִ֑ים		 		7580	HVqrmpa	H7580				36ieN
+Zeph.3.3	5	שֹׁפְטֶ֨יהָ֙		 		8199	HVqrmpc/Sp3fs	H8199		שֹׁפְטֶ֨י/הָ֙		36Csj
+Zeph.3.3	6	זְאֵ֣בֵי		 		2061	HNcmpc	H2061				36rHn
+Zeph.3.3	7	עֶ֔רֶב		 		6153	HNcmsa	H6153				36ViB
+Zeph.3.3	8	לֹ֥א		 		3808	HTn	H3808				36CFo
+Zeph.3.3	9	גָרְמ֖וּ		 		1633 a	HVqp3cp	H1633a				365Ja
+Zeph.3.3	10	לַבֹּֽקֶר		׃ 		l/1242	HRd/Ncmsa	H1242		לַ/בֹּֽקֶר		36UXS
+Zeph.3.4	1	נְבִיאֶ֨יהָ֙		 		5030	HNcmpc/Sp3fs	H5030		נְבִיאֶ֨י/הָ֙		36YQ8
+Zeph.3.4	2	פֹּֽחֲזִ֔ים		 		6348	HVqrmpa	H6348				36Abd
+Zeph.3.4	3	אַנְשֵׁ֖י		 		376	HNcmpc	H376				362UV
+Zeph.3.4	4	בֹּֽגְד֑וֹת		 		900	HNcfpa	H900				36ZtS
+Zeph.3.4	5	כֹּהֲנֶ֨יהָ֙		 		3548	HNcmpc/Sp3fs	H3548		כֹּהֲנֶ֨י/הָ֙		36gMU
+Zeph.3.4	6	חִלְּלוּ		־		2490 c	HVpp3cp	H2490c				36nWb
+Zeph.3.4	7	קֹ֔דֶשׁ		 		6944	HNcmsa	H6944				36GXk
+Zeph.3.4	8	חָמְס֖וּ		 		2554	HVqp3cp	H2554				36TZa
+Zeph.3.4	9	תּוֹרָֽה		׃ 		8451	HNcfsa	H8451				365qp
+Zeph.3.5	1	יְהוָ֤ה		 		3068	HNp	H3068				36uHZ
+Zeph.3.5	2	צַדִּיק֙		 		6662	HAamsa	H6662				36pAL
+Zeph.3.5	3	בְּקִרְבָּ֔הּ		 		b/7130	HR/Ncmsc/Sp3fs	H7130		בְּ/קִרְבָּ֔/הּ		36hSr
+Zeph.3.5	4	לֹ֥א		 		3808	HTn	H3808				36ZMk
+Zeph.3.5	5	יַעֲשֶׂ֖ה		 		6213 a	HVqi3ms	H6213a				36irW
+Zeph.3.5	6	עַוְלָ֑ה		 		5766 b	HNcbsa	H5766b				36x72
+Zeph.3.5	7	בַּבֹּ֨קֶר		 		b/1242	HRd/Ncmsa	H1242		בַּ/בֹּ֨קֶר		36FYV
+Zeph.3.5	8	בַּבֹּ֜קֶר		 		b/1242	HRd/Ncmsa	H1242		בַּ/בֹּ֜קֶר		36Uoo
+Zeph.3.5	9	מִשְׁפָּט֨וֹ		 		4941	HNcmsc/Sp3ms	H4941		מִשְׁפָּט֨/וֹ		36sC3
+Zeph.3.5	10	יִתֵּ֤ן		 		5414	HVqi3ms	H5414				364CS
+Zeph.3.5	11	לָאוֹר֙		 		l/216	HRd/Ncbsa	H216		לָ/אוֹר֙		366n2
+Zeph.3.5	12	לֹ֣א		 		3808	HTn	H3808				36HqY
+Zeph.3.5	13	נֶעְדָּ֔ר		 		5737 c	HVNp3ms	H5737c				36BFZ
+Zeph.3.5	14	וְלֹֽא		־		c/3808	HC/Tn	H3808		וְ/לֹֽא		36shy
+Zeph.3.5	15	יוֹדֵ֥עַ		 		3045	HVqrmsa	H3045				36nzj
+Zeph.3.5	16	עַוָּ֖ל		 		5767	HNcmsa	H5767				36vpT
+Zeph.3.5	17	בֹּֽשֶׁת		׃ 		1322	HNcfsa	H1322				363Sx
+Zeph.3.6	1	הִכְרַ֣תִּי		 		3772	HVhp1cs	H3772				36qVv
+Zeph.3.6	2	גוֹיִ֗ם		 		1471 a	HNcmpa	H1471a				36Kov
+Zeph.3.6	3	נָשַׁ֨מּוּ֙		 		8074	HVNp3cp	H8074				36HNy
+Zeph.3.6	4	פִּנּוֹתָ֔ם		 		6438	HNcfpc/Sp3mp	H6438		פִּנּוֹתָ֔/ם		36Ta6
+Zeph.3.6	5	הֶחֱרַ֥בְתִּי		 		2717 b	HVhp1cs	H2717b				36ER2
+Zeph.3.6	6	חֽוּצוֹתָ֖ם		 		2351	HNcmpc/Sp3mp	H2351		חֽוּצוֹתָ֖/ם		36yP1
+Zeph.3.6	7	מִבְּלִ֣י		 		m/1097	HR/Ncmsc	H1097		מִ/בְּלִ֣י		36w4T
+Zeph.3.6	8	עוֹבֵ֑ר		 		5674 a	HVqrmsa	H5674a				36Cyx
+Zeph.3.6	9	נִצְדּ֧וּ		 		6658 b	HVNp3cp	H6658b				36qTT
+Zeph.3.6	10	עָרֵיהֶ֛ם		 		5892 b	HNcfpc/Sp3mp	H5892b		עָרֵי/הֶ֛ם		36m55
+Zeph.3.6	11	מִבְּלִי		־		m/1097	HR/Ncmsc	H1097		מִ/בְּלִי		36AF1
+Zeph.3.6	12	אִ֖ישׁ		 		376	HNcmsa	H376				365ED
+Zeph.3.6	13	מֵאֵ֥ין		 		m/369	HR/Tn	H369		מֵ/אֵ֥ין		36zCS
+Zeph.3.6	14	יוֹשֵֽׁב		׃ 		3427	HVqrmsa	H3427				36LsC
+Zeph.3.7	1	אָמַ֜רְתִּי		 		559	HVqp1cs	H559				36B4x
+Zeph.3.7	2	אַךְ		־		389	HTa	H389				36JB6
+Zeph.3.7	3	תִּירְאִ֤י		 		3372	HVqi2fs	H3372				36LzS
+Zeph.3.7	4	אוֹתִי֙		 		853	HTo/Sp1cs	H853		אוֹתִ/י֙		3683E
+Zeph.3.7	5	תִּקְחִ֣י		 		3947	HVqi2fs	H3947				36hQD
+Zeph.3.7	6	מוּסָ֔ר		 		4148	HNcmsa	H4148				36LZD
+Zeph.3.7	7	וְלֹֽא		־		c/3808	HC/Tn	H3808		וְ/לֹֽא		366bH
+Zeph.3.7	8	יִכָּרֵ֣ת		 		3772	HVNi3ms	H3772				36Ekx
+Zeph.3.7	9	מְעוֹנָ֔הּ		 		4585	HNcbsc/Sp3fs	H4585		מְעוֹנָ֔/הּ		36PG7
+Zeph.3.7	10	כֹּ֥ל		 		3605	HNcmsa	H3605				36EL8
+Zeph.3.7	11	אֲשֶׁר		־		834 a	HTr	H834a				36ufm
+Zeph.3.7	12	פָּקַ֖דְתִּי		 		6485 a	HVqp1cs	H6485a				36XSi
+Zeph.3.7	13	עָלֶ֑יהָ		 		5921 a	HR/Sp3fs	H5921a		עָלֶ֑י/הָ		36ELV
+Zeph.3.7	14	אָכֵן֙		 		403	HD	H403				36Y6w
+Zeph.3.7	15	הִשְׁכִּ֣ימוּ		 		7925	HVhp3cp	H7925				36qLR
+Zeph.3.7	16	הִשְׁחִ֔יתוּ		 		7843	HVhp3cp	H7843				36vfq
+Zeph.3.7	17	כֹּ֖ל		 		3605	HNcmsc	H3605				36Qsx
+Zeph.3.7	18	עֲלִילוֹתָֽם		׃ 		5949	HNcfpc/Sp3mp	H5949		עֲלִילוֹתָֽ/ם		368KZ
+Zeph.3.8	1	לָכֵ֤ן		 		l/3651 c	HR/D	H3651c		לָ/כֵ֤ן		36GXq
+Zeph.3.8	2	חַכּוּ		־		2442	HVpv2mp	H2442				36iCi
+Zeph.3.8	3	לִי֙		 		l	HR/Sp1cs			לִ/י֙		36vwH
+Zeph.3.8	4	נְאֻם		־		5002	HNcmsc	H5002				36dbM
+Zeph.3.8	5	יְהוָ֔ה		 		3068	HNp	H3068				36Dqb
+Zeph.3.8	6	לְי֖וֹם		 		l/3117	HR/Ncmsc	H3117		לְ/י֖וֹם		36kCD
+Zeph.3.8	7	קוּמִ֣י		 		6965 b	HVqc/Sp1cs	H6965b		קוּמִ֣/י		36XgW
+Zeph.3.8	8	לְעַ֑ד		 		l/5706	HR/Ncmsa	H5706		לְ/עַ֑ד		366PV
+Zeph.3.8	9	כִּ֣י		 		3588 a	HC	H3588a				36qGs
+Zeph.3.8	10	מִשְׁפָּטִי֩		 		4941	HNcmsc/Sp1cs	H4941		מִשְׁפָּטִ/י֩		36w7p
+Zeph.3.8	11	לֶאֱסֹ֨ף		 		l/622	HR/Vqc	H622		לֶ/אֱסֹ֨ף		36k7H
+Zeph.3.8	12	גּוֹיִ֜ם		 		1471 a	HNcmpa	H1471a				36r6F
+Zeph.3.8	13	לְקָבְצִ֣י		 		l/6908	HR/Vqc/Sp1cs	H6908		לְ/קָבְצִ֣/י		36Ugz
+Zeph.3.8	14	מַמְלָכ֗וֹת		 		4467	HNcfpa	H4467				36Mjg
+Zeph.3.8	15	לִשְׁפֹּ֨ךְ		 		l/8210	HR/Vqc	H8210		לִ/שְׁפֹּ֨ךְ		36mdR
+Zeph.3.8	16	עֲלֵיהֶ֤ם		 		5921 a	HR/Sp3mp	H5921a		עֲלֵי/הֶ֤ם		36eWA
+Zeph.3.8	17	זַעְמִי֙		 		2195	HNcmsc/Sp1cs	H2195		זַעְמִ/י֙		36CqN
+Zeph.3.8	18	כֹּ֚ל		 		3605	HNcmsc	H3605				36Cpt
+Zeph.3.8	19	חֲר֣וֹן		 		2740	HNcmsc	H2740				36aSi
+Zeph.3.8	20	אַפִּ֔י		 		639	HNcmsc/Sp1cs	H639		אַפִּ֔/י		367VU
+Zeph.3.8	21	כִּ֚י		 		3588 a	HC	H3588a				36eK3
+Zeph.3.8	22	בְּאֵ֣שׁ		 		b/784	HR/Ncbsc	H784		בְּ/אֵ֣שׁ		36c63
+Zeph.3.8	23	קִנְאָתִ֔י		 		7068	HNcfsc/Sp1cs	H7068		קִנְאָתִ֔/י		36TuL
+Zeph.3.8	24	תֵּאָכֵ֖ל		 		398	HVNi3fs	H398				36emQ
+Zeph.3.8	25	כָּל		־		3605	HNcmsc	H3605				36uf4
+Zeph.3.8	26	הָאָֽרֶץ		׃ 		d/776	HTd/Ncbsa	H776		הָ/אָֽרֶץ		36jQv
+Zeph.3.9	1	כִּֽי		־		3588 a	HC	H3588a				36ME1
+Zeph.3.9	2	אָ֛ז		 		227 a	HD	H227a				36ht4
+Zeph.3.9	3	אֶהְפֹּ֥ךְ		 		2015	HVqi1cs	H2015				363Yo
+Zeph.3.9	4	אֶל		־		413	HR	H413				36pYb
+Zeph.3.9	5	עַמִּ֖ים		 		5971 a	HNcmpa	H5971a				36g5u
+Zeph.3.9	6	שָׂפָ֣ה		 		8193	HNcfsa	H8193				36w6U
+Zeph.3.9	7	בְרוּרָ֑ה		 		1305	HAafsa	H1305				36ifL
+Zeph.3.9	8	לִקְרֹ֤א		 		l/7121	HR/Vqc	H7121		לִ/קְרֹ֤א		36LZU
+Zeph.3.9	9	כֻלָּם֙		 		3605	HNcmsc/Sp3mp	H3605		כֻלָּ/ם֙		36yHT
+Zeph.3.9	10	בְּשֵׁ֣ם		 		b/8034	HR/Ncmsc	H8034		בְּ/שֵׁ֣ם		369Dq
+Zeph.3.9	11	יְהוָ֔ה		 		3068	HNp	H3068				367Vg
+Zeph.3.9	12	לְעָבְד֖וֹ		 		l/5647	HR/Vqc/Sp3ms	H5647		לְ/עָבְד֖/וֹ		363LR
+Zeph.3.9	13	שְׁכֶ֥ם		 		7926	HNcmsa	H7926				36vdQ
+Zeph.3.9	14	אֶחָֽד		׃ 		259	HAcmsa	H259				36zAa
+Zeph.3.10	1	מֵעֵ֖בֶר		 		m/5676	HR/Ncmsa	H5676		מֵ/עֵ֖בֶר		36HK3
+Zeph.3.10	2	לְנַֽהֲרֵי		־		l/5104	HR/Ncmpc	H5104		לְ/נַֽהֲרֵי		36sCi
+Zeph.3.10	3	כ֑וּשׁ		 		3568 a	HNp	H3568a				36S3d
+Zeph.3.10	4	עֲתָרַי֙		 		6282 a	HNcmpc/Sp1cs	H6282a		עֲתָרַ/י֙		36RFe
+Zeph.3.10	5	בַּת		־		1323	HNcfsc	H1323				36PfQ
+Zeph.3.10	6	פוּצַ֔י		 		6327 a	HVqsmsc/Sp1cs	H6327a		פוּצַ֔/י		36AwN
+Zeph.3.10	7	יוֹבִל֖וּן		 		2986	HVhi3mp/Sn	H2986		יוֹבִל֖וּ/ן		36khc
+Zeph.3.10	8	מִנְחָתִֽי		׃ 		4503	HNcfsc/Sp1cs	H4503		מִנְחָתִֽ/י		36kYA
+Zeph.3.11	1	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	H3117		בַּ/יּ֣וֹם		36u6F
+Zeph.3.11	2	הַה֗וּא		 		d/1931	HTd/Pp3ms	H1931		הַ/ה֗וּא		36PYJ
+Zeph.3.11	3	לֹ֤א		 		3808	HTn	H3808				361Za
+Zeph.3.11	4	תֵב֨וֹשִׁי֙		 		954	HVqi2fs	H954				36gam
+Zeph.3.11	5	מִכֹּ֣ל		 		m/3605	HR/Ncmsc	H3605		מִ/כֹּ֣ל		36un5
+Zeph.3.11	6	עֲלִילֹתַ֔יִךְ		 		5949	HNcfpc/Sp2fs	H5949		עֲלִילֹתַ֔יִ/ךְ		36WSe
+Zeph.3.11	7	אֲשֶׁ֥ר		 		834 a	HTr	H834a				36AFs
+Zeph.3.11	8	פָּשַׁ֖עַתְּ		 		6586	HVqp2fs	H6586				36aJe
+Zeph.3.11	9	בִּ֑י		 		b	HR/Sp1cs			בִּ֑/י		36g2t
+Zeph.3.11	10	כִּי		־		3588 a	HC	H3588a				368HV
+Zeph.3.11	11	אָ֣ז		 ׀ 		227 a	HD	H227a				36j8W
+Zeph.3.11	12	אָסִ֣יר		 		5493	HVhi1cs	H5493				36h73
+Zeph.3.11	13	מִקִּרְבֵּ֗ךְ		 		m/7130	HR/Ncmsc/Sp2fs	H7130		מִ/קִּרְבֵּ֗/ךְ		369Yh
+Zeph.3.11	14	עַלִּיזֵי֙		 		5947	HAampc	H5947				36SkM
+Zeph.3.11	15	גַּאֲוָתֵ֔ךְ		 		1346	HNcfsc/Sp2fs	H1346		גַּאֲוָתֵ֔/ךְ		36yXK
+Zeph.3.11	16	וְלֹֽא		־		c/3808	HC/Tn	H3808		וְ/לֹֽא		36hDf
+Zeph.3.11	17	תוֹסִ֧פִי		 		3254	HVhi2fs	H3254				36PuA
+Zeph.3.11	18	לְגָבְהָ֛ה		 		l/1361	HR/Vqc	H1361		לְ/גָבְהָ֛ה		36myi
+Zeph.3.11	19	ע֖וֹד		 		5750	HD	H5750				36YLn
+Zeph.3.11	20	בְּהַ֥ר		 		b/2022	HR/Ncmsc	H2022		בְּ/הַ֥ר		36AXU
+Zeph.3.11	21	קָדְשִֽׁי		׃ 		6944	HNcmsc/Sp1cs	H6944		קָדְשִֽׁ/י		36reD
+Zeph.3.12	1	וְהִשְׁאַרְתִּ֣י		 		c/7604	HC/Vhq1cs	H7604		וְ/הִשְׁאַרְתִּ֣י		36VFM
+Zeph.3.12	2	בְקִרְבֵּ֔ךְ		 		b/7130	HR/Ncmsc/Sp2fs	H7130		בְ/קִרְבֵּ֔/ךְ		36SGf
+Zeph.3.12	3	עַ֥ם		 		5971 a	HNcmsa	H5971a				369jX
+Zeph.3.12	4	עָנִ֖י		 		6041	HAamsa	H6041				366t4
+Zeph.3.12	5	וָדָ֑ל		 		c/1800	HC/Aamsa	H1800		וָ/דָ֑ל		36Yu7
+Zeph.3.12	6	וְחָס֖וּ		 		c/2620	HC/Vqq3cp	H2620		וְ/חָס֖וּ		36vL9
+Zeph.3.12	7	בְּשֵׁ֥ם		 		b/8034	HR/Ncmsc	H8034		בְּ/שֵׁ֥ם		36G2d
+Zeph.3.12	8	יְהוָֽה		׃ 		3068	HNp	H3068				36xY3
+Zeph.3.13	1	שְׁאֵרִ֨ית		 		7611	HNcfsc	H7611				36Zmd
+Zeph.3.13	2	יִשְׂרָאֵ֜ל		 		3478	HNp	H3478				36Wyn
+Zeph.3.13	3	לֹֽא		־		3808	HTn	H3808				36njg
+Zeph.3.13	4	יַעֲשׂ֤וּ		 		6213 a	HVqi3mp	H6213a				36L6G
+Zeph.3.13	5	עַוְלָה֙		 		5766 b	HNcbsa	H5766b				36EDP
+Zeph.3.13	6	וְלֹא		־		c/3808	HC/Tn	H3808		וְ/לֹא		36QUP
+Zeph.3.13	7	יְדַבְּר֣וּ		 		1696	HVpi3mp	H1696				36fv8
+Zeph.3.13	8	כָזָ֔ב		 		3577	HNcmsa	H3577				362SX
+Zeph.3.13	9	וְלֹֽא		־		c/3808	HC/Tn	H3808		וְ/לֹֽא		36pwZ
+Zeph.3.13	10	יִמָּצֵ֥א		 		4672	HVNi3ms	H4672				36KKJ
+Zeph.3.13	11	בְּפִיהֶ֖ם		 		b/6310	HR/Ncmsc/Sp3mp	H6310		בְּ/פִי/הֶ֖ם		36U9v
+Zeph.3.13	12	לְשׁ֣וֹן		 		3956	HNcbsc	H3956				363V4
+Zeph.3.13	13	תַּרְמִ֑ית		 		8649 b	HNcfsa	H8649b				36gJ1
+Zeph.3.13	14	כִּֽי		־		3588 a	HC	H3588a				36rWk
+Zeph.3.13	15	הֵ֛מָּה		 		1992	HPp3mp	H1992				366gQ
+Zeph.3.13	16	יִרְע֥וּ		 		7462 b	HVqi3mp	H7462b				36mSF
+Zeph.3.13	17	וְרָבְצ֖וּ		 		c/7257	HC/Vqq3cp	H7257		וְ/רָבְצ֖וּ		36awX
+Zeph.3.13	18	וְאֵ֥ין		 		c/369	HC/Tn	H369		וְ/אֵ֥ין		36wik
+Zeph.3.13	19	מַחֲרִֽיד		׃ ס 		2729	HVhrmsa	H2729				36CVM
+Zeph.3.14	1	רָנִּי֙		 	1	7442 b	HVqv2fs	H7442b				36gbT
+Zeph.3.14	2	בַּת		־		1323	HNcfsc	H1323				36wMq
+Zeph.3.14	3	צִיּ֔וֹן		 		6726	HNp	H6726				362GY
+Zeph.3.14	4	הָרִ֖יעוּ		 		7321	HVhv2mp	H7321				36Doj
+Zeph.3.14	5	יִשְׂרָאֵ֑ל		 		3478	HNp	H3478				36m3h
+Zeph.3.14	6	שִׂמְחִ֤י		 		8055	HVqv2fs	H8055				36Djb
+Zeph.3.14	7	וְעָלְזִי֙		 		c/5937	HC/Vqv2fs	H5937		וְ/עָלְזִי֙		36F5r
+Zeph.3.14	8	בְּכָל		־		b/3605	HR/Ncmsc	H3605		בְּ/כָל		36V4p
+Zeph.3.14	9	לֵ֔ב		 		3820 a	HNcmsa	H3820a				36HsZ
+Zeph.3.14	10	בַּ֖ת		 		1323	HNcfsc	H1323				36DgA
+Zeph.3.14	11	יְרוּשָׁלִָֽם		׃ 		3389	HNp	H3389				36QCa
+Zeph.3.15	1	הֵסִ֤יר		 		5493	HVhp3ms	H5493				36nps
+Zeph.3.15	2	יְהוָה֙		 		3068	HNp	H3068				36oA2
+Zeph.3.15	3	מִשְׁפָּטַ֔יִךְ		 		4941	HNcmpc/Sp2fs	H4941		מִשְׁפָּטַ֔יִ/ךְ		36CYW
+Zeph.3.15	4	פִּנָּ֖ה		 		6437	HVpp3ms	H6437				36TDs
+Zeph.3.15	5	אֹֽיְבֵ֑ךְ		 		341	HVqrmsc/Sp2fs	H341		אֹֽיְבֵ֑/ךְ		36fhx
+Zeph.3.15	6	מֶ֣לֶךְ		 		4428	HNcmsc	H4428				36JPp
+Zeph.3.15	7	יִשְׂרָאֵ֤ל		 ׀ 		3478	HNp	H3478				36dWm
+Zeph.3.15	8	יְהוָה֙		 		3068	HNp	H3068				36BYg
+Zeph.3.15	9	בְּקִרְבֵּ֔ךְ		 		b/7130	HR/Ncmsc/Sp2fs	H7130		בְּ/קִרְבֵּ֔/ךְ		369by
+Zeph.3.15	10	לֹא		־		3808	HTn	H3808				36VRt
+Zeph.3.15	11	תִֽירְאִ֥י		 		3372	HVqi2fs	H3372				36CPS
+Zeph.3.15	12	רָ֖ע		 		7451 b	HAamsa	H7451b				36fiV
+Zeph.3.15	13	עֽוֹד		׃ 		5750	HD	H5750				36vAa
+Zeph.3.16	1	בַּיּ֣וֹם		 		b/3117	HRd/Ncmsa	H3117		בַּ/יּ֣וֹם		368Na
+Zeph.3.16	2	הַה֔וּא		 		d/1931	HTd/Pp3ms	H1931		הַ/ה֔וּא		36RZN
+Zeph.3.16	3	יֵאָמֵ֥ר		 		559	HVNi3ms	H559				36krV
+Zeph.3.16	4	לִירֽוּשָׁלִַ֖ם		 		l/3389	HR/Np	H3389		לִ/ירֽוּשָׁלִַ֖ם		36sQy
+Zeph.3.16	5	אַל		־		408	HTn	H408				36asy
+Zeph.3.16	6	תִּירָ֑אִי		 		3372	HVqj2fs	H3372				36rxG
+Zeph.3.16	7	צִיּ֖וֹן		 		6726	HNp	H6726				366fj
+Zeph.3.16	8	אַל		־		408	HTn	H408				36oGi
+Zeph.3.16	9	יִרְפּ֥וּ		 		7503	HVqj3mp	H7503				36PrG
+Zeph.3.16	10	יָדָֽיִךְ		׃ 		3027	HNcbdc/Sp2fs	H3027		יָדָֽיִ/ךְ		36Ao4
+Zeph.3.17	1	יְהוָ֧ה		 		3068	HNp	H3068				36fjK
+Zeph.3.17	2	אֱלֹהַ֛יִךְ		 		430	HNcmpc/Sp2fs	H430		אֱלֹהַ֛יִ/ךְ		36Dwm
+Zeph.3.17	3	בְּקִרְבֵּ֖ך		 		b/7130	HR/Ncmsc/Sp2fs	H7130		בְּ/קִרְבֵּ֖/ך		3631Z
+Zeph.3.17	4	גִּבּ֣וֹר		 		1368	HAamsa	H1368				36nRw
+Zeph.3.17	5	יוֹשִׁ֑יעַ		 		3467	HVhi3ms	H3467				36qjY
+Zeph.3.17	6	יָשִׂ֨ישׂ		 		7797	HVqi3ms	H7797				362oH
+Zeph.3.17	7	עָלַ֜יִךְ		 		5921 a	HR/Sp2fs	H5921a		עָלַ֜יִ/ךְ		36H3W
+Zeph.3.17	8	בְּשִׂמְחָ֗ה		 		b/8057	HR/Ncfsa	H8057		בְּ/שִׂמְחָ֗ה		36wQL
+Zeph.3.17	9	יַחֲרִישׁ֙		 		2790 b	HVhi3ms	H2790b				364LW
+Zeph.3.17	10	בְּאַ֣הֲבָת֔וֹ		 		b/160	HR/Ncfsc/Sp3ms	H160		בְּ/אַ֣הֲבָת֔/וֹ		36q4j
+Zeph.3.17	11	יָגִ֥יל		 		1523	HVqi3ms	H1523				36Jdu
+Zeph.3.17	12	עָלַ֖יִךְ		 		5921 a	HR/Sp2fs	H5921a		עָלַ֖יִ/ךְ		36cgg
+Zeph.3.17	13	בְּרִנָּֽה		׃ 		b/7440	HR/Ncfsa	H7440		בְּ/רִנָּֽה		36x5W
+Zeph.3.18	1	נוּגֵ֧י		 		3013	HVNrmpc	H3013				36s3h
+Zeph.3.18	2	מִמּוֹעֵ֛ד		 		m/4150	HR/Ncmsa	H4150		מִ/מּוֹעֵ֛ד		36ymv
+Zeph.3.18	3	אָסַ֖פְתִּי		 		622	HVqp1cs	H622				3662T
+Zeph.3.18	4	מִמֵּ֣ךְ		 		4480 a	HR/Sp2fs	H4480a		מִמֵּ֣/ךְ		36NmZ
+Zeph.3.18	5	הָי֑וּ		 		1961	HVqp3cp	H1961				36RD4
+Zeph.3.18	6	מַשְׂאֵ֥ת		 		4864	HNcfsa	H4864				36Xjv
+Zeph.3.18	7	עָלֶ֖יהָ		 		5921 a	HR/Sp3fs	H5921a		עָלֶ֖י/הָ		36WVH
+Zeph.3.18	8	חֶרְפָּֽה		׃ 		2781	HNcfsa	H2781				36WMK
+Zeph.3.19	1	הִנְנִ֥י		 		2005	HTm/Sp1cs	H2005		הִנְ/נִ֥י		36ctU
+Zeph.3.19	2	עֹשֶׂ֛ה		 		6213 a	HVqrmsa	H6213a				36CmP
+Zeph.3.19	3	אֶת		־		853	HTo	H853				36LY2
+Zeph.3.19	4	כָּל		־		3605	HNcmsc	H3605				36k7w
+Zeph.3.19	5	מְעַנַּ֖יִךְ		 		6031 b	HVprmpc/Sp2fs	H6031b		מְעַנַּ֖יִ/ךְ		36JFy
+Zeph.3.19	6	בָּעֵ֣ת		 		b/6256	HRd/Ncbsa	H6256		בָּ/עֵ֣ת		36Amf
+Zeph.3.19	7	הַהִ֑יא		 		d/1931	HTd/Pp3fs	H1931		הַ/הִ֑יא		36i9m
+Zeph.3.19	8	וְהוֹשַׁעְתִּ֣י		 		c/3467	HC/Vhq1cs	H3467		וְ/הוֹשַׁעְתִּ֣י		36FCo
+Zeph.3.19	9	אֶת		־		853	HTo	H853				36wNS
+Zeph.3.19	10	הַצֹּלֵעָ֗ה		 		d/6760	HTd/Vqrfsa	H6760		הַ/צֹּלֵעָ֗ה		36XPV
+Zeph.3.19	11	וְהַנִּדָּחָה֙		 		c/d/5080	HC/Td/VNsfsa	H5080		וְ/הַ/נִּדָּחָה֙		36K9E
+Zeph.3.19	12	אֲקַבֵּ֔ץ		 		6908	HVpi1cs	H6908				36sNR
+Zeph.3.19	13	וְשַׂמְתִּים֙		 		c/7760 a	HC/Vqq1cs/Sp3mp	H7760a		וְ/שַׂמְתִּי/ם֙		36pww
+Zeph.3.19	14	לִתְהִלָּ֣ה		 		l/8416	HR/Ncfsa	H8416		לִ/תְהִלָּ֣ה		36d1k
+Zeph.3.19	15	וּלְשֵׁ֔ם		 		c/l/8034	HC/R/Ncmsa	H8034		וּ/לְ/שֵׁ֔ם		36Gpp
+Zeph.3.19	16	בְּכָל		־		b/3605	HR/Ncmsc	H3605		בְּ/כָל		36T85
+Zeph.3.19	17	הָאָ֖רֶץ		 		d/776	HTd/Ncbsa	H776		הָ/אָ֖רֶץ		36E2x
+Zeph.3.19	18	בָּשְׁתָּֽם		׃ 		1322	HNcfsc/Sp3mp	H1322		בָּשְׁתָּֽ/ם		36vUM
+Zeph.3.20	1	בָּעֵ֤ת		 		b/6256	HRd/Ncbsa	H6256		בָּ/עֵ֤ת		36pMW
+Zeph.3.20	2	הַהִיא֙		 		d/1931	HTd/Pp3fs	H1931		הַ/הִיא֙		36fiZ
+Zeph.3.20	3	אָבִ֣יא		 		935	HVhi1cs	H935				36FQf
+Zeph.3.20	4	אֶתְכֶ֔ם		 		853	HTo/Sp2mp	H853		אֶתְ/כֶ֔ם		36Gbx
+Zeph.3.20	5	וּבָעֵ֖ת		 		c/b/6256	HC/Rd/Ncbsa	H6256		וּ/בָ/עֵ֖ת		36H82
+Zeph.3.20	6	קַבְּצִ֣י		 		6908	HVpc/Sp1cs	H6908		קַבְּצִ֣/י		36XaZ
+Zeph.3.20	7	אֶתְכֶ֑ם		 		853	HTo/Sp2mp	H853		אֶתְ/כֶ֑ם		36RGz
+Zeph.3.20	8	כִּֽי		־		3588 a	HC	H3588a				36tQ1
+Zeph.3.20	9	אֶתֵּ֨ן		 		5414	HVqi1cs	H5414				36oSR
+Zeph.3.20	10	אֶתְכֶ֜ם		 		853	HTo/Sp2mp	H853		אֶתְ/כֶ֜ם		36rUR
+Zeph.3.20	11	לְשֵׁ֣ם		 		l/8034	HR/Ncmsa	H8034		לְ/שֵׁ֣ם		36NME
+Zeph.3.20	12	וְלִתְהִלָּ֗ה		 		c/l/8416	HC/R/Ncfsa	H8416		וְ/לִ/תְהִלָּ֗ה		36eQs
+Zeph.3.20	13	בְּכֹל֙		 		b/3605	HR/Ncmsc	H3605		בְּ/כֹל֙		36fE2
+Zeph.3.20	14	עַמֵּ֣י		 		5971 a	HNcmpc	H5971a				36rio
+Zeph.3.20	15	הָאָ֔רֶץ		 		d/776	HTd/Ncbsa	H776		הָ/אָ֔רֶץ		36hum
+Zeph.3.20	16	בְּשׁוּבִ֧י		 		b/7725	HR/Vqc/Sp1cs	H7725		בְּ/שׁוּבִ֧/י		36UG5
+Zeph.3.20	17	אֶת		־		853	HTo	H853				36tZb
+Zeph.3.20	18	שְׁבוּתֵיכֶ֛ם		 		7622	HNcfpc/Sp2mp	H7622		שְׁבוּתֵי/כֶ֛ם		36UEd
+Zeph.3.20	19	לְעֵינֵיכֶ֖ם		 		l/5869 a	HR/Ncbdc/Sp2mp	H5869a		לְ/עֵינֵי/כֶ֖ם		36zit
+Zeph.3.20	20	אָמַ֥ר		 		559	HVqp3ms	H559				36pcg
+Zeph.3.20	21	יְהוָֽה		׃ 		3068	HNp	H3068				361pD

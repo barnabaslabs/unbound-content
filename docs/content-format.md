@@ -45,7 +45,11 @@ Tab-separated, UTF-8, with a header row. One row per word:
 | `text` | The word as printed |
 | `before` / `after` | Text printed before or after the word (space, punctuation, maqqef, sof pasuq, apparatus marks) |
 | `para` | `1` when a paragraph starts at this word |
-| `lemma`, `morph`, `segs` | OSHB lemma, morphology and morpheme split (Hebrew only, for now) |
+| `lemma` | Dictionary form: Greek lemma (ἀρχή) or OSHB lemma id (`b/7225`) |
+| `morph` | Parsing code: Robinson-style for Greek (`V-AAI-3S`), OSHB for Hebrew (`HC/Vqw3ms`) |
+| `strong` | Strong's number: `G746`, `H7225` (a letter may follow for OSHB's finer senses: `H1254a`; a compound word joins several: `G5228+G1537+G4053`) |
+| `gloss` | Short English gloss from the Berean Interlinear (Greek, for now) |
+| `segs` | Hebrew word split into morphemes with `/` |
 | `qere` | The qere reading for a ketiv word |
 | `wid` | The source's permanent word id (OSHB) |
 
