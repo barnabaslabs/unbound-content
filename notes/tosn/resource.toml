@@ -1,0 +1,32 @@
+id = "tosn"
+type = "notes"
+format = "markdown"
+title = "Tyndale Open Study Notes, adapted for the BSB"
+abbreviation = "Study notes"
+language = "en"
+license = "CC-BY-SA-4.0"
+copyright = "Tyndale Open Study Notes © 2022 Tyndale House Publishers."
+attribution = "Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. Changes: notes are being re-keyed from the New Living Translation to the Berean Standard Bible and revised by Jack Lamb for Unbound Bible; review status shows each book's progress."
+version = "1.0.0"
+review_status = "source"
+notes = """
+Imported from Tyndale's own copy of the Study Notes (release 1.25): 16,923 notes on all
+66 books. Each note is tied to a verse or range in OSIS form; its own reference label is
+dropped because the app draws it from the heading.
+
+The notes were written for the New Living Translation. The phrases they quote, marked
+[[like this]], still follow the NLT until a book is re-keyed; validate reports how many
+differ from the BSB. Book codes were converted to OSIS, and 20 cross-chapter links that
+lost their end verse in the source (for example "1:3–2:3" linked to Gen.1.3-2) were
+completed from their labels.
+
+Book introductions, theme articles and profiles from the same release are not imported yet.
+"""
+
+[source]
+name = "Tyndale Open Study Notes, StudyNotes.xml (release 1.25)"
+url = "https://tyndaleopenresources.com"
+repository = "https://github.com/TyndaleDigitalProduct/CrossTrails"
+commit = "28fe23f93fb5acf346ed9b43f873a227c9dc3836"
+sha256 = "9088383f3e83c3c327dc2e27cc0d5733e7e60fbce6e818d9becdbf04a06092c2"
+retrieved = 2026-12-02
