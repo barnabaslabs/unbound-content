@@ -77,6 +77,7 @@ summarizes the entire creation account ([1:3–2:3](Gen.1.3-Gen.2.3)). …
 ```
 
 - **Heading:** `## ` and a verse (`Gen.1.1`), range (`Gen.1.3-Gen.1.13`) or chapter (`Ps.119`). Notes stay in reading order.
+- **Quotes:** `quotes: bsb` in the header means the book's `[[quoted words]]` have been re-keyed to the BSB (verified in Logos). Books without it still quote the NLT.
 - **Status:** the header's `status` is the whole book's (`source`, `revised`, `reviewed`). A note can override it with `{revised}` or `{reviewed}` after its reference.
 - **Inline markup**, kept small on purpose:
 

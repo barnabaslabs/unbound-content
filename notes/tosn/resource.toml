@@ -7,7 +7,7 @@ language = "en"
 license = "CC-BY-SA-4.0"
 copyright = "Tyndale Open Study Notes © 2022 Tyndale House Publishers."
 attribution = "Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. Changes: notes are being re-keyed from the New Living Translation to the Berean Standard Bible and revised by Jack Lamb for Unbound Bible; review status shows each book's progress."
-version = "1.0.0"
+version = "1.1.0"
 review_status = "source"
 notes = """
 Imported from Tyndale's own copy of the Study Notes (release 1.25): 16,923 notes on all
