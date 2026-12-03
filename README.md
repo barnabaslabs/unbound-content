@@ -12,8 +12,10 @@ This library is **curated, not collected**. Everything here has been chosen, and
 | `bibles/kjv` | King James Version (1769) | Public domain (US) | Source text |
 | `bibles/sblgnt` | SBL Greek New Testament | CC BY 4.0 | Source text |
 | `bibles/wlc` | Westminster Leningrad Codex + OSHB morphology | Public domain text; CC BY 4.0 data | Source text |
+| `notes/tosn` | Tyndale Open Study Notes, adapted for the BSB | CC BY-SA 4.0 | Source, quotes being re-keyed to the BSB |
+| `notes/unbound` | Unbound Bible Study Notes (original; 1 Peter so far) | CC0 1.0 | Revised |
 
-Coming next: the Tyndale Open Study Notes (being revised), the UBS Greek and Hebrew dictionaries, the Tyndale Open Bible Dictionary and theme articles, maps and images.
+Coming next: more books of Unbound Bible Study Notes, the UBS Greek and Hebrew dictionaries, the Tyndale Open Bible Dictionary and theme articles, maps and images.
 
 ## How it's organised
 

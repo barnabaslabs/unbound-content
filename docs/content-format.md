@@ -7,7 +7,7 @@ bibles/<id>/resource.toml      the resource record
 bibles/<id>/usfm/<CODE>.usfm   Bible text in USFM, one file per book (BSB, KJV)
 bibles/<id>/words/<Book>.tsv   original-language word tables, one file per book (SBLGNT, WLC)
 notes/<id>/resource.toml       the resource record
-notes/<id>/notes/<Book>.md     study notes in Markdown, one file per book (Tyndale)
+notes/<id>/notes/<Book>.md     study notes in Markdown, one file per book (Tyndale; Unbound)
 ```
 
 Planned, same pattern: `dictionaries/<id>/`, `articles/<id>/`, `media/<id>/`, `plans/<id>/`, `commentary/<id>/`.

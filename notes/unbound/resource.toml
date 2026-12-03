@@ -1,0 +1,29 @@
+id = "unbound"
+type = "notes"
+format = "markdown"
+title = "Unbound Bible Study Notes"
+abbreviation = "Unbound notes"
+language = "en"
+license = "CC0-1.0"
+copyright = "Written by Jack Lamb for Unbound Bible. Dedicated to the public domain under CC0 1.0."
+version = "1.0.0"
+review_status = "revised"
+notes = """
+Original study notes by Jack Lamb, written from his own exegesis in barnabaslabs/research
+(passage dossiers in passages/<book>/, book notes in books/). They replace the Tyndale
+notes book by book as books are written; the Tyndale notes (notes/tosn) remain for every
+other book.
+
+Books: 1 Peter (Dec 2026). The 1 Peter notes began as a revision of the Tyndale notes and
+were rewritten from the research; no Tyndale wording was kept, so they are original work
+under CC0.
+
+Status: `revised` means written and checked against the research by an independent review;
+`reviewed` will mean Jack has reviewed the book himself. Scripture in [[quotes]] is the BSB.
+"""
+
+[source]
+name = "Unbound Bible original work (barnabaslabs/research)"
+url = "https://github.com/barnabaslabs/research"
+repository = "https://github.com/barnabaslabs/research"
+retrieved = 2026-12-03
