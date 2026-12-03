@@ -1,15 +1,16 @@
 ---
 book: 1Pet
 status: source
+quotes: bsb
 ---
 
 ## 1Pet.1.1
 
-[[to God’s chosen people]]: Peter opens his letter to suffering Christians by reminding them of the status they enjoy because of God’s act on their behalf ([1:2](1Pet.1.2)). • [[living as foreigners]] (literally *exiles of the dispersion*): An exile had been uprooted from his or her homeland and taken to live in a foreign country. Peter uses the concept metaphorically to remind Christians that they are living in a world dominated by anti-Christian values and ways of life. • [[Pontus, Galatia, Cappadocia, Asia, and Bithynia]] were Roman provinces in what is now Turkey. They might be listed in the order of the route that a messenger would have followed while carrying the letter to the various churches.
+[[To the elect]]: Peter opens his letter to suffering Christians by reminding them of the status they enjoy because of God’s act on their behalf ([1:2](1Pet.1.2)). • [[exiles of the Dispersion]]: An exile had been uprooted from his or her homeland and taken to live in a foreign country. Peter uses the concept metaphorically to remind Christians that they are living in a world dominated by anti-Christian values and ways of life. • [[Pontus, Galatia, Cappadocia, Asia, and Bithynia]] were Roman provinces in what is now Turkey. They might be listed in the order of the route that a messenger would have followed while carrying the letter to the various churches.
 
 ## 1Pet.1.2
 
-[[knew you and chose you]]: When God knows a person, it means that he chooses that person. He chose to enter into relationship with his people before they knew him (cp. [Rom 8:29](Rom.8.29); [11:2](Rom.11.2)).
+[[according to the foreknowledge of God the Father]]: When God knows a person, it means that he chooses that person. He chose to enter into relationship with his people before they knew him (cp. [Rom 8:29](Rom.8.29); [11:2](Rom.11.2)).
 
 ## 1Pet.1.3-1Pet.1.9
 
@@ -17,7 +18,7 @@ In most New Testament letters, the greeting is followed by a section of thanksgi
 
 ## 1Pet.1.3
 
-[[born again]]: New birth is a way of describing Christian conversion (cp. [John 3:1-13](John.3.1-John.3.13); [Jas 1:18](Jas.1.18); [1 Jn 2:29](1John.2.29); [3:9](1John.3.9); [4:7](1John.4.7); [5:1](1John.5.1), [4](1John.5.4), [18](1John.5.18)). This Greek word, which occurs again in [1 Pet 1:23](1Pet.1.23), brackets the message of [1:1-25](1Pet.1.1-1Pet.1.25).
+[[given us new birth]]: New birth is a way of describing Christian conversion (cp. [John 3:1-13](John.3.1-John.3.13); [Jas 1:18](Jas.1.18); [1 Jn 2:29](1John.2.29); [3:9](1John.3.9); [4:7](1John.4.7); [5:1](1John.5.1), [4](1John.5.4), [18](1John.5.18)). This Greek word, which occurs again in [1 Pet 1:23](1Pet.1.23), brackets the message of [1:1-25](1Pet.1.1-1Pet.1.25).
 
 ## 1Pet.1.4
 
@@ -25,11 +26,11 @@ The language of [[inheritance]] frequently refers to what God has promised his p
 
 ## 1Pet.1.5
 
-[[until you receive this salvation]]: In the New Testament, *salvation* often refers to final rescue from sin and death at the time of Christ’s return. This hope encourages believers to persevere to the end (see also [1:9](1Pet.1.9), [10](1Pet.1.10); [2:2](1Pet.2.2); [4:18](1Pet.4.18)). • [[ready to be revealed]]: The future revealing of God’s salvation contrasts with the present hiddenness of God and his purposes (see also [1:7](1Pet.1.7), [13](1Pet.1.13)).
+[[for the salvation]]: In the New Testament, *salvation* often refers to final rescue from sin and death at the time of Christ’s return. This hope encourages believers to persevere to the end (see also [1:9](1Pet.1.9), [10](1Pet.1.10); [2:2](1Pet.2.2); [4:18](1Pet.4.18)). • [[ready to be revealed]]: The future revealing of God’s salvation contrasts with the present hiddenness of God and his purposes (see also [1:7](1Pet.1.7), [13](1Pet.1.13)).
 
 ## 1Pet.1.7
 
-[[will show that your faith is genuine]]: Faith, like [[gold]]*,* is purified as it is tested. • The NLT understands [[praise and glory and honor]] as being given by God to the faithful Christian. The phrase could also mean that a faithful Christian life brings *praise and glory and honor* to God.
+[[the proven character of your faith]]: Faith, like [[gold]]*,* is purified as it is tested. • [[praise, glory, and honor]] may be what God gives to the faithful Christian. The phrase could also mean that a faithful Christian life brings *praise, glory, and honor* to God.
 
 ## 1Pet.1.9
 
@@ -41,11 +42,11 @@ Our salvation is very great: The Old Testament [[prophets]] predicted it, and [[
 
 ## 1Pet.1.11
 
-[[They wondered]]: Much was revealed about the future to the Old Testament prophets, but they did not know precisely when or how the salvation they predicted would come about. • The Greek translated [[what time]] could also mean *what person.* The prophets knew that a Messiah would come and that he would suffer before he was glorified, but they did not know who that Messiah would be.
+[[trying to determine]]: Much was revealed about the future to the Old Testament prophets, but they did not know precisely when or how the salvation they predicted would come about. • The Greek translated [[the time and setting]] could also mean *what person or what time.* The prophets knew that a Messiah would come and that he would suffer before he was glorified, but they did not know who that Messiah would be.
 
 ## 1Pet.1.12
 
-[[eagerly watching]]: The same Greek word is used of the disciples when they peered into Jesus’ empty tomb ([Luke 24:12](Luke.24.12); [John 20:5](John.20.5), [11](John.20.11)).
+[[long to look into]]: The same Greek word is used of the disciples when they peered into Jesus’ empty tomb ([Luke 24:12](Luke.24.12); [John 20:5](John.20.5), [11](John.20.11)).
 
 ## 1Pet.1.13-1Pet.1.21
 
@@ -57,23 +58,23 @@ New birth and the hope of salvation require that Christians live as God’s peop
 
 ## 1Pet.1.15-1Pet.1.16
 
-[[“You must be holy because I am holy”]]: This is a common refrain in Scripture, that God’s people must be holy as God is holy (see [Lev 11:44-45](Lev.11.44-Lev.11.45); [19:2](Lev.19.2); [20:7](Lev.20.7); see also [Ezek 20:12](Ezek.20.12); [Eph 1:4](Eph.1.4); [1 Thes 4:3](1Thess.4.3); [Rev 22:11](Rev.22.11)).
+[[“Be holy, because I am holy”]]: This is a common refrain in Scripture, that God’s people must be holy as God is holy (see [Lev 11:44-45](Lev.11.44-Lev.11.45); [19:2](Lev.19.2); [20:7](Lev.20.7); see also [Ezek 20:12](Ezek.20.12); [Eph 1:4](Eph.1.4); [1 Thes 4:3](1Thess.4.3); [Rev 22:11](Rev.22.11)).
 
 ## 1Pet.1.17
 
-Christians’ citizenship is in heaven ([1:1](1Pet.1.1); see [Phil 3:20](Phil.3.20)); they live in this world as [[“temporary residents”]] who are uncomfortable with its values and who long for their true home.
+Christians’ citizenship is in heaven ([1:1](1Pet.1.1); see [Phil 3:20](Phil.3.20)); they live in this world as [[foreigners]] who are uncomfortable with its values and who long for their true home.
 
 ## 1Pet.1.18
 
-A [[ransom]] is [[paid]] for the release of a captive. Slaves could sometimes pay a ransom and be released from their master. Christ’s death is the price God paid to release people from captivity to sin ([1:19](1Pet.1.19)).
+To be [[redeemed]] is to be released from captivity by the payment of a ransom. Slaves could sometimes pay a ransom and be released from their master. Christ’s death is the price God paid to release people from captivity to sin ([1:19](1Pet.1.19)).
 
 ## 1Pet.1.19
 
-[[the sinless, spotless Lamb of God]]: The Passover *Lamb* had to be without defect ([Exod 12:5](Exod.12.5)); Christ, who fulfills the meaning of the Passover, was without defect or sin (cp. [Heb 4:14-16](Heb.4.14-Heb.4.16); [7:26-28](Heb.7.26-Heb.7.28)).
+[[a lamb without blemish or spot]]: The Passover *Lamb* had to be without defect ([Exod 12:5](Exod.12.5)); Christ, who fulfills the meaning of the Passover, was without defect or sin (cp. [Heb 4:14-16](Heb.4.14-Heb.4.16); [7:26-28](Heb.7.26-Heb.7.28)).
 
 ## 1Pet.1.20
 
-With Christ’s coming, Old Testament promises of redemption are being fulfilled and the [[last days]] have begun.
+With Christ’s coming, Old Testament promises of redemption are being fulfilled and the [[last times]] have begun.
 
 ## 1Pet.1.22-1Pet.2.3
 
@@ -81,7 +82,7 @@ Following his call for holiness ([1:13-21](1Pet.1.13-1Pet.1.21)), Peter specifie
 
 ## 1Pet.1.22
 
-[[must show sincere love to each other as brothers and sisters]]: Literally *must have brotherly love.* See study note on 5:9.
+[[a genuine love for your brothers]]: The Greek is a single word, *brotherly love.* See study note on 5:9.
 
 ## 1Pet.2.2
 
@@ -89,7 +90,7 @@ Believers, who have been “born again” ([1:23](1Pet.1.23)), are to be [[like 
 
 ## 1Pet.2.3
 
-[[now that you have had a taste of the Lord’s kindness]]: The words are taken from [Ps 34:8](Ps.34.8). Peter quotes this psalm again in [1 Pet 3:10-12](1Pet.3.10-1Pet.3.12).
+[[now that you have tasted that the Lord is good]]: The words are taken from [Ps 34:8](Ps.34.8). Peter quotes this psalm again in [1 Pet 3:10-12](1Pet.3.10-1Pet.3.12).
 
 ## 1Pet.2.4-1Pet.2.10
 
@@ -97,19 +98,19 @@ Throughout the letter, Peter encourages the suffering believers by reminding the
 
 ## 1Pet.2.4
 
-[[rejected by people, but he was chosen by God for great honor]]: This is an allusion to [Ps 118:22](Ps.118.22), which is quoted in [1 Pet 2:7](1Pet.2.7).
+[[rejected by men but chosen and precious in God’s sight]]: This is an allusion to [Ps 118:22](Ps.118.22), which is quoted in [1 Pet 2:7](1Pet.2.7).
 
 ## 1Pet.2.5
 
-God’s people themselves constitute the [[spiritual temple]] where God dwells ([1 Cor 3:16](1Cor.3.16)). Jesus compared his body to a “temple” ([John 2:19-22](John.2.19-John.2.22)), and the church is called the “body of Christ” ([Eph 4:12](Eph.4.12)). God no longer manifests himself in a particular place but in the people who belong to him and praise his goodness (see [1 Pet 2:10](1Pet.2.10)). • As God’s [[holy priests]] in the new covenant, Christians offer not animal sacrifices but [[spiritual sacrifices]] such as praising God, praying, and doing good (see [Rom 12:1](Rom.12.1); [Heb 13:15-16](Heb.13.15-Heb.13.16)).
+God’s people themselves constitute the [[spiritual house]] where God dwells ([1 Cor 3:16](1Cor.3.16)). Jesus compared his body to a “temple” ([John 2:19-22](John.2.19-John.2.22)), and the church is called the “body of Christ” ([Eph 4:12](Eph.4.12)). God no longer manifests himself in a particular place but in the people who belong to him and praise his goodness (see [1 Pet 2:10](1Pet.2.10)). • As God’s [[holy priesthood]] in the new covenant, Christians offer not animal sacrifices but [[spiritual sacrifices]] such as praising God, praying, and doing good (see [Rom 12:1](Rom.12.1); [Heb 13:15-16](Heb.13.15-Heb.13.16)).
 
 ## 1Pet.2.6-1Pet.2.8
 
-The three Old Testament quotations in these verses each identify Christ as some kind of stone: the [[cornerstone]] on which the new temple is built ([2:6](1Pet.2.6)); the [[cornerstone]] that God, despite peoples’ rejection, has elevated to be the keystone of his redemptive plan ([2:7](1Pet.2.7)); and the [[stone that makes people stumble]] ([2:8](1Pet.2.8)). Jesus quotes [Ps 118:22](Ps.118.22) ([Matt 21:42](Matt.21.42)), and Paul quotes both [Isa 8:14](Isa.8.14) and [28:16](Isa.28.16) ([Rom 9:33](Rom.9.33)). Likely these three quotations were brought together very early as a combined Old Testament testimony to the nature and significance of Jesus the Messiah.
+The three Old Testament quotations in these verses each identify Christ as some kind of stone: the [[cornerstone]] on which the new temple is built ([2:6](1Pet.2.6)); the [[cornerstone]] that God, despite peoples’ rejection, has elevated to be the keystone of his redemptive plan ([2:7](1Pet.2.7)); and the [[stone of stumbling]] ([2:8](1Pet.2.8)). Jesus quotes [Ps 118:22](Ps.118.22) ([Matt 21:42](Matt.21.42)), and Paul quotes both [Isa 8:14](Isa.8.14) and [28:16](Isa.28.16) ([Rom 9:33](Rom.9.33)). Likely these three quotations were brought together very early as a combined Old Testament testimony to the nature and significance of Jesus the Messiah.
 
 ## 1Pet.2.8
 
-[[they meet the fate that was planned for them]] (literally *for which they were appointed*): It is not clear whether these people were appointed by God to unbelief or whether they were, because of their unbelief, appointed by God to suffer condemnation.
+[[to this they were appointed]]: It is not clear whether these people were appointed by God to unbelief or whether they were, because of their unbelief, appointed by God to suffer condemnation.
 
 ## 1Pet.2.9
 
@@ -121,15 +122,15 @@ These verses are transitional. They can be viewed as the finale to the first sec
 
 ## 1Pet.2.11
 
-[[“temporary residents and foreigners”]]: Believers belong not to this world but to the Kingdom of Heaven (see [1:1](1Pet.1.1), 17).
+[[foreigners and exiles]]: Believers belong not to this world but to the Kingdom of Heaven (see [1:1](1Pet.1.1), 17).
 
 ## 1Pet.2.12
 
-[[when he judges the world]] (or *on the day of visitation*): The phrase *day of visitation* is used in the Greek Old Testament to describe the time when God will visit his enemies to judge them ([Isa 10:3](Isa.10.3); [Jer 6:15](Jer.6.15)).
+[[on the day He visits us]] (literally *on the day of visitation*): The phrase *day of visitation* is used in the Greek Old Testament to describe the time when God will visit his enemies to judge them ([Isa 10:3](Isa.10.3); [Jer 6:15](Jer.6.15)).
 
 ## 1Pet.2.13-1Pet.3.7
 
-This section revolves around the key phrase [[submit to all human authority]]*,* which Peter applies to several relationships: Christians should accept the authority of those in government ([2:13-17](1Pet.2.13-1Pet.2.17)), Christian slaves should accept the authority of their masters ([2:18-25](1Pet.2.18-1Pet.2.25)), and Christian wives should accept the authority of their husbands ([3:1-6](1Pet.3.1-1Pet.3.6)). Peter seems to be following an early Christian usage of the traditional household code, in which a series of instructions was given for different members of the household (cp. [Eph 5:21–6:9](Eph.5.21-Eph.6.9); [Col 3:18–4:1](Col.3.18-Col.4.1); [1 Tim 5:1–6:2](1Tim.5.1-1Tim.6.2); [Titus 2:1-10](Titus.2.1-Titus.2.10)).
+This section revolves around the key phrase [[Submit yourselves]]*,* which Peter applies to several relationships: Christians should accept the authority of those in government ([2:13-17](1Pet.2.13-1Pet.2.17)), Christian slaves should accept the authority of their masters ([2:18-25](1Pet.2.18-1Pet.2.25)), and Christian wives should accept the authority of their husbands ([3:1-6](1Pet.3.1-1Pet.3.6)). Peter seems to be following an early Christian usage of the traditional household code, in which a series of instructions was given for different members of the household (cp. [Eph 5:21–6:9](Eph.5.21-Eph.6.9); [Col 3:18–4:1](Col.3.18-Col.4.1); [1 Tim 5:1–6:2](1Tim.5.1-1Tim.6.2); [Titus 2:1-10](Titus.2.1-Titus.2.10)).
 
 ## 1Pet.2.13
 
@@ -137,11 +138,11 @@ In Peter’s day, [[the king]] was the Roman emperor. Christians were suffering 
 
 ## 1Pet.2.14
 
-[[to punish those who do wrong and honor those who do right]]: Cp. [Rom 13:3-4](Rom.13.3-Rom.13.4).
+[[to punish those who do wrong and to praise those who do right]]: Cp. [Rom 13:3-4](Rom.13.3-Rom.13.4).
 
 ## 1Pet.2.17
 
-[[the family of believers]]: Literally *the brotherhood;* see study note on 5:9. • [[Fear God, and respect the king]]: Peter might be reflecting on Jesus’ balanced statement about the Christian’s duty to both God and the government (see [Matt 22:21](Matt.22.21)).
+[[the brotherhood of believers]]: Literally *the brotherhood;* see study note on 5:9. • [[fear God, honor the king]]: Peter might be reflecting on Jesus’ balanced statement about the Christian’s duty to both God and the government (see [Matt 22:21](Matt.22.21)).
 
 ## 1Pet.2.18-1Pet.2.20
 
@@ -149,7 +150,7 @@ The slave was legally bound and could not change his or her master, whereas the 
 
 ## 1Pet.2.18
 
-Many [[slaves]] in the Roman Empire held responsible positions and had a decent income, but most were harshly treated and all were deprived of legal status and rights. • [[with all respect]] (literally *with all fear*): Peter might be calling on slaves to fear God (see [2:17](1Pet.2.17); cp. [1:17](1Pet.1.17)) or the master’s punishment, but he often speaks this way about the respectful attitude Christians must have toward others ([3:16](1Pet.3.16)).
+The [[Servants]] Peter addresses were household slaves. Many slaves in the Roman Empire held responsible positions and had a decent income, but most were harshly treated and all were deprived of legal status and rights. • [[with all respect]] (literally *with all fear*): Peter might be calling on slaves to fear God (see [2:17](1Pet.2.17); cp. [1:17](1Pet.1.17)) or the master’s punishment, but he often speaks this way about the respectful attitude Christians must have toward others ([3:16](1Pet.3.16)).
 
 ## 1Pet.2.21-1Pet.2.25
 
@@ -157,7 +158,7 @@ While there is no explicit change of address here, the general character of thes
 
 ## 1Pet.2.24
 
-[[He personally carried our sins]]: This phrase alludes to [Isa 53:4](Isa.53.4), [11-12](Isa.53.11-Isa.53.12). • [[By his wounds you are healed]]: The physical suffering of Christ has freed us from slavery to sin (cp. [Isa 53:5](Isa.53.5)). Matthew applies similar language from [Isa 53:4](Isa.53.4) to the physical healings performed by Jesus ([Matt 8:17](Matt.8.17)).
+[[He Himself bore our sins]]: This phrase alludes to [Isa 53:4](Isa.53.4), [11-12](Isa.53.11-Isa.53.12). • [[By His stripes you are healed]]: The physical suffering of Christ has freed us from slavery to sin (cp. [Isa 53:5](Isa.53.5)). Matthew applies similar language from [Isa 53:4](Isa.53.4) to the physical healings performed by Jesus ([Matt 8:17](Matt.8.17)).
 
 ## 1Pet.3.1-1Pet.3.7
 
@@ -165,19 +166,19 @@ The last of Peter’s three exhortations about accepting authority ([2:13–3:7]
 
 ## 1Pet.3.1
 
-[[accept the authority of]] (literally *submit to*): Wives are instructed to acknowledge that God has appointed the husband as head of the relationship (see [2:13](1Pet.2.13); [Eph 5:22-25](Eph.5.22-Eph.5.25)). Submission in the ancient world took the form of obedience (see [1 Pet 3:6](1Pet.3.6)). God also intends the husband to be a loving and respectful head ([3:7](1Pet.3.7); see [Eph 5:25-30](Eph.5.25-Eph.5.30)). However, Peter focuses especially on wives with pagan husbands who would potentially be hostile toward their wives’ faith. • [[without any words]]: Peter urges Christian wives to evangelize their husbands through their submissive and appropriate behavior.
+[[submit yourselves to]]: Wives are instructed to acknowledge that God has appointed the husband as head of the relationship (see [2:13](1Pet.2.13); [Eph 5:22-25](Eph.5.22-Eph.5.25)). Submission in the ancient world took the form of obedience (see [1 Pet 3:6](1Pet.3.6)). God also intends the husband to be a loving and respectful head ([3:7](1Pet.3.7); see [Eph 5:25-30](Eph.5.25-Eph.5.30)). However, Peter focuses especially on wives with pagan husbands who would potentially be hostile toward their wives’ faith. • [[without words]]: Peter urges Christian wives to evangelize their husbands through their submissive and appropriate behavior.
 
 ## 1Pet.3.3-1Pet.3.4
 
-[[fancy hairstyles, expensive jewelry, or beautiful clothes]]: Peter has sometimes been interpreted as if he condemns any form of female ornamentation, but this is not his purpose. Instead, he insists that Christian women should not be noticed for the beauty of clothing and jewels but for the interior [[beauty]] of [[a gentle and quiet spirit]]. See also [1 Tim 2:9-10](1Tim.2.9-1Tim.2.10).
+[[braided hair or gold jewelry or fine clothes]]: Peter has sometimes been interpreted as if he condemns any form of female ornamentation, but this is not his purpose. Instead, he insists that Christian women should not be noticed for the beauty of clothing and jewels but for the interior [[beauty]] of [[a gentle and quiet spirit]]. See also [1 Tim 2:9-10](1Tim.2.9-1Tim.2.10).
 
 ## 1Pet.3.6
 
-[[and called him her master]]: See [Gen 18:12](Gen.18.12). Peter views this address as indicative of Sarah’s overall attitude toward Abraham. • [[without fear of what your husbands might do]]: Christian wives married to unbelievers frequently found themselves pressured, both subtly and overtly, to abandon Christian principles and values. Peter urges them to continue to [[do what is right]].
+[[called him lord]]: See [Gen 18:12](Gen.18.12). Peter views this address as indicative of Sarah’s overall attitude toward Abraham. • [[refuse to give way to fear]]: Christian wives married to unbelievers frequently found themselves pressured, both subtly and overtly, to abandon Christian principles and values. Peter urges them to continue to [[do what is right]].
 
 ## 1Pet.3.7
 
-[[In the same way]]: Like slaves and wives ([2:18–3:6](1Pet.2.18-1Pet.3.6)), husbands also have a particular responsibility within the household. • [[She may be weaker than you are]]: Peter was probably thinking of the woman’s physical strength and perhaps her social status. Since women are typically physically weaker than men and were often less able to assert themselves in that society, the husband had the duty of protecting and caring for his wife. • [[your equal partner in God’s gift of new life]]: The husband’s headship is balanced and informed by the equal status that men and women have before God (see also [Gal 3:26-29](Gal.3.26-Gal.3.29)). • The [[prayers]] of a husband are [[hindered]] if he does not give exceptional honor to his wife (cp. [Jas 4:3](Jas.4.3)).
+[[In the same way]]: Like slaves and wives ([2:18–3:6](1Pet.2.18-1Pet.3.6)), husbands also have a particular responsibility within the household. • [[as a delicate vessel]] (literally *as the weaker vessel*): Peter was probably thinking of the woman’s physical strength and perhaps her social status. Since women are typically physically weaker than men and were often less able to assert themselves in that society, the husband had the duty of protecting and caring for his wife. • [[fellow heirs of the gracious gift of life]]: The husband’s headship is balanced and informed by the equal status that men and women have before God (see also [Gal 3:26-29](Gal.3.26-Gal.3.29)). • The [[prayers]] of a husband are [[hindered]] if he does not give exceptional honor to his wife (cp. [Jas 4:3](Jas.4.3)).
 
 ## 1Pet.3.8-1Pet.3.12
 
@@ -185,7 +186,7 @@ The last of Peter’s three exhortations about accepting authority ([2:13–3:7]
 
 ## 1Pet.3.9
 
-[[and he grant you his blessing]]: By blessing others, we receive a blessing from God.
+[[so that you may inherit a blessing]]: By blessing others, we receive a blessing from God.
 
 ## 1Pet.3.10-1Pet.3.12
 
@@ -197,11 +198,11 @@ This short paragraph emphasizes the Christian response to suffering—following 
 
 ## 1Pet.3.13
 
-Generally speaking, no one [[will want to harm]] someone who is doing good, but sometimes Christians do suffer even when they do good ([3:14](1Pet.3.14); see [1:6](1Pet.1.6); [4:12-19](1Pet.4.12-1Pet.4.19)).
+[[Who can harm you]]: Generally speaking, no one will harm someone who is doing good, but sometimes Christians do suffer even when they do good ([3:14](1Pet.3.14); see [1:6](1Pet.1.6); [4:12-19](1Pet.4.12-1Pet.4.19)).
 
 ## 1Pet.3.14-1Pet.3.15
 
-[[or be afraid of their threats]]: See [Isa 8:13](Isa.8.13), where God exhorts the prophet to fear nothing except the Lord. • [[worship Christ as Lord]]: By fearing Christ, they will be free from fear of their human persecutors.
+[[Do not fear what they fear]]: See [Isa 8:12-13](Isa.8.12-Isa.8.13), where God exhorts the prophet to fear nothing except the Lord. • [[sanctify Christ as Lord]]: By fearing Christ, they will be free from fear of their human persecutors.
 
 ## 1Pet.3.18-1Pet.3.22
 
@@ -209,7 +210,7 @@ As in [2:21-25](1Pet.2.21-1Pet.2.25), Peter again appeals to Christ, who was rig
 
 ## 1Pet.3.18
 
-[[He suffered physical death]] (literally *death in the flesh*), [[but he was raised to life in the Spirit]] (or *in spirit*): *Flesh* and *spirit* are often contrasted (e.g., [Rom 7:5-6](Rom.7.5-Rom.7.6); [8:2-11](Rom.8.2-Rom.8.11)). Here, *flesh* stands for ordinary human life; [[the Spirit]] stands for the new realm inaugurated through Christ’s death and resurrection. Christ died in the old realm and came to life in the new realm.
+[[He was put to death in the body]] (literally *in the flesh*) [[but made alive in the Spirit]] (or *in spirit*): *Flesh* and *spirit* are often contrasted (e.g., [Rom 7:5-6](Rom.7.5-Rom.7.6); [8:2-11](Rom.8.2-Rom.8.11)). Here, *flesh* stands for ordinary human life; [[the Spirit]] stands for the new realm inaugurated through Christ’s death and resurrection. Christ died in the old realm and came to life in the new realm.
 
 ## 1Pet.3.19-1Pet.3.20
 
@@ -217,15 +218,15 @@ This difficult passage has been widely interpreted in three ways: (1) One interp
 
 ## 1Pet.3.20
 
-[[Only eight people]]: That is, Noah, his wife, their three sons, and their wives ([Gen 6:18](Gen.6.18); [8:18](Gen.8.18)).
+[[only eight souls]]: That is, Noah, his wife, their three sons, and their wives ([Gen 6:18](Gen.6.18); [8:18](Gen.8.18)).
 
 ## 1Pet.3.21
 
-[[a picture of baptism]]: Peter might mean that, as the [[water]] floated the boat in which Noah and his family were saved, so *baptism* saves believers. Or he might mean that, as Noah and his family passed through *water* to safety, so Christians pass through the waters of *baptism* to salvation. Finally, he might mean that, as the *water* judged sin in Noah’s day, so the water of *baptism* washes away the sins of Christians. • Peter does not mean that water baptism [[saves]] a person regardless of that person’s heart. He adds that baptism [[saves]] only [[as a response to God from]] (or *as an appeal to God for*) [[a clean conscience]]*,* thus making clear that only people exercising faith toward God will benefit from baptism.
+[[this water symbolizes the baptism]]: Peter might mean that, as the [[water]] floated the boat in which Noah and his family were saved, so *baptism* saves believers. Or he might mean that, as Noah and his family passed through *water* to safety, so Christians pass through the waters of *baptism* to salvation. Finally, he might mean that, as the *water* judged sin in Noah’s day, so the water of *baptism* washes away the sins of Christians. • Peter does not mean that water baptism [[saves]] a person regardless of that person’s heart. He adds that baptism [[saves]] only as [[the pledge of a clear conscience toward God]] (or *an appeal to God for a clear conscience*), thus making clear that only people exercising faith toward God will benefit from baptism.
 
 ## 1Pet.3.22
 
-[[all the angels and authorities and powers accept his authority]]: In the ancient world, spiritual beings were widely believed to directly affect the course of affairs on earth. Christians needed to be reminded that Christ has already won his victory over these spiritual powers. It means that we don’t need to fear even the spiritual realm (cp. [3:14](1Pet.3.14)).
+[[with angels, authorities, and powers subject to Him]]: In the ancient world, spiritual beings were widely believed to directly affect the course of affairs on earth. Christians needed to be reminded that Christ has already won his victory over these spiritual powers. It means that we don’t need to fear even the spiritual realm (cp. [3:14](1Pet.3.14)).
 
 ## 1Pet.4.1-1Pet.4.6
 
@@ -233,15 +234,15 @@ Peter urges Christians to decisively turn their backs on the former sinful way o
 
 ## 1Pet.4.1
 
-[[since Christ suffered physical pain]]: Peter introduced this idea in [3:18](1Pet.3.18); he now indicates its significance in Christian experience. In our own physical sufferings, we are to imitate Christ’s [[attitude]] (see [2:21-24](1Pet.2.21-1Pet.2.24)). Our suffering with Christ shows that we have identified with him (see [Rom 8:17](Rom.8.17)). Those who identify with Christ experience the victory over the power of sin that he won on the cross ([Rom 6:1-10](Rom.6.1-Rom.6.10)).
+[[since Christ suffered in His body]]: Peter introduced this idea in [3:18](1Pet.3.18); he now indicates its significance in Christian experience. In our own physical sufferings, we are to imitate Christ’s [[resolve]] (see [2:21-24](1Pet.2.21-1Pet.2.24)). Our suffering with Christ shows that we have identified with him (see [Rom 8:17](Rom.8.17)). Those who identify with Christ experience the victory over the power of sin that he won on the cross ([Rom 6:1-10](Rom.6.1-Rom.6.10)).
 
 ## 1Pet.4.3
 
-[[godless people]] (literally *the Gentiles*): Peter takes this term from his Jewish heritage to describe those who do not know God.
+[[the Gentiles]]: Peter takes this term from his Jewish heritage to describe those who do not know God.
 
 ## 1Pet.4.6
 
-Peter refers to people [[now dead]] who were exposed to the Good News while alive; he does not envision a chance to repent after death. If they responded in faith to the message in life, they can be confident that, [[although they were destined to die like all people]]*,* they will [[live forever with God in the Spirit]].
+Peter refers to people [[now dead]] who were exposed to the Good News while alive; he does not envision a chance to repent after death. If they responded in faith to the message in life, they can be confident that, though they were [[judged as men in the flesh]] (that is, they died, as all people do), they will [[live according to God in the spirit]].
 
 ## 1Pet.4.7-1Pet.4.11
 
@@ -249,7 +250,7 @@ With this paragraph of miscellaneous exhortations, Peter concludes the third maj
 
 ## 1Pet.4.7
 
-[[The end of the world is coming soon]]: At Christ’s coming, the “last days” predicted by the Old Testament prophets had begun (see [1:10-12](1Pet.1.10-1Pet.1.12)). The next event in salvation history is the second coming of Christ, which will bring the *end* of the world as we know it. The *end* could come at any time; therefore, Christians must always be ready for it (see also [Phil 4:5](Phil.4.5); [Jas 5:8](Jas.5.8); [Rev 1:3](Rev.1.3); [22:10](Rev.22.10)).
+[[The end of all things is near]]: At Christ’s coming, the “last days” predicted by the Old Testament prophets had begun (see [1:10-12](1Pet.1.10-1Pet.1.12)). The next event in salvation history is the second coming of Christ, which will bring the *end* of the world as we know it. The *end* could come at any time; therefore, Christians must always be ready for it (see also [Phil 4:5](Phil.4.5); [Jas 5:8](Jas.5.8); [Rev 1:3](Rev.1.3); [22:10](Rev.22.10)).
 
 ## 1Pet.4.8
 
@@ -257,11 +258,11 @@ By its nature, [[love]] overlooks [[sins]] committed against us by others (see [
 
 ## 1Pet.4.10
 
-[[his great variety of spiritual gifts]]: See [Rom 12:6-8](Rom.12.6-Rom.12.8); [1 Cor 12:1-31](1Cor.12.1-1Cor.12.31); [Eph 4:7-16](Eph.4.7-Eph.4.16). • [[Use]] (literally *manage*) [[them well]]: Believers are like managers: They have been entrusted by God, their Master, with gifts to be used to glorify him.
+[[the manifold grace of God]]: See [Rom 12:6-8](Rom.12.6-Rom.12.8); [1 Cor 12:1-31](1Cor.12.1-1Cor.12.31); [Eph 4:7-16](Eph.4.7-Eph.4.16). • [[As good stewards]]: Believers are like managers of a household: They have been entrusted by God, their Master, with gifts to be used to glorify him.
 
 ## 1Pet.4.11
 
-[[All glory and power to him forever and ever! Amen]]: This doxology has led some to suggest that one original letter of Peter ended here and that another one was added to it. Doxologies in the New Testament do appear at the end of letters ([Rom 16:25-27](Rom.16.25-Rom.16.27); [Phil 4:20](Phil.4.20); [Heb 13:21](Heb.13.21); [2 Pet 3:18](2Pet.3.18); [Jude 1:24-25](Jude.1.24-Jude.1.25)), but also at the end of sections within letters ([Rom 11:36](Rom.11.36); [Gal 1:5](Gal.1.5); [Eph 3:21](Eph.3.21); [1 Tim 1:17](1Tim.1.17)). Since there is no textual evidence for the existence of two separate letters, it is better to assume that this doxology marks the end of a major section of the letter.
+[[to whom be the glory and the power forever and ever. Amen]]: This doxology has led some to suggest that one original letter of Peter ended here and that another one was added to it. Doxologies in the New Testament do appear at the end of letters ([Rom 16:25-27](Rom.16.25-Rom.16.27); [Phil 4:20](Phil.4.20); [Heb 13:21](Heb.13.21); [2 Pet 3:18](2Pet.3.18); [Jude 1:24-25](Jude.1.24-Jude.1.25)), but also at the end of sections within letters ([Rom 11:36](Rom.11.36); [Gal 1:5](Gal.1.5); [Eph 3:21](Eph.3.21); [1 Tim 1:17](1Tim.1.17)). Since there is no textual evidence for the existence of two separate letters, it is better to assume that this doxology marks the end of a major section of the letter.
 
 ## 1Pet.4.12-1Pet.4.19
 
@@ -269,7 +270,7 @@ Peter instructs Christians one last time about the way to face the trials that w
 
 ## 1Pet.4.12
 
-[[don’t be surprised]]: Christians, especially those seeking to lead godly lives, can expect to face the hostility of a sinful world (see [John 16:33](John.16.33); [Acts 14:22](Acts.14.22); [Rom 8:17](Rom.8.17); [Phil 1:29](Phil.1.29)).
+[[do not be surprised]]: Christians, especially those seeking to lead godly lives, can expect to face the hostility of a sinful world (see [John 16:33](John.16.33); [Acts 14:22](Acts.14.22); [Rom 8:17](Rom.8.17); [Phil 1:29](Phil.1.29)).
 
 ## 1Pet.4.13
 
@@ -277,7 +278,7 @@ Christians are called to suffer with Christ in order to be glorified with him (s
 
 ## 1Pet.4.14
 
-[[If you are insulted because you bear the name of Christ, you will be blessed]] (literally *you are blessed when you are reproached*): This verse reflects Jesus’ teaching in [Matt 5:11-12](Matt.5.11-Matt.5.12).
+[[If you are insulted for the name of Christ, you are blessed]]: This verse reflects Jesus’ teaching in [Matt 5:11-12](Matt.5.11-Matt.5.12).
 
 ## 1Pet.4.16
 
@@ -285,11 +286,11 @@ Although evidence is very fragmentary, it is likely that the label [[Christian]]
 
 ## 1Pet.4.17
 
-God’s [[judgment]] is often pictured as beginning [[with God’s household]]—i.e., with his own people—as a means of purifying them ([Jer 25:29](Jer.25.29); [Ezek 9:5-6](Ezek.9.5-Ezek.9.6); [Mal 3:1-6](Mal.3.1-Mal.3.6)).
+God’s [[judgment]] is often pictured as beginning [[with the family of God]]—i.e., with his own people—as a means of purifying them ([Jer 25:29](Jer.25.29); [Ezek 9:5-6](Ezek.9.5-Ezek.9.6); [Mal 3:1-6](Mal.3.1-Mal.3.6)).
 
 ## 1Pet.5.1-1Pet.5.14
 
-Peter ends the letter with final exhortations to [[elders]] ([5:1-4](1Pet.5.1-1Pet.5.4)), to [[younger]] people ([5:5](1Pet.5.5)), and to the church as a whole ([5:5-11](1Pet.5.5-1Pet.5.11)). These exhortations are followed by final greetings and a closing ([5:12-14](1Pet.5.12-1Pet.5.14)).
+Peter ends the letter with final exhortations to [[elders]] ([5:1-4](1Pet.5.1-1Pet.5.4)), to [[young men]] ([5:5](1Pet.5.5)), and to the church as a whole ([5:5-11](1Pet.5.5-1Pet.5.11)). These exhortations are followed by final greetings and a closing ([5:12-14](1Pet.5.12-1Pet.5.14)).
 
 ## 1Pet.5.1-1Pet.5.4
 
@@ -297,15 +298,15 @@ Peter ends the letter with final exhortations to [[elders]] ([5:1-4](1Pet.5.1-1P
 
 ## 1Pet.5.2
 
-[[Care for the flock]] (literally *Shepherd the flock*): Our word *pastor* comes from New Testament imagery of a shepherd pasturing his flock.
+[[Be shepherds of God’s flock]]: Our word *pastor* comes from New Testament imagery of a shepherd pasturing his flock.
 
 ## 1Pet.5.5
 
-[[You who are younger]]: This phrase, in contrast to the elders, might refer to a particular class of ministers, perhaps elders in training or those who assisted the elders in various ways. But probably it simply denotes the younger individuals in the church (see, e.g., [1 Jn 2:12-14](1John.2.12-1John.2.14)).
+[[Young men]]: This phrase, in contrast to the elders, might refer to a particular class of ministers, perhaps elders in training or those who assisted the elders in various ways. But probably it simply denotes the younger individuals in the church (see, e.g., [1 Jn 2:12-14](1John.2.12-1John.2.14)).
 
 ## 1Pet.5.9
 
-[[family of believers]]: Greek *adelphoi,* a term that refers to people, both male and female, who are members of the same family. • [[all over the world]]: Persecution was not confined to the churches of Asia Minor. In various forms and with varying intensity, Christians were persecuted almost everywhere the Good News about Jesus Christ was preached. Peter reminds his readers of this to console them and encourage them to emulate those who had successfully endured the test of suffering.
+[[your brothers]]: Greek *adelphoi,* a term that refers to people, both male and female, who are members of the same family. • [[throughout the world]]: Persecution was not confined to the churches of Asia Minor. In various forms and with varying intensity, Christians were persecuted almost everywhere the Good News about Jesus Christ was preached. Peter reminds his readers of this to console them and encourage them to emulate those who had successfully endured the test of suffering.
 
 ## 1Pet.5.10
 
@@ -313,7 +314,7 @@ Peter ends the letter with final exhortations to [[elders]] ([5:1-4](1Pet.5.1-1P
 
 ## 1Pet.5.12
 
-[[with the help of]]: This phrase identifies Silas as the *amanuensis,* the person who wrote the words as Peter directed. • [[Silas]] (Greek *Silvanus*): Silas is the shortened form of Silvanus; both names refer to the same individual. Silas was Paul’s constant colleague after the time of the council in Jerusalem ([Acts 15:40](Acts.15.40); [16:19](Acts.16.19); [17:10](Acts.17.10), [14-15](Acts.17.14-Acts.17.15); [18:5](Acts.18.5); [2 Cor 1:19](2Cor.1.19); [1 Thes 1:1](1Thess.1.1); [2 Thes 1:1](2Thess.1.1)). We are not sure how Silas ended up with Peter in Rome, but he may have traveled with or followed Paul ([Acts 27:1–28:31](Acts.27.1-Acts.28.31)).
+[[Through Silvanus]]: This phrase identifies Silvanus as the *amanuensis,* the person who wrote the words as Peter directed. • [[Silvanus]]: Silas is the shortened form of Silvanus; both names refer to the same individual. Silas was Paul’s constant colleague after the time of the council in Jerusalem ([Acts 15:40](Acts.15.40); [16:19](Acts.16.19); [17:10](Acts.17.10), [14-15](Acts.17.14-Acts.17.15); [18:5](Acts.18.5); [2 Cor 1:19](2Cor.1.19); [1 Thes 1:1](1Thess.1.1); [2 Thes 1:1](2Thess.1.1)). We are not sure how Silas ended up with Peter in Rome, but he may have traveled with or followed Paul ([Acts 27:1–28:31](Acts.27.1-Acts.28.31)).
 
 ## 1Pet.5.13
 
