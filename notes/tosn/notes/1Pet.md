@@ -14,7 +14,7 @@ Peter opens like any letter of his day: writer, readers, greeting. But every phr
 
 ## 1Pet.1.2
 
-The three phrases of this verse explain what it means to be elect ([1:1](1Pet.1.1)), and they name Father, Spirit and Son. • [[according to the foreknowledge of God the Father]]: *Foreknowledge* here is more than knowing facts in advance. It is God's prior, purposeful regard for his people, the settled love from which his choosing comes. The same word is used of Christ in [1:20](1Pet.1.20): he too was "known before the foundation of the world." • [[sanctified by the Spirit]]: The Spirit sets them apart to God; this is how God's choice takes effect in their lives (cp. [2 Thes 2:13](2Thess.2.13)). • [[for obedience to Jesus Christ and sprinkling by His blood]]: The Greek can also be read "for obedience and for sprinkling with the blood of Jesus Christ," which is the more natural reading. Either way the background is the covenant at Sinai: the people promised to obey, and Moses sprinkled them with the blood of the covenant ([Exod 24:3-8](Exod.24.3-Exod.24.8)). God chose these believers to bring them into covenant with himself through Christ's blood. • [[Grace and peace be yours in abundance]]: The greeting is a prayer. The letter ends where it begins, with God's grace ([5:12](1Pet.5.12)) and peace ([5:14](1Pet.5.14)).
+The three phrases of this verse explain what it means to be elect ([1:1](1Pet.1.1)), and they name Father, Spirit and Son. • [[according to the foreknowledge of God the Father]]: *Foreknowledge* here is more than knowing facts in advance. It is God's prior, purposeful regard for his people, the settled love from which his choosing comes. The same word is used of Christ in [1:20](1Pet.1.20): he too was "known before the foundation of the world." • [[sanctified by the Spirit]]: The Spirit sets them apart to God; this is how God's choice takes effect in their lives (cp. [2 Thes 2:13](2Thess.2.13)). • [[for obedience to Jesus Christ and sprinkling by His blood]]: The Greek is most naturally read "for obedience and for sprinkling with the blood of Jesus Christ" (the BSB joins "Jesus Christ" to obedience). Either way the background is the covenant at Sinai: the people promised to obey, and Moses sprinkled them with the blood of the covenant ([Exod 24:3-8](Exod.24.3-Exod.24.8)). God chose these believers to bring them into covenant with himself through Christ's blood. • [[Grace and peace be yours in abundance]]: The greeting is a prayer. The letter ends where it begins, with God's grace ([5:12](1Pet.5.12)) and peace ([5:14](1Pet.5.14)).
 
 ## 1Pet.1.3-1Pet.1.12
 
@@ -34,11 +34,11 @@ Most New Testament letters follow the greeting with a thanksgiving. Peter bursts
 
 ## 1Pet.1.6
 
-[[In this you greatly rejoice]]: *This* is the whole hope of [1:3-5](1Pet.1.3-1Pet.1.5). The verb is present: they rejoice now, not only later. Joy and grief live side by side, because the grief is [[for a little while]] and the hope is forever. • [[you may have had to suffer]]: The Greek means "if it must be": trials are not random, and they come only as God permits (cp. [3:17](1Pet.3.17); [4:19](1Pet.4.19)). The readers have already been grieved by them.
+[[In this you greatly rejoice]]: *This* is the whole hope of [1:3-5](1Pet.1.3-1Pet.1.5). The verb is present: they rejoice now, not only later. Joy and grief live side by side, because the grief is [[for a little while]] and the hope is forever. • [[you may have had to suffer]]: The Greek means "if it must be": trials are not random, and they come only as God wills (cp. [3:17](1Pet.3.17); [4:19](1Pet.4.19)). The readers have already been grieved by them.
 
 ## 1Pet.1.7
 
-[[the proven character of your faith]]: Trials do not create faith; they show it to be genuine. • [[more precious than gold, which perishes even though refined by fire]]: Gold is tested in the furnace even though it will one day perish. Faith is worth far more and will not perish, so of course God tests it. • [[praise, glory, and honor at the revelation of Jesus Christ]]: These are what God will give to his tested people when Christ appears (cp. [5:4](1Pet.5.4)). Their faith will be *found* to his praise, and to theirs.
+[[the proven character of your faith]]: Trials do not create faith; they show it to be genuine. • [[more precious than gold, which perishes even though refined by fire]]: Gold is tested in the furnace even though it will one day perish. Faith is worth far more and will not perish, so of course God tests it. • [[praise, glory, and honor at the revelation of Jesus Christ]]: These are what God will give to his tested people when Christ appears (cp. [5:4](1Pet.5.4)). Praise to God is the final outcome too ([4:11](1Pet.4.11)), but here it is the tested believers whom God honors.
 
 ## 1Pet.1.8-1Pet.1.9
 
@@ -78,11 +78,11 @@ The first major section of the letter. Because of all God has done ([1:3-12](1Pe
 
 ## 1Pet.1.17
 
-[[Since you call on a Father who judges each one’s work impartially]]: The God they pray to as Father is also the Judge, and he plays no favorites. Being his children does not exempt them from his evaluation of their lives (cp. [4:17](1Pet.4.17)). • [[in reverent fear]]: Not terror of rejection (they have been redeemed, [1:18-19](1Pet.1.18-1Pet.1.19)) but the serious reverence owed to the holy God. In 1 Peter, fear is always directed to God, never to people ([3:6](1Pet.3.6), [14](1Pet.3.14)). • [[during your stay as foreigners]]: Their time in this world is a temporary residence (see [1:1](1Pet.1.1); [2:11](1Pet.2.11)).
+[[Since you call on a Father who judges each one’s work impartially]]: The God they pray to as Father is also the Judge, and he plays no favorites. Being his children does not exempt them from his evaluation of their lives (cp. [4:17](1Pet.4.17)). • [[in reverent fear]]: Not terror of rejection (they have been redeemed, [1:18-19](1Pet.1.18-1Pet.1.19)) but the serious reverence owed to the holy God. In 1 Peter believers are to fear God and not people ([2:17](1Pet.2.17); [3:6](1Pet.3.6), [14](1Pet.3.14)). • [[during your stay as foreigners]]: Their time in this world is a temporary residence (see [1:1](1Pet.1.1); [2:11](1Pet.2.11)).
 
 ## 1Pet.1.18
 
-[[you were redeemed]]: To *redeem* is to set free by paying a price. • [[the empty way of life you inherited from your forefathers]]: *Empty* is the Old Testament's word for idols and the customs built around them: worthless, unable to save. Most of Peter's readers had been raised in pagan religion, and family and civic tradition held them fast until Christ set them free. The price was not [[silver or gold]]. Isaiah had promised Israel, "without money you will be redeemed" ([Isa 52:3](Isa.52.3)); Peter shows the price that was paid instead.
+[[you were redeemed]]: To *redeem* is to set free by paying a price. • [[the empty way of life you inherited from your forefathers]]: *Empty* is the Old Testament's word for idols and the customs built around them: worthless, unable to save. Most of Peter's readers had been raised in pagan religion, and family and civic tradition held them fast until Christ set them free. The price was not [[silver or gold]]. Peter borrows Isaiah's words about Israel's redemption from exile ("without money you will be redeemed," [Isa 52:3](Isa.52.3)): God does not buy his people back with money. Here the price is named: Christ's blood.
 
 ## 1Pet.1.19
 
@@ -110,7 +110,7 @@ The first major section of the letter. Because of all God has done ([1:3-12](1Pe
 
 ## 1Pet.2.2
 
-[[Like newborn babies, crave pure spiritual milk]]: Peter is describing all believers, not only new ones: God has given them new birth ([1:23](1Pet.1.23)), so they need what a newborn needs. The *milk* is God's word, the gospel just mentioned ([1:23-25](1Pet.1.23-1Pet.1.25)). The Greek word for *spiritual* is related to the word for "word," and *pure* means free of deceit, unlike the deceit they are to put off ([2:1](1Pet.2.1)). • [[so that by it you may grow up in your salvation]]: God's word nourishes believers all the way to final salvation.
+[[Like newborn babies, crave pure spiritual milk]]: Peter is describing all believers, not only new ones: God has given them new birth ([1:23](1Pet.1.23)), so they need what a newborn needs. The *milk* is most likely God's word, the gospel just mentioned ([1:23-25](1Pet.1.23-1Pet.1.25)). The Greek word for *spiritual* is related to the word for "word," and *pure* means free of deceit, unlike the deceit they are to put off ([2:1](1Pet.2.1)). • [[so that by it you may grow up in your salvation]]: God's word nourishes believers all the way to final salvation.
 
 ## 1Pet.2.3
 
@@ -126,7 +126,7 @@ Peter now tells suffering believers who they are. Christ is the living stone, re
 
 ## 1Pet.2.5
 
-[[like living stones, are being built into a spiritual house]]: God is building his people into a house where he dwells. It is a temple in which the whole people serve as priests. Peter does not call it a replacement for the Jerusalem temple or for the sanctuary God promised Israel ([Ezek 37:26-28](Ezek.37.26-Ezek.37.28)). • [[to be a holy priesthood, offering spiritual sacrifices acceptable to God through Jesus Christ]]: Every believer is a priest. The sacrifices are not animals but lives given to God: praise, prayer and doing good (cp. [Rom 12:1](Rom.12.1); [Heb 13:15-16](Heb.13.15-Heb.13.16)). They are acceptable only *through Jesus Christ*.
+[[like living stones, are being built into a spiritual house]]: God is building his people into a house where he dwells. It is a temple in which the whole people serve as priests. Peter does not call it a replacement for the Jerusalem temple or for the sanctuary God promised Israel ([Ezek 37:26-28](Ezek.37.26-Ezek.37.28)). • [[to be a holy priesthood, offering spiritual sacrifices acceptable to God through Jesus Christ]]: Together, God's people form a priesthood. The sacrifices are not animals but lives given to God: praise, prayer and doing good (cp. [Rom 12:1](Rom.12.1); [Heb 13:15-16](Heb.13.15-Heb.13.16)). They are acceptable only *through Jesus Christ*.
 
 ## 1Pet.2.6-1Pet.2.8
 
@@ -138,11 +138,11 @@ Three Old Testament passages each picture Christ as a stone: the chosen [[corner
 
 ## 1Pet.2.7
 
-[[To you who believe, then, this stone is precious]]: The Greek can also mean "to you who believe is the honor." Either way, the honor God gives the stone belongs also to those who trust in him.
+[[To you who believe, then, this stone is precious]]: The Greek most likely means "the honor is for you who believe." It answers the promise just given, that the one who believes "will never be put to shame" ([2:6](1Pet.2.6)). The honor God gives the stone belongs also to those who trust in him.
 
 ## 1Pet.2.8
 
-[[They stumble because they disobey the word—and to this they were appointed]]: What they are *appointed* to is the stumbling that follows their disobedience. They stumble because they reject the gospel, and God has ordained that rejecting Christ leads to that fall. Peter holds together God's sovereignty and human responsibility without explaining how they fit.
+[[They stumble because they disobey the word—and to this they were appointed]]: They stumble over Christ by refusing to obey the gospel, and this is what God appointed for them. The stumbling is their own act of unbelief, yet it does not fall outside God's purpose. Some read the appointment as covering the unbelief itself as well. Peter holds together God's sovereignty and human responsibility without explaining how they fit.
 
 ## 1Pet.2.9
 
@@ -150,7 +150,7 @@ Three Old Testament passages each picture Christ as a stone: the chosen [[corner
 
 ## 1Pet.2.10
 
-[[Once you were not a people, but now you are the people of God]]: The words echo [Hos 1:9-10](Hos.1.9-Hos.1.10) and [2:23](Hos.2.23). In Hosea, God promises to take back unfaithful Israel; Peter sees the same mercy reaching Gentiles who were never God's people.
+[[Once you were not a people, but now you are the people of God]]: The words echo [Hos 1:9-10](Hos.1.9-Hos.1.10) and [2:23](Hos.2.23). In Hosea, God promises to take back unfaithful Israel; Peter sees the same mercy reaching Gentiles who were never God's people, without cancelling Hosea's promise to Israel.
 
 ## 1Pet.2.11-1Pet.4.11
 
@@ -158,19 +158,19 @@ The second major section. Peter shows how God's people live as foreigners among 
 
 ## 1Pet.2.11
 
-[[Beloved, I urge you]]: This tender address opens the letter's two main sections (here and [4:12](1Pet.4.12)). • [[as foreigners and exiles]]: This is what they really are, not merely what they are like. They belong to God and to his coming inheritance, so they live where they are as residents without native status, as Abraham did ([Gen 23:4](Gen.23.4); cp. [Ps 39:12](Ps.39.12)). Some may also have been foreigners in a legal sense, but Peter grounds the status in their calling ([1:1-2](1Pet.1.1-1Pet.1.2), [17-19](1Pet.1.17-1Pet.1.19)). • [[to abstain from the desires of the flesh, which war against your soul]]: A foreigner does not take on the habits of the place where he lodges. These desires are waging a campaign against the whole person.
+[[Beloved, I urge you]]: This tender address opens the letter's second and third main sections (here and [4:12](1Pet.4.12)). • [[as foreigners and exiles]]: This is what they really are, not merely what they are like. They belong to God and to his coming inheritance, so they live where they are as residents without native status, as Abraham did ([Gen 23:4](Gen.23.4); cp. [Ps 39:12](Ps.39.12)). Some may also have been foreigners in a legal sense, but Peter grounds the status in their calling ([1:1-2](1Pet.1.1-1Pet.1.2), [17-19](1Pet.1.17-1Pet.1.19)). • [[to abstain from the desires of the flesh, which war against your soul]]: A foreigner does not take on the habits of the place where he lodges. These desires are waging a campaign against the whole person.
 
 ## 1Pet.2.12
 
-[[Conduct yourselves with such honor among the Gentiles]]: *Gentiles* here means their unbelieving neighbors, as in [4:3](1Pet.4.3). • [[though they slander you as evildoers, they may see your good deeds]]: The Greek suggests "in the very thing they slander you for." The conduct now called wrongdoing is the conduct they will watch and be moved by. • [[glorify God on the day He visits us]]: Literally "on the day of visitation." In the Old Testament God "visits" to deliver or to judge ([Gen 50:24](Gen.50.24); [Isa 10:3](Isa.10.3)). Here it most likely means the day God comes in Christ, and *glorify God* means willing praise: Peter hopes that some who slander believers now will be won to faith by their good lives (cp. [3:1](1Pet.3.1); [Matt 5:16](Matt.5.16)).
+[[Conduct yourselves with such honor among the Gentiles]]: *Gentiles* here means their unbelieving neighbors, as in [4:3](1Pet.4.3). • [[though they slander you as evildoers, they may see your good deeds]]: The Greek suggests "in the very thing they slander you for." The conduct now called wrongdoing is the conduct they will watch and be moved by. • [[glorify God on the day He visits us]]: Literally "on the day of visitation." In the Old Testament God "visits" to deliver or to judge ([Gen 50:24](Gen.50.24); [Isa 10:3](Isa.10.3)). Here it most likely means the day God comes at the end, when Christ is revealed ([1:7](1Pet.1.7), [13](1Pet.1.13)); some take it as any day God visits a person with salvation. Either way, *glorify God* means willing praise: Peter hopes that some who slander believers now will be won to faith by their good lives (cp. [3:1](1Pet.3.1); [Matt 5:16](Matt.5.16)).
 
 ## 1Pet.2.13-1Pet.3.7
 
-Peter applies the call to good conduct to life under rulers ([2:13-17](1Pet.2.13-1Pet.2.17)), to household slaves ([2:18-25](1Pet.2.18-1Pet.2.25)), and to wives and husbands ([3:1-7](1Pet.3.1-1Pet.3.7)). Many teachers of the time gave such instructions for households, and other New Testament letters do too ([Eph 5:21–6:9](Eph.5.21-Eph.6.9); [Col 3:18–4:1](Col.3.18-Col.4.1)). Peter's version stands out: he speaks to the weaker party first, grounds everything in the Lord, and shows Christ walking the same road.
+Peter applies the call to good conduct to life under rulers ([2:13-17](1Pet.2.13-1Pet.2.17)), to household slaves ([2:18-25](1Pet.2.18-1Pet.2.25)), and to wives and husbands ([3:1-7](1Pet.3.1-1Pet.3.7)). Many teachers of the time gave such instructions for households, and other New Testament letters do too ([Eph 5:21–6:9](Eph.5.21-Eph.6.9); [Col 3:18–4:1](Col.3.18-Col.4.1)). Peter's version stands out: he speaks to slaves as full members of the church but gives no word to masters, he addresses wives whose husbands do not believe, he grounds everything in the Lord, and he shows Christ walking the same road.
 
 ## 1Pet.2.13
 
-[[Submit yourselves for the Lord’s sake]]: Submission means willingly placing oneself under someone in an ordered relationship. It is done *for the Lord's sake*, that is, for Jesus, and so it is limited by obedience to God. • [[to every human institution]]: The Greek word usually means "creature," so this may mean "every human creature" in authority over you, with the king and governors as the first examples. • [[to the king as the supreme authority]]: In Peter's day *the king* was the Roman emperor. Peter probably wrote in the early 60s, before Nero turned on the Christians of Rome in AD 64.
+[[Submit yourselves for the Lord’s sake]]: Submission means willingly placing oneself under someone in an ordered relationship. It is done *for the Lord's sake*, most likely for Jesus, and so it is limited by obedience to God. • [[to every human institution]]: The Greek word normally means "creature," and that is probably its sense here: every human being set in authority over you, with the king and governors as the examples. They are creatures under the Creator, not gods. • [[to the king as the supreme authority]]: In Peter's day *the king* was the Roman emperor. Peter probably wrote in the early 60s, before Nero turned on the Christians of Rome in AD 64.
 
 ## 1Pet.2.14
 
@@ -226,11 +226,11 @@ The last of the household instructions concerns marriage. Peter speaks especiall
 
 ## 1Pet.3.1-1Pet.3.2
 
-[[Wives, in the same way, submit yourselves to your husbands]]: *In the same way* links this to the submission of citizens and slaves ([2:13](1Pet.2.13), [18](1Pet.2.18)): a similar posture, not the same status. Wives are not called slaves, and husbands are told their wives are fellow heirs ([3:7](1Pet.3.7)). Submission is to *their own* husbands, not to men in general, and it is limited by obedience to God: these wives have already broken with their husbands' religion by believing. • [[even if they refuse to believe the word, they will be won over without words]]: A wordplay. Husbands who reject *the word* of the gospel may be won *without a word*, by watching their wives' conduct. Peter does not forbid speaking (cp. [3:15](1Pet.3.15)); he says a godly life can do what argument may not. • [[your pure and reverent demeanor]]: Literally "your pure conduct in fear," that is, lived in the fear of God.
+[[Wives, in the same way, submit yourselves to your husbands]]: *In the same way* links this to the submission of citizens and slaves ([2:13](1Pet.2.13), [18](1Pet.2.18)): a similar posture, not the same status. Wives are not called slaves, and husbands are told their wives are fellow heirs ([3:7](1Pet.3.7)). Submission is to *their own* husbands, not to men in general, and it is limited by obedience to God: these wives have already broken with their husbands' religion by believing. The command is for every Christian wife, and Peter grounds it in the example of the holy women of old ([3:5-6](1Pet.3.5-1Pet.3.6)). • He then presses it into the hardest case: [[even if they refuse to believe the word, they will be won over without words]]: A wordplay. Husbands who reject *the word* of the gospel may be won *without a word*, by watching their wives' conduct. Peter does not forbid speaking (cp. [3:15](1Pet.3.15)); he says a godly life can do what argument may not. • [[your pure and reverent demeanor]]: Literally "your pure conduct in fear," that is, lived in the fear of God.
 
 ## 1Pet.3.3-1Pet.3.4
 
-[[Your beauty should not come from outward adornment, such as braided hair or gold jewelry or fine clothes]]: The list includes clothes, which Peter obviously does not forbid. So he is not banning jewelry or hairstyles; he is saying where real beauty comes from. • [[the unfading beauty of a gentle and quiet spirit, which is precious in God’s sight]]: Gold perishes ([1:7](1Pet.1.7), [18](1Pet.1.18)); a gentle and quiet spirit does not. *Precious* is the word used for costly jewelry: this is the adornment God values.
+[[Your beauty should not come from outward adornment, such as braided hair or gold jewelry or fine clothes]]: The list includes clothes, which Peter obviously does not forbid. So he is not banning jewelry or hairstyles; he is saying where real beauty comes from. • [[the unfading beauty of a gentle and quiet spirit, which is precious in God’s sight]]: Gold perishes ([1:7](1Pet.1.7), [18](1Pet.1.18)); a gentle and quiet spirit does not. *Precious* is the word used for costly jewelry: this is the adornment God values (cp. [1 Tim 2:9-10](1Tim.2.9-1Tim.2.10)).
 
 ## 1Pet.3.5-1Pet.3.6
 
@@ -254,7 +254,7 @@ The last of the household instructions concerns marriage. Peter speaks especiall
 
 ## 1Pet.3.10-1Pet.3.12
 
-Peter grounds the command in [Ps 34:12-16](Ps.34.12-Ps.34.16), the psalm he alluded to in [2:3](1Pet.2.3). In the psalm, *life* and *good days* meant long life in the land; for Peter's readers they point to life with God now and forever. The psalm's call is for the tongue ([[must keep his tongue from evil]]), for conduct ([[He must turn from evil and do good]]), and for peace. Its ground is the Lord himself: [[the eyes of the Lord are on the righteous]], [[But the face of the Lord is against those who do evil]]. Believers need not take revenge: the Lord sees, hears and judges.
+Peter grounds the command in [Ps 34:12-16](Ps.34.12-Ps.34.16), the psalm he quoted in [2:3](1Pet.2.3). In the psalm, *life* and *good days* meant long life in the land; for Peter's readers they point to life with God now and forever. The psalm's call is for the tongue ([[must keep his tongue from evil]]), for conduct ([[He must turn from evil and do good]]), and for peace. Its ground is the Lord himself: [[the eyes of the Lord are on the righteous]], [[But the face of the Lord is against those who do evil]]. Believers need not take revenge: the Lord sees, hears and judges.
 
 ## 1Pet.3.13-1Pet.4.6
 
@@ -290,7 +290,7 @@ This is one of the hardest passages in the New Testament, but its main point is 
 
 ## 1Pet.3.19-1Pet.3.20
 
-[[in whom He also went and preached to the spirits in prison]]: The going happened in his new, resurrected life. The same Greek verb for *went* is used in [3:22](1Pet.3.22) of his going into heaven, so this is most naturally part of his triumphant ascent, not a descent into the place of the dead. • Who are [[the spirits in prison]]? Three main views: (1) the dead, offered a second chance after death; (2) the people of Noah's day, to whom Christ preached through Noah; (3) evil spirits, fallen angels held in confinement. The third fits best. In the New Testament, "spirits" used this way, without further description, refers to non-human spirits; their disobedience is set [[in the days of Noah]], when [Gen 6:1-4](Gen.6.1-Gen.6.4) records a rebellion before the flood (cp. [2 Pet 2:4-5](2Pet.2.4-2Pet.2.5); [Jude 1:6](Jude.1.6)); and [3:22](1Pet.3.22) ends with the spiritual powers subject to Christ. The view that Christ preached through Noah deserves serious consideration. Nothing here offers anyone a second chance after death. • [[preached]]: The word means to announce as a herald, not specifically to preach the gospel. Christ proclaimed his victory, which for these spirits meant their judgment. • [[when God waited patiently]]: God's patience held back judgment while the ark was being built.
+[[in whom He also went and preached to the spirits in prison]]: The going happened in his new, resurrected life. The same Greek verb for *went* is used in [3:22](1Pet.3.22) of his going into heaven, so this is most naturally part of his triumphant ascent, not a descent into the place of the dead. • Who are [[the spirits in prison]]? Three main views: (1) the dead, offered a second chance after death; (2) the people of Noah's day, to whom Christ preached through Noah; (3) evil spirits, fallen angels held in confinement. The third fits best. In the New Testament, "spirits" used this way, without further description, refers to non-human spirits; their disobedience is set [[in the days of Noah]], when, on a common reading of [Gen 6:1-4](Gen.6.1-Gen.6.4), angels rebelled before the flood (cp. [2 Pet 2:4-5](2Pet.2.4-2Pet.2.5); [Jude 1:6](Jude.1.6)); and [3:22](1Pet.3.22) ends with the spiritual powers subject to Christ. The view that Christ preached through Noah deserves serious consideration. Nothing here offers anyone a second chance after death. • [[preached]]: The word means to announce as a herald, not specifically to preach the gospel. Christ proclaimed his victory, which for these spirits meant their judgment. • [[when God waited patiently]]: God's patience held back judgment while the ark was being built.
 
 ## 1Pet.3.20
 
@@ -298,7 +298,7 @@ This is one of the hardest passages in the New Testament, but its main point is 
 
 ## 1Pet.3.21
 
-[[And this water symbolizes the baptism that now saves you also]]: The flood waters correspond to baptism. As the eight were brought through the waters of judgment into a new world, so believers pass through judgment, borne by Christ, into new life, and baptism marks it. • [[not the removal of dirt from the body]]: Peter immediately rules out any idea that the rite itself saves. • [[but the pledge of a clear conscience toward God]]: The Greek word most likely means "an appeal": in baptism the believer appeals to God, from a heart made clean by faith (or, possibly, for a clean conscience). • [[through the resurrection of Jesus Christ]]: What saves is Christ's death and resurrection; baptism is the believer's response of faith, not the cause of salvation.
+[[And this water symbolizes the baptism that now saves you also]]: The flood waters correspond to baptism. As the eight were brought through the waters of judgment into a new world, so believers pass through judgment, borne by Christ, into new life, and baptism marks it. • [[not the removal of dirt from the body]]: Peter immediately rules out any idea that the rite itself saves. • [[but the pledge of a clear conscience toward God]]: The Greek word most likely means "an appeal" (the BSB's "pledge" is the other main view): in baptism the believer appeals to God, from a heart made clean by faith (or, possibly, for a clean conscience). Baptism is the expected response of faith. • [[through the resurrection of Jesus Christ]]: What saves is Christ's death and resurrection; baptism is the believer's response of faith, not the cause of salvation.
 
 ## 1Pet.3.22
 
@@ -322,7 +322,7 @@ This is one of the hardest passages in the New Testament, but its main point is 
 
 ## 1Pet.4.6
 
-[[That is why the gospel was preached even to those who are now dead]]: These are believers who heard the gospel while alive and have since died. This is not the same event as [3:19](1Pet.3.19), and it offers no second chance after death. • [[so that they might be judged as men in the flesh, but live according to God in the spirit]]: They suffered the common human sentence of death, and perhaps their neighbors' contempt too, but God gives them life. What happened to Christ ([3:18](1Pet.3.18)) is the pattern for those who die in him.
+[[That is why the gospel was preached even to those who are now dead]]: Most likely these are believers who heard the gospel while alive and have since died. This is probably not the same event as [3:19](1Pet.3.19), and on any reading it offers no second chance after death. • [[so that they might be judged as men in the flesh, but live according to God in the spirit]]: They suffered the common human sentence of death, and perhaps their neighbors' contempt too, but God gives them life. What happened to Christ ([3:18](1Pet.3.18)) is the pattern for those who die in him.
 
 ## 1Pet.4.7-1Pet.4.11
 
@@ -370,7 +370,7 @@ The third major section. Peter speaks plainly about the fiery trial they are fac
 
 ## 1Pet.4.16
 
-[[But if you suffer as a Christian]]: *Christian* was a name outsiders gave to Christ's followers ([Acts 11:26](Acts.11.26); [26:28](Acts.26.28)), and here it is used in accusation. To suffer "as a Christian" is to suffer for nothing but belonging to Christ. Such suffering carries no shame. • [[glorify God that you bear that name]]: Most manuscripts read "in this name," as the BSB translates; others read "in this matter." Either way, bearing Christ's name is a reason to praise God, not to hide.
+[[But if you suffer as a Christian]]: *Christian* was a name outsiders gave to Christ's followers ([Acts 11:26](Acts.11.26); [26:28](Acts.26.28)), and here it is used in accusation. To suffer "as a Christian" is to suffer for nothing but belonging to Christ. Such suffering carries no shame. • [[glorify God that you bear that name]]: The earliest manuscripts read "in this name," as the BSB translates; many later ones, and the standard printed Greek text, read "in this matter." Either way, bearing Christ's name is a reason to praise God, not to hide.
 
 ## 1Pet.4.17
 
@@ -426,7 +426,7 @@ Peter draws the threads of the letter together: humble trust in God, alert resis
 
 ## 1Pet.5.9
 
-[[Resist him, standing firm in your faith]]: The weapon is not force but steady trust in God (cp. [Jas 4:7](Jas.4.7)). • [[in the knowledge that your brothers throughout the world are undergoing the same kinds of suffering]]: Their suffering is neither unique nor a sign that God has abandoned them. The worldwide family of believers (Greek *adelphotēs*, "brotherhood"; see [2:17](1Pet.2.17)) is going through the same thing.
+[[Resist him, standing firm in your faith]]: The weapon is not force but steady trust in God (cp. [Jas 4:7](Jas.4.7)). • [[in the knowledge that your brothers throughout the world are undergoing the same kinds of suffering]]: Their suffering is neither unique nor a sign that God has abandoned them. The worldwide family of believers (Greek *adelphotēs*, "brotherhood," which includes sisters; see [2:17](1Pet.2.17)) is going through the same thing.
 
 ## 1Pet.5.10
 
@@ -446,7 +446,7 @@ The closing: a note on the letter and its carrier, the letter's purpose in one s
 
 ## 1Pet.5.13
 
-[[The church in Babylon, chosen together with you]]: The Greek says "she who is in Babylon, chosen together with you." *She* is almost certainly the church in the city where Peter was writing. *Babylon* is a figurative name. Babylon was the place of Israel's exile ([Ps 137:1](Ps.137.1)), and Peter has addressed his readers as God's dispersed people ([1:1](1Pet.1.1)); the church where he writes lives in exile too. Early Christian tradition and the book of Revelation ([Rev 14:8](Rev.14.8); [17:5](Rev.17.5)) point to Rome, the capital of the world power of the day. • [[my son Mark]]: John Mark, Peter's son in the faith, whose mother's house was a meeting place for the Jerusalem church ([Acts 12:12](Acts.12.12)). He later worked with Paul and Barnabas, and early tradition links his Gospel to Peter's preaching.
+[[The church in Babylon, chosen together with you]]: The Greek says "she who is in Babylon, chosen together with you." *She* is almost certainly the church in the city where Peter was writing. *Babylon* is a figurative name. Babylon was the place of Israel's exile ([Ps 137:1](Ps.137.1)), and Peter has addressed his readers as God's dispersed people ([1:1](1Pet.1.1)); the church where he writes lives in exile too. Early Christian tradition and the book of Revelation ([Rev 14:8](Rev.14.8); [17:5](Rev.17.5)) point to Rome as most likely, the capital of the world power of the day. • [[my son Mark]]: John Mark, Peter's son in the faith, whose mother's house was a meeting place for the Jerusalem church ([Acts 12:12](Acts.12.12)). He later worked with Paul and Barnabas, and early tradition links his Gospel to Peter's preaching.
 
 ## 1Pet.5.14
 
