@@ -21,6 +21,12 @@ Write for a thoughtful church member with an open Bible: someone who wants to un
 5. Greek and Hebrew: give the transliteration and a gloss, then the point. Don't parse for its own sake.
 6. Cite sources only when a claim needs one; use plain text references in notes, not footnotes.
 
+## Writing new notes (Unbound Bible Study Notes)
+
+- Write from the research (barnabaslabs/research), not from the Tyndale note. Read the Tyndale note afterward only to check for anything missed, and do not reuse its wording: these notes are CC0.
+- A book's notes go in `notes/unbound/notes/<Book>.md`; the Tyndale file for that book stays as it is.
+- Header `status: revised` once the book is written and independently checked against the research; `reviewed` after Jack's own review.
+
 ## Revising Tyndale notes
 
 - Re-key each note to BSB wording first, then revise.
