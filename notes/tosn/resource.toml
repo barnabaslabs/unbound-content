@@ -7,7 +7,7 @@ language = "en"
 license = "CC-BY-SA-4.0"
 copyright = "Tyndale Open Study Notes © 2022 Tyndale House Publishers."
 attribution = "Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. Changes: notes are being re-keyed from the New Living Translation to the Berean Standard Bible and revised by Jack Lamb for Unbound Bible; review status shows each book's progress."
-version = "1.1.0"
+version = "1.2.0"
 review_status = "source"
 notes = """
 Imported from Tyndale's own copy of the Study Notes (release 1.25): 16,923 notes on all
@@ -21,6 +21,10 @@ lost their end verse in the source (for example "1:3–2:3" linked to Gen.1.3-2)
 completed from their labels.
 
 Book introductions, theme articles and profiles from the same release are not imported yet.
+
+Revised books: 1 Peter (Dec 2026), rewritten from Jack Lamb's exegesis in barnabaslabs/research
+(passages/1pet/, books/1pet.md). Its header status is `revised`; the resource stays `source`
+until every book is revised.
 """
 
 [source]
