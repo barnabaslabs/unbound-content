@@ -1,0 +1,33 @@
+name: Wording guard
+
+# Only Claude branches (claude/...) may change what the notes say.
+# Other agents' branches may change formatting only. See scripts/check_wording.py.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: read
+
+jobs:
+  wording:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check that only formatting changed
+        env:
+          GITHUB_HEAD_REF: ${{ github.head_ref }}
+          WORDING_OVERRIDE: ${{ contains(github.event.pull_request.labels.*.name, 'wording-ok') }}
+        run: |
+          python3 scripts/check_wording.py \
+            --base ${{ github.event.pull_request.base.sha }} \
+            --head ${{ github.event.pull_request.head.sha }}
