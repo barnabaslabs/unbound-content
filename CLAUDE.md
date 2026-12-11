@@ -12,6 +12,7 @@ Curated, openly licensed content for Unbound Bible (unbound.bible). The build pi
 - **Validate before committing**: `python -m unbound validate <this repo>` from `unbound-app/pipeline`. 0 errors required; read the warnings.
 - **Scripture wording**: when quoting Scripture in notes or articles, quote the BSB exactly. Jack verifies Scripture wording in Logos.
 - Writing in notes and articles follows `docs/style-guide.md`: accessible, pastoral and punchy.
+- **Branches start with `claude/`.** Only Claude branches may change the wording of notes, articles, commentary or dictionaries; other agents may reformat only (see `AGENTS.md`). The Wording guard check enforces this on every pull request.
 
 ## Layout
 

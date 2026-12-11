@@ -1,0 +1,1 @@
+Follow `AGENTS.md` in the repo root. In short: you may change **formatting only** in `notes/`, `articles/`, `commentary/` and `dictionaries/`, never their wording, and never touch `bibles/`. Name your branches `copilot/...`, and run `python3 scripts/check_wording.py --base origin/main` before pushing.
