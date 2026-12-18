@@ -291,3 +291,183 @@ The last message is the sharpest, the only one with no praise. Laodicea is rich,
 ## Rev.3.22
 
 [[He who has an ear, let him hear what the Spirit says to the churches]]: The last call of the seven. What was said to each church is said to all, and to us. Next, a door opens in heaven ([4:1-2](Rev.4.1-Rev.4.2)).
+
+## Rev.4.1-Rev.4.11
+
+Before John sees what must happen, he is shown who rules over it all. A door opens in heaven, and John sees God on his throne, ringed by his court and worshipped without end. Everything that follows comes from this throne.
+
+## Rev.4.1
+
+[[After this I looked and saw a door standing open in heaven]]: "After this" marks the next thing John saw, not a date. The open door is John's way in to see heaven. • [[the voice I had previously heard speak to me like a trumpet]]: Christ's voice ([1:10-12](Rev.1.10-Rev.1.12)). He is the one who calls John up. • [[Come up here]]: Christ calls John alone, and John is "in the Spirit," receiving a vision ([4:2](Rev.4.2)). Some read these words as a picture of the church's rapture. But nothing here says John stands for the church, and commentators of every school agree the verse is about John's vision. Our view of the rapture rests on other texts ([3:10](Rev.3.10)), not on this one. • [[I will show you what must happen after these things]]: Daniel's words again ([Dan 2:29](Dan.2.29); see [1:1](Rev.1.1), [19](Rev.1.19)). The showing of the future starts here. But chapters 4–5 first show what already is: the throne and its worship, and the Lamb who was slain. The things that "must happen" begin when the first seal is opened ([6:1](Rev.6.1)).
+
+## Rev.4.2-Rev.4.3
+
+[[At once I was in the Spirit]]: The second of four times this phrase opens a vision ([1:10](Rev.1.10); [17:3](Rev.17.3); [21:10](Rev.21.10)). • [[I saw a throne standing in heaven, with someone seated on it]]: The center of the scene and of the whole book. The judgments come from this throne ([6:16](Rev.6.16); [16:17](Rev.16.17)), and so does the new creation ([21:5](Rev.21.5)). The one seated is God the Father: the Lord God Almighty ([4:8](Rev.4.8)), the Creator ([4:11](Rev.4.11)), distinct from the Lamb ([5:7](Rev.5.7)). • [[The One seated there looked like jasper and carnelian]]: John describes God only by light and color, as Ezekiel did ([Ezek 1:26-28](Ezek.1.26-Ezek.1.28)). He gives no shape. In the ancient world "jasper" could name several precious stones, so don't press a modern identification. The point is brilliance: the city that has God's glory shines like jasper ([21:11](Rev.21.11)). Carnelian is red. • [[a rainbow that gleamed like an emerald encircled the throne]]: From Ezekiel's vision, where a brightness like a rainbow surrounds the throne ([Ezek 1:28](Ezek.1.28)). Some also see God's mercy here, since it may recall the bow after the flood ([Gen 9:13-16](Gen.9.13-Gen.9.16)). The main point is God's glory.
+
+## Rev.4.4
+
+[[twenty-four elders dressed in white, with golden crowns on their heads]]: The book never says who they are. It shows what they do: they sit on thrones around God, worship him, and lead creation in praise ([4:10-11](Rev.4.10-Rev.4.11); [5:8-14](Rev.5.8-Rev.5.14)). There are two main views. Some take them as representatives of God's redeemed people. "Elders" is a human title; white clothes, crowns and thrones are what Christ promises overcomers ([3:5](Rev.3.5); [2:10](Rev.2.10); [3:21](Rev.3.21)); and the new Jerusalem pairs twelve tribes with twelve apostles ([21:12-14](Rev.21.12-Rev.21.14)). Others take them as an exalted order of heavenly beings, God's council. They speak of the redeemed as "them" ([5:9-10](Rev.5.9-Rev.5.10)), one of them explains the redeemed to John ([7:13-14](Rev.7.13-Rev.7.14)), and they are already enthroned while the saints' reign is still future ([20:4](Rev.20.4)). A third view takes them as angels who represent the redeemed. The evidence points both ways, so we build on none of them. The text does not say they are the raptured church. • The scene may recall Israel's elders, who saw God on Mount Sinai ([Exod 24:9-11](Exod.24.9-Exod.24.11)). That is an illustration, not the source.
+
+## Rev.4.5
+
+[[From the throne came flashes of lightning, rumblings, and peals of thunder]]: Signs of God's majestic, holy presence, ready to act. They come from Ezekiel's vision, where lightning flashed out of the fire ([Ezek 1:13](Ezek.1.13)). Many readers also hear the storm at Sinai, which the scene may recall ([Exod 19:16](Exod.19.16)). The signs return and grow at each turn in the judgments ([8:5](Rev.8.5); [11:19](Rev.11.19); [16:18](Rev.16.18)). • [[Before the throne burned seven torches of fire. These are the seven spirits of God.]]: The book explains its own picture. The seven spirits are the Holy Spirit in his fullness ([1:4](Rev.1.4)). The torches recall the fire among Ezekiel's creatures ([Ezek 1:13](Ezek.1.13)) and Zechariah's seven lamps, a picture of God's Spirit at work ([Zech 4:2-6](Zech.4.2-Zech.4.6); see [5:6](Rev.5.6)).
+
+## Rev.4.6-Rev.4.8
+
+[[something like a sea of glass, as clear as crystal]]: In Ezekiel a crystal expanse lay between the creatures and the throne ([Ezek 1:22](Ezek.1.22)). It probably marks the distance between God and everything else: his holiness and separateness. Later the victors stand on it ([15:2](Rev.15.2)). • [[four living creatures, covered with eyes in front and back]]: They stand at the throne itself and around it, nearer than the elders. They are cherubim, high angelic beings who attend God's throne and lead its worship. Ezekiel saw the same four creatures, full of eyes, and knew them as cherubim ([Ezek 1:5-18](Ezek.1.5-Ezek.1.18); [10:20](Ezek.10.20)). The KJV's "beasts" is misleading: the book keeps that word for the beast ([13:1](Rev.13.1)). • [[like a lion, the second like a calf, the third had a face like a man, and the fourth was like an eagle in flight]]: Ezekiel's four faces, here one face each. They may stand for all living creation: wild and tame, human and bird. Every creature later joins the praise they lead ([5:13](Rev.5.13)), but the text does not say so. Matching them to the four Gospels came later in church history; it is not the meaning. • [[six wings]]: Isaiah's seraphim had six wings ([Isa 6:2](Isa.6.2)). John's creatures join Ezekiel's cherubim and Isaiah's seraphim. • [[Holy, Holy, Holy, is the Lord God Almighty]]: The seraphim's cry ([Isa 6:3](Isa.6.3)). Nowhere else does the Old Testament say "holy" three times. The God of this throne is Isaiah's Holy One, and the judgments to come flow from his holiness. On *Almighty*, see [1:8](Rev.1.8). • [[who was and is and is to come]]: God's name from [1:4](Rev.1.4), [8](Rev.1.8). "Is to come," not "will be": the God enthroned in heaven is about to come in judgment and to reign, as chapters 6–22 unfold.
+
+## Rev.4.9-Rev.4.10
+
+[[whenever the living creatures give glory]]: Not one future event but something that happens again and again. Their worship never stops ([4:8](Rev.4.8)). • [[who lives forever and ever]]: Said twice. After God humbled him, King Nebuchadnezzar praised the one who lives forever, whose kingdom lasts and who does as he wills ([Dan 4:34-37](Dan.4.34-Dan.4.37)). What that proud king learned, the crowned elders do gladly. Every earthly kingdom passes; God's does not. • [[They cast their crowns before the throne]]: Homage. Whatever authority they have comes from the one on the throne, and they say so.
+
+## Rev.4.11
+
+[[Worthy are You, our Lord and God, to receive glory and honor and power]]: God deserves all praise for who he is and what he has done. • [[for You created all things; by Your will they exist and were created]]: The Greek says "they existed and were created," an unusual order. Interpreters explain it in several ways, and none is decisive. The point is plain: everything owes its being to God's will. That is why he alone is worthy. The next chapter praises the Lamb as Redeemer ([5:9](Rev.5.9)).
+
+## Rev.5.1-Rev.5.14
+
+The same throne room, now with a sealed scroll that no one can open. Then the Lamb comes and takes it. Heaven's praise widens in circles until every creature worships God and the Lamb together.
+
+## Rev.5.1
+
+[[a scroll in the right hand of the One seated on the throne]]: In God's hand, the place of authority. The scroll is God's plan for the end: the judgments by which he takes back the world, and the kingdom that follows ([11:15](Rev.11.15)). Its seals are broken one by one ([6:1-8:1](Rev.6.1-Rev.8.1)). • [[It had writing on both sides]]: Like Ezekiel's scroll of lament, mourning and woe ([Ezek 2:9-10](Ezek.2.9-Ezek.2.10)). It is full; nothing is to be added. • [[sealed with seven seals]]: Daniel was told to seal up his book until the time of the end ([Dan 12:4](Dan.12.4)). Now that time has come ([22:10](Rev.22.10)), and the scroll is in the hand of the one who may open it. Seven seals: wholly closed until the Lamb acts. • Some take the scroll as a title deed to the earth or as a will. But when its seals are broken, they release judgments, not an inheritance.
+
+## Rev.5.2-Rev.5.4
+
+[[Who is worthy to break the seals and open the scroll?]]: *Worthy* is the key word of the chapter ([5:4](Rev.5.4), [9](Rev.5.9), [12](Rev.5.12)). The question is not strength but right: who, by what he is and has done, may carry out God's plan? • [[no one in heaven or on earth or under the earth was able to open the scroll]]: All creation is searched, and no one is found.
+
+## Rev.5.5
+
+[[the Lion of the tribe of Judah]]: Jacob called Judah a lion and promised that the ruler's staff would not leave him ([Gen 49:9-10](Gen.49.9-Gen.49.10)). The one who opens the scroll is Israel's promised King. • [[the Root of David]]: Not David's ancestor but the shoot that springs from David's line: Isaiah's royal root of Jesse, whom the nations will seek ([Isa 11:1](Isa.11.1), [10](Isa.11.10)). Jesus claims the title at the end ([22:16](Rev.22.16)). • [[has triumphed to open the scroll]]: The victory is already won, and it gives him the right to open the scroll. How did he win? The next verse shows it: by being slain ([5:9](Rev.5.9); [3:21](Rev.3.21)).
+
+## Rev.5.6
+
+[[Then I saw a Lamb]]: John hears of a Lion and turns to see a Lamb. The Lion conquered by being slain as a Lamb, and he remains both. • [[who appeared to have been slain]]: "Appeared" could suggest that the death only looked real. The Greek means he stood there *as* slain. The death was real ("You were slain," [5:9](Rev.5.9)), and its marks remain. He stands alive, the one who died and rose ([1:18](Rev.1.18)). He is Isaiah's Servant, led like a lamb to the slaughter, who bore the sins of many ([Isa 53:7](Isa.53.7), [12](Isa.53.12)). His death was for others. The Passover lamb may also be recalled ([Exod 12:3-7](Exod.12.3-Exod.12.7)). • [[standing in the center of the throne]]: At the heart of heaven, at the throne itself ([7:17](Rev.7.17); [22:1](Rev.22.1)). • [[seven horns and seven eyes, which represent the seven spirits of God sent out into all the earth]]: Horns stand for royal power ([17:12](Rev.17.12)); seven horns, complete power. The eyes are the Holy Spirit, as the verse says. The picture is Zechariah's: seven eyes of the LORD that range through all the earth ([Zech 4:10](Zech.4.10)). Here the Spirit belongs to the Lamb. Isaiah promised that the Spirit would rest on David's shoot ([Isa 11:2](Isa.11.2)). That fits, though the "seven" comes from Zechariah.
+
+## Rev.5.7
+
+[[He came and took the scroll]]: Daniel saw one like a son of man come before the Ancient of Days and receive dominion and a kingdom ([Dan 7:13-14](Dan.7.13-Dan.7.14)). This is that scene. The surprise is who comes: a slain Lamb. • The text does not say when in history he takes the scroll. This is heaven's court, not a calendar.
+
+## Rev.5.8
+
+[[Each one had a harp]]: A lyre, an instrument of worship ([14:2](Rev.14.2)). Whether the elders alone hold the harps and bowls, or the living creatures too, is not clear, and nothing hangs on it. • [[golden bowls full of incense, which are the prayers of the saints]]: The book explains its picture. The saints are God's people ([13:7](Rev.13.7), [10](Rev.13.10)). Their prayers rise before God, and the answer comes as judgment on the earth ([8:3-5](Rev.8.3-Rev.8.5)). One such prayer is the martyrs' cry, "How long?" ([6:10](Rev.6.10)).
+
+## Rev.5.9
+
+[[And they sang a new song]]: The phrase may recall the Psalms, where a new song answers a new saving act of God ([Ps 98:1](Ps.98.1)). • [[because You were slain]]: The ground of his worthiness: three acts, slain, purchasing, making ([5:10](Rev.5.10)). • [[by Your blood You purchased for God]]: *Purchased* means bought as God's own possession, and his blood was the price ([14:3-4](Rev.14.3-Rev.14.4)). • [[those from every tribe and tongue and people and nation]]: People *out of* every people, not every person. The purchase is particular; its reach is worldwide. The list returns through the book ([7:9](Rev.7.9); [14:6](Rev.14.6)) and goes back to Daniel, where all peoples, nations and languages serve the son of man ([Dan 7:14](Dan.7.14)). • The KJV's "redeemed us" follows later manuscripts. The better text has no "us," and the next line says "them."
+
+## Rev.5.10
+
+[[You have made them to be a kingdom and priests to serve our God]]: God's words to Israel at Sinai ([Exod 19:6](Exod.19.6)), as at [1:6](Rev.1.6). God redeemed Israel from Egypt and then made it his kingdom of priests. In the same order, the Lamb's blood has bought people from every nation and made them a kingdom and priests. This applies Israel's calling by analogy; it does not cancel it. The Lamb is the Lion of Judah, and the city still bears the names of Israel's tribes ([21:12](Rev.21.12)). • [[they will reign upon the earth]]: The status is theirs now; the reign is still ahead ([20:4-6](Rev.20.4-Rev.20.6); [22:5](Rev.22.5)). The Greek can mean "on" or "over" the earth. Either way the reign is earthly. • The KJV's "us … we shall reign" follows later manuscripts.
+
+## Rev.5.11-Rev.5.12
+
+[[myriads of myriads and thousands of thousands]]: Daniel's countless servants before the throne ([Dan 7:10](Dan.7.10)), with the order reversed. • [[Worthy is the Lamb who was slain]]: The angels give him [[power and riches and wisdom and strength and honor and glory and blessing]]: seven words, one complete praise. The Lamb receives what the elders gave to God ([4:11](Rev.4.11)), and more.
+
+## Rev.5.13-Rev.5.14
+
+[[every creature in heaven and on earth and under the earth and in the sea]]: The three realms where no one could open the scroll ([5:3](Rev.5.3)) now all give praise. "Under the earth" includes the unbelieving dead and evil powers, who will acknowledge God's lordship. That does not mean all will be saved. • [[To Him who sits on the throne and to the Lamb]]: One praise to two, with the same "forever and ever." The book forbids the worship of any creature ([19:10](Rev.19.10); [22:8-9](Rev.22.8-Rev.22.9)). So the Lamb stands with God, on the Creator's side of the line.
+
+## Rev.6.1-Rev.6.8
+
+The Lamb begins to open the scroll, and judgment goes out over the earth. At each of the first four seals a living creature calls out a horseman: conquest, war, famine, death. Each acts only by what God gives him, and God sets the limits.
+
+## Rev.6.1
+
+[[the Lamb opened one of the seven seals]]: Only the Lamb could open them ([5:5-9](Rev.5.5-Rev.5.9)). • [[Come!]]: Spoken to the rider, who appears at once. The KJV's "Come and see," as if spoken to John, follows later manuscripts. • When do the seals happen? Our position is that they belong to the future tribulation, the final period before Christ returns. They are what "must happen after these things" ([4:1](Rev.4.1)). They begin only after the Lamb takes the scroll. They form one series: the sixth announces that the day of wrath has come ([6:17](Rev.6.17)), and the seventh opens into the trumpets ([8:1-6](Rev.8.1-Rev.8.6)). The harm also grows by steps, a fourth, then a third, then all ([6:8](Rev.6.8); [8:7-12](Rev.8.7-Rev.8.12); [16:3](Rev.16.3)), which points to one ordered period. Jesus gave the same order: wars and famines as the beginning of birth pains, then persecution, then great distress, then signs in the sky ([Matt 24:6-29](Matt.24.6-Matt.24.29)). • Still, war, famine and plague happen in every age, and these verses alone do not date them. We hold our view firmly, but not as a test of fellowship. Some read the seals as running through the whole church age from Christ's ascension (Beale); others, as patterns that recur in history. Against the church-age reading: the second rider takes away the peace the first has left, so they follow one another; and after the sixth seal, harm is still held back ([7:1-3](Rev.7.1-Rev.7.3)).
+
+## Rev.6.2
+
+[[a white horse]]: The four horses come from Zechariah's visions: horses of different colors sent out through the earth by the LORD ([Zech 1:8-10](Zech.1.8-Zech.1.10); [6:1-8](Zech.6.1-Zech.6.8)). Here each rider's work explains his color: white for conquest, red for bloodshed, black for scarcity, pale for death. • [[he was given a crown]]: A victor's wreath, not the many royal crowns of Christ ([19:12](Rev.19.12)). *Was given*: God commissions each rider. Each is summoned from the throne, then given his task. • [[he rode out to overcome and conquer]]: Already a conqueror, and bent on more. • Who is he? Not Christ. Christ is the Lamb who opens the seal, not a rider called out by a creature. The rider of [19:11](Rev.19.11) comes at the end with a sword from his mouth, not a bow. And this rider is one of four who bring harm. He is a conquering power, the first of four judgments. He may also point ahead to a deceiving ruler. White can imitate Christ, as the beast later imitates the Lamb ([13:3](Rev.13.3), [11](Rev.13.11)), and the first woe in Jesus' list is false christs ([Matt 24:4-5](Matt.24.4-Matt.24.5)). But the text does not name him, so we don't either.
+
+## Rev.6.3-Rev.6.4
+
+[[It was bright red]]: The color of Zechariah's red horses ([Zech 1:8](Zech.1.8)), and of bloodshed. • [[its rider was granted permission]]: The Greek says simply "it was given." This is more than permission: God sends him. • [[to take away peace from the earth and to make men slay one another]]: Civil strife and war: people kill *one another*. *Slay* is the word used of the slain Lamb ([5:6](Rev.5.6)). The Greek says "so that," which is softer than the BSB's "make."
+
+## Rev.6.5-Rev.6.6
+
+[[a pair of scales]]: A merchant's balance. Food is weighed out and rationed. • [[A quart of wheat for a denarius]]: A quart of grain was about one person's ration for a day. A denarius was about a day's wage ([Matt 20:2](Matt.20.2)). So a whole day's pay buys one person's wheat for one day, or barley for three. These are famine prices, but food can still be had. • [[what sounded like a voice from among the four living creatures]]: From the center of the throne room, where the Lamb stands ([5:6](Rev.5.6)). The text does not say whose voice it is. • [[do not harm the oil and wine]]: A limit set from the throne. Grain, wine and oil were the basic food of life in God's blessings on Israel ([Deut 7:13](Deut.7.13)). The command keeps the basics from being wholly destroyed. Anything more the oil and wine might stand for, the text does not say.
+
+## Rev.6.7-Rev.6.8
+
+[[a pale green horse]]: The word means green, like grass, but here it is the sickly gray-green of a corpse. • [[Its rider’s name was Death, and Hades followed close behind]]: Hades is the realm of the dead, not the lake of fire. Both are under Christ's keys ([1:18](Rev.1.18)), and in the end both are thrown into the lake of fire ([20:13-14](Rev.20.13-Rev.20.14)). • [[they were given authority over a fourth of the earth]]: A real, large share, but limited. The harm will grow: a third at the trumpets ([8:7-12](Rev.8.7-Rev.8.12)), everything at the bowls ([16:3](Rev.16.3)). • [[to kill by sword, by famine, by plague, and by the beasts of the earth]]: Ezekiel's four dreadful judgments ([Ezek 14:21](Ezek.14.21); [5:17](Ezek.5.17)). What God once sent on Jerusalem now falls on the earth. *Plague* is right: here the Greek word for "death" means pestilence, as in Ezekiel.
+
+## Rev.6.9-Rev.6.17
+
+The fifth seal shows heaven: martyrs crying for justice. The sixth shows earth: the whole world hiding from God and the Lamb. God hears his people and will judge the world that killed them.
+
+## Rev.6.9
+
+[[I saw under the altar]]: The altar in heaven, the golden altar before the throne, where the saints' prayers rise with incense ([8:3-5](Rev.8.3-Rev.8.5)). "Under the altar" pictures their deaths as offerings poured out before God. It may recall the blood poured at the base of the altar in Israel's sacrifices ([Lev 4:7](Lev.4.7)). • [[the souls of those who had been slain]]: Believers who have died, now alive and conscious with God. *Slain* is the word used of the Lamb ([5:6](Rev.5.6), [9](Rev.5.9)): they died as he did. • [[for the word of God and for the testimony they had upheld]]: The reason John gave for his own exile ([1:9](Rev.1.9); [20:4](Rev.20.4)). They kept holding to the testimony Jesus gave, and it cost them their lives.
+
+## Rev.6.10
+
+[[How long, O Lord, holy and true]]: The Greek word for *Lord* here means "Master," the owner of slaves. They are his "fellow servants," literally fellow slaves ([6:11](Rev.6.11)). The prayer goes to God, the judge in this scene ([6:16](Rev.6.16)); Christ bears the same titles in [3:7](Rev.3.7). The cry comes from Israel's psalm under persecution, which asks "how long" and asks God to avenge the blood of his servants ([Ps 79:5](Ps.79.5), [10](Ps.79.10)). The martyrs pray Israel's prayer. • [[until You judge those who dwell upon the earth and avenge our blood]]: Not personal revenge. They leave vengeance to God ([Rom 12:19](Rom.12.19)) and ask for his justice on the earth, as the psalmists did. God answers: his judgments are confessed true and just, and he avenges the blood of his servants ([16:5-7](Rev.16.5-Rev.16.7); [19:2](Rev.19.2)). • *Those who dwell upon the earth* is the book's name for unbelieving humanity, whose names are not in the book of life ([3:10](Rev.3.10); [13:8](Rev.13.8)).
+
+## Rev.6.11
+
+[[each of them was given a white robe]]: God's sign that he accepts them, counts them clean through the Lamb's blood, and honors them as victors ([3:5](Rev.3.5); [7:9](Rev.7.9), [14](Rev.7.14)). The world condemned them; heaven reverses the verdict. They are still souls; the robe is not a body. • [[rest a little while longer]]: Wait in peace ([14:13](Rev.14.13)). The wait is short. • [[until the full number of their fellow servants, their brothers, were killed]]: The Greek has no word for "number," but the verb implies a full measure: God has set how many will die before he acts. The answer to "How long?" is "Not yet. More will be killed first." *Fellow servants* and *brothers* are one group named twice. • When? We hold that the fifth and sixth seals belong to the final period before Christ's return, and the text points that way clearly. The martyrs' prayer is answered in the last judgments ([16:5-7](Rev.16.5-Rev.16.7); [19:2](Rev.19.2)). The martyrs still to come are linked to the great tribulation and the beast ([7:14](Rev.7.14); [20:4](Rev.20.4)). And the sixth seal announces the day of wrath. Whether these martyrs also include believers killed earlier, the text does not say.
+
+## Rev.6.12-Rev.6.14
+
+[[there was a great earthquake]]: Seven upheavals follow: earth, sun, moon, stars, sky, mountains, islands. This is the prophets' language. Joel saw the sun darkened and the moon turned to blood before the great day of the LORD ([Joel 2:10](Joel.2.10), [31](Joel.2.31)). Isaiah saw the heavens rolled up like a scroll and the stars falling like leaves from a fig tree, when God judges all nations ([Isa 34:4](Isa.34.4)). The sixth seal is that day arriving. • [[like unripe figs dropping from a tree shaken by a great wind]]: The word means late figs, shaken loose all at once in a gale. • [[every mountain and island was moved from its place]]: Moved, not yet removed. At the last bowl the islands flee and the mountains vanish ([16:20](Rev.16.20)); at the final judgment earth and sky flee ([20:11](Rev.20.11)). Here people still hide and speak, and more judgments follow. So these are real upheavals that mark the coming of the day of wrath, not the end of creation itself. How much is literal astronomy, the text does not let us settle.
+
+## Rev.6.15
+
+[[the kings of the earth, the nobles, the commanders, the rich, the mighty, and every slave and free man]]: Seven ranks, top to bottom: everyone ([13:16](Rev.13.16)). Isaiah's day of judgment also names kings, rulers and nobles ([Isa 34:12](Isa.34.12)). *The kings of the earth* is the book's name for rulers opposed to God ([17:2](Rev.17.2); [19:19](Rev.19.19)). • [[hid in the caves and among the rocks of the mountains]]: As Isaiah foresaw. On the LORD's day the proud flee into caves and rocks from his terror when he rises to shake the earth ([Isa 2:10](Isa.2.10), [19](Isa.2.19)).
+
+## Rev.6.16
+
+[[Fall on us and hide us]]: The cry of Hosea's idolaters under judgment ([Hos 10:8](Hos.10.8)), which Jesus also used ([Luke 23:30](Luke.23.30)). They would rather be crushed than face God. Here they hide from his face; at the final judgment earth and sky themselves flee from it ([20:11](Rev.20.11)). • [[the wrath of the Lamb]]: A jarring phrase on purpose. The Lamb slain for sinners is also the Judge.
+
+## Rev.6.17
+
+[[the great day of Their wrath has come]]: *Their* wrath is the wrath of God and the Lamb together. The KJV's "his wrath" follows other manuscripts. *Has come*: the day has arrived, and it runs on until the bowls complete God's wrath ([11:18](Rev.11.18); [15:1](Rev.15.1)). It may also look back on the first five seals as wrath already at work. • [[who is able to withstand it?]]: The prophets asked the same ([Joel 2:11](Joel.2.11)). The expected answer is "no one." Chapter 7 gives God's answer: his servants are sealed, and a great multitude stands before the throne ([7:9](Rev.7.9)).
+
+## Rev.7.1-Rev.7.8
+
+A pause between the sixth and seventh seals, answering the question "who is able to withstand it?" Before the next judgments fall, God marks his own servants. John hears their number: 144,000 from the tribes of Israel.
+
+## Rev.7.1
+
+[[After this I saw]]: The next thing John saw. The scene stands between the sixth seal and the trumpets, and it may well follow the sixth seal in time. • [[four angels standing at the four corners of the earth]]: A way of saying the whole earth ([20:8](Rev.20.8)), not a statement about its shape. • [[holding back its four winds]]: Not weather but destructive judgments, held in check. The next verse calls them harm to land, sea and trees, and that is what the first trumpets do ([8:7-9](Rev.8.7-Rev.8.9)).
+
+## Rev.7.2-Rev.7.3
+
+[[another angel ascending from the east, with the seal of the living God]]: He carries God's own signet. • [[the four angels who had been given power to harm the land and the sea]]: God gives the power and sets its limit. • [[until we have placed a seal on the foreheads of the servants of our God]]: The harm waits until the sealing is done. The picture is Ezekiel's. Before Jerusalem's judgment, the faithful who grieved over its sins were marked on the forehead, and the destroyers were told not to touch anyone with the mark ([Ezek 9:4-6](Ezek.9.4-Ezek.9.6)). God's seal shows ownership and gives protection ([9:4](Rev.9.4); [14:1](Rev.14.1)). Its dark counterpart is the beast's mark on the forehead ([13:16](Rev.13.16)). • Protection from what? From God's judgments ([9:4](Rev.9.4)), not from God's enemies. Sealed believers can still be persecuted and killed ([13:7](Rev.13.7), [15](Rev.13.15)). • This is not the Spirit's sealing of every believer at conversion ([Eph 1:13](Eph.1.13)). The images are related, but here a numbered group is sealed at a set point, before set judgments.
+
+## Rev.7.4
+
+[[I heard the number of those who were sealed]]: John hears a number. It may be a definite count. Either way its pattern, twelve thousand from each of twelve tribes, shows Israel complete. • [[144,000 from all the tribes of Israel]]: The Greek says "from every tribe of the sons of Israel," and the list then names each tribe. We hold that these are believers from the people of Israel, Jacob's descendants, sealed for the time of the judgments. The book uses "sons of Israel" only for the nation ([2:14](Rev.2.14); [21:12](Rev.21.12)) and never calls the church Israel. In the new Jerusalem the twelve tribes are on the gates and the twelve apostles on the foundations: both are there, and neither replaces the other ([21:12-14](Rev.21.12-Rev.21.14)). God has not forgotten Israel. • Many interpreters take the 144,000 as the church, God's end-time people who have taken up Israel's inheritance. They point out that the book gives the church Israel's titles ([1:6](Rev.1.6)) and that the city joins tribes and apostles. We do not hold this view. A title applied by analogy does not transfer the name, and Scripture keeps Israel and the church distinct. Others take the 144,000 as the church's martyrs, or as Jewish Christians of John's day. • They are a different group from the multitude of [7:9](Rev.7.9). One is numbered, the other countless; one is from Israel's tribes, the other from every nation. And the elder explains the multitude without mentioning the sealed ([7:13-14](Rev.7.13-Rev.7.14)).
+
+## Rev.7.5-Rev.7.8
+
+[[From the tribe of Judah 12,000 were sealed]]: Judah comes first, probably because the Messiah, the Lion of the tribe of Judah, came from it ([5:5](Rev.5.5)). • Levi, which had no land, is counted. This list counts people, not territories. • [[from the tribe of Joseph 12,000]]: Joseph stands where Ephraim would be, beside his own son Manasseh ([7:6](Rev.7.6)). The text gives no reason. • Dan is missing. The text does not say why, and Revelation never names Dan. Many explain it by the tribe's early idolatry ([Judg 18:30](Judg.18.30); [1 Kgs 12:29](1Kgs.12.29)). That is an explanation, not what the text says. Old Testament tribe lists vary in order and in how they count Joseph and Levi; none matches this one exactly.
+
+## Rev.7.9-Rev.7.17
+
+Now John sees a second company: a countless crowd from every nation, standing before the throne. They have come out of the great tribulation, washed in the Lamb's blood. Here is heaven's answer to "who is able to withstand it?"
+
+## Rev.7.9
+
+[[a multitude too large to count]]: Set against the counted 144,000. It may recall God's promise that Abraham's offspring would be as countless as the stars ([Gen 15:5](Gen.15.5)). • [[from every nation and tribe and people and tongue]]: The people the Lamb purchased ([5:9](Rev.5.9)). Here *tribe* stands among the nations; it is not one of Israel's tribes. • [[standing before the throne and before the Lamb]]: These are the ones who stand ([6:17](Rev.6.17)). • [[They were wearing white robes]]: Like the martyrs of the fifth seal ([6:11](Rev.6.11)): purity given through the Lamb, and the standing of victors ([3:5](Rev.3.5)). • [[holding palm branches in their hands]]: A sign of victory and joy, as when the crowds welcomed Jesus ([John 12:13](John.12.13)). Some see the Feast of Tabernacles here, when Israel rejoiced with palm branches. The palms may recall it ([Lev 23:40](Lev.23.40)), but don't build on it.
+
+## Rev.7.10
+
+[[Salvation to our God]]: The BSB keeps the Greek's short form. It means "salvation belongs to our God." They are not wishing God salvation; they are giving him the credit for theirs ([12:10](Rev.12.10); [19:1](Rev.19.1); cp. [Ps 3:8](Ps.3.8)). God and the Lamb share the one praise.
+
+## Rev.7.11-Rev.7.12
+
+[[they fell facedown before the throne and worshiped God]]: All the angels join in. • [[Blessing and glory and wisdom and thanks and honor and power and strength]]: Seven words, as in the praise of the Lamb ([5:12](Rev.5.12)): complete praise, framed by "Amen."
+
+## Rev.7.13-Rev.7.14
+
+[[who are they, and where have they come from?]]: A teacher's question. The elder then gives the book's own explanation. • [[you know]]: Respect, not worship. • [[These are the ones who have come out of the great tribulation]]: The Greek reads "the tribulation, the great one": a particular trouble already known. It is the unmatched time of distress Daniel foretold, when God's people will be delivered ([Dan 12:1](Dan.12.1)), the trouble Jesus called a great tribulation ([Matt 24:21](Matt.24.21)). It is the distress at the end, before Christ returns. We teach, with our statement of faith, that it falls within Daniel's seventieth week, the future Tribulation Period ([Dan 9:27](Dan.9.27)). Some take it as the trouble of the whole church age, but the article and Daniel's unmatched distress point to the end. • The Greek "coming out" is present. A multitude already stands before the throne while others are still coming, whether by martyrdom or natural death ([14:13](Rev.14.13)). The BSB's "have come out" narrows this. Not all of them are martyrs: the text says they came out, not that all were killed. • Who are they? On our view Christ takes his church to himself before the tribulation ([3:10](Rev.3.10)). So these are not the raptured church but people saved during the tribulation, who will be raised at Christ's return ([20:4-6](Rev.20.4-Rev.20.6)). The text fits this: it defines them by the tribulation, not by the church age. Others read the multitude as the whole church, kept through the tribulation or brought out of it, or as believers of every age. • [[they have washed their robes and made them white in the blood of the Lamb]]: Blood that makes white: a deliberate paradox. Christ's death cleanses from sin ([1:5](Rev.1.5); [22:14](Rev.22.14)). Daniel foresaw God's people made white in the end-time distress ([Dan 11:35](Dan.11.35); [12:10](Dan.12.10)). John names the means: not their suffering, not even a martyr's blood, but the blood of the Lamb.
+
+## Rev.7.15
+
+[[For this reason]]: Their place before God rests on the washing, not on what they suffered. • [[they are before the throne of God and serve Him day and night in His temple]]: Now. They have died and are in heaven, serving God as priests in his presence. The resurrection is still ahead ([20:4](Rev.20.4)). • [[will spread His tabernacle over them]]: From here the verbs turn to the future. God's own presence will cover and shelter them. Ezekiel promised restored Israel God's sanctuary among them, his dwelling over them, and one shepherd for them all ([Ezek 37:24-28](Ezek.37.24-Ezek.37.28)). John applies that language to the redeemed of every nation; the promise still belongs to Israel. The blessings begin in heaven and are completed in the new Jerusalem ([21:3](Rev.21.3)).
+
+## Rev.7.16-Rev.7.17
+
+[[Never again will they hunger, and never will they thirst]]: Isaiah's promise for God's people coming home: no hunger or thirst, no sun or scorching heat, and a compassionate God leading them to springs of water ([Isa 49:10](Isa.49.10)). John follows it point by point. He applies it to all whom the Lamb redeems; in Isaiah it remains Israel's promise. • [[the Lamb in the center of the throne will be their shepherd]]: The slain Lamb, who shares God's throne, cares for his flock. Elsewhere the same verb means ruling with an iron rod ([2:27](Rev.2.27); [19:15](Rev.19.15)); here it is a shepherd's care. • [[He will lead them to springs of living water]]: The Greek says "springs of the water of life" ([21:6](Rev.21.6); [22:1](Rev.22.1)). • [[God will wipe away every tear from their eyes]]: Isaiah's promise at the feast where death is swallowed up ([Isa 25:8](Isa.25.8)), repeated in the new creation ([21:4](Rev.21.4)). Then the Lamb opens the seventh seal ([8:1](Rev.8.1)).
