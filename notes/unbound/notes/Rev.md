@@ -471,3 +471,227 @@ Now John sees a second company: a countless crowd from every nation, standing be
 ## Rev.7.16-Rev.7.17
 
 [[Never again will they hunger, and never will they thirst]]: Isaiah's promise for God's people coming home: no hunger or thirst, no sun or scorching heat, and a compassionate God leading them to springs of water ([Isa 49:10](Isa.49.10)). John follows it point by point. He applies it to all whom the Lamb redeems; in Isaiah it remains Israel's promise. • [[the Lamb in the center of the throne will be their shepherd]]: The slain Lamb, who shares God's throne, cares for his flock. Elsewhere the same verb means ruling with an iron rod ([2:27](Rev.2.27); [19:15](Rev.19.15)); here it is a shepherd's care. • [[He will lead them to springs of living water]]: The Greek says "springs of the water of life" ([21:6](Rev.21.6); [22:1](Rev.22.1)). • [[God will wipe away every tear from their eyes]]: Isaiah's promise at the feast where death is swallowed up ([Isa 25:8](Isa.25.8)), repeated in the new creation ([21:4](Rev.21.4)). Then the Lamb opens the seventh seal ([8:1](Rev.8.1)).
+
+## Rev.8.1-Rev.8.5
+
+The Lamb opens the last seal, and heaven falls silent. Seven angels receive trumpets. The prayers of God's people rise from the altar, and fire from the same altar falls on the earth. God hears his people, and judgment follows.
+
+## Rev.8.1
+
+[[When the Lamb opened the seventh seal]]: The scroll of [5:1](Rev.5.1) is now fully open. This seal brings no plague of its own. It most likely opens into the seven trumpets. Some take it as the last judgment itself (Beale), but the trumpets are given within this very scene ([8:2](Rev.8.2)) and sound when it closes ([8:6](Rev.8.6)). • [[there was silence in heaven for about half an hour]]: Heaven has been loud with songs, thunder and cries. Now it is still. The text does not say why. Most likely it is a solemn hush before God acts in judgment. Some think heaven falls silent so that the prayers can be heard. *About half an hour* is a short time; the book gives it no hidden meaning.
+
+## Rev.8.2
+
+[[the seven angels who stand before God]]: *The* seven: a known group, ready to serve. Gabriel describes himself the same way ([Luke 1:19](Luke.1.19)). They are not the seven spirits of [1:4](Rev.1.4). • [[they were given seven trumpets]]: God gives them. A trumpet is a signal, and each blast here signals a judgment from him.
+
+## Rev.8.3-Rev.8.4
+
+[[another angel, who had a golden censer]]: A censer holds burning incense. Some take this angel as Christ. More likely he is an angel serving at the altar: the book never calls Christ an angel, and this one is *given* the incense he offers. • [[the golden altar before the throne]]: The heavenly original of the golden incense altar in Israel's sanctuary ([Exod 30:1-10](Exod.30.1-Exod.30.10)). There incense rose before the ark; here prayers rise before the throne. • [[the prayers of all the saints]]: All God's people, not only the martyrs. In [5:8](Rev.5.8) the incense *is* the prayers; here it is offered with them. The point is the same: their prayers reach God. They probably include the martyrs' cry for justice from under this altar ([6:9-10](Rev.6.9-Rev.6.10)).
+
+## Rev.8.5
+
+[[filled it with fire from the altar, and hurled it to the earth]]: The fire comes from the very altar where the prayers rose, so it is best read as God's answer to them. Ezekiel saw the same order: the faithful were marked, and then fire from God's presence was scattered over Jerusalem ([Ezek 9:4-6](Ezek.9.4-Ezek.9.6); [10:2](Ezek.10.2)). Here God's servants have been sealed ([7:3](Rev.7.3)), and the fire falls on the earth. • [[peals of thunder, rumblings, flashes of lightning, and an earthquake]]: The storm from God's throne ([4:5](Rev.4.5)) now shakes the earth. It will return and grow ([11:19](Rev.11.19); [16:18](Rev.16.18)). It signals God's presence in judgment.
+
+## Rev.8.6-Rev.8.13
+
+The first four trumpets strike the world people live in: land, sea, fresh water and sky. The plagues are like those God sent on Egypt, but now they strike the whole earth. Then an eagle warns that worse is coming.
+
+## Rev.8.6
+
+[[the seven angels with the seven trumpets prepared to sound them]]: When? Our position is that the trumpets belong to the future tribulation. They come after God's servants are sealed: no one could harm land, sea or trees "until" that was done ([7:3](Rev.7.3)), and these are what the first trumpets strike. The share struck also grows, from a fourth ([6:8](Rev.6.8)) to a third to everything ([16:3](Rev.16.3)). That fits one ordered period. • Others hold that the trumpets retell the seals and run through the church age (Beale), since each series reaches the end. The order in the text seems to us to point the other way. But plagues carry no date, and this is not a test of fellowship.
+
+## Rev.8.7
+
+[[hail and fire mixed with blood]]: Hail with fire struck Egypt's plants and trees in the seventh plague ([Exod 9:23-25](Exod.9.23-Exod.9.25)). The text does not explain the blood. • [[A third of the earth was burned up]]: A real, large share, but a limited one. The limit leaves room to repent, though people will refuse ([9:20-21](Rev.9.20-Rev.9.21)). The KJV lacks these words, probably because a copyist skipped a line. • [[all the green grass]]: Grass is still there at [9:4](Rev.9.4). Perhaps John means all the grass in the burned third; he does not say.
+
+## Rev.8.8-Rev.8.9
+
+[[something like a great mountain burning with fire]]: John tells us what it looked like, not what it was. Some see Babylon, since a stone thrown into the sea pictures her fall in [18:21](Rev.18.21). But there the picture is explained; here it is not. • [[A third of the sea turned to blood]]: In Egypt the Nile became blood and its fish died ([Exod 7:20-21](Exod.7.20-Exod.7.21)). Here sea life and shipping are both struck.
+
+## Rev.8.10-Rev.8.11
+
+[[a great star burning like a torch]]: The text does not say more about what it is, only what it does. • [[The name of the star is Wormwood]]: Wormwood is a bitter plant. Through Jeremiah God warned faithless Judah that he would give them wormwood and "poisoned water to drink" ([Jer 9:15](Jer.9.15); [23:15](Jer.23.15)). A judgment like that now falls on the earth. As in Egypt, the drinking water is ruined ([Exod 7:21](Exod.7.21)), though here it turns bitter, not to blood. • [[many people died]]: This is the first trumpet said to kill people.
+
+## Rev.8.12
+
+[[a third of the sun and moon and stars were struck]]: This recalls the plague of darkness ([Exod 10:21-23](Exod.10.21-Exod.10.23)). • [[a third of the day was without light]]: Probably full darkness for a third of the day and night. Some think the light was dimmed by a third. • Land, sea, springs and sky are now all struck. They are the works of the Creator, whom the world is called to worship ([14:7](Rev.14.7)) and will not.
+
+## Rev.8.13
+
+[[an eagle flying overhead]]: High up, where all can hear. The KJV's "angel" is a later reading. The eagle may be the fourth living creature ([4:7](Rev.4.7)), but the text does not say so. • [[Woe! Woe! Woe]]: One for each trumpet still to sound ([9:12](Rev.9.12); [11:14](Rev.11.14)). • [[those who dwell on the earth]]: The book's name for unbelievers ([13:8](Rev.13.8); [17:8](Rev.17.8)). So far creation has been struck; now they will be.
+
+## Rev.9.1-Rev.9.12
+
+The first woe. The abyss is opened, and powers pictured as locusts torment those who do not bear God's seal. It is a terrifying scene, but look for the limits. They go only when God opens the way, touch only those he allows, and stop when their time is up.
+
+## Rev.9.1
+
+[[a star that had fallen from heaven to earth]]: This star is a person: it receives a key and uses it. Stars are angels in [1:20](Rev.1.20), so this is most likely an angel. Is he good or evil? The text leaves it open. Satan's angels are thrown to the earth ([12:9](Rev.12.9)). But the angel who later comes with the key to the abyss serves God ([20:1](Rev.20.1)), and stars fall elsewhere with no hint of sin ([6:13](Rev.6.13); [8:10](Rev.8.10)). Nor does the text say he is Satan. • [[it was given the key to the pit of the Abyss]]: The abyss is the prison of evil spirits. Demons begged Jesus not to send them there ([Luke 8:31](Luke.8.31)), and Satan will be locked in it ([20:1-3](Rev.20.1-Rev.20.3)). It is not the lake of fire. It cannot open itself. God gives the key, and Christ holds the keys of Death and Hades ([1:18](Rev.1.18)).
+
+## Rev.9.2
+
+[[the sun and the air were darkened by the smoke from the pit]]: Two Old Testament scenes stand behind this plague. In Egypt God sent locusts that darkened the land ([Exod 10:12-15](Exod.10.12-Exod.10.15)). In Joel the sun grows dark before a locust army on the day of the LORD ([Joel 2:1-10](Joel.2.1-Joel.2.10)).
+
+## Rev.9.3
+
+[[out of the smoke, locusts descended on the earth]]: These are not insects. They come from the abyss, leave the plants alone, and serve the angel of the abyss ([9:11](Rev.9.11)). They are most likely demonic powers. Some see a human army, but nothing in the book connects the abyss with human armies. • [[they were given power]]: Even here, nothing moves without God's leave.
+
+## Rev.9.4
+
+[[They were told not to harm the grass]]: Egypt's locusts left nothing green ([Exod 10:15](Exod.10.15)). These may not touch a leaf. *Told* is an order: God commands even the powers of the abyss. • [[only those who did not have the seal of God on their foreheads]]: God sealed his servants before the harm began ([7:3](Rev.7.3)). As Israel had light while Egypt was dark ([Exod 10:23](Exod.10.23)), the sealed are spared this plague. Whether anyone besides the 144,000 ([7:4](Rev.7.4)) carries the seal here, the text does not say. • Some take the sealed as all believers through the church age, and the torment as mainly inward (Beale). But in [7:3](Rev.7.3) the sealing is a task finished before the harm starts, and [9:5](Rev.9.5) compares the pain to a sting. That suits one limited time of harm, which we place in the future tribulation ([8:6](Rev.8.6)).
+
+## Rev.9.5
+
+[[not given power to kill them, but only to torment them for five months]]: Two more limits: no killing, and a set time. *Five months* is a real but limited period. The text does not explain the number or settle whether it is exact. • [[like the stinging of a scorpion]]: The comparison points to bodily pain.
+
+## Rev.9.6
+
+[[they will long to die, but death will escape them]]: The Greek says that death "flees" from them. Under the sixth seal people begged the mountains to hide them from God ([6:16](Rev.6.16)). Here they cannot escape even by dying.
+
+## Rev.9.7-Rev.9.10
+
+[[the locusts looked like horses prepared for battle]]: Notice how often John says "like." He is telling us what they resembled. Much of the picture is Joel's: locusts like war horses, with lions' teeth and the noise of chariots ([Joel 1:6](Joel.1.6); [2:4-5](Joel.2.4-Joel.2.5)). Joel's army was sent to call Israel to repent ([Joel 2:12-13](Joel.2.12-Joel.2.13)). John uses the picture for a different target, those without God's seal. • The crowns, human faces, women's hair and iron breastplates add to the terror. The book gives them no separate meanings, so don't hunt for any. Together they show a fierce invading army. • [[for five months]]: The limit is repeated. God has not lost control of them.
+
+## Rev.9.11
+
+[[They were ruled by a king, the angel of the Abyss]]: In Proverbs "the locusts have no king" ([Prov 30:27](Prov.30.27)). These do. • [[His name in Hebrew is Abaddon, and in Greek it is Apollyon]]: *Abaddon* means "destruction." In the Old Testament it is a name for the realm of the dead ([Job 26:6](Job.26.6); [28:22](Job.28.22)). *Apollyon* means "Destroyer." Is he Satan? That is possible, but the book never gives Satan this title, and the abyss is Satan's prison, not his kingdom ([20:1-3](Rev.20.1-Rev.20.3)). Nor does the text say he is the star of [9:1](Rev.9.1).
+
+## Rev.9.12
+
+[[The first woe has passed. Behold, two woes are still to follow]]: These are the sixth and seventh trumpets ([11:14](Rev.11.14)). The warning of [8:13](Rev.8.13) still stands.
+
+## Rev.9.13-Rev.9.21
+
+The second woe goes beyond torment to death. Four angels are released at the Euphrates, and a vast cavalry kills a third of mankind. But the weight falls on the last two verses: the survivors still will not repent.
+
+## Rev.9.13
+
+[[a voice from the four horns of the golden altar before God]]: This is the altar where the saints' prayers rose and from which fire was thrown to the earth ([8:3-5](Rev.8.3-Rev.8.5)). So this judgment too is probably part of God's answer to his people's prayers. The speaker is not named. Israel's incense altar also had horns ([Exod 30:2-3](Exod.30.2-Exod.30.3)). Some early manuscripts lack the word "four."
+
+## Rev.9.14
+
+[[the four angels who are bound]]: In this book Satan is bound ([20:2](Rev.20.2)); holy angels never are. So these may well be evil angels whom God has held back until now. They are not the four of [7:1](Rev.7.1), who do the holding back there. • [[the great river Euphrates]]: The edge of the land God promised to Abraham ([Gen 15:18](Gen.15.18)). It was also the side invaders came from; Isaiah pictured Assyria's king as the river in flood ([Isa 8:7](Isa.8.7)). It appears again at the sixth bowl ([16:12](Rev.16.12)).
+
+## Rev.9.15
+
+[[prepared for this hour and day and month and year]]: One moment, not four periods. God had fixed the very hour. That suits a single appointed judgment better than a pattern repeated through history. • [[to kill a third of mankind]]: The fifth trumpet could not kill; this one does. The share has grown from a fourth ([6:8](Rev.6.8)), but it is still limited.
+
+## Rev.9.16
+
+[[the number of mounted troops was two hundred million]]: The Greek says "twice ten thousand times ten thousand," an army of immense size. John uses similar words for the angels around the throne ([5:11](Rev.5.11)). It may or may not be an exact count, so don't build on the figure. • [[I heard their number]]: John did not count them; he was told, as with the 144,000 ([7:4](Rev.7.4)).
+
+## Rev.9.17-Rev.9.19
+
+[[the horses and riders in my vision looked like this]]: Again John describes what he saw in a vision. • [[the colors of fire, sapphire, and sulfur]]: The colors match the fire, smoke and sulfur from the horses' mouths. The word for "sapphire" is probably a dark, smoky blue. In this book fire and sulfur mark God's final judgment ([14:10](Rev.14.10); [21:8](Rev.21.8)). • [[their tails were like snakes]]: What are these horsemen? They carry out God's deadly judgment. They are probably demonic powers, like the locusts. They do the killing that the four angels were released to do ([9:15](Rev.9.15)), and, like the locusts, they harm with their tails ([9:10](Rev.9.10)). Others see a human army, perhaps from beyond the Euphrates. The river and the military words fit, but no human army breathes fire.
+
+## Rev.9.20
+
+[[still did not repent of the works of their hands]]: A third of mankind is dead, and the rest cling to their idols. *Works of their hands* is the Bible's stock description of idols ([Deut 4:28](Deut.4.28); [Isa 37:19](Isa.37.19)). • [[demons and idols of gold, silver, bronze, stone, and wood]]: The list comes from Daniel. On the night he died, Babylon's king Belshazzar praised gods of metal, wood and stone, "which cannot see or hear" ([Dan 5:4](Dan.5.4), [23](Dan.5.23), [30](Dan.5.30)). The world repeats his sin. Idols are lifeless, but demons stand behind them ([Deut 32:17](Deut.32.17); [1 Cor 10:20](1Cor.10.20)). There is a bitter irony here. If the horsemen are demonic, people are still worshiping the powers that kill them.
+
+## Rev.9.21
+
+[[they did not repent of their murder, sorcery, sexual immorality, and theft]]: Sin against God comes first ([9:20](Rev.9.20)); sins against people follow. *Sorcery* is magic worked with drugs and spells. Murderers, sorcerers and the sexually immoral are named again among those shut out of the holy city ([21:8](Rev.21.8); [22:15](Rev.22.15)). • Twice John says they did not repent. So the plagues were more than punishment: they were probably also a call to turn back to God, who gives time to repent ([2:21](Rev.2.21)). But suffering alone does not change a hard heart ([16:9](Rev.16.9), [11](Rev.16.11)). Don't wait for disaster to do what God's word is calling you to do now.
+
+## Rev.10.1-Rev.10.11
+
+There is a pause before the last trumpet, as there was before the last seal (chapter 7). Will God really finish what he promised? A mighty angel swears that he will. Then John is sent to prophesy again. With the trumpets around it, we place this scene in the future tribulation ([8:6](Rev.8.6)).
+
+## Rev.10.1
+
+[[another mighty angel coming down from heaven]]: The first mighty angel asked who was worthy to open the scroll ([5:2](Rev.5.2)). This one's rainbow and shining face recall God's throne and the risen Christ ([4:3](Rev.4.3); [1:16](Rev.1.16)), so some think he is Christ. Probably not. He swears by the Creator ([10:6](Rev.10.6)), and in this book Christ *sends* his angel ([22:16](Rev.22.16)). His glory shows whose presence he comes from (cp. [18:1](Rev.18.1)).
+
+## Rev.10.2
+
+[[a small scroll, which lay open]]: It most likely holds the message John must prophesy ([10:11](Rev.10.11)). Is it the scroll of chapter 5, now unsealed? Possibly, but John calls only this one "small," and the text does not settle it. • [[his right foot on the sea and his left foot on the land]]: His message is for the whole earth.
+
+## Rev.10.3-Rev.10.4
+
+[[like the roar of a lion]]: Loud and fearsome. • [[the seven thunders sounded their voices]]: Thunder comes from God's throne at turning points in the judgments ([4:5](Rev.4.5); [8:5](Rev.8.5)), so these seem to be voices of judgment. • [[Seal up what the seven thunders have said, and do not write it down]]: We don't know what they said, and we shouldn't guess. Yet at the end John is told, "Do not seal up the words of prophecy in this book" ([22:10](Rev.22.10)). God tells us all we need, not all he knows.
+
+## Rev.10.5-Rev.10.6
+
+[[lifted up his right hand to heaven. And he swore by Him who lives forever and ever]]: Daniel saw a heavenly figure above a river raise his hands and swear by the one who lives forever. The end would come after "a time, and times, and half a time," and Daniel's words were sealed until then ([Dan 12:7-9](Dan.12.7-Dan.12.9)). • [[There will be no more delay!]]: The KJV has "that there should be time no longer," which can sound as if time itself will end. But the Greek word *chronos*, "time," here means "delay." The martyrs asked "How long?" and were told to wait "a little while longer" ([6:10-11](Rev.6.10-Rev.6.11)). Now the waiting is over. The angel stakes this on the Creator's own life.
+
+## Rev.10.7
+
+[[in the days of the voice of the seventh angel]]: *Days*, not one instant. The seventh trumpet may well include the seven bowls, which complete God's wrath ([15:1](Rev.15.1)). • [[the mystery of God will be fulfilled]]: A *mystery* in Scripture is God's plan, hidden until he makes it known. Here it is probably his plan to bring in his open rule over the world ([11:15-18](Rev.11.15-Rev.11.18)). • [[just as He proclaimed to His servants the prophets]]: The Greek verb means "announce good news." Judgment comes with it, but for God's servants the end is good news.
+
+## Rev.10.8-Rev.10.10
+
+[[Take it and eat it]]: Ezekiel too was handed a scroll, ate it, and was sent to speak ([Ezek 2:8–3:4](Ezek.2.8-Ezek.3.4)). A prophet must take in God's word before he gives it out. • [[it was as sweet as honey in my mouth]]: So Ezekiel found it ([Ezek 3:3](Ezek.3.3)). God's word is good to those who receive it. • [[my stomach turned bitter]]: Most likely because the message brings judgment. Ezekiel's scroll held "lamentation, mourning, and woe," and he went to his task "in bitterness" ([Ezek 2:10](Ezek.2.10); [3:14](Ezek.3.14)). To speak rightly of God's judgment is to feel its weight.
+
+## Rev.10.11
+
+[[You must prophesy again]]: John's commission ([1:10-19](Rev.1.10-Rev.1.19)) is renewed. The churches are to receive what follows as God's own word. • [[about many peoples and nations and tongues and kings]]: *About*, not simply "against." The Lamb has bought people from all of these ([5:9](Rev.5.9)). Ezekiel was sent to Israel; John's message concerns the whole world. *Kings* stands where such lists usually have "tribes," perhaps because rulers fill the coming chapters ([16:12-16](Rev.16.12-Rev.16.16); [17:9-18](Rev.17.9-Rev.17.18)).
+
+## Rev.11.1-Rev.11.14
+
+The pause continues. God claims his temple and its worshipers, and he gives two witnesses their work. No one can stop them until they finish it. Then they are killed, and God raises them in front of their enemies.
+
+## Rev.11.1
+
+[[Go and measure the temple of God and the altar, and count the number of worshipers there]]: The next verse shows what measuring means. The outer court is *not* measured because it is given to the nations. So to measure is to mark out as God's own. Ezekiel's temple was measured "to separate the holy from the common" ([Ezek 42:20](Ezek.42.20)). The Greek has one verb for building and people: God claims both. • Which temple? Our position is a temple of God in Jerusalem in the coming tribulation. What building it will be, and just who its worshipers are, the text does not say. • Others take the temple as the church (Beale, Mounce), since Paul calls believers God's temple ([1 Cor 3:16](1Cor.3.16)). We do not hold this view. The text locates the city by the crucifixion ([11:8](Rev.11.8)), and this book never calls the church on earth God's temple. Still others think of the temple before AD 70, or of the temple in heaven. • The KJV's "and the angel stood" is an addition; the speaker is not named.
+
+## Rev.11.2
+
+[[it has been given over to the nations, and they will trample the holy city]]: *Trample* pictures enemy occupation (cp. [Luke 21:24](Luke.21.24)). *Given* means that God sets the limit. The holy city is Jerusalem. • [[for 42 months]]: Three and a half years, the same length as the 1,260 days ([11:3](Rev.11.3)) and Daniel's "time, and times, and half a time" ([12:6](Rev.12.6), [14](Rev.12.14); [Dan 7:25](Dan.7.25); [12:7](Dan.12.7)). With our statement of faith, we place it in Daniel's seventieth week, the future Tribulation Period ([Dan 9:27](Dan.9.27)). Which half of the week is debated. Some take the number as a symbol of the whole church age.
+
+## Rev.11.3
+
+[[my two witnesses]]: God sets 1,260 days for his two witnesses to prophesy in sackcloth. This is likely the same period as the forty-two months ([11:2](Rev.11.2)). • [[clothed in sackcloth]]: The dress of mourning and repentance. • Who are they? We take them as two prophets in the pattern of Moses and Elijah ([11:6](Rev.11.6)). They are called "two prophets" ([11:10](Rev.11.10)), and their bodies lie in a street. Some expect Moses and Elijah in person, or Enoch and Elijah. Others see a picture of the witnessing church, since lampstands are churches in [1:20](Rev.1.20). But here the lampstands are explained from Zechariah ([11:4](Rev.11.4)).
+
+## Rev.11.4
+
+[[the two olive trees and the two lampstands]]: Zechariah saw two olive trees beside a lampstand: "the two anointed ones who are standing beside the Lord of all the earth" ([Zech 4:3](Zech.4.3), [14](Zech.4.14)). God's work in that vision is done "Not by might nor by power, but by My Spirit" ([Zech 4:6](Zech.4.6)). These two witnesses serve in the same strength.
+
+## Rev.11.5-Rev.11.6
+
+[[fire proceeds from their mouths and devours their enemies]]: While they testify, whoever tries to harm them dies by God's judgment. Whether the fire is literal is left open. • [[power to shut the sky]]: Like Elijah, when it did not rain for three and a half years ([1 Kgs 17:1](1Kgs.17.1); [Jas 5:17](Jas.5.17)). • [[power to turn the waters into blood]]: Like Moses in Egypt ([Exod 7:17-20](Exod.7.17-Exod.7.20)).
+
+## Rev.11.7
+
+[[When the two witnesses have finished their testimony]]: Not before. God guards them until their work is done. • [[the beast that comes up from the Abyss]]: His first appearance. He is probably the end-time ruler of chapters 13 and 17 ([13:1-8](Rev.13.1-Rev.13.8); [17:8](Rev.17.8)), and he comes from the realm of evil spirits. • [[will wage war with them, and will overpower and kill them]]: Daniel saw a horn make war on the saints and prevail, until God gave judgment ([Dan 7:21-22](Dan.7.21-Dan.7.22)).
+
+## Rev.11.8
+
+[[the great city—figuratively called Sodom and Egypt—where their Lord was also crucified]]: The last words point to Jerusalem. *Figuratively* (Greek *pneumatikōs*, "spiritually") describes its character: Sodom for its sin, Egypt for its oppression of God's servants. Elsewhere "the great city" is Babylon ([18:10](Rev.18.10)), so some see Rome or the whole godless world here. But John marks this city by the cross. The witnesses die where their Lord died.
+
+## Rev.11.9-Rev.11.10
+
+[[will not permit them to be laid in a tomb]]: People from every nation look on, and even burial is refused. • [[will gloat over them and celebrate and send one another gifts]]: The world makes a holiday of their deaths. Their plagues and their message had tormented people. • [[three and a half days]]: A short triumph, set against three and a half years of witness.
+
+## Rev.11.11
+
+[[the breath of life from God entered the two witnesses, and they stood on their feet]]: The words come from Ezekiel's valley of dry bones ([Ezek 37:5](Ezek.37.5), [10](Ezek.37.10)). There they promise Israel's restoration ([37:11-14](Ezek.37.11-Ezek.37.14)), and that promise still stands. John uses the picture for two dead men raised bodily while their enemies watch.
+
+## Rev.11.12
+
+[[they went up to heaven in a cloud as their enemies watched them]]: God overturns the world's verdict in public. Like their Lord, they are killed, raised and taken up. This is the ascension of the two witnesses, not the rapture of the church, and it does not settle when the rapture happens.
+
+## Rev.11.13
+
+[[a tenth of the city collapsed]]: A severe judgment, but a limited one. • [[the rest were terrified and gave glory to the God of heaven]]: Do they repent? Perhaps. In this book giving God glory is what the gospel calls for ([14:7](Rev.14.7)) and what the unrepentant refuse ([16:9](Rev.16.9)). Others see only terror, since the text does not say "repented." Some connect this with Israel's future turning to God ([Rom 11:26](Rom.11.26)). That is possible, but the verse does not say it.
+
+## Rev.11.14
+
+[[The second woe has passed. Behold, the third woe is coming shortly]]: The sixth trumpet closes here, so the pause since [10:1](Rev.10.1) probably belongs to it. The third woe is the seventh trumpet.
+
+## Rev.11.15-Rev.11.19
+
+The last trumpet sounds, and heaven announces the end of the story before the fiercest conflict is told. God and his Christ will rule the world. His servants will be rewarded. He keeps his covenant.
+
+## Rev.11.15
+
+[[The kingdom of the world has become the kingdom of our Lord and of His Christ]]: The oath of [10:7](Rev.10.7) is coming true. In Psalm 2 the nations rebel against the LORD and his Anointed One, and God installs his King ([Ps 2:1-6](Ps.2.1-Ps.2.6)). Here is the outcome. *Has become*: it is so certain that heaven speaks of it as done; chapters 12–20 tell how it happens. Some take this trumpet as the final judgment itself. We think it announces the end, with the bowls and Christ's return still to be told. The KJV's "kingdoms" is a later reading. • [[He will reign forever and ever]]: One reign, God's and his Christ's together. After the plagues on Egypt, Israel sang of the same endless reign ([Exod 15:18](Exod.15.18)).
+
+## Rev.11.16-Rev.11.17
+
+[[the One who is and who was]]: Earlier the title went on, "and is to come" ([4:8](Rev.4.8)). That part is now dropped, probably because he has come to reign. The KJV's "and art to come" is a later addition. • [[have begun to reign]]: God was always King ([4:11](Rev.4.11)). What begins is his open rule over a rebel world ([19:6](Rev.19.6)).
+
+## Rev.11.18
+
+[[The nations were enraged, and Your wrath has come]]: In Greek "enraged" and "wrath" share one root: their anger meets God's. The rage of the nations and God's answer come from Psalm 2 ([Ps 2:1](Ps.2.1), [5](Ps.2.5)). The Greek Old Testament also says the nations "were angry" in Israel's song at the sea ([Exod 15:14](Exod.15.14)). • [[to judge the dead and to reward Your servants the prophets]]: The hymn gathers the whole end into one "time" without giving the order. Later the book separates the first resurrection from the judgment of the dead after the thousand years ([20:4-6](Rev.20.4-Rev.20.6), [11-15](Rev.20.11-Rev.20.15)). • [[those who fear Your name, both small and great]]: Probably another name for the saints. No servant is too small to be rewarded. • [[to destroy those who destroy the earth]]: The end fits the deed. Babylon, for one, corrupts the earth and sheds the blood of God's servants ([19:2](Rev.19.2)).
+
+## Rev.11.19
+
+[[the temple of God in heaven was opened]]: The heavenly temple, not the one measured in [11:1](Rev.11.1). • [[the ark of His covenant appeared in His temple]]: In Israel the ark stood unseen in the Most Holy Place. Now it is shown. The point seems to be that God is keeping his covenant as his kingdom comes. • [[flashes of lightning, rumblings, peals of thunder, an earthquake, and a great hailstorm]]: The storm of [4:5](Rev.4.5) and [8:5](Rev.8.5) grows again, now with great hail, and it will grow once more at the last bowl ([16:18-21](Rev.16.18-Rev.16.21)).
