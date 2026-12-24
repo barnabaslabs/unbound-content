@@ -695,3 +695,203 @@ The last trumpet sounds, and heaven announces the end of the story before the fi
 ## Rev.11.19
 
 [[the temple of God in heaven was opened]]: The heavenly temple, not the one measured in [11:1](Rev.11.1). • [[the ark of His covenant appeared in His temple]]: In Israel the ark stood unseen in the Most Holy Place. Now it is shown. The point seems to be that God is keeping his covenant as his kingdom comes. • [[flashes of lightning, rumblings, peals of thunder, an earthquake, and a great hailstorm]]: The storm of [4:5](Rev.4.5) and [8:5](Rev.8.5) grows again, now with great hail, and it will grow once more at the last bowl ([16:18-21](Rev.16.18-Rev.16.21)).
+
+## Rev.12.1-Rev.12.17
+
+The story goes back to the birth of Christ and shows who stands behind the churches' suffering: the dragon, who is Satan. He fails against the Messiah, loses his place in heaven, and fails against the woman who bore the Messiah. So he rages. But his time is short.
+
+## Rev.12.1
+
+[[a great sign appeared in heaven]]: A *sign* is a picture that points beyond itself. • [[a woman clothed in the sun, with the moon under her feet and a crown of twelve stars on her head]]: She is most likely Israel, the mother of the Messiah. Joseph dreamed of the sun, the moon and eleven stars, and Jacob knew the dream was about his family ([Gen 37:9-10](Gen.37.9-Gen.37.10)). Joseph makes the twelfth. Christ came from Israel by human descent ([Rom 9:5](Rom.9.5)). We take her as the nation itself, the ethnic people, not only its believers. The marks that name her are the nation's, and the text never says that she believes. • Others see the one believing people of God from both testaments, since her children hold to Jesus ([12:17](Rev.12.17)). But their faith does not change who their mother is. Some make her the church as the new or true Israel (Beale, Mounce). We decline that reading. The Messiah came from Israel, not from the church, and the church does not replace Israel. Nor is she only Mary: her story goes beyond one woman's life.
+
+## Rev.12.2
+
+[[crying out in the pain and agony of giving birth]]: The prophets had drawn this picture. God's people cry out like a woman in labor ([Isa 26:17](Isa.26.17)), and Zion bears a son, then many children ([Isa 66:7-8](Isa.66.7-Isa.66.8)). Her pain may well stand for Israel's sufferings before the Messiah came ([Mic 5:3](Mic.5.3)).
+
+## Rev.12.3
+
+[[a huge red dragon]]: The text says that he is Satan ([12:9](Rev.12.9)). • [[seven heads, ten horns, and seven royal crowns on his heads]]: These seem to show the royal power he claims. The Greek *diadēma* is a ruler's headband; the woman's crown is a different word, a wreath of honor. Daniel's last beast also had ten horns, and they were kings ([Dan 7:7](Dan.7.7), [24](Dan.7.24)).
+
+## Rev.12.4
+
+[[His tail swept a third of the stars from the sky]]: The words recall a horn in Daniel's vision that threw stars to the earth ([Dan 8:10](Dan.8.10)). In this book stars can be angels ([1:20](Rev.1.20)), and Satan's angels are thrown down with him ([12:9](Rev.12.9)). So these may well be the angels he drew after him, and the verse may look back to his first rebellion. That he rebelled and took angels with him is not in doubt; whether John pictures it here is less certain. Others see God's people under attack, like the twelve stars of [12:1](Rev.12.1). But those form her crown; these do not. • [[ready to devour her child]]: His target is the Messiah.
+
+## Rev.12.5
+
+[[who will rule all the nations with an iron scepter]]: God promised this to his anointed King ([Ps 2:8-9](Ps.2.8-Ps.2.9)), and heaven goes on to speak of "His Christ" ([12:10](Rev.12.10)). The child is Jesus. His rule over the nations is still to come. • [[her child was caught up to God and to His throne]]: This is Christ's ascension ([Acts 1:9-11](Acts.1.9-Acts.1.11); [Rev 3:21](Rev.3.21)). John leaps from his birth to God's throne. The cross is not told here, but heaven will soon speak of the blood of the Lamb ([12:11](Rev.12.11)). • Some see the church's rapture, since Paul uses the same Greek verb ([1 Thess 4:17](1Thess.4.17)). But this child is one son, told apart from her other children ([12:17](Rev.12.17)). The verse says nothing about when the rapture comes.
+
+## Rev.12.6
+
+[[where God had prepared a place for her]]: Where it is, the text does not say. • [[to be nourished for 1,260 days]]: The text gives the length of her care, and no more. It is three and a half years of thirty-day months ([12:14](Rev.12.14)). • We place her flight in the coming tribulation. That leaves a long gap after [12:5](Rev.12.5). John does not mention it; it is our inference. He ties her flight to Satan's fall, not to the ascension ([12:13-14](Rev.12.13-Rev.12.14)), and Daniel's period ends when God judges the last oppressor ([Dan 7:25-27](Dan.7.25-Dan.7.27)). This may well be the flight from Judea that Jesus foretold ([Matt 24:15-21](Matt.24.15-Matt.24.21)). Others see no gap and take the days as the whole church age (Beale).
+
+## Rev.12.7-Rev.12.8
+
+[[Michael and his angels fought against the dragon]]: Michael is "the great prince who stands watch over your people," that is, over Daniel's people, Israel ([Dan 12:1](Dan.12.1)). This is most likely a real war between angels. • [[no longer was any place found in heaven for him]]: Until now Satan had a place there to accuse God's people ([12:10](Rev.12.10)). • When does he lose it? We think at the start of the last period. His fall sends him after the woman, and her refuge lasts for Daniel's set time ([12:13-14](Rev.12.13-Rev.12.14)). • Others say it happened at the cross and ascension (Beale). As he faced the cross Jesus said, "now the prince of this world will be cast out" ([John 12:31](John.12.31)). This is a strong reading, and on either view the cross is the ground of Satan's defeat ([12:11](Rev.12.11)). But until he falls he is accusing people who have already testified to the death ([12:10-11](Rev.12.10-Rev.12.11)). That suggests a time after the cross.
+
+## Rev.12.9
+
+[[that ancient serpent called the devil and Satan]]: He is the serpent of Eden ([Gen 3:1-15](Gen.3.1-Gen.3.15)). *Satan* is Hebrew for "adversary." Isaiah promised that the LORD would judge the serpent and "slay the dragon of the sea" ([Isa 27:1](Isa.27.1)). • [[the deceiver of the whole world]]: He deceived Eve, and he has not stopped. • [[He was hurled to the earth]]: He does not leave heaven; he is thrown out.
+
+## Rev.12.10
+
+[[Now have come the salvation and the power and the kingdom of our God]]: As at the seventh trumpet ([11:15](Rev.11.15)), heaven seems to celebrate what is now certain before the rest is told. • [[the accuser of our brothers has been thrown down]]: *Accuser* is a courtroom word. Day and night Satan brought charges against believers before God. Now he has lost his place in the court.
+
+## Rev.12.11
+
+[[They have conquered him by the blood of the Lamb]]: The Greek says "because of" the blood. It is the ground of their victory. It bought them ([5:9](Rev.5.9)) and washed them ([7:14](Rev.7.14)), so the accuser's charges cannot stand. • [[by the word of their testimony]]: They would not be silent about Jesus. • [[they did not love their lives so as to shy away from death]]: They would sooner die than deny him ([2:10](Rev.2.10)). When Satan accuses you, answer him with the blood of the Lamb, not with your own record.
+
+## Rev.12.12
+
+[[But woe to the earth and the sea]]: One event brings joy to heaven and trouble to the earth, for Satan has left the one and come down to the other. • [[he has only a short time]]: He does not rage because he is winning. He rages because he has been thrown down and his time is running out. The *short time* may well be the period of [12:14](Rev.12.14).
+
+## Rev.12.13-Rev.12.14
+
+[[he pursued the woman who had given birth to the male child]]: She is the same woman, so the same people: national Israel, perhaps now only a surviving remnant. Thomas and Fanning take her here as Israel's believers, since God protects her. But John names her by the birth of the Messiah, not by her faith. Why then does God guard her? This passage does not say. Paul gives the reason: Israel is "loved on account of the patriarchs. For God's gifts and His call are irrevocable" ([Rom 11:28-29](Rom.11.28-Rom.11.29)). • [[two wings of a great eagle]]: God carried Israel out of Egypt "on eagles' wings" ([Exod 19:4](Exod.19.4)). How he will do it now, we are not told. • [[for a time, and times, and half a time]]: Three and a half years, the 1,260 days of [12:6](Rev.12.6). Most likely this is the same flight told again, now with its cause. The phrase is Daniel's, for the last oppressor's power over the saints ([Dan 7:25](Dan.7.25); [12:7](Dan.12.7)). With our statement of faith we place it in Daniel's seventieth week ([Dan 9:27](Dan.9.27)). Which half is debated.
+
+## Rev.12.15-Rev.12.16
+
+[[spewed water like a river to overtake the woman]]: Satan tries to destroy her. Whether this is an army, a flood or a lie, the text does not say. • [[the earth helped the woman and opened its mouth to swallow up the river]]: In Israel's wilderness days "the earth opened its mouth" and swallowed Korah's rebels ([Num 16:32](Num.16.32)). Now it swallows the serpent's river. Don't tie the scene to a modern place or event.
+
+## Rev.12.17
+
+[[the rest of her children]]: The Greek says "the rest of her seed." God told the serpent that there would be enmity "between your seed and her seed" ([Gen 3:15](Gen.3.15)). The old war goes on. • [[who keep the commandments of God and hold to the testimony of Jesus]]: These children are believers in Jesus. The *testimony of Jesus* may well be the witness he himself gave ([1:2](Rev.1.2)). Are they Israelites only, or believers from the nations too? The text leaves it open. If the nations are included, that does not make them Israel. On our view the church has been taken by then, so these are believers of those days; but that rests on other texts ([3:10](Rev.3.10)), not this one. • [[the dragon stood on the shore of the sea]]: Out of that sea his beast will come ([13:1](Rev.13.1)). The KJV has "I stood," but the oldest manuscripts have "he stood." Some versions put this line in 13:1.
+
+## Rev.13.1-Rev.13.10
+
+The dragon now works through a beast whom the whole world worships. His power is Satan's. His healed wound seems to imitate the Lamb. But his time is limited, and God's people are called to hold on in faith.
+
+## Rev.13.1
+
+[[a beast with ten horns and seven heads rising out of the sea]]: The picture is Daniel's. He saw four beasts come up out of the sea, the last with ten horns ([Dan 7:3-7](Dan.7.3-Dan.7.7)). They were kingdoms, and also kings ([Dan 7:17](Dan.7.17), [23](Dan.7.23)). So here: most likely a world empire seen in its ruler, the beast of [11:7](Rev.11.7). • [[ten royal crowns on its horns]]: The horns are probably kings ([Dan 7:24](Dan.7.24)). The heads may be kings too ([17:9-10](Rev.17.9-Rev.17.10)). • [[blasphemous names]]: Claims that insult God. • Who is he? Our position is that he is the last world ruler, with his empire, still to come. In Daniel this enemy's war ends when God judges him and gives his people the kingdom ([Dan 7:21-27](Dan.7.21-Dan.7.27)). Many see Rome or its emperor Nero (Bauckham), some with a last form still to come (Mounce). Others see every anti-Christian power from the cross to the end (Beale). Rome may well be a foretaste, and John says elsewhere that "many antichrists have appeared" while "the antichrist is coming" ([1 John 2:18](1John.2.18)). But one proud mouth, one set time and the worship of the whole world fit a last ruler better. This is not a test of fellowship.
+
+## Rev.13.2
+
+[[like a leopard, with the feet of a bear and the mouth of a lion]]: Daniel's first three beasts were like a lion, a bear and a leopard ([Dan 7:4-6](Dan.7.4-Dan.7.6)). John sees them all in one body. This may well be world empire in its last and fullest form. • [[the dragon gave the beast his power and his throne and great authority]]: The dragon is Satan ([12:9](Rev.12.9)). He once offered Jesus the kingdoms of the world in return for worship, and Jesus refused ([Luke 4:5-8](Luke.4.5-Luke.4.8)). The beast accepts.
+
+## Rev.13.3
+
+[[One of the heads of the beast appeared to have been mortally wounded]]: The Lamb too "appeared to have been slain" ([5:6](Rev.5.6)), and he truly died. So the words need not mean a fake. It was most likely a real and deadly blow to the beast himself ([13:12](Rev.13.12), [14](Rev.13.14)). Whether he dies and returns, or recovers short of death, the text leaves open. • [[the mortal wound was healed, and the whole world marveled]]: Most likely this copies the Lamb who died and lives. The world falls for the counterfeit. • Some connect the wound with Nero, who was rumored to be coming back. But early accounts such as those of Suetonius and Tacitus speak of a Nero thought to be still alive, not of one who died and rose. They are not the source of this picture.
+
+## Rev.13.4
+
+[[They worshiped the dragon]]: Whoever worships the beast worships the one behind him. • [[Who is like the beast, and who can wage war against it?]]: The world praises him as if he had no equal. But the Lamb will soon stand on Mount Zion ([14:1](Rev.14.1)).
+
+## Rev.13.5-Rev.13.6
+
+[[The beast was given a mouth to speak arrogant and blasphemous words]]: So spoke the proud horn in Daniel's vision ([Dan 7:8](Dan.7.8), [25](Dan.7.25)). • [[authority to act for 42 months]]: Satan supplies the power, but most likely God gives the permission and sets the limit, as he did with the locusts' five months ([9:5](Rev.9.5)). Forty-two months is Daniel's "time, and times, and half a time" ([Dan 7:25](Dan.7.25); [12:14](Rev.12.14)). We place it in the coming tribulation, in Daniel's seventieth week ([Dan 9:27](Dan.9.27)). Others take it as a symbol of the whole church age. • [[His tabernacle—those who dwell in heaven]]: God's dwelling is described by those who live there with him. Are they angels, believers in heaven, or both? The text does not say.
+
+## Rev.13.7
+
+[[permitted to wage war against the saints and to conquer them]]: Daniel saw this war, and he saw it end when God gave judgment for the saints ([Dan 7:21-22](Dan.7.21-Dan.7.22)). The beast can kill them. That is not their final defeat: those who die for the Lamb conquer the dragon ([12:11](Rev.12.11)). On our view these are believers of the tribulation period ([12:17](Rev.12.17)). • [[authority over every tribe and people and tongue and nation]]: The beast rules the peoples. The Lamb has bought people for God out of all of them ([5:9](Rev.5.9)).
+
+## Rev.13.8
+
+[[all who dwell on the earth will worship the beast]]: "Those who dwell on the earth" is this book's name for unbelievers. *All* does not take in God's people; the next words show who is meant. • [[the Book of Life belonging to the Lamb who was slain]]: God's record of those who belong to the Lamb ([3:5](Rev.3.5)). • Versions differ on what "from the foundation of the world" goes with: the writing of the names (BSB; compare [17:8](Rev.17.8)) or the slaying of the Lamb (KJV).
+
+## Rev.13.9-Rev.13.10
+
+[[He who has an ear, let him hear]]: The call of the seven letters returns ([2:7](Rev.2.7)). • [[If anyone is destined for captivity, into captivity he will go]]: The words follow Jeremiah ([Jer 15:2](Jer.15.2)). There, captivity was God's judgment on sin. John takes the form of the saying, not the reason: the saints are not said to be punished. But even their captivity is not outside God's rule. • Manuscripts and versions differ in the second line. In some a person is appointed to die by the sword (BSB); in others the one who kills must be killed (KJV). • [[Here is a call for the perseverance and faith of the saints]]: On any reading the saints are called, not to fight, but to endure and trust God.
+
+## Rev.13.11-Rev.13.18
+
+A second beast serves the first. He looks like a lamb, works great signs, and leads the world to worship the beast. Those who refuse are shut out of trade or put to death. John ends with a number, and a call for wisdom.
+
+## Rev.13.11
+
+[[another beast rising out of the earth]]: He is most likely "the false prophet" of [19:20](Rev.19.20), who does these same signs. We take him as a person who serves the last ruler. Others see the priests of emperor worship in John's day, or false teachers in every age. They may well be his forerunners. • [[two horns like a lamb, but spoke like a dragon]]: In this book the Lamb is Christ and the dragon is Satan. This beast looks gentle, even Christlike, but the voice is Satan's. Jesus warned of false prophets who come "in sheep's clothing, but inwardly they are ravenous wolves" ([Matt 7:15](Matt.7.15)).
+
+## Rev.13.12
+
+[[caused the earth and those who dwell in it to worship the first beast]]: He seeks worship for the first beast, not for himself. His authority is borrowed: from the beast, who had it from the dragon ([13:2](Rev.13.2)).
+
+## Rev.13.13-Rev.13.14
+
+[[performed great signs]]: These may well be real acts of evil power, not tricks. But power is not proof of truth. Jesus warned that false prophets would "perform great signs and wonders to deceive" ([Matt 24:24](Matt.24.24)), and Paul said the same of the coming lawless one ([2 Thess 2:9-10](2Thess.2.9-2Thess.2.10)). Ask whom a sign leads you to worship. • [[telling them to make an image to the beast]]: The scene comes from Daniel. Nebuchadnezzar made a golden image and ordered every people to worship it or die ([Dan 3:1-6](Dan.3.1-Dan.3.6)). Three men refused. God was able to save them, they said, "But even if He does not," they would not bow ([Dan 3:17-18](Dan.3.17-Dan.3.18)).
+
+## Rev.13.15
+
+[[permitted to give breath to the image of the first beast, so that the image could speak]]: The text does not say how this is done, or that the image came alive. • [[cause all who refused to worship it to be killed]]: This is the aim. It does not say that every one of them is caught.
+
+## Rev.13.16-Rev.13.17
+
+[[to receive a mark on their right hand or on their forehead]]: The mark most likely shows that a person belongs to the beast. It is the dark counterpart of God's seal ([7:3](Rev.7.3)). The 144,000 bear the names of the Lamb and his Father on their foreheads ([14:1](Rev.14.1)). • [[the mark—the name of the beast or the number of its name]]: The mark is his name, or his name as a number. It may well be something people can see, since it controls trade. Its form is not described, so we should not guess. Some take it as a figure for loyalty in any age (Beale). Loyalty is the point, but this mark is checked where people buy and sell. • Could someone take it by accident? The text gives no reason to fear that. The mark goes with worship of the beast ([14:9](Rev.14.9), [11](Rev.14.11)). • [[no one could buy or sell]]: Refusing will cost people their living.
+
+## Rev.13.18
+
+[[Let the one who has insight calculate the number of the beast]]: In Greek and Hebrew, letters also served as numbers, so a name had a total. That is probably the kind of sum John means, since this is "the number of its name" ([13:17](Rev.13.17)). • [[that number is 666]]: The text gives us a method, not a name. One name has one total, but one total fits many names. In the second century Irenaeus found several that fit, and he thought it safer to wait than to guess. So the number can confirm the beast when he is known. It cannot pick him out. • Some find "Nero Caesar" here, written in Hebrew letters. That is possible, but the spelling it needs is disputed, and no ruler of John's century had the reach described in this chapter. Others take six as falling short of seven, but John gives no such meaning. • A few early copies have 616; 666 is better supported. • The world bows to him as a god, but his name can be counted.
+
+## Rev.14.1-Rev.14.5
+
+After the dragon and his beasts, John sees the Lamb, and the Lamb's people are with him. They bear his name, not the beast's mark. A new song sounds from heaven.
+
+## Rev.14.1
+
+[[the Lamb standing on Mount Zion]]: The dragon stood on the shore of the sea ([12:17](Rev.12.17)). Now the Lamb is standing on a mountain. Zion is the hill in Jerusalem where the prophets look for the LORD to reign and to save a remnant ([Joel 2:32](Joel.2.32); [Mic 4:7](Mic.4.7)). This may well be the earthly mountain, since John hears the song "from heaven" ([14:2](Rev.14.2)). Others see the heavenly Zion ([Heb 12:22](Heb.12.22)), since the song is sung before God's throne. • [[with Him 144,000]]: Most likely the same company that was sealed from the tribes of Israel ([7:4](Rev.7.4), where other views are given). The number and the marked foreheads match, though these verses do not name Israel. • [[His name and His Father’s name written on their foreheads]]: They are his, as others are the beast's ([13:16](Rev.13.16)).
+
+## Rev.14.2-Rev.14.3
+
+[[like harpists strumming their harps]]: Water, thunder and harps: heaven's worship comes to John as one great sound. The singers may well be the harpists in heaven. • [[no one could learn the song except the 144,000 who had been redeemed from the earth]]: *Redeemed* is the same Greek word as "purchased" in [5:9](Rev.5.9), where a new song praises the Lamb for buying people with his blood. That may well be why only these can learn it: they have been bought. "From the earth" most likely means out of the earth's people ([14:4](Rev.14.4)). We are not told the words of the song.
+
+## Rev.14.4
+
+[[not been defiled with women, for they are virgins]]: This is most likely a picture of loyalty. The book uses sexual sin as a picture of unfaithfulness to God ([2:20-22](Rev.2.20-Rev.2.22); [14:8](Rev.14.8)). Paul wanted to present a whole church "as a pure virgin to Christ" ([2 Cor 11:2](2Cor.11.2)). These people have kept themselves for the Lamb. • Others take the words literally, of men who never married (Thomas) or who were set apart for holy service (Fanning). On either view marriage is not sinful: "Marriage should be honored by all" ([Heb 13:4](Heb.13.4)). • [[They follow the Lamb wherever He goes]]: This is loyalty in plain words. • [[firstfruits to God and to the Lamb]]: The first part of the harvest was brought to God ([Lev 23:10](Lev.23.10)). These people are set apart as his. More may well follow, though the verse does not say so.
+
+## Rev.14.5
+
+[[no lie was found in their mouths]]: Zephaniah spoke this way of "the remnant of Israel" ([Zeph 3:13](Zeph.3.13)). While the beast's rule rests on deceit ([13:14](Rev.13.14)), these people tell the truth. • [[they are blameless]]: Not sinless; they had to be redeemed ([14:4](Rev.14.4)). The KJV adds "before the throne of God," which the chief manuscripts do not have.
+
+## Rev.14.6-Rev.14.13
+
+Three angels speak to the world. The first calls every nation to worship the Creator. The second announces that Babylon has fallen. The third warns where worship of the beast ends. Then heaven speaks a blessing over those who die in the Lord.
+
+## Rev.14.6
+
+[[with the eternal gospel to proclaim]]: *Gospel* means good news, and this good news holds forever. • Is it another way of salvation? No. The angel does not state the whole gospel or mention the cross. But this book has told us that people are redeemed by the Lamb's blood ([5:9](Rev.5.9)), and this scene speaks of faith in Jesus ([14:12](Rev.14.12)). We take it as the one good news of God, pressed to its most urgent point. • [[to every nation and tribe and tongue and people]]: These are the peoples the beast claims ([13:7](Rev.13.7)). God still speaks to them.
+
+## Rev.14.7
+
+[[Fear God and give Him glory, because the hour of His judgment has come]]: How is this good news? Psalm 96 shows us. It calls the nations away from idols to worship the Maker of the heavens, and it tells creation to rejoice because "He is coming to judge the earth" ([Ps 96:1-13](Ps.96.1-Ps.96.13)). Some hear only a sentence here, with no real offer (Beale). But the next warning still says "If anyone" ([14:9](Rev.14.9)). • [[Worship the One who made the heavens and the earth and the sea and the springs of waters]]: The choice is the Creator or the beast. Sky, land, sea and springs are what the first four trumpets struck ([8:7-12](Rev.8.7-Rev.8.12)).
+
+## Rev.14.8
+
+[[Fallen, fallen is Babylon the great]]: Her first mention in the book. Isaiah announced the fall of the old city in these words ([Isa 21:9](Isa.21.9)). It is spoken as done because it is certain. "Babylon the Great" was once Nebuchadnezzar's boast ([Dan 4:30](Dan.4.30)). • [[made all the nations drink the wine of the passion of her immorality]]: In Jeremiah too the nations drank Babylon's wine, and they went mad ([Jer 51:7](Jer.51.7)). Her *immorality* includes false worship ([2:20](Rev.2.20)). So she is a great power that draws the nations away from God. Which one, this verse does not say; chapters 17–18 say more.
+
+## Rev.14.9-Rev.14.10
+
+[[If anyone worships the beast and its image and receives its mark]]: Worship and mark go together. The warning is for *anyone*, while people can still heed it. • [[he too will drink the wine of God’s anger, poured undiluted into the cup of His wrath]]: There are two cups. Whoever drinks Babylon's will drink God's. Wine was usually mixed with water; this is full strength. Scripture had warned of this cup ([Ps 75:8](Ps.75.8); [Jer 25:15](Jer.25.15)). • [[he will be tormented in fire and sulfur]]: The Greek word for *tormented* speaks of pain that is felt. Fire and sulfur come from Isaiah's picture of judgment ([Isa 34:9](Isa.34.9)). These are pictures, but of something real and dreadful. • [[in the presence of the holy angels and of the Lamb]]: As before a court, it seems, not in fellowship. The text does not say that he or the angels take pleasure in it.
+
+## Rev.14.11
+
+[[the smoke of their torment rises forever and ever]]: The punishment of the lost is conscious, and it never ends. Jesus set "eternal punishment" beside "eternal life" ([Matt 25:46](Matt.25.46)). Scripture says it again at the last judgment ([20:10-15](Rev.20.10-Rev.20.15)). • [[Day and night there is no rest]]: No relief, at any hour. • Some teach that the lost are simply destroyed, and that the smoke marks a ruin that is over, as in Isaiah's picture of Edom ([Isa 34:10](Isa.34.10)). But Isaiah speaks of a land. John speaks of people. The smoke is "of their torment," and *they* have no rest. No one says that of people who no longer exist. In Greek the same words describe the living creatures, whose worship does not stop ([4:8](Rev.4.8)). • This is hard to read, and we should never speak of it lightly. God tells us beforehand so that people will turn. The Lamb before whom they are judged is the Lamb who was slain to buy people for God ([5:9](Rev.5.9)). Come to him now.
+
+## Rev.14.12
+
+[[Here is a call for the perseverance of the saints]]: The warning strengthens believers too. The beast can take their trade and their lives ([13:15-17](Rev.13.15-Rev.13.17)). To join him would cost far more. • [[who keep the commandments of God and the faith of Jesus]]: Most likely this means faith in Jesus, as in [2:13](Rev.2.13). Obedience is how we recognize the saints, not how they earn their place. The Lamb bought them ([5:9](Rev.5.9)).
+
+## Rev.14.13
+
+[[Blessed are the dead—those who die in the Lord from this moment on]]: The second of the book's seven blessings ([1:3](Rev.1.3)). It is for those who die *in the Lord*, joined to Christ. *From this moment on* speaks first to those who will die under the beast. It does not leave out believers who died before. • [[they will rest from their labors]]: The beast's worshipers have no rest ([14:11](Rev.14.11)). Those who die in the Lord have rest, and it begins at death. The believer goes at once to be with Christ ([Luke 23:43](Luke.23.43); [2 Cor 5:8](2Cor.5.8); [Phil 1:23](Phil.1.23)). • [[their deeds will follow them]]: Their deeds do not go ahead to open the door; Christ has done that. They follow, and he rewards them. He knows what his people have done ([2:2](Rev.2.2), [19](Rev.2.19)).
+
+## Rev.14.14-Rev.14.20
+
+The hour has come. In two harvests, grain and grapes, John sees the earth reaped and God's wrath fall on the wicked. As with the sixth seal and the seventh trumpet, the book reaches the end and then goes back to tell more.
+
+## Rev.14.14
+
+[[seated on the cloud was One like the Son of Man]]: This is Christ. Daniel saw "One like the Son of Man coming with the clouds of heaven" and receiving an everlasting kingdom ([Dan 7:13-14](Dan.7.13-Dan.7.14)). John used the same words of the risen Jesus in [1:13](Rev.1.13). Some think of an angel, because "another angel" follows ([14:15](Rev.14.15)). But that phrase counts the angels of this chapter; it does not make him one of them. • [[with a golden crown on His head and a sharp sickle in His hand]]: The world bowed to the beast. Here is the one to whom God gives the kingdom.
+
+## Rev.14.15-Rev.14.16
+
+[[Swing Your sickle and reap, because the time has come to harvest]]: The angel does not outrank Christ. He comes from God's temple and seems to bring the Father's word that the hour has come. Jesus said that "only the Father" knows it ([Mark 13:32](Mark.13.32)). • [[the earth was harvested]]: Christ reaps the earth at the end. The text does not say who is gathered. We think it is best taken as judgment. John draws on Joel, where harvest and winepress are one judgment on the nations ([Joel 3:12-13](Joel.3.12-Joel.3.13)), and "time" here is the same Greek word as "hour" in [14:7](Rev.14.7), the hour of judgment. Others see Christ gathering his redeemed people (Osborne). Wrath is not named until the grapes, and Jesus spoke of wheat brought into the barn ([Matt 13:30](Matt.13.30)). Still others see both at once ([Matt 13:39-43](Matt.13.39-Matt.13.43)). Scripture teaches both, whichever is pictured here.
+
+## Rev.14.17-Rev.14.18
+
+[[another angel, with authority over the fire, came from the altar]]: At the altar the martyrs asked how long until God would judge ([6:9-10](Rev.6.9-Rev.6.10)). There the prayers of the saints rose, and fire was thrown to the earth ([8:3-5](Rev.8.3-Rev.8.5)). So this harvest may well be God's answer to his people's prayers. • [[gather the clusters of grapes from the vine of the earth]]: These grapes are the wicked, ripe for judgment. Joel gives the reason: "because their wickedness is great" ([Joel 3:13](Joel.3.13)).
+
+## Rev.14.19
+
+[[the great winepress of God’s wrath]]: The text explains its own picture. The winepress is God's wrath at work, the wrath of which the third angel warned ([14:10](Rev.14.10)).
+
+## Rev.14.20
+
+[[the winepress was trodden outside the city]]: In Isaiah the LORD treads the winepress alone, and the blood of the nations stains his clothes ([Isa 63:1-6](Isa.63.1-Isa.63.6)). This verse does not name the one who treads. The city may well be Jerusalem, the city of [11:2](Rev.11.2) and [11:8](Rev.11.8); Joel too sets the judgment of the nations nearby ([Joel 3:12-16](Joel.3.12-Joel.3.16)). Others think of Babylon, or of the gathered people of God. • [[as high as the bridles of the horses for a distance of 1,600 stadia]]: About 190 miles. The picture is of slaughter beyond measure. The text does not explain the number. • God's judgment waits for its hour, but it will come. Joel's scene also holds out hope: "the LORD will be a refuge for His people" ([Joel 3:16](Joel.3.16)). Take refuge in him now.
