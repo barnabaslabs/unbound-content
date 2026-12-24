@@ -314,7 +314,7 @@ Before John sees what must happen, he is shown who rules over it all. A door ope
 
 ## Rev.4.6-Rev.4.8
 
-[[something like a sea of glass, as clear as crystal]]: In Ezekiel a crystal expanse lay between the creatures and the throne ([Ezek 1:22](Ezek.1.22)). It probably marks the distance between God and everything else: his holiness and separateness. Later the victors stand on it ([15:2](Rev.15.2)). • [[four living creatures, covered with eyes in front and back]]: They stand at the throne itself and around it, nearer than the elders. They are cherubim, high angelic beings who attend God's throne and lead its worship. Ezekiel saw the same four creatures, full of eyes, and knew them as cherubim ([Ezek 1:5-18](Ezek.1.5-Ezek.1.18); [10:20](Ezek.10.20)). The KJV's "beasts" is misleading: the book keeps that word for the beast ([13:1](Rev.13.1)). • [[like a lion, the second like a calf, the third had a face like a man, and the fourth was like an eagle in flight]]: Ezekiel's four faces, here one face each. They may stand for all living creation: wild and tame, human and bird. The text does not say so, but every creature later joins the praise they lead ([5:13](Rev.5.13)). Matching them to the four Gospels came later in church history; it is not the meaning. • [[six wings]]: Like Isaiah's seraphim ([Isa 6:2](Isa.6.2)). • [[Holy, Holy, Holy, is the Lord God Almighty]]: The seraphim's cry ([Isa 6:3](Isa.6.3)). Nowhere else does the Old Testament say "holy" three times. The God of this throne is Isaiah's Holy One, and the judgments to come flow from his holiness. On *Almighty*, see [1:8](Rev.1.8). • [[who was and is and is to come]]: God's name from [1:4](Rev.1.4), [8](Rev.1.8). "Is to come," not "will be": the God enthroned in heaven is about to come in judgment and to reign, as chapters 6–22 unfold.
+[[something like a sea of glass, as clear as crystal]]: In Ezekiel a crystal expanse lay between the creatures and the throne ([Ezek 1:22](Ezek.1.22)). It probably marks the distance between God and everything else: his holiness and separateness. Later the victors stand on it or beside it ([15:2](Rev.15.2)). • [[four living creatures, covered with eyes in front and back]]: They stand at the throne itself and around it, nearer than the elders. They are cherubim, high angelic beings who attend God's throne and lead its worship. Ezekiel saw the same four creatures, full of eyes, and knew them as cherubim ([Ezek 1:5-18](Ezek.1.5-Ezek.1.18); [10:20](Ezek.10.20)). The KJV's "beasts" is misleading: the book keeps that word for the beast ([13:1](Rev.13.1)). • [[like a lion, the second like a calf, the third had a face like a man, and the fourth was like an eagle in flight]]: Ezekiel's four faces, here one face each. They may stand for all living creation: wild and tame, human and bird. The text does not say so, but every creature later joins the praise they lead ([5:13](Rev.5.13)). Matching them to the four Gospels came later in church history; it is not the meaning. • [[six wings]]: Like Isaiah's seraphim ([Isa 6:2](Isa.6.2)). • [[Holy, Holy, Holy, is the Lord God Almighty]]: The seraphim's cry ([Isa 6:3](Isa.6.3)). Nowhere else does the Old Testament say "holy" three times. The God of this throne is Isaiah's Holy One, and the judgments to come flow from his holiness. On *Almighty*, see [1:8](Rev.1.8). • [[who was and is and is to come]]: God's name from [1:4](Rev.1.4), [8](Rev.1.8). "Is to come," not "will be": the God enthroned in heaven is about to come in judgment and to reign, as chapters 6–22 unfold.
 
 ## Rev.4.9-Rev.4.10
 
@@ -895,3 +895,215 @@ The hour has come. In two harvests, grain and grapes, John sees the earth reaped
 ## Rev.14.20
 
 [[the winepress was trodden outside the city]]: In Isaiah the LORD treads the winepress alone, and the blood of the nations stains his clothes ([Isa 63:1-6](Isa.63.1-Isa.63.6)). This verse does not name the one who treads. The city may well be Jerusalem, the city of [11:2](Rev.11.2) and [11:8](Rev.11.8); Joel too sets the judgment of the nations nearby ([Joel 3:12-16](Joel.3.12-Joel.3.16)). Others think of Babylon, or of the gathered people of God. • [[as high as the bridles of the horses for a distance of 1,600 stadia]]: About 190 miles. The picture is of slaughter beyond measure. The text does not explain the number. • Joel's scene also holds out hope. To Israel he promised, "the LORD will be a refuge for His people" ([Joel 3:16](Joel.3.16)). The same Lord still calls every nation to turn to him ([14:6-7](Rev.14.6-Rev.14.7)). Take refuge in him now.
+
+## Rev.15.1-Rev.15.8
+
+Seven angels are to bring God's last seven plagues. But before the first bowl is poured out, John sees people who refused the beast, standing before God and singing that his ways are just. Then the temple in heaven opens, and God's glory fills it.
+
+## Rev.15.1
+
+[[another great and marvelous sign in heaven]]: The third sign, after the woman and the dragon ([12:1](Rev.12.1), [3](Rev.12.3)). Their conflict is now to be ended. • [[the seven final plagues, with which the wrath of God is completed]]: Why "final"? Because in them God's wrath is finished. So they probably come after the trumpets, and no plague follows them, though judgment still does. Others think that "final" means only the last John was shown, not the last to happen (Beale). But the reason John gives is about God's wrath, not the order of his visions.
+
+## Rev.15.2
+
+[[something like a sea of glass mixed with fire]]: This is most likely the sea before God's throne ([4:6](Rev.4.6)). There it was clear as crystal. Now it is mixed with fire, perhaps because judgment is near. • [[those who had conquered the beast]]: They would not worship the beast's image or take his number ([13:15-17](Rev.13.15-Rev.13.17)). The beast was allowed "to conquer them" ([13:7](Rev.13.7)), yet they are the winners. The book has told us how such people conquer: by the blood of the Lamb, by their testimony, and by not clinging to their lives ([12:11](Rev.12.11)). • *Beside* the sea can also be translated "on" it. The KJV adds "over his mark," which the oldest manuscripts do not have.
+
+## Rev.15.3
+
+[[the song of God’s servant Moses and of the Lamb]]: Most likely one song with two names. When the LORD had saved Israel from Pharaoh, Moses and the people sang beside the sea ([Exod 14:30–15:1](Exod.14.30-Exod.15.1)). Now the Lamb has won the greater rescue. The singers say nothing of their own victory. They sing about God. • [[Just and true are Your ways]]: Moses said it in his last song: "all His ways are just" ([Deut 32:4](Deut.32.4)). • [[King of the nations]]: The beast claimed every nation ([13:7](Rev.13.7)), but they belong to God. "Who would not fear You, O King of nations?" ([Jer 10:7](Jer.10.7)). Some old copies have "King of the ages." The KJV's "King of saints" has almost no support in Greek copies.
+
+## Rev.15.4
+
+[[Who will not fear You, O Lord, and glorify Your name?]]: The world asked, "Who is like the beast, and who can wage war against it?" ([13:4](Rev.13.4)). The victors ask a better question. • [[All nations will come and worship before You]]: A psalm promised this: "All the nations You have made will come and bow before You" ([Ps 86:9](Ps.86.9)). This is about the peoples of the world, not every person in it; in the next chapter many refuse to repent ([16:9](Rev.16.9), [11](Rev.16.11)). The song does not say when. We look for it when Christ returns and reigns over the nations.
+
+## Rev.15.5-Rev.15.6
+
+[[the temple—the tabernacle of the Testimony—was opened in heaven]]: Most likely the temple that opened at the seventh trumpet ([11:19](Rev.11.19)). The *Testimony* is the tablets of the covenant, which were kept in the ark ([Exod 25:16](Exod.25.16)). The point may well be that these plagues come from the God who keeps his word. • [[clean and bright linen and girded with golden sashes]]: These are holy angels. Christ wears such a sash in [1:13](Rev.1.13). A few good manuscripts have "stone" for "linen"; the two Greek words differ by one letter.
+
+## Rev.15.7
+
+[[one of the four living creatures gave the seven angels seven golden bowls]]: Ezekiel saw something like this. A cherub took fire and "put it into the hands of the man clothed in linen, who received it and went out" ([Ezek 10:7](Ezek.10.7)). The judgment is handed out from beside God's own throne. • Earlier the golden bowls were full of the prayers of the saints ([5:8](Rev.5.8)). These are full of God's wrath. It may well be his answer to those prayers ([16:5-7](Rev.16.5-Rev.16.7)).
+
+## Rev.15.8
+
+[[the temple was filled with smoke from the glory of God]]: When God's glory filled the tabernacle, "Moses was unable to enter" ([Exod 40:35](Exod.40.35)). When Isaiah saw the Lord, "the temple was filled with smoke" ([Isa 6:4](Isa.6.4)). • [[no one could enter the temple until the seven plagues of the seven angels were completed]]: God's glory keeps everyone out. It does not say that the time for prayer is over.
+
+## Rev.16.1-Rev.16.21
+
+God pours out his last plagues on the world that worships the beast. Voices in heaven say that he is just. The people who are struck know who has sent the plagues, and they still will not turn to him.
+
+## Rev.16.1
+
+[[a loud voice from the temple]]: Probably God's own voice, since no one can enter ([15:8](Rev.15.8)). • [[pour out on the earth the seven bowls of God’s wrath]]: Israel had prayed about nations that poured out the blood of God's servants: "Pour out Your wrath on the nations that do not acknowledge You" ([Ps 79:3](Ps.79.3), [6](Ps.79.6), [10](Ps.79.10)). God has not forgotten that prayer. • Are the bowls the trumpets told again? The same places are struck in the same order: earth, sea, rivers, sun ([8:7-12](Rev.8.7-Rev.8.12)). So Beale takes most of both series as covering the whole church age. We think that the bowls come later. They are "the seven final plagues" ([15:1](Rev.15.1)). The trumpets struck a third; the bowls strike the whole. And when everything in the sea has died ([16:3](Rev.16.3)), no third is left to die. What was given in part as a warning is now carried out in full. • Our position is that all this belongs to the future tribulation. The bowls most likely fall near its end, during the beast's rule ([16:2](Rev.16.2)).
+
+## Rev.16.2
+
+[[loathsome, malignant sores broke out on those who had the mark of the beast]]: They took a mark on their skin ([13:16](Rev.13.16)). Now their skin is marked by judgment. • Boils broke out on the Egyptians too ([Exod 9:10](Exod.9.10)). Several of these plagues follow Egypt's. Since those were real, these probably are too, though the text does not explain how each one comes about. Beale takes the sores as a picture of inner torment.
+
+## Rev.16.3-Rev.16.4
+
+[[every living thing in the sea died]]: At the second trumpet it was a third ([8:9](Rev.8.9)). Now it is all. • [[the rivers and springs of water, and they turned to blood]]: In Egypt the river became blood, its fish died, and no one could drink the water ([Exod 7:20-21](Exod.7.20-Exod.7.21)).
+
+## Rev.16.5-Rev.16.6
+
+[[the angel of the waters]]: Probably an angel set over them. His waters have just been ruined, yet he is the one who says that God is right. • [[who is and was]]: The fuller title goes on, "and is to come" ([4:8](Rev.4.8)). That part is gone, as in [11:17](Rev.11.17), probably because he has now come to judge. The KJV's "and shalt be" lacks support. • [[You have given them blood to drink, as they deserve]]: They shed the blood of God's people, and blood is what they are given. The punishment fits the crime.
+
+## Rev.16.7
+
+[[I heard the altar reply]]: At the altar the martyrs had cried, "How long, O Lord, holy and true, until You judge those who dwell upon the earth and avenge our blood?" ([6:9-10](Rev.6.9-Rev.6.10)). Now the altar itself says yes. It probably speaks for them. Their prayer has been heard. The KJV has "another out of the altar," but the better manuscripts let the altar speak.
+
+## Rev.16.8-Rev.16.9
+
+[[it was given power to scorch the people with fire]]: The fourth trumpet dimmed the sun ([8:12](Rev.8.12)). Now it burns. • [[they cursed the name of God]]: The Greek word is "blasphemed." Blasphemy was the beast's speech ([13:5-6](Rev.13.5-Rev.13.6)), and his people have learned to talk like him. • [[Yet they did not repent and give Him glory]]: An angel had told every nation to do just that ([14:7](Rev.14.7)). It seems that the call still stood, and they refused it. Pharaoh too hardened his heart under God's plagues ([Exod 9:34](Exod.9.34)).
+
+## Rev.16.10-Rev.16.11
+
+[[the throne of the beast, and its kingdom was plunged into darkness]]: The dragon gave the beast his throne ([13:2](Rev.13.2)). God strikes it. As in Egypt, this may well be real darkness ([Exod 10:22](Exod.10.22)). • [[curse the God of heaven for their pains and sores]]: The sores of the first bowl still hurt at the fifth. So the bowls probably fall close together, not across the centuries. • [[Yet they did not repent of their deeds]]: They hate the pain, but not the sin.
+
+## Rev.16.12
+
+[[the great river Euphrates, and its water was dried up]]: Most likely the river itself, as in [9:14](Rev.9.14). God takes away the barrier and opens a road. • [[the kings of the East]]: The text does not say who they are. They may well be among "all the kings of the earth" ([16:14](Rev.16.14)). Whether they come as the beast's friends or his rivals, we are not told. So don't put a modern nation's name here. • Beale sees a picture of the world's peoples deserting Babylon, since her "waters" are peoples ([17:15](Rev.17.15)). But this verse gives its own reason for the dry river: to let kings pass.
+
+## Rev.16.13-Rev.16.14
+
+[[three unclean spirits that looked like frogs]]: The next words explain them: they are demons. They come out of mouths, so they probably work by lies. In Ahab's day "a lying spirit" drew a king to the battle where he fell ([1 Kgs 22:20-22](1Kgs.22.20-1Kgs.22.22)). God rules even over that. • [[the false prophet]]: Most likely the second beast, who did signs to deceive ([13:11-14](Rev.13.11-Rev.13.14)). Not every wonder is from God. • [[to assemble them for battle on the great day of God the Almighty]]: The kings think that they are going to war. In truth they are being brought before their Judge. In Joel the LORD gathers the nations to judge them for what they did to Israel, his people ([Joel 3:2](Joel.3.2), [9-14](Joel.3.9-Joel.3.14)). The battle is not told here. It may well be the one in [19:19](Rev.19.19).
+
+## Rev.16.15
+
+[[Behold, I am coming like a thief]]: This is most likely Christ, who said the same to Sardis ([3:3](Rev.3.3)). A thief comes when no one expects him. The point is surprise, not secrecy. • [[Blessed is the one who remains awake and clothed]]: The third of the book's seven blessings. Jesus had blessed the servants whom their master finds on watch ([Luke 12:37-40](Luke.12.37-Luke.12.40)). The clothes are probably the covering Christ gives ([3:18](Rev.3.18)) and a life kept clean for him ([3:4](Rev.3.4)). While the kings gather for war, the Lord turns to his own people and says, "Stay awake." The verse does not settle when the rapture comes. It tells every hearer to be ready.
+
+## Rev.16.16
+
+[[the place that in Hebrew is called Armageddon]]: Probably a real place. The name (Greek *Harmagedōn*) most likely means "mountain of Megiddo." Kings once fought against Israel "by the waters of Megiddo" ([Judg 5:19](Judg.5.19)). But Scripture never mentions a mountain there, so the exact spot is not certain. • The kings are gathered here. The text does not say that they fight here, and it draws no battle map. • Some take the name as a picture: of the whole world (Beale), or of a real battle like those once fought at Megiddo (Fanning).
+
+## Rev.16.17
+
+[[It is done!]]: The voice comes from the throne. What is done? Most likely the outpouring of God's wrath in the plagues, which was to be finished with these seven ([15:1](Rev.15.1)). It is not yet the end of all things.
+
+## Rev.16.18
+
+[[a great earthquake the likes of which had not occurred since men were upon the earth]]: The storm that began at God's throne has grown each time it returned ([4:5](Rev.4.5); [8:5](Rev.8.5); [11:19](Rev.11.19)). Here it reaches its height. God is present to judge. Many readers think of Mount Sinai, which the scene may recall ([Exod 19:16-18](Exod.19.16-Exod.19.18)).
+
+## Rev.16.19
+
+[[The great city was split into three parts]]: Which city? Thomas and Fanning say Jerusalem. It is "the great city" of [11:8](Rev.11.8), and here it is set beside "the cities of the nations," as if it were not one of them. Others say Babylon. The title is hers in [17:18](Rev.17.18) and all through chapter 18, and this verse goes on to name her. Both are good readings. We lean to Babylon. • [[God remembered Babylon the great]]: When God remembers, he acts. She made the nations drink her wine; now she must drink his ([14:8](Rev.14.8), [10](Rev.14.10)). Chapters 17–18 tell how.
+
+## Rev.16.20-Rev.16.21
+
+[[no mountain could be found]]: At the sixth seal the mountains and islands were moved ([6:14](Rev.6.14)). Now they are gone. Yet this seems not to be the end of the earth itself, for people are still standing under the hail. • [[great hailstones weighing almost a hundred pounds each]]: The Greek says about a talent. Josephus says that the stones hurled by Roman siege engines weighed that much (*J.W.* 5.270). Egypt's hail was the worst that land had known ([Exod 9:18](Exod.9.18), [24](Exod.9.24)); this is beyond it. • [[men cursed God for the plague of hail]]: This is the last thing we hear of them. They know whose hand it is, and they will not bow.
+
+## Rev.17.1-Rev.17.18
+
+An angel shows John a rich and beautiful woman riding a beast. Then he explains what John has seen. She is Babylon, the great city that rules the kings of the earth, and she is drunk with the blood of God's people. The very beast that carries her will destroy her.
+
+## Rev.17.1-Rev.17.2
+
+[[one of the seven angels with the seven bowls]]: The seventh bowl brought Babylon God's cup ([16:19](Rev.16.19)). This is probably a closer look at that same judgment. • [[the great prostitute]]: She is a city ([17:18](Rev.17.18)). How can a city be a prostitute? She wins kings and nations with power, wealth and false gods, and she draws them away from God. Nahum said it of Nineveh, "who betrays nations by her prostitution" ([Nah 3:4](Nah.3.4)). • [[who sits on many waters]]: God spoke to old Babylon as "You who dwell by many waters" ([Jer 51:13](Jer.51.13)). Here the waters are a picture. The angel will explain it ([17:15](Rev.17.15)).
+
+## Rev.17.3
+
+[[in the Spirit]]: The third of four times ([1:10](Rev.1.10); [4:2](Rev.4.2); [21:10](Rev.21.10)). • [[into a wilderness]]: The text does not say why. It may well hint at her end: the kings will leave her "desolate" ([17:16](Rev.17.16)), and in Greek the two words are related. • [[a scarlet beast that was covered with blasphemous names]]: Most likely the beast of [13:1](Rev.13.1). His power holds her up.
+
+## Rev.17.4
+
+[[adorned with gold and precious stones and pearls]]: She looks like a queen. • [[a golden cup full of abominations]]: Jeremiah called Babylon "a gold cup" that made "the whole earth drunk" ([Jer 51:7](Jer.51.7)). The cup is beautiful outside and filthy inside. *Abominations* is a word the Old Testament uses of idol worship. What Babylon offers always looks better than it is.
+
+## Rev.17.5
+
+[[a mysterious name was written]]: The Greek has "a name written, a mystery." *Mystery* is probably not part of her name, though the KJV prints it that way. It means that the vision needs explaining, and the angel explains it, the beast as well as the woman ([17:7](Rev.17.7)). It does not prove that "Babylon" is a code word. • [[BABYLON THE GREAT]]: Nebuchadnezzar's boast about the city he built ([Dan 4:30](Dan.4.30)). The name ties her to the old city of the prophets. Is she that city, or another that bears its name? See [17:18](Rev.17.18). • [[THE MOTHER OF PROSTITUTES]]: Perhaps the source of other cities like herself.
+
+## Rev.17.6
+
+[[drunk with the blood of the saints and witnesses for Jesus]]: Behind the jewels is murder. She kills those who belong to Jesus and speak for him. • [[I was utterly amazed]]: John does not say why.
+
+## Rev.17.7-Rev.17.8
+
+[[it was, and now is no more, but is about to come up out of the Abyss]]: God is the one "who was and is and is to come" ([4:8](Rev.4.8)). The beast's story sounds like that name, and it is probably a mockery of it. But when God comes, he reigns. When the beast comes, he goes to destruction. • When is he "no more"? Most likely in John's own day, the same time in which one king "is" ([17:10](Rev.17.10)). So the beast had a past, was absent when John wrote, and will return. This is probably the return pictured by the healed wound ([13:3](Rev.13.3)). Others put his absence in the tribulation (Thomas), or see in it his defeat at the cross (Beale). How he returns, the text does not say, and it names no ruler. • [[whose names were not written in the Book of Life from the foundation of the world]]: The world will marvel at him. Those whose names God has written are not in that crowd ([13:8](Rev.13.8)). • The KJV's "and yet is" follows a late reading.
+
+## Rev.17.9-Rev.17.11
+
+[[a mind with wisdom]]: A call for insight, not a promise that we can name every king. • [[The seven heads are seven mountains on which the woman sits]]: Rome was known as the city on seven hills before John wrote (so Cicero, Virgil and Pliny), and many see those hills here. Others take the mountains as kingdoms, for Scripture can speak that way ([Dan 2:35](Dan.2.35), [44](Dan.2.44); [Jer 51:25](Jer.51.25)). The text does not decide between them. • [[There are also seven kings]]: The Greek most likely means that the heads are kings too: "and they are seven kings." • [[Five have fallen, one is, and the other has not yet come]]: Most of the line is past. One stands in John's day, and that is probably the power of Rome. One short reign remains. Then comes the beast. Some count emperors here, others empires. But every list has to bring its starting point from outside the text, and the text gives no names. • [[is an eighth king, who belongs to the other seven]]: The Greek says "is of the seven," without "other." It probably means that he is one of them, counted once among the seven and again when he comes back. Which one he is, the text does not say. • [[and is going into destruction]]: This is the thing to remember about him. His end is already fixed.
+
+## Rev.17.12-Rev.17.13
+
+[[ten kings who have not yet received a kingdom]]: Daniel was told that "the ten horns are ten kings" ([Dan 7:24](Dan.7.24)). For John they are still to come. The text does not say who they are. • [[one hour of authority]]: Most likely a very short time. In it they hand their power to the beast.
+
+## Rev.17.14
+
+[[the Lamb will triumph over them, because He is Lord of lords and King of kings]]: Moses said that the LORD is "God of gods and Lord of lords" ([Deut 10:17](Deut.10.17)). The Lamb bears God's own title. That is why the battle is not in doubt. • [[His called and chosen and faithful ones]]: Most likely believers. They stand with him in his victory. The text does not say that they fight.
+
+## Rev.17.15
+
+[[peoples and multitudes and nations and tongues]]: This explains the waters of [17:1](Rev.17.1). She rests on the peoples she rules.
+
+## Rev.17.16
+
+[[the ten horns and the beast that you saw will hate the prostitute]]: Her own allies turn on her. Evil does not hold together. The KJV has "the ten horns which thou sawest upon the beast," but in the better text the beast himself hates her too. • [[leave her desolate and naked, and they will eat her flesh and burn her with fire]]: Ezekiel had used this picture of Jerusalem, whose lovers would strip and burn her ([Ezek 23:22-29](Ezek.23.22-Ezek.23.29)). John takes over the punishment, not the person. He calls this woman Babylon.
+
+## Rev.17.17
+
+[[God has put it into their hearts to carry out His purpose]]: The kings do what they want to do, and in doing it they carry out what God has planned. That does not make God the author of evil. The hatred is theirs, and they will answer for it. No evil power is outside God's rule. • [[until the words of God are fulfilled]]: The beast rules only as long as God has said.
+
+## Rev.17.18
+
+[[the great city that rules over the kings of the earth]]: This is the angel's last word on who the woman is. She is a real city. Beale sees instead the world's whole economic and religious system in every age. That describes well what she spreads, but the angel says "city." • In John's day the city was probably Rome. One of the seven kings "is" ([17:10](Rev.17.10)), and she sits on him with the rest. In those days Caesar's decree covered "the whole empire" ([Luke 2:1](Luke.2.1)), and the chief priests in Jerusalem said, "We have no king but Caesar" ([John 19:15](John.19.15)). • Her fall is still future. Our position is that it belongs to the tribulation. Which city will burn then? The text does not say where it is, and we leave it open. Two main answers are given. • One is a Rome that rises again. The city that ruled when John wrote is the city the beast destroys, so one city runs through the whole chapter. • The other is a rebuilt Babylon on the Euphrates. John gives the name with no sign that he means another place, though he gives such a sign in [11:8](Rev.11.8). And the prophets foretold a lasting ruin for that very city ([Isa 13:19-22](Isa.13.19-Isa.13.22); [Jer 51:26](Jer.51.26)). • Both are fair readings, and we prefer neither. Others think of another city, or of Jerusalem. • What about those prophecies? Isaiah joined Babylon's fall to the day of the LORD, when sun, moon and stars go dark ([Isa 13:9-13](Isa.13.9-Isa.13.13)). Those signs are still to come; Jesus placed them after the tribulation ([Matt 24:29](Matt.24.29)). The ruin of the city itself may have been fulfilled in ancient Babylon, or be still to come, or both in part. We leave that open. By the first century the old city was largely deserted (so Strabo and Pliny), but that does not settle the question. • One thing is certain. The city that rules the world is going to fall. Don't envy her, and don't fear her.
+
+## Rev.18.1-Rev.18.24
+
+Heaven tells the story of Babylon's fall. An angel announces it. A voice calls God's people out of her. Those who grew rich from her weep, and heaven is told to rejoice. Then a great stone goes into the sea, and the city is seen no more.
+
+## Rev.18.1-Rev.18.2
+
+[[the earth was illuminated by his glory]]: He is probably an angel and not Christ. He shines because he has come from God's presence. • [[Fallen, fallen is Babylon the great!]]: Isaiah's cry over the old city ([Isa 21:9](Isa.21.9)). Her fall is still ahead ([18:21](Rev.18.21)). It is so sure that the angel speaks of it as done. • [[a lair for demons and a haunt for every unclean spirit]]: The prophets pictured fallen cities this way, with wild creatures living where people used to be ([Isa 13:21-22](Isa.13.21-Isa.13.22); [34:11-14](Isa.34.11-Isa.34.14)). The great city is an empty ruin.
+
+## Rev.18.3
+
+[[All the nations have drunk the wine of the passion of her immorality]]: Here is why she falls. *Immorality* is a picture of unfaithfulness to God. She sold it, and the world bought it. Some old manuscripts say that the nations have "fallen" because of her wine. Either way it ruins them. • [[the merchants of the earth have grown wealthy]]: They gained by her sin.
+
+## Rev.18.4
+
+[[Come out of her, My people]]: God first said this to Israel's exiles, before the old Babylon was judged ([Jer 51:45](Jer.51.45)). Here he gives a like call to his people in this vision, most likely believers who live within her reach when her judgment is near. • What does coming out mean? The verse says: do not share her sins, and do not be caught in her plagues. For those who are there at the end, it may well also mean leaving the city itself. • It does not mean withdrawing from the world. Jesus prayed, "I am not asking that You take them out of the world, but that You keep them from the evil one" ([John 17:15](John.17.15)). To avoid every sinner "you would have to leave this world" ([1 Cor 5:10](1Cor.5.10)). Nor does the verse give us an institution of our own day to call Babylon. • To apply it, start closer to home. Two of the seven churches were already being drawn into sin like hers ([2:14](Rev.2.14), [20](Rev.2.20)). Where do we share her pride, her love of luxury, her lies? Come out of those.
+
+## Rev.18.5
+
+[[her sins are piled up to heaven]]: Jeremiah said that old Babylon's judgment "extends to the sky" ([Jer 51:9](Jer.51.9)). • [[God has remembered her iniquities]]: He had never lost track of them. Now he acts.
+
+## Rev.18.6
+
+[[pay her back double for what she has done]]: Not twice what she deserves. She is to be paid "as she has done," and "the same measure" ([18:7](Rev.18.7)). *Double* most likely means payment in full. A thief in Israel had to "pay back double" ([Exod 22:4](Exod.22.4)), and that was justice. • Who is told to do this? The text does not say. It may well be those who carry out God's judgment; the beast and the ten kings will burn her ([17:16](Rev.17.16)). Fanning thinks of God's people, joined to Christ at his return. He agrees that personal revenge is ruled out. "Do not avenge yourselves, beloved, but leave room for God's wrath" ([Rom 12:19](Rom.12.19)).
+
+## Rev.18.7-Rev.18.8
+
+[[I sit as queen; I am not a widow and will never see grief]]: This is the heart of the charge: she glorified herself and thought she could never fall. In Isaiah old Babylon said, "I will never be a widow" ([Isa 47:8](Isa.47.8)). The church at Laodicea came close to the same boast ([3:17](Rev.3.17)). • [[her plagues will come in one day]]: Isaiah warned of trouble "in a single day" ([Isa 47:9](Isa.47.9)). Like the "single hour" of the mourners ([18:10](Rev.18.10), [17](Rev.18.17), [19](Rev.18.19)), it means that her end is sudden and complete. • [[mighty is the Lord God who judges her]]: Her friends call her "the mighty city" ([18:10](Rev.18.10)). They have not reckoned with God.
+
+## Rev.18.9-Rev.18.10
+
+[[will weep and wail at the sight of the smoke]]: Kings, merchants and sailors mourn in turn. Ezekiel wrote laments like these over Tyre, another great trading city ([Ezek 26:15-18](Ezek.26.15-Ezek.26.18); [27:28-36](Ezek.27.28-Ezek.27.36)). The grief is real, but it is probably for themselves. • [[they will stand at a distance]]: They shared her luxury. No one comes to share her pain. • [[your judgment has come]]: The kings see that this is judgment. Yet none of the mourners speaks of God or of her sins.
+
+## Rev.18.11-Rev.18.13
+
+[[because there is no one left to buy their cargo]]: The text says why the merchants weep. They have lost a customer. • Is God against trade, or against wealth? Not as such. The chapter names her sins: seduction, pride, luxury, deceit and murder. It does not call gold, wheat or ships a sin. God tells rich believers not to trust in wealth, but to be generous ([1 Tim 6:17-18](1Tim.6.17-1Tim.6.18)). Still, her wealth was bound up with her sin, and the end of the list shows how far that went. • [[bodies and souls of slaves]]: Last of all, after the cattle and the carriages, come people. "Bodies" was a common word for slaves. The next words seem to tell us what they really are: in Greek, "souls of people." In John's world people were bought and sold in great numbers. Josephus says that after Jerusalem fell in AD 70 captives under seventeen were sold as slaves, and that the whole war took ninety-seven thousand captives (*J.W.* 6.418, 420). • People are never cargo. God's law said that a man who stole another person, to sell or to keep, "must be put to death" ([Exod 21:16](Exod.21.16)), and Paul lists "slave traders" among the lawless ([1 Tim 1:10](1Tim.1.10)). If this was done to you or to your family, know that God sees it, and he calls it what it is.
+
+## Rev.18.14
+
+[[The fruit of your soul’s desire has departed from you]]: The Greek pictures ripe summer fruit, gone just when it was ready to eat. "And they will say" is added in the BSB; this may well be the voice from heaven speaking to the city.
+
+## Rev.18.15-Rev.18.19
+
+[[such fabulous wealth has been destroyed]]: The merchants name her clothes and jewels. The sailors name the ships and the profits. • [[What city was ever like this great city?]]: Ezekiel's sailors asked, "Who was ever like Tyre?" ([Ezek 27:32](Ezek.27.32)). They too threw dust on their heads ([27:30](Ezek.27.30)). It sounds like praise, but it is said over her smoke. • An application: if we find ourselves mourning with the merchants, it is time to ask what our own hearts are set on.
+
+## Rev.18.20
+
+[[Rejoice over her, O heaven]]: This is probably the voice from heaven again, not the sailors. Jeremiah said that heaven and earth would "shout for joy over Babylon" ([Jer 51:48](Jer.51.48)). • [[God has pronounced for you His judgment against her]]: The martyrs had asked, "How long?" ([6:10](Rev.6.10)). Here is the answer. This is not revenge, and it is not delight in anyone's pain. They left the matter with God, and God has judged rightly. That is the joy. • The KJV has "holy apostles and prophets"; the better text names three groups: saints, apostles and prophets.
+
+## Rev.18.21
+
+[[picked up a stone the size of a great millstone and cast it into the sea]]: Jeremiah had a scroll about Babylon tied to a stone and thrown into the Euphrates, with the words, "In the same way Babylon will sink and never rise again" ([Jer 51:63-64](Jer.51.63-Jer.51.64)). Like the stone, she will go down with violence and for good.
+
+## Rev.18.22-Rev.18.23
+
+[[the sound of harpists and musicians]]: Music, crafts, the mill, the lamp, the wedding: all fall silent. Six times in [18:21-23](Rev.18.21-Rev.18.23) the Greek says "never again." These things were not her sins. They were the good of ordinary life, and it is over. Jeremiah had listed the same losses for Judah and its neighbors, whom Babylon would conquer ([Jer 25:10-11](Jer.25.10-Jer.25.11)). Now they are Babylon's own. • [[your merchants were the great ones of the earth]]: Isaiah said it of Tyre, and the LORD meant to bring that pride down ([Isa 23:8-9](Isa.23.8-Isa.23.9)). • [[all the nations were deceived by your sorcery]]: This may well be a picture of the spell she cast on the world ([Isa 47:9](Isa.47.9); [Nah 3:4](Nah.3.4)). The evil behind it is real. Deceiving the world is Satan's work ([12:9](Rev.12.9)). The Greek word, *pharmakeia*, means magic here, not medicine.
+
+## Rev.18.24
+
+[[the blood of prophets and saints, and of all who had been slain on the earth]]: The last charge is murder. She has killed God's people, and probably many others besides. How can one city answer for all the slain? Jeremiah spoke this way of old Babylon ([Jer 51:49](Jer.51.49)), and Jesus of the Jerusalem of his day ([Matt 23:35](Matt.23.35)). A city can take up a long history of killing and carry it on. God has kept count. On who this city is, see [17:18](Rev.17.18).
