@@ -202,7 +202,7 @@ The longest message goes to a church growing in love and service but tolerating 
 
 ## Rev.2.28
 
-[[And I will give him the morning star]]: Jesus later calls himself the bright morning star, David's descendant ([22:16](Rev.22.16)). The overcomer receives a share in Christ, the royal Morning Star, and in his reign.
+[[And I will give him the morning star]]: Jesus later calls himself the bright Morning Star, the Offspring of David ([22:16](Rev.22.16)). The overcomer receives a share in Christ, the royal Morning Star, and in his reign.
 
 ## Rev.3.1-Rev.3.6
 
@@ -226,7 +226,7 @@ Sardis has a name for being alive, but it is dead. The message turns on the word
 
 ## Rev.3.5
 
-[[Like them, he who overcomes will be dressed in white]]: The overcomers are the same kind as the faithful few. White pictures the purity and right standing Christ gives ([7:14](Rev.7.14); [19:8](Rev.19.8)). • [[I will never blot out his name from the Book of Life]]: The strongest denial in Greek: his name stays written. It does not imply that a true believer's name can be erased. In this book its names go back to the foundation of the world ([17:8](Rev.17.8)), and those outside are the unbelieving who never were written ([13:8](Rev.13.8)). The picture comes from Moses, who asked to be blotted out of God's book ([Exod 32:32-33](Exod.32.32-Exod.32.33)), and from Daniel, where all written in the book are delivered ([Dan 12:1](Dan.12.1)). • [[I will confess his name before My Father and His angels]]: Jesus' own promise ([Matt 10:32](Matt.10.32); [Luke 12:8](Luke.12.8)).
+[[Like them, he who overcomes will be dressed in white]]: The overcomers are the same kind as the faithful few. White pictures the purity and right standing Christ gives ([7:14](Rev.7.14)). • [[I will never blot out his name from the Book of Life]]: The strongest denial in Greek: his name stays written. It does not imply that a true believer's name can be erased. In this book its names go back to the foundation of the world ([17:8](Rev.17.8)), and those outside are the unbelieving who never were written ([13:8](Rev.13.8)). The picture comes from Moses, who asked to be blotted out of God's book ([Exod 32:32-33](Exod.32.32-Exod.32.33)), and from Daniel, where all written in the book are delivered ([Dan 12:1](Dan.12.1)). • [[I will confess his name before My Father and His angels]]: Jesus' own promise ([Matt 10:32](Matt.10.32); [Luke 12:8](Luke.12.8)).
 
 ## Rev.3.7-Rev.3.13
 
@@ -254,7 +254,7 @@ Philadelphia is small, weak and opposed, and Christ has no rebuke for it. He giv
 
 ## Rev.3.12
 
-[[I will make a pillar in the temple of My God, and he will never again leave it]]: Permanence. In the new Jerusalem God and the Lamb are the temple ([21:22](Rev.21.22)), so this is a fixed place in God's presence. Every overcomer gets it; it is not a picture of leadership. • [[the name of My God, and the name of the city of My God]]: Ownership ([14:1](Rev.14.1); [22:4](Rev.22.4)) and citizenship in the city John will see coming down ([21:2](Rev.21.2)). • [[My new name]]: Christ's own new name ([19:12](Rev.19.12)); the book does not say what it is.
+[[I will make a pillar in the temple of My God, and he will never again leave it]]: Permanence. In the new Jerusalem God and the Lamb are the temple ([21:22](Rev.21.22)), so this is a fixed place in God's presence. Every overcomer gets it; it is not a picture of leadership. • [[the name of My God, and the name of the city of My God]]: Ownership ([14:1](Rev.14.1); [22:4](Rev.22.4)) and citizenship in the city John will see coming down ([21:2](Rev.21.2)). • [[My new name]]: Christ's own new name; the book does not say what it is (compare [19:12](Rev.19.12)).
 
 ## Rev.3.14-Rev.3.22
 
@@ -798,7 +798,7 @@ A second beast serves the first. He looks like a lamb, works great signs, and le
 
 ## Rev.13.11
 
-[[another beast rising out of the earth]]: He is most likely "the false prophet" of [19:20](Rev.19.20), who does these same signs. We take him as a person who serves the last ruler. Others see the priests of emperor worship in John's day, or false teachers in every age. They may well be his forerunners. • [[two horns like a lamb, but spoke like a dragon]]: This beast looks gentle, even Christlike, but the voice is Satan's. Jesus warned of false prophets who come "in sheep's clothing, but inwardly they are ravenous wolves" ([Matt 7:15](Matt.7.15)).
+[[another beast rising out of the earth]]: He is "the false prophet" of [19:20](Rev.19.20), who did these same signs. We take him as a person who serves the last ruler. Others see the priests of emperor worship in John's day, or false teachers in every age. They may well be his forerunners. • [[two horns like a lamb, but spoke like a dragon]]: This beast looks gentle, even Christlike, but the voice is Satan's. Jesus warned of false prophets who come "in sheep's clothing, but inwardly they are ravenous wolves" ([Matt 7:15](Matt.7.15)).
 
 ## Rev.13.12
 
@@ -894,7 +894,7 @@ The hour has come. In two harvests, grain and grapes, John sees the earth reaped
 
 ## Rev.14.20
 
-[[the winepress was trodden outside the city]]: In Isaiah the LORD treads the winepress alone, and the blood of the nations stains his clothes ([Isa 63:1-6](Isa.63.1-Isa.63.6)). This verse does not name the one who treads. The city may well be Jerusalem, the city of [11:2](Rev.11.2) and [11:8](Rev.11.8); Joel too sets the judgment of the nations nearby ([Joel 3:12-16](Joel.3.12-Joel.3.16)). Others think of Babylon, or of the gathered people of God. • [[as high as the bridles of the horses for a distance of 1,600 stadia]]: About 190 miles. The picture is of slaughter beyond measure. The text does not explain the number. • Joel's scene also holds out hope. To Israel he promised, "the LORD will be a refuge for His people" ([Joel 3:16](Joel.3.16)). The same Lord still calls every nation to turn to him ([14:6-7](Rev.14.6-Rev.14.7)). Take refuge in him now.
+[[the winepress was trodden outside the city]]: In Isaiah the LORD treads the winepress alone, and the blood of the nations stains his clothes ([Isa 63:1-6](Isa.63.1-Isa.63.6)). This verse does not name the one who treads, but [19:15](Rev.19.15) does: it is Christ. The city may well be Jerusalem, the city of [11:2](Rev.11.2) and [11:8](Rev.11.8); Joel too sets the judgment of the nations nearby ([Joel 3:12-16](Joel.3.12-Joel.3.16)). Others think of Babylon, or of the gathered people of God. • [[as high as the bridles of the horses for a distance of 1,600 stadia]]: About 190 miles. The picture is of slaughter beyond measure. The text does not explain the number. • Joel's scene also holds out hope. To Israel he promised, "the LORD will be a refuge for His people" ([Joel 3:16](Joel.3.16)). The same Lord still calls every nation to turn to him ([14:6-7](Rev.14.6-Rev.14.7)). Take refuge in him now.
 
 ## Rev.15.1-Rev.15.8
 
@@ -966,7 +966,7 @@ God pours out his last plagues on the world that worships the beast. Voices in h
 
 ## Rev.16.13-Rev.16.14
 
-[[three unclean spirits that looked like frogs]]: The next words explain them: they are demons. They come out of mouths, so they probably work by lies. In Ahab's day "a lying spirit" drew a king to the battle where he fell ([1 Kgs 22:20-22](1Kgs.22.20-1Kgs.22.22)). God rules even over that. • [[the false prophet]]: Most likely the second beast, who did signs to deceive ([13:11-14](Rev.13.11-Rev.13.14)). Not every wonder is from God. • [[to assemble them for battle on the great day of God the Almighty]]: The kings think that they are going to war. In truth they are being brought before their Judge. In Joel the LORD gathers the nations to judge them for what they did to Israel, his people ([Joel 3:2](Joel.3.2), [9-14](Joel.3.9-Joel.3.14)). The battle is not told here. It looks like the one in [19:19](Rev.19.19).
+[[three unclean spirits that looked like frogs]]: The next words explain them: they are demons. They come out of mouths, so they probably work by lies. In Ahab's day "a lying spirit" drew a king to the battle where he fell ([1 Kgs 22:20-22](1Kgs.22.20-1Kgs.22.22)). God rules even over that. • [[the false prophet]]: The second beast, who did signs to deceive ([13:11-14](Rev.13.11-Rev.13.14)). Not every wonder is from God. • [[to assemble them for battle on the great day of God the Almighty]]: The kings think that they are going to war. In truth they are being brought before their Judge. In Joel the LORD gathers the nations to judge them for what they did to Israel, his people ([Joel 3:2](Joel.3.2), [9-14](Joel.3.9-Joel.3.14)). The battle is not told here. It is probably the one in [19:19](Rev.19.19).
 
 ## Rev.16.15
 
@@ -1107,3 +1107,299 @@ Heaven tells the story of Babylon's fall. An angel announces it. A voice calls G
 ## Rev.18.24
 
 [[the blood of prophets and saints, and of all who had been slain on the earth]]: The last charge is murder. She has killed God's people, and probably many others besides. How can one city answer for all the slain? Jeremiah spoke this way of old Babylon ([Jer 51:49](Jer.51.49)), and Jesus of the Jerusalem of his day ([Matt 23:35](Matt.23.35)). A city can take up a long history of killing and carry it on. God has kept count. On who this city is, see [17:18](Rev.17.18).
+
+## Rev.19.1-Rev.19.10
+
+Heaven was told to rejoice over Babylon ([18:20](Rev.18.20)). Now it does. The praise looks back to her fall and ahead to a wedding. Two women stand side by side: the great prostitute, and the bride of the Lamb.
+
+## Rev.19.1
+
+[[Hallelujah!]]: Hebrew for "praise the LORD." It opens and closes many of the psalms. In the New Testament it is found only here, four times in six verses. • [[a great multitude in heaven]]: Perhaps the redeemed, whose song in [7:9-10](Rev.7.9-Rev.7.10) was also about salvation. Others think of angels, since God's servants are not called to praise him until [19:5](Rev.19.5). • [[Salvation and glory and power belong to our God!]]: The city that killed God's servants has fallen. Her fall is their rescue.
+
+## Rev.19.2
+
+[[His judgments are true and just]]: Heaven does not mock Babylon or dwell on her pain. It praises God because he has judged rightly. • [[He has avenged the blood of His servants]]: The martyrs had asked, "How long?" ([6:10](Rev.6.10)). Here, it seems, is God's answer to them about Babylon. He had promised the same against Jezebel, who killed his prophets ([2 Kgs 9:7](2Kgs.9.7)). He does not forget their blood. • [[poured out by her hand]]: The Greek has only "from her hand." It may mean that God makes her answer for the blood, or that she shed it. Both are true. • God is the one who avenges. His people leave that to him ([Rom 12:19](Rom.12.19)).
+
+## Rev.19.3
+
+[[Her smoke rises forever and ever]]: Isaiah said of a hostile land, "Its smoke will ascend forever. From generation to generation it will lie desolate" ([Isa 34:10](Isa.34.10)). So the smoke probably means that Babylon's ruin will never be undone. This is the smoke of a city. For the punishment of people, see [14:10-11](Rev.14.10-Rev.14.11) and [20:10-15](Rev.20.10-Rev.20.15).
+
+## Rev.19.4-Rev.19.5
+
+[[the twenty-four elders and the four living creatures]]: Those nearest the throne add their "Amen." This is the last time the book names them. • [[small and great alike]]: Small and great took the mark of the beast ([13:16](Rev.13.16)). Here small and great praise God. No servant of his is too small to be called.
+
+## Rev.19.6
+
+[[For the Lord our God the Almighty reigns]]: The Greek most likely means "has begun to reign," as at [11:17](Rev.11.17). God was always King. Now he has taken up his rule against all who fought it. The psalms had called the whole world to this joy: "The LORD reigns, let the earth rejoice" ([Ps 97:1](Ps.97.1); see [96:10-13](Ps.96.10-Ps.96.13)).
+
+## Rev.19.7
+
+[[the marriage of the Lamb has come]]: The Lamb is Jesus. Christ and his people will be joined for good. • [[His bride]]: The Greek says "his wife." A betrothed woman could already be called a wife ([Matt 1:20](Matt.1.20)), so the word does not show that the wedding is past. • Who is she? Probably the church. Paul told the church at Corinth, "I promised you to one husband, to present you as a pure virgin to Christ" ([2 Cor 11:2](2Cor.11.2)). Christ "loved the church and gave Himself up for her" ([Eph 5:25](Eph.5.25)). At the end the picture grows wider, and the whole city with all its people is called the bride ([21:2](Rev.21.2), [9](Rev.21.9)). • The prophets call Israel the LORD's wife. He promised her, "I will betroth you to Me forever" ([Hos 2:19](Hos.2.19)). That promise is still hers. The church has not taken her place. • Set the two women of this chapter side by side. The prostitute had many kings. The bride has one husband, who died for her.
+
+## Rev.19.8
+
+[[She was given clothing of fine linen]]: Two things are true at once. She has "made herself ready," and her clothing was given to her. • [[the righteous acts of the saints]]: These are things God's people really do. The KJV has "righteousness," but the Greek word is plural. • Does she earn her place, then? No. The Lamb bought his people with his blood ([5:9](Rev.5.9)), and in it their robes were made white ([7:14](Rev.7.14)). The linen is what she wears to her wedding. It is not the price of becoming his bride. We are saved by grace, "not by works," and we are "created in Christ Jesus to do good works, which God prepared in advance" ([Eph 2:8-10](Eph.2.8-Eph.2.10)).
+
+## Rev.19.9
+
+[[Then the angel told me to write]]: The Greek has only "he says to me." It is probably the angel of [17:1](Rev.17.1). • [[Blessed are those who are invited to the marriage supper of the Lamb]]: The fourth of the book's seven blessings. Jesus told of a king who invited guests to his son's wedding, "but they refused to come" ([Matt 22:3](Matt.22.3)). To be invited is a gift. Don't refuse it. • Are the guests other people than the bride? Some say so, for a bride is not one of the guests (Thomas, Walvoord). Others see one people in two pictures (Beale, Osborne). The text does not settle it, and we leave it open. • Nor does it say when or where the supper is held. Jesus did promise to drink the cup "anew with you in My Father's kingdom" ([Matt 26:29](Matt.26.29)).
+
+## Rev.19.10
+
+[[So I fell at his feet to worship him]]: John does not say why. He will do it again ([22:8](Rev.22.8)). • [[Do not do that!]]: The one who speaks is only a fellow servant. No angel may be worshiped. But the Lamb is worshiped along with God, and no one says stop ([5:8-14](Rev.5.8-Rev.5.14)). He is no creature. • [[the testimony of Jesus is the spirit of prophecy]]: This may be the testimony that Jesus gave, or our witness to him. *Spirit* may mean the Holy Spirit, who gives prophecy, or the heart of prophecy. On any of these readings, true prophecy carries the testimony of Jesus.
+
+## Rev.19.11-Rev.19.21
+
+Heaven opens, and Christ comes. The book has promised this from its first page ([1:7](Rev.1.7)). His enemies gather to fight him, but John tells of no fight. Christ's word is enough.
+
+## Rev.19.11
+
+[[its rider is called Faithful and True]]: The rider is Jesus. He has the name of [3:14](Rev.3.14), the eyes and the sword that John saw at the start ([1:14](Rev.1.14), [16](Rev.1.16)), and the title of the Lamb ([17:14](Rev.17.14)). • Will he really come back in person, in his own body? Yes. When he ascended, angels said, "This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen Him go into heaven" ([Acts 1:11](Acts.1.11)). This is where Revelation shows us that return. He himself said that it follows the tribulation ([Matt 24:29-30](Matt.24.29-Matt.24.30)). • Some read the scene as the gospel winning the nations, because Christ's only weapon is his word. But these enemies are killed, not converted. • [[With righteousness He judges and wages war]]: The world had asked about the beast, "who can wage war against it?" ([13:4](Rev.13.4)). Here is the answer. Isaiah had promised a king from Jesse's line who would judge "with righteousness" ([Isa 11:1-5](Isa.11.1-Isa.11.5)).
+
+## Rev.19.12
+
+[[many royal crowns]]: The dragon had seven ([12:3](Rev.12.3)) and the beast ten ([13:1](Rev.13.1)). Every right to rule belongs to Christ. • [[a name written on Him that only He Himself knows]]: This is most likely not one of the names told in the next verses. We should not guess it. It may well remind us that there is more in Christ than any creature can know.
+
+## Rev.19.13
+
+[[a robe dipped in blood]]: Whose blood? Probably that of his enemies. In Isaiah the LORD treads the winepress and says, "their blood spattered My garments" ([Isa 63:3](Isa.63.3)). In [19:15](Rev.19.15) Christ treads it. Others think of his own blood, since the battle has not begun (Koester). That is possible. What the book does say plainly is that the one who comes to judge first shed his blood for sinners ([1:5](Rev.1.5); [5:9](Rev.5.9)). • [[The Word of God]]: "In the beginning was the Word, and the Word was with God, and the Word was God … The Word became flesh" ([John 1:1](John.1.1), [14](John.1.14)). In Jesus, God makes himself known.
+
+## Rev.19.14
+
+[[The armies of heaven]]: Christ's people are probably among them. When the Lamb triumphs over the kings, his "called and chosen and faithful ones" are with him ([17:14](Rev.17.14)), and we have just been told what fine linen means ([19:8](Rev.19.8)). Angels may well come with them ([Matt 25:31](Matt.25.31)). • They carry no weapon. Christ alone has the sword. So no one may use this scene to call Christians to violence. In this book the saints endure, bear witness and are killed ([12:11](Rev.12.11); [13:10](Rev.13.10)).
+
+## Rev.19.15
+
+[[from His mouth proceeds a sharp sword]]: The sword is his word. Isaiah said that the coming king would strike the earth "with the rod of His mouth" ([Isa 11:4](Isa.11.4)). Paul said that Jesus would slay the lawless one "with the breath of His mouth" ([2 Thess 2:8](2Thess.2.8)). • [[He will rule them with an iron scepter]]: God promised this to his King ([Ps 2:9](Ps.2.9)). The Greek says "shepherd." Some take it to mean only that he destroys the nations. But it may also look past the battle to his rule over them. • [[He treads the winepress of the fury of the wrath of God the Almighty]]: At [14:20](Rev.14.20) no one was named. Now we see who it is. In Isaiah the LORD treads the winepress alone ([Isa 63:3](Isa.63.3)). Christ does what the LORD does.
+
+## Rev.19.16
+
+[[KING OF KINGS AND LORD OF LORDS]]: One name is hidden ([19:12](Rev.19.12)). This one is for everyone to read, probably on the robe where it covers his thigh. "Lord of lords" is God's own title ([Deut 10:17](Deut.10.17)).
+
+## Rev.19.17-Rev.19.18
+
+[[Come, gather together for the great supper of God]]: This chapter has two suppers and two invitations. One is to the wedding of the Lamb ([19:9](Rev.19.9)). At this one his enemies are the food. The words come from Ezekiel, where God calls the birds to feast on the army that came against Israel ([Ezek 39:17-20](Ezek.39.17-Ezek.39.20)). • The angel calls the birds before the battle begins. The end is that certain. • [[slave and free, small and great]]: Rank is no shelter. This is a dreadful sight, and we should not enjoy it.
+
+## Rev.19.19
+
+[[assembled to wage war against the One seated on the horse]]: This is probably the battle for which the demons gathered the kings ([16:14-16](Rev.16.14-Rev.16.16)). A psalm foretold their revolt: "The kings of the earth take their stand and the rulers gather together, against the LORD and against His Anointed One" ([Ps 2:2](Ps.2.2)). They gather, and the next thing we hear is that their leader is a prisoner.
+
+## Rev.19.20
+
+[[the false prophet, who on its behalf had performed signs]]: He is the second beast of [13:11-16](Rev.13.11-Rev.13.16). The people he deceived took the mark and worshiped the image. That they were deceived explains them. It does not excuse them. • [[thrown alive into the fiery lake of burning sulfur]]: The first mention of the lake of fire. John will explain it: it is the second death ([20:14](Rev.20.14)), and the torment there does not end ([20:10](Rev.20.10)). • "Captured" and "alive" are words for persons, and that is most likely what these two are. Beale takes them instead as all who play these two parts at the end.
+
+## Rev.19.21
+
+[[And the rest were killed with the sword]]: Most likely the kings and armies of [19:19](Rev.19.19). Is anyone left alive on the earth? Revelation does not say. Some think that no one is (Beale), others that only believers are (Thomas). Zechariah speaks of "the survivors from the nations" who will come to worship the King ([Zech 14:16](Zech.14.16)). Jesus speaks of people from the nations who will inherit the kingdom ([Matt 25:31-34](Matt.25.31-Matt.25.34)). See also [20:3](Rev.20.3). • The psalm that warns the kings ends with a promise: "Blessed are all who take refuge in Him" ([Ps 2:12](Ps.2.12)). Fear him, and trust him.
+
+## Rev.20.1-Rev.20.6
+
+Satan is locked away, and those who died for Jesus live and reign with him. Faithful Christians read these verses in different ways. But all may share their comfort: the beast can kill Christ's people, but he cannot keep them from life with Christ.
+
+## Rev.20.1-Rev.20.2
+
+[[the key to the Abyss]]: The Abyss is the prison of evil spirits ([9:1-3](Rev.9.1-Rev.9.3); [Luke 8:31](Luke.8.31)), not the lake of fire ([20:10](Rev.20.10)). • [[the dragon, that ancient serpent who is the devil and Satan]]: Four names, so that no one can mistake him ([12:9](Rev.12.9)). One angel is enough to seize him.
+
+## Rev.20.2-Rev.20.7
+
+[[a thousand years]]: Our position is that Christ will return first and then reign on the earth for a thousand years. We think that the text supports this best. • First, the order. The beast and the false prophet are captured, and next the dragon ([19:20](Rev.19.20); [20:2](Rev.20.2)). Those who are raised have already died under the beast ([20:4](Rev.20.4)). Second, Satan is locked away, not only limited ([20:3](Rev.20.3)). Third, "came to life" speaks of the body both times ([20:4-5](Rev.20.4-Rev.20.5)). • Many good and faithful Christians hold the amillennial view. For them the thousand years are this present age. Beale makes the case with care. By his cross and resurrection Christ has bound Satan, so that the gospel can go to all nations ([Matt 12:29](Matt.12.29); [28:18-19](Matt.28.18-Matt.28.19)). John sees *souls*, and nearly every throne in this book is in heaven, so believers who have died reign there now. The dragon's names and his short time are found in chapter 12 too, and the last battle looks like the one in chapter 19. And Jesus speaks of one hour when all the dead will rise ([John 5:28-29](John.5.28-John.5.29)). That text is hard for our view, and so is [1 Cor 15:50-54](1Cor.15.50-1Cor.15.54). • Others, equally faithful, expect the gospel to win the nations for a long age before Christ returns (the postmillennial view). • Is a thousand an exact count? The number stands here six times, for a period that begins and ends. We take it plainly, but that is not proof. • The chapter does not mention Israel, the land or a temple. Those hopes come from the prophets ([Isa 11:1-10](Isa.11.1-Isa.11.10); [Ezek 37:21-28](Ezek.37.21-Ezek.37.28)), and they still stand.
+
+## Rev.20.3
+
+[[so that he could not deceive the nations]]: The Greek adds "any longer." Deceiving that was going on is stopped. • Has this happened yet? Probably not. Satan is not only bound. He is thrown in, shut in and sealed in. In this book, what is shut in the Abyss does nothing on earth until it is let out ([9:1-3](Rev.9.1-Rev.9.3)). But after the cross Peter wrote that the devil "prowls around like a roaring lion" ([1 Pet 5:8](1Pet.5.8)). Those who see the binding as present answer that the verse names only one limit, on deceiving the nations. We all agree that Satan's defeat was won at the cross ([Col 2:15](Col.2.15)). • Where do these nations come from? Revelation does not say. Those killed at [19:21](Rev.19.21) were the armies gathered against Christ. • [[he must be released]]: The text gives no reason.
+
+## Rev.20.4
+
+[[those seated on them]]: Probably Christ's people. He promised them a place on his throne ([3:21](Rev.3.21)), and Daniel saw the saints receive the kingdom ([Dan 7:22](Dan.7.22)). • [[the souls of those who had been beheaded]]: As at [6:9](Rev.6.9), these are believers who have died and are conscious with God. • [[and those who had not worshiped the beast or its image]]: The same people, or a second group. The text leaves it open. • [[they came to life]]: Their souls were already alive, so this is something new. They most likely rise in the body, as Christ did ([2:8](Rev.2.8)). Others think of the new birth, or of the soul going to heaven at death. But these people were beheaded before they came to life, and John calls it a resurrection. • [[reigned with Christ]]: Probably on the earth ([5:10](Rev.5.10)).
+
+## Rev.20.5
+
+[[The rest of the dead did not come back to life]]: In Greek this is the same verb as in [20:4](Rev.20.4). These dead stand before the throne in [20:12-13](Rev.20.12-Rev.20.13). We take them to be the lost, because Paul says that those who belong to Christ rise when he comes ([1 Cor 15:23](1Cor.15.23)). • [[the first resurrection]]: Probably first in time. This verse does not tell us when the church is raised.
+
+## Rev.20.6
+
+[[Blessed and holy]]: The fifth of the seven blessings, with three promises. The second death cannot touch them ([2:11](Rev.2.11)). They will serve God and Christ as priests ([1:6](Rev.1.6)). They will reign, and not for these years only ([22:5](Rev.22.5)).
+
+## Rev.20.7-Rev.20.15
+
+The devil makes his last attack, and it is over at once. Then the dead are judged. The devil goes into the lake of fire, and so does death itself.
+
+## Rev.20.7-Rev.20.8
+
+[[Satan will be released from his prison]]: God lets him out. We are not told why. But it may show us something. After a thousand years under Christ, with no devil to deceive them, people still follow him when he comes. The trouble is in the heart. • [[Gog and Magog]]: John gives these names to all the nations who follow Satan, not to one modern country. In Ezekiel, Gog of Magog attacks Israel and God destroys him ([Ezek 38:1–39:29](Ezek.38.1-Ezek.39.29)). John probably takes that enemy as the pattern for the last one. Is this Ezekiel's own battle? Christians differ, and we leave it open. God's promise there to defend Israel stands. • Beale thinks that this is the battle of [19:19-21](Rev.19.19-Rev.19.21) told again. But the leader, the weapon and what follows are all different.
+
+## Rev.20.9
+
+[[the beloved city]]: Most likely Jerusalem, whose gates the LORD loves ([Ps 87:2](Ps.87.2)). Others take the camp and the city as the church in all the world. • [[fire came down from heaven and consumed them]]: There is no battle. God guards his own, as he did Elijah ([2 Kgs 1:10](2Kgs.1.10)). The KJV's "from God" comes from other copies.
+
+## Rev.20.10
+
+[[tormented day and night forever and ever]]: The devil, the beast and the false prophet will suffer consciously and without end. The book says it nowhere more plainly. • The BSB supplies "had already been thrown"; the Greek has no verb there. The two went into the lake before the thousand years ([19:20](Rev.19.20)), so they are most likely still there. • Will lost people suffer this too? Yes. Jesus will send them "into the eternal fire prepared for the devil and his angels" ([Matt 25:41](Matt.25.41)). See [20:14-15](Rev.20.14-Rev.20.15).
+
+## Rev.20.11
+
+[[the One seated on it]]: John does not name him. In this book the One on the throne is God ([4:2](Rev.4.2)), and the Lamb shares that throne ([22:1](Rev.22.1)). God judges through Christ. The Father "has assigned all judgment to the Son" ([John 5:22](John.5.22)). • [[Earth and heaven fled from His presence]]: The present creation, as it now is, comes to its end. How it is related to the new one, this verse does not say; see [21:1](Rev.21.1).
+
+## Rev.20.12
+
+[[the dead, great and small]]: Probably "the rest of the dead" ([20:5](Rev.20.5)). Others see everyone here, saved and lost (Beale, Osborne). • [[books were opened]]: God's full record of what each person has done. • [[the Book of Life]]: The BSB calls it "one of them." The Greek says "another book." It is a different kind of book. The books hold deeds. This one holds the names of those who belong to the Lamb ([13:8](Rev.13.8)). People are judged by their works. No one is saved by them. "It is by grace you have been saved through faith" ([Eph 2:8](Eph.2.8)).
+
+## Rev.20.13
+
+[[The sea gave up its dead]]: No one is beyond God's reach. The lost will rise too ([John 5:28-29](John.5.28-John.5.29)). • [[Death and Hades]]: Hades holds the dead until the resurrection. It is not the lake of fire. The KJV calls it "hell."
+
+## Rev.20.14-Rev.20.15
+
+[[Death and Hades were thrown into the lake of fire]]: Death itself comes to an end. It is "the last enemy" ([1 Cor 15:26](1Cor.15.26)). • [[This is the second death]]: Some teach that the lost cease to exist here, since a death is the end of life. But John says what he means by the second death: it is the lake of fire, where the torment has no end ([20:10](Rev.20.10)). He says the same of people ([14:10-11](Rev.14.10-Rev.14.11)). Jesus set "eternal punishment" beside "eternal life" ([Matt 25:46](Matt.25.46)). The punishment of the lost is conscious, and it does not end. • We should read this first as a warning to ourselves, and never with a hard heart. The Lamb was slain to buy people for God ([5:9](Rev.5.9)). Jesus says that whoever believes "has eternal life and will not come under judgment" ([John 5:24](John.5.24)). Trust him.
+
+## Rev.21.1-Rev.21.8
+
+The first creation is gone, and John sees a new one. Then God speaks from his throne. He will live with his people, and death will be no more. He offers this freely to the thirsty, and he warns those who turn away.
+
+## Rev.21.1
+
+[[a new heaven and a new earth]]: Isaiah had promised them ([Isa 65:17](Isa.65.17); [66:22](Isa.66.22)), and here they come. But in Isaiah's next lines people still die, though they live long ([Isa 65:20](Isa.65.20)). In John's new world no one dies. How do the two fit? Isaiah seems to have seen the thousand years and the new creation in one view, and John shows them in order. That is our inference. Neither of them says so, and we hold it tentatively. • [[the first heaven and earth had passed away]]: Will God replace this creation, or renew it? Careful readers differ. • Some say that he will replace it (Thomas, Walvoord, Osborne). John says that heaven and earth themselves "passed away," and that "no place was found for them" ([20:11](Rev.20.11)). Peter says that the heavens will be "destroyed by fire" and the elements "will melt in the heat" ([2 Pet 3:12](2Pet.3.12)). • Others say that he will renew it (Beale, Bauckham, Vlach). God says, "I make all things new" ([21:5](Rev.21.5)). Paul says that creation "will be set free from its bondage to decay" ([Rom 8:21](Rom.8.21)). Peter speaks of "the restoration of all things" ([Acts 3:21](Acts.3.21)). • Both have good reasons. The passage tells us that the new world comes, and not how. We leave the question open. • [[the sea was no more]]: The sea was part of the first creation. The beast came out of it ([13:1](Rev.13.1)), and it held the dead ([20:13](Rev.20.13)). John does not say why it is gone. Its absence may well mean that threat and death are gone too.
+
+## Rev.21.2
+
+[[the new Jerusalem, coming down out of heaven from God]]: This is not the old city rebuilt. It comes from God, down to the new earth. Yet it keeps the name Jerusalem. • [[prepared as a bride adorned for her husband]]: The church is the bride of Christ ([19:7](Rev.19.7); [Eph 5:25-27](Eph.5.25-Eph.5.27)). Here the whole city, with all its people, is called the bride. So all the redeemed are included. • The KJV's "I John" is not in the old Greek copies.
+
+## Rev.21.3
+
+[[the dwelling place of God is with man]]: This is the heart of the passage. The Greek word is "tent," the word for the tabernacle, where God lived among Israel. He had promised Israel, "My dwelling place will be with them; I will be their God, and they will be My people" ([Ezek 37:27](Ezek.37.27); see [Lev 26:11-12](Lev.26.11-Lev.26.12)). Now nothing separates him from his people. • [[They will be His people]]: The oldest copies have "peoples." The Lamb bought people from every nation ([5:9](Rev.5.9)), and now many peoples belong to God. The prophets had said so: "many nations will join themselves to the LORD, and they will become My people" ([Zech 2:11](Zech.2.11)). The promise to Israel has not been taken away. Others have been brought in beside her.
+
+## Rev.21.4
+
+[[He will wipe away every tear from their eyes]]: God does this himself. Isaiah promised that he would "swallow up death forever" and "wipe away the tears from every face" ([Isa 25:8](Isa.25.8)). • [[there will be no more death or mourning or crying or pain]]: Death has gone into the lake of fire ([20:14](Rev.20.14)). Grief belonged to the first creation, and it has passed away with it. If you belong to Christ and are grieving now, this is God's word to you.
+
+## Rev.21.5
+
+[[the One seated on the throne said]]: God himself speaks. In this book he has seldom done so in his own name; this seems to be the first time since [1:8](Rev.1.8). • [[I make all things new]]: Through Isaiah he had said, "Behold, I am about to do something new" ([Isa 43:19](Isa.43.19)). There it was Israel's rescue from Babylon. Here it is everything. • [[these words are faithful and true]]: Our hope rests on God's own word.
+
+## Rev.21.6
+
+[[It is done!]]: The Greek is most likely "They are done." All that God has promised here is as good as finished. At [16:17](Rev.16.17) "It is done!" was said of judgment. Here it is said of a new world. • [[I am the Alpha and the Omega]]: The A and the Z of the Greek alphabet. God was there before all things, and all things are going to him. In [22:13](Rev.22.13) Jesus says the same of himself. • [[To the thirsty I will give freely]]: Isaiah's call was "without money and without cost" ([Isa 55:1](Isa.55.1)). Grace comes first, before a word is said about overcoming. The water is for the thirsty, not for the deserving.
+
+## Rev.21.7
+
+[[The one who overcomes]]: The last of the book's promises to the overcomer. This is every true believer ([2:7](Rev.2.7)), and the victory comes through the blood of the Lamb ([12:11](Rev.12.11)). • [[will inherit all things]]: The Greek has "these things": the new creation, God's presence, the end of death, the water of life. • [[he will be My son]]: God first said this about David's son: "I will be his Father, and he will be My son" ([2 Sam 7:14](2Sam.7.14)). Christ is the heir of that promise, and it still belongs to David's house. Christ shares with each of his people what is his. John writes "his God" where the promise has "his Father." That may well be to keep the one Son apart from the many sons.
+
+## Rev.21.8
+
+[[the cowardly]]: This does not mean the timid, or believers who are afraid. It probably means those who turn from Christ out of fear and give in to the beast. Their turning away shows that they were never his ([1 John 2:19](1John.2.19)). • The list describes people who stay in these sins. It does not say that such sins cannot be forgiven. Paul gave a list like it and added, "And that is what some of you were. But you were washed" ([1 Cor 6:11](1Cor.6.11)). • [[their place will be in the lake that burns with fire and sulfur]]: The Greek word is "share." God's children have an inheritance, and these have this. The new creation does not empty the lake. The punishment there is conscious and has no end ([20:10](Rev.20.10), [14-15](Rev.20.14-Rev.20.15)). Yet in this same speech God offers the water of life for nothing ([21:6](Rev.21.6)). Take it.
+
+## Rev.21.9-Rev.22.5
+
+An angel once showed John a prostitute who was a city, and she burned ([17:1-18](Rev.17.1-Rev.17.18)). Now one of the same seven angels shows him a bride who is a city, and she shines. John sees the walls and gates first, and last of all the face of God.
+
+## Rev.21.9-Rev.21.10
+
+[[the bride, the wife of the Lamb]]: The angel promises a bride and shows a city. She is probably both: a real city, and the people whose home it is. Beale thinks of a people only. But people walk by the city's light and go in by its gates ([21:24-27](Rev.21.24-Rev.21.27); [22:14](Rev.22.14)). On who the bride is, see [21:2](Rev.21.2). • [[to a mountain great and high]]: Ezekiel too was taken to "a very high mountain" to see a city ([Ezek 40:2](Ezek.40.2)). • When is this? Most likely in the new creation, after the last judgment. John has already seen the city come down there ([21:2](Rev.21.2)), and he sees no curse and no night ([22:3](Rev.22.3), [5](Rev.22.5)). Some place it in the thousand years, since nations, kings and healing seem to belong to history (Charles). The order of the visions is against that.
+
+## Rev.21.11
+
+[[shining with the glory of God]]: The light is not her own. The One on the throne looked like jasper ([4:3](Rev.4.3)), and the city shines like jasper because he lives in her ([21:23](Rev.21.23)).
+
+## Rev.21.12-Rev.21.14
+
+[[the names of the twelve tribes of Israel]]: Ezekiel saw a city with three gates on each side, "named after the tribes of Israel" ([Ezek 48:31](Ezek.48.31)). • [[the names of the twelve apostles of the Lamb]]: The men whom Jesus chose. • Both sets of names are on the one city, and each has its own place. Israel has not been replaced. Its tribes are still named when all things are new, as God promised: "your descendants and your name will endure" ([Isa 66:22](Isa.66.22)). Nor is the church left out. Neither one is turned into the other. • Beale reads this differently. He sees the church here as the new Israel, and says that Israel's promises have come true in Christ, through the apostles' witness to him. We do not hold that view. The gates still bear the names of Israel's tribes. • Why are the tribes on the gates and the apostles on the foundations? John does not explain it, and we should not build on it. • [[twelve angels at the gates]]: Perhaps guards of a holy place. Yet the gates stand open ([21:25](Rev.21.25)).
+
+## Rev.21.15-Rev.21.17
+
+[[a golden measuring rod]]: Ezekiel's guide also had a measuring rod ([Ezek 40:3](Ezek.40.3)). • [[12,000 stadia in length and width and height]]: About 1,400 miles each way. The city is as high as it is long. The inner room of Solomon's temple was also equal in length, width and height ([1 Kgs 6:20](1Kgs.6.20)). John does not make that comparison, but it suits a city where God himself is the temple ([21:22](Rev.21.22)). • Are these true sizes, or signs? They may be both. The numbers are built on twelve, the number of the tribes and the apostles, so they may well say that the city is complete, with room for all God's people. But the angel used [[the human measure]], the cubit that people use. • [[144 cubits]]: More than 200 feet. John does not say whether that is the wall's height or its thickness.
+
+## Rev.21.18-Rev.21.21
+
+[[adorned with every kind of precious stone]]: The LORD promised battered Zion foundations of sapphire, gates of jewels and "walls of precious stones" ([Isa 54:11-12](Isa.54.11-Isa.54.12)). Twelve stones also call to mind the high priest, who wore the names of Israel's tribes on twelve stones ([Exod 28:21](Exod.28.21)). We can no longer be sure which stone some of these names mean, and John gives no meaning for each. Look at the color and the light. • [[pure gold, as clear as glass]]: This gold seems to let the light through. Babylon had gold, jewels and pearls too ([17:4](Rev.17.4)), and she lost them. God gives his people a splendor that lasts.
+
+## Rev.21.22
+
+[[I saw no temple in the city]]: A temple is where people meet God. Here he is met everywhere. • [[the Lord God Almighty and the Lamb are its temple]]: The Greek verb is singular. Two are named, and they are one temple. The Lamb stands where only God can stand. • What about the temple that Ezekiel saw ([Ezek 40–48](Ezek.40.1-Ezek.48.35))? Some say that it is fulfilled here and that no other is to come. John does use much of that vision, and Jesus called his own body the temple ([John 2:19-21](John.2.19-John.2.21)). We expect that temple in the thousand years. Ezekiel's vision still has the sea, death and sin offerings ([Ezek 44:25-27](Ezek.44.25-Ezek.44.27); [47:8-10](Ezek.47.8-Ezek.47.10)), and this city does not. But we hold that from Ezekiel. This verse speaks of this city. It neither proves nor rules out a temple before it. No temple can add to Christ's one sacrifice ([Heb 10:10-14](Heb.10.10-Heb.10.14)).
+
+## Rev.21.23
+
+[[the Lamb is its lamp]]: Isaiah told Zion, "the LORD will be your everlasting light" ([Isa 60:19](Isa.60.19)). John sees that light, and with God he sees the Lamb. The verse says that the city has no *need* of sun or moon. It does not say whether they are still there.
+
+## Rev.21.24-Rev.21.26
+
+[[By its light the nations will walk]]: Isaiah had promised Zion that nations would come to her light, that kings would come in procession, and that her gates would "always stand open" ([Isa 60:3](Isa.60.3), [11](Isa.60.11)). That promise is still Zion's. Here it reaches its fullest form. • Who are these nations? Probably people from every nation who belong to the Lamb ([5:9](Rev.5.9)). They are still nations. God does not erase them. Thomas thinks of saved people who live through the thousand years; the text does not say. • Do the open gates mean that everyone will be saved in the end? No. They are open because there is no night, and the next verse says who may enter. • The KJV's "of them which are saved" is not in the old copies. It is an early comment, and as far as it goes a true one.
+
+## Rev.21.27
+
+[[nothing unclean will ever enter it]]: This is a promise. It does not mean that evil still roams outside. God told Jerusalem, his "holy city," that the unclean "will no longer enter you" ([Isa 52:1](Isa.52.1)). • [[only those whose names are written in the Lamb’s Book of Life]]: No one enters by being good enough. They come in by grace, with robes washed in the Lamb's blood ([7:14](Rev.7.14)). There is no other way in, and the book speaks of no second chance after the judgment. The Lamb receives sinners now. Come to him.
+
+## Rev.22.1-Rev.22.2
+
+[[a river of the water of life]]: The Bible began with a river and the tree of life in a garden ([Gen 2:9-10](Gen.2.9-Gen.2.10)). Here they are again. Ezekiel also saw a river, with fruit trees on both banks, fruit every month, and "their leaves for healing" ([Ezek 47:12](Ezek.47.12)). His river came from the temple. This one comes [[from the throne of God and of the Lamb]]. • [[a tree of life]]: This seems to be one kind of tree, growing all along the river. • [[for the healing of the nations]]: Is anyone ill there? No. Pain is gone ([21:4](Rev.21.4)). The leaves may mean health that never fails, or the end of all that ever wounded the nations. They do not offer the lost a second chance. Only those in the Lamb's book are there ([21:27](Rev.21.27)).
+
+## Rev.22.3
+
+[[No longer will there be any curse]]: When Adam sinned, God said, "cursed is the ground because of you" ([Gen 3:17](Gen.3.17)). Now the curse is gone. Zechariah had promised Jerusalem that "never again will there be an utter destruction" ([Zech 14:11](Zech.14.11)). John says it of every curse. • [[The throne of God and of the Lamb]]: One throne for both. Then John writes "His servants" and "Him," as if of one. • [[His servants will worship Him]]: The Greek word means service given to God. No one there is idle.
+
+## Rev.22.4
+
+[[They will see His face]]: This is the height of the vision. God told Moses, "You cannot see My face, for no one can see Me and live" ([Exod 33:20](Exod.33.20)). There, his servants will see him and live forever. The light, the open gates and the missing temple all come from this. How we shall see him, John does not explain. • [[His name will be on their foreheads]]: They belong to God, and all can see it. The beast's people bore his mark ([13:16-17](Rev.13.16-Rev.13.17)).
+
+## Rev.22.5
+
+[[the Lord God will shine on them]]: God himself is their light, and the night does not come back. • [[they will reign forever and ever]]: They reigned with Christ for a thousand years ([20:6](Rev.20.6)). That was only the start. John does not say over whom they reign. He says that it never ends.
+
+## Rev.22.6-Rev.22.21
+
+The visions are over, and the book is in the hands of the churches. Its last lines answer its first ([1:1-8](Rev.1.1-Rev.1.8)). Three times Jesus says that he is coming soon. Three things are asked of us: keep these words, worship God, and pray for Jesus to come.
+
+## Rev.22.6
+
+[[These words are faithful and true]]: This is probably said of the whole book. • [[the God of the spirits of the prophets]]: The God who spoke through the prophets has spoken here. The KJV's "holy prophets" follows later copies. • [[what must soon take place]]: The book ends as it began ([1:1](Rev.1.1)).
+
+## Rev.22.7
+
+[[Behold, I am coming soon]]: These are Jesus' words ([22:20](Rev.22.20)). He gives no date. "No one knows about that day or hour" ([Matt 24:36](Matt.24.36)). The same book tells of a thousand years, so "soon" cannot mean that everything would be finished while the first readers lived. It means that the time is near, and that every church is to live ready to meet him. • [[Blessed is the one who keeps the words of prophecy in this book]]: The sixth of the seven blessings. To keep the book is to live by it, not to work out its dates.
+
+## Rev.22.8-Rev.22.9
+
+[[I fell down to worship at the feet of the angel]]: John does it a second time ([19:10](Rev.19.10)), and he tells us so himself. • [[I am a fellow servant with you]]: Angels do not stand above us to be worshiped. They serve beside us. • [[Worship God!]]: When John fell at the feet of Jesus, he was told not to be afraid ([1:17](Rev.1.17)). He was not told to stop. Every creature worships the Lamb together with God ([5:13-14](Rev.5.13-Rev.5.14)). An angel refuses worship. Jesus receives it, because he is God.
+
+## Rev.22.10
+
+[[Do not seal up the words of prophecy in this book]]: Daniel was told to seal his book "until the time of the end" ([Dan 12:4](Dan.12.4)). John is told to leave his open, [[because the time is near]]. So don't treat Revelation as a closed book. It was given to be read.
+
+## Rev.22.11
+
+[[Let the unrighteous continue to be unrighteous]]: This is not a command to sin; the angel has just said, "Worship God!" Nor does it say that no one can repent any more, for [22:17](Rev.22.17) still calls whoever is thirsty. It seems best to take it as a solemn warning. If you will go on in evil, go on; but what you choose to be, Christ will find you to be. Beale hears in it God's judgment on hardened people. God does give people over to their sin ([Rom 1:24](Rom.1.24)), but that open call makes this reading less likely here. Change while there is time. • [[the holy continue to be holy]]: The same words steady the faithful. Keep going.
+
+## Rev.22.12
+
+[[My reward is with Me]]: Isaiah said of the Lord GOD, "His reward is with Him" ([Isa 40:10](Isa.40.10)). Jesus says it of his own coming. • [[to each one according to what he has done]]: Everyone will be repaid, whether good or bad. But no one works his way into the city. Entry is a gift ([22:14](Rev.22.14), [17](Rev.22.17)). Work is rewarded.
+
+## Rev.22.13
+
+[[I am the Alpha and the Omega, the First and the Last, the Beginning and the End]]: God says the first and the third of himself ([1:8](Rev.1.8); [21:6](Rev.21.6)). The second is the LORD's title in Isaiah: "I am the first and I am the last, and there is no God but Me" ([Isa 44:6](Isa.44.6)). Jesus takes all three. He is God.
+
+## Rev.22.14
+
+[[Blessed are those who wash their robes]]: The last of the seven blessings. The robes are made white "in the blood of the Lamb" ([7:14](Rev.7.14)). • [[the right to the tree of life]]: After Adam sinned, God set a guard on the way to that tree ([Gen 3:22-24](Gen.3.22-Gen.3.24)). The way that sin closed is open again to those whom Christ has washed. • The KJV has "do his commandments," as many later copies do. In Greek the two phrases look and sound alike, but the oldest copies have "wash their robes." Our right to the tree rests on Christ's blood, not on our record.
+
+## Rev.22.15
+
+[[outside are the dogs]]: *Outside* means shut out for good. Where such people are, [21:8](Rev.21.8) has said: in the lake of fire. *Dogs* is a picture of people who are unclean before God. It is not a name for Gentiles, for the nations walk by the city's light ([21:24](Rev.21.24)). • [[everyone who loves and practices falsehood]]: Not one lie told and repented of, but a life given to lies. While this book is still being read, such people can come and be washed.
+
+## Rev.22.16
+
+[[I, Jesus, have sent My angel]]: In [22:6](Rev.22.6) God sent "His angel." Jesus calls him "My angel." What God does, Jesus does. • [[for the churches]]: The word has not been used since [3:22](Rev.3.22). All of this book, visions included, is for them. • [[the Root and the Offspring of David]]: Jesus is the king promised to David and to Israel ([Isa 11:1](Isa.11.1), [10](Isa.11.10)). The two words probably say one thing: he comes from David's line. • [[the bright Morning Star]]: Jesus promised the morning star to the one who overcomes ([2:28](Rev.2.28)). Now we learn that he is that star. It is seen before the day comes, and his day is near.
+
+## Rev.22.17
+
+[[The Spirit and the bride say, “Come!”]]: Jesus has said that he is coming. This is probably the answer, a prayer to him like the one in [22:20](Rev.22.20). The bride here is most likely the church, praying with the Spirit. Others take every "come" in the verse as a call to people. • [[let the one who is thirsty come]]: Now the call does go out to people. Isaiah gave it ([Isa 55:1](Isa.55.1)), and so did Jesus: "If anyone is thirsty, let him come to Me and drink" ([John 7:37](John.7.37)). • [[drink freely]]: The Greek says that whoever wishes may take the water of life "without cost." You need only be thirsty and willing. Christ has paid. So come.
+
+## Rev.22.18-Rev.22.19
+
+[[If anyone adds to them]]: "This book" is Revelation. God had said the same through Moses about his law ([Deut 4:2](Deut.4.2); see [Prov 30:6](Prov.30.6)), so the rule holds for all that he has spoken. We believe that the Bible is complete, but we rest that on other grounds, not on these verses. • What is forbidden? Changing God's message on purpose. Probably the first people in view are those who teach the churches falsehood in God's name ([2:14](Rev.2.14), [20](Rev.2.20)). It does not mean a copyist's slip, an honest mistake, or a different view of the thousand years. • [[God will take away his share in the tree of life]]: The KJV has "the book of life," but the Greek copies have "tree." Can someone who belongs to Christ be lost, then? This verse does not say so. Christ will never blot out his people's names ([3:5](Rev.3.5)), and no one can snatch them from his hand ([John 10:28-29](John.10.28-John.10.29)). The share may well be one that was offered and claimed, but never truly held. Still, the warning is real. God means it, and all who hear this book should take it to heart.
+
+## Rev.22.20
+
+[[Yes, I am coming soon]]: This is the last promise in the Bible. • [[Amen. Come, Lord Jesus!]]: This is the last prayer. The churches seem to have prayed it from early days, for Paul ends a letter with the same cry: "Come, O Lord!" ([1 Cor 16:22](1Cor.16.22)). We are not waiting for a date. We are waiting for him.
+
+## Rev.22.21
+
+[[The grace of the Lord Jesus be with all the saints]]: Grace opened this letter ([1:4](Rev.1.4)), and grace closes it. The BSB follows a longer text; John most likely wrote simply "with all," that is, all who hear the book. After every warning, the last word is grace, and Jesus gives it freely. He is coming. Until he comes, his grace is with us.
